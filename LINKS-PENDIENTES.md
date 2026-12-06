@@ -2,18 +2,21 @@
 
 Buscá cada `id` en `events.json` y completá los campos vacíos.
 
-## Videos publicados y programados
+## Videos (títulos y fechas ya cargados desde el canal 3)
 
-| id | Video | Falta |
+Solo falta el campo `youtube` (link completo de cada video):
+
+| id | Video | Fecha cargada |
 |---|---|---|
-| `philistines` | Who Were the Philistines? | `youtube`, `publishDate` |
-| `cyrus-the-great` | Cyrus the Great and the Jews | `youtube`, `publishDate` |
-| `rome-destroys-jerusalem` | Why Rome Destroyed Jerusalem | `youtube`, `publishDate` |
-| `bar-kokhba` | Bar Kokhba: The Last Jewish… | `youtube`, `publishDate`, **título completo** |
-| `yohanan-ben-zakai` | A People Without a Land | `youtube` (sale el 2026-12-10); **confirmar título**: en tus notas figura como "Escaped in a coffin?" |
-| `jews-of-babylonia` | The Jews of Babylonia: 1,000… | `youtube` (sale el 2026-12-17), **título completo** |
+| `philistines` | Who Were the Philistines? What Ancient DNA Finally Revealed | 21/11 |
+| `cyrus-the-great` | Cyrus the Great and the Jews: Liberator or Propagandist? | 24/11 |
+| `rome-destroys-jerusalem` | Why Rome Destroyed Jerusalem | 30/11 |
+| `bar-kokhba` | Bar Kokhba: The Last Jewish Revolt Against Rome | 4/12 (ya salió) |
+| `yohanan-ben-zakai` | A People Without a Land: How Judaism Survived Rome | 10/12 (programado) |
+| `jews-of-babylonia` | The Jews of Babylonia: 1,000 Years at the Center of Jewish Life | 17/12 (programado) |
 
-Cuando un programado tenga su link y llegue su fecha, la web lo muestra solo como "publicado". Igual conviene cambiar `"status"` a `"published"`.
+- La fecha 17/12 del video de Babilonia venía del prototipo; el plan del canal solo dice "producido, sin subir". Confirmala.
+- Videos 7 (`jews-of-muslim-spain`) y 8 (`maimonides`) están producidos pero sin fecha: quedan como `idea` (ocultos). Cuando los programes, cambiá `status` a `scheduled` y completá `publishDate`.
 
 ## Playlists (opcional, para llevar tráfico de una a otra)
 
