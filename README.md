@@ -1,0 +1,93 @@
+# Interactive timeline for the channel
+
+Static site (no build, no dependencies): `index.html`, `style.css`, `app.js` and the data in **`events.json`**.
+
+## Cómo agregar o actualizar un video
+
+Editá solo `events.json`. Cada evento tiene:
+
+| Campo | Qué es |
+|---|---|
+| `id` | Nombre corto sin espacios. Es el link: `...#bar-kokhba` |
+| `year` | Año (negativo = a. C.) |
+| `approx` | `true` si la fecha es aproximada ("c.") |
+| `playlist` | `jud`, `fil`, `per` o `rom` (se definen arriba en `playlists`) |
+| `status` | `published`, `scheduled`, `idea` o `context` |
+| `title` | `{ "en": "...", "es": "..." }` |
+| `videoTitle` | Título del video en YouTube |
+| `youtube` | Link del video (la miniatura sale sola) |
+| `publishDate` | `"2026-12-10"`. En un programado se muestra como "Coming soon" |
+| `description` | `{ "en": "...", "es": "..." }` |
+| `connections` | Lista de `id` relacionados. Los links van en ambos sentidos |
+
+- `idea` **no se ve** en la web pública. Para verlas, agregá `?admin` a la URL: `.../index.html?admin`.
+  Ojo: es un modo para planificar, no una clave. `events.json` es público y cualquiera que lo abra puede leer las ideas.
+- Idioma: botón EN/ES arriba a la derecha. También `?lang=es`.
+- Si el JSON queda con una coma de más, la web no carga. Revisalo en https://jsonlint.com antes de subirlo.
+
+## Probarlo en tu compu
+
+No abras `index.html` con doble clic: el navegador bloquea la lectura de `events.json`. Desde esta carpeta:
+
+```powershell
+python -m http.server 8850
+```
+
+y abrí http://localhost:8850/ (con ?admin para ver las ideas).
+
+## Publicar gratis con GitHub Pages (paso a paso)
+
+1. **Cuenta.** Entrá a https://github.com/signup y creá una cuenta gratis (si ya tenés, salteá esto). Elegí un nombre de usuario con cuidado: va a formar parte del link de la web.
+2. **Repositorio nuevo.** Con la sesión iniciada, tocá el **+** arriba a la derecha → **New repository**.
+   - *Repository name*: por ejemplo `timeline`.
+   - Marcá **Public** (para Pages gratis tiene que ser público).
+   - **No** marques "Add a README", ni .gitignore, ni licencia.
+   - Tocá **Create repository**.
+3. **Subir los archivos.** En la página que aparece, copiá la dirección que termina en `.git` (algo como `https://github.com/TU-USUARIO/timeline.git`). Después, en PowerShell, desde esta carpeta:
+
+   ```powershell
+   git remote add origin https://github.com/TU-USUARIO/timeline.git
+   ```
+
+   ```powershell
+   git branch -M main
+   ```
+
+   ```powershell
+   git push -u origin main
+   ```
+
+   La primera vez se abre una ventana del navegador para iniciar sesión en GitHub. Aceptá.
+4. **Activar Pages.** En el repositorio: **Settings** (pestaña de arriba) → **Pages** (menú de la izquierda).
+   - *Source*: **Deploy from a branch**.
+   - *Branch*: **main**, carpeta **/ (root)** → **Save**.
+5. **Esperar 1–2 minutos** y refrescar esa misma página de Pages. Arriba aparece: *"Your site is live at https://TU-USUARIO.github.io/timeline/"*.
+6. **Linkear desde cada video.** En la descripción de cada video, poné el link con el `id` de ese hecho. Por ejemplo:
+   `https://TU-USUARIO.github.io/timeline/#bar-kokhba`
+
+### Para actualizar después
+
+Editás `events.json`, guardás, y en PowerShell desde esta carpeta:
+
+```powershell
+git add -A
+```
+
+```powershell
+git commit -m "Add new video"
+```
+
+```powershell
+git push
+```
+
+En 1–2 minutos la web ya muestra el cambio.
+
+## Imagen de intro para los videos (1920×1080)
+
+```powershell
+node tools/make-intro.mjs bar-kokhba
+```
+
+Crea `intros/bar-kokhba.png`: la línea del tiempo con ese hecho marcado, en piedra oscura y letras doradas. Agregá `--lang es` para la versión en español. Para ver los ids disponibles, ejecutalo sin id. Necesita Node y tener Edge o Chrome instalado; no instala nada más.
+La imagen solo muestra hechos públicos (nunca ideas). Por eso, mientras haya pocos videos, las filas se ven vacías; se llena sola al crecer `events.json`.

@@ -1,0 +1,541 @@
+{
+  "_readme": "To add a video: find its event (or add a new one) and fill in 'status', 'videoTitle', 'youtube' and 'publishDate'. status: published | scheduled | idea | context. 'idea' events only show with ?admin in the URL. year: negative = BCE. connections: ids of related events. Playlist 'url' = link to the YouTube playlist (optional).",
+  "playlists": {
+    "jud": { "en": "Jewish people", "es": "Pueblo judío", "url": "" },
+    "fil": { "en": "Philosophy", "es": "Filosofía", "url": "" },
+    "per": { "en": "Persians & Arabs", "es": "Persas y árabes", "url": "" },
+    "rom": { "en": "Greece, Rome & the world", "es": "Grecia, Roma y el mundo", "url": "" }
+  },
+  "events": [
+    {
+      "id": "philistines", "year": -1175, "approx": true, "playlist": "jud", "status": "published",
+      "title": { "en": "The Philistines settle in Canaan", "es": "Los filisteos llegan a Canaán" },
+      "videoTitle": "Who Were the Philistines?", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The \"Sea Peoples\" settle on the southern coast of Canaan. DNA from their cemeteries points to an Aegean origin.",
+        "es": "Los \"pueblos del mar\" se asientan en la costa sur de Canaán. El ADN de sus tumbas apunta a un origen en el Egeo."
+      },
+      "connections": ["babylonian-exile"]
+    },
+    {
+      "id": "babylonian-exile", "year": -586, "approx": false, "playlist": "jud", "status": "idea",
+      "title": { "en": "The First Temple is destroyed and the exile to Babylon begins", "es": "Destrucción del Primer Templo y exilio a Babilonia" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Nebuchadnezzar II takes Jerusalem and deports the Judean elite. This is how the Babylonian diaspora begins.",
+        "es": "Nabucodonosor II toma Jerusalén y deporta a la élite judía. Así empieza la diáspora babilónica."
+      },
+      "connections": ["cyrus-the-great", "jews-of-babylonia"]
+    },
+    {
+      "id": "thales-eclipse", "year": -585, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Thales and the eclipse", "es": "Tales y el eclipse" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "According to Herodotus, Thales predicted the eclipse that stopped a battle between the Lydians and the Medes. Philosophy begins.",
+        "es": "Según Heródoto, Tales predijo el eclipse que frenó una batalla entre lidios y medos. Arranca la filosofía."
+      },
+      "connections": ["pythagoras"]
+    },
+    {
+      "id": "cyrus-the-great", "year": -539, "approx": false, "playlist": "jud", "status": "published",
+      "title": { "en": "Cyrus the Great conquers Babylon and lets the exiles return", "es": "Ciro el Grande conquista Babilonia y permite el regreso" },
+      "videoTitle": "Cyrus the Great and the Jews", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Persian king lets the exiles go home and rebuild the Temple. The Bible calls him \"anointed\" (mashiach).",
+        "es": "El rey persa deja volver a los exiliados y reconstruir el Templo. La Biblia lo llama \"ungido\" (mashíaj)."
+      },
+      "connections": ["babylonian-exile", "persepolis", "jews-of-babylonia"]
+    },
+    {
+      "id": "pythagoras", "year": -530, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Pythagoras and his strange sect", "es": "Pitágoras y su secta" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Numbers, music, reincarnation and odd rules, like never eating beans.",
+        "es": "Números, música, reencarnación y reglas raras, como no comer habas."
+      },
+      "connections": ["thales-eclipse"]
+    },
+    {
+      "id": "persepolis", "year": -518, "approx": true, "playlist": "per", "status": "idea",
+      "title": { "en": "Darius builds Persepolis", "es": "Darío funda Persépolis" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The ceremonial capital of the Achaemenid Empire, and its Royal Road with relay mail stations.",
+        "es": "La capital ceremonial del Imperio aqueménida y su Camino Real, con postas de correo."
+      },
+      "connections": ["cyrus-the-great", "persepolis-burns"]
+    },
+    {
+      "id": "heraclitus-parmenides", "year": -500, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Heraclitus and Parmenides", "es": "Heráclito y Parménides" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Does everything change, or does nothing change? The first great debate in philosophy.",
+        "es": "¿Todo cambia o nada cambia? El primer gran debate de la filosofía."
+      },
+      "connections": []
+    },
+    {
+      "id": "democritus", "year": -420, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Democritus invents the atom", "es": "Demócrito inventa los átomos" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Some 2,400 years before modern physics, he imagines a world made of indivisible particles.",
+        "es": "2.400 años antes de la física moderna, imagina el mundo hecho de partículas indivisibles."
+      },
+      "connections": []
+    },
+    {
+      "id": "elephantine", "year": -410, "approx": false, "playlist": "jud", "status": "idea",
+      "title": { "en": "The Jewish temple at Elephantine is destroyed", "es": "Destruyen el templo judío de Elefantina" },
+      "videoTitle": "A Jewish Temple in Egypt?", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "A Jewish military colony in Persian service had its own temple on an island in the Nile. Its papyri tell the story.",
+        "es": "Una colonia militar judía al servicio de Persia tenía su propio templo en una isla del Nilo. Los papiros cuentan su historia."
+      },
+      "connections": ["cyrus-the-great"]
+    },
+    {
+      "id": "socrates", "year": -399, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Athens sentences Socrates to death", "es": "Atenas condena a muerte a Sócrates" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Accused of corrupting the youth and not believing in the city's gods, he drinks the hemlock.",
+        "es": "Acusado de corromper a la juventud y de no creer en los dioses de la ciudad, bebe la cicuta."
+      },
+      "connections": ["plato-academy"]
+    },
+    {
+      "id": "plato-academy", "year": -387, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Plato founds the Academy", "es": "Platón funda la Academia" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The cave, the world of Ideas and the myth of Atlantis.",
+        "es": "La caverna, el mundo de las ideas y el mito de la Atlántida."
+      },
+      "connections": ["socrates", "aristotle-alexander"]
+    },
+    {
+      "id": "aristotle-alexander", "year": -343, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Aristotle, teacher of Alexander the Great", "es": "Aristóteles, maestro de Alejandro Magno" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Philip II hires him to educate his son. What did he teach the man who conquered the world?",
+        "es": "Filipo II lo contrata para educar a su hijo. ¿Qué le enseñó al hombre que conquistó el mundo?"
+      },
+      "connections": ["plato-academy", "persepolis-burns", "diogenes-alexander", "aquinas"]
+    },
+    {
+      "id": "diogenes-alexander", "year": -336, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Diogenes meets Alexander", "es": "Diógenes frente a Alejandro" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "\"Stand out of my sunlight.\" The Cynic who asked nothing of the most powerful man in the world.",
+        "es": "\"Apártate, que me tapas el sol.\" El cínico que no le pidió nada al hombre más poderoso del mundo."
+      },
+      "connections": ["persepolis-burns", "aristotle-alexander"]
+    },
+    {
+      "id": "persepolis-burns", "year": -330, "approx": false, "playlist": "rom", "status": "context",
+      "title": { "en": "Alexander the Great burns Persepolis", "es": "Alejandro Magno incendia Persépolis" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Achaemenid Persian Empire falls and the Hellenistic world begins.",
+        "es": "Cae el Imperio persa aqueménida y empieza el mundo helenístico."
+      },
+      "connections": ["aristotle-alexander", "persepolis"]
+    },
+    {
+      "id": "septuagint", "year": -250, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "The Bible is translated into Greek in Alexandria", "es": "La Biblia se traduce al griego en Alejandría" },
+      "videoTitle": "The Bible Translated in Alexandria", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Septuagint, and the great Jewish community of Alexandria, the city of the Lighthouse and the Library.",
+        "es": "La Septuaginta y la gran comunidad judía de Alejandría, la ciudad del Faro y la Biblioteca."
+      },
+      "connections": ["hypatia"]
+    },
+    {
+      "id": "pax-romana", "year": -27, "approx": false, "playlist": "rom", "status": "idea",
+      "title": { "en": "Augustus and the start of the Pax Romana", "es": "Augusto y el comienzo de la Pax Romana" },
+      "videoTitle": "What It Was Like to Live in Rome", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Two centuries of Roman splendor: the Colosseum, the aqueducts and daily life.",
+        "es": "Dos siglos de esplendor romano: el Coliseo, los acueductos y la vida cotidiana."
+      },
+      "connections": ["marcus-aurelius", "rome-destroys-jerusalem"]
+    },
+    {
+      "id": "herods-temple", "year": -20, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "Herod rebuilds the Temple", "es": "Herodes reconstruye el Templo" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "One of the greatest building projects of the ancient world, on the platform that is now the Temple Mount.",
+        "es": "Una de las mayores obras del mundo antiguo, en la plataforma que hoy ocupa el Monte del Templo."
+      },
+      "connections": ["jerusalem-30", "masada"]
+    },
+    {
+      "id": "jerusalem-30", "year": 30, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "Jerusalem in the year 30", "es": "Jerusalén en el año 30" },
+      "videoTitle": "What It Was Like to Live in Jerusalem", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "An immersive episode: the Passover pilgrimage, the Temple, the markets and the Romans in the city.",
+        "es": "Episodio inmersivo: la peregrinación de Pascua, el Templo, los mercados y los romanos en la ciudad."
+      },
+      "connections": ["herods-temple", "rome-destroys-jerusalem"]
+    },
+    {
+      "id": "seneca", "year": 49, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Seneca becomes Nero's tutor", "es": "Séneca, tutor de Nerón" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Stoic who educated the most feared emperor. A mirror of Aristotle and Alexander.",
+        "es": "El estoico que educó al emperador más temido. Es un espejo de Aristóteles y Alejandro."
+      },
+      "connections": ["aristotle-alexander", "marcus-aurelius"]
+    },
+    {
+      "id": "rome-destroys-jerusalem", "year": 70, "approx": false, "playlist": "jud", "status": "published",
+      "title": { "en": "Rome destroys Jerusalem and the Second Temple", "es": "Roma destruye Jerusalén y el Segundo Templo" },
+      "videoTitle": "Why Rome Destroyed Jerusalem", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Titus razes the city after the Great Revolt. The Temple's plunder helps pay for the Colosseum.",
+        "es": "Tito arrasa la ciudad tras la Gran Revuelta. El botín del Templo ayuda a pagar el Coliseo."
+      },
+      "connections": ["yohanan-ben-zakai", "masada", "bar-kokhba", "pax-romana"]
+    },
+    {
+      "id": "yohanan-ben-zakai", "year": 70, "approx": true, "playlist": "jud", "status": "scheduled",
+      "title": { "en": "Yohanan ben Zakai escapes in a coffin", "es": "Yojanán ben Zakai escapa en un ataúd" },
+      "videoTitle": "A People Without a Land", "youtube": "", "publishDate": "2026-12-10",
+      "description": {
+        "en": "He slips out of besieged Jerusalem pretending to be dead and founds the academy at Yavne. Judaism survives without a Temple.",
+        "es": "Sale de la Jerusalén sitiada haciéndose pasar por muerto y funda la academia de Yavne. El judaísmo sobrevive sin Templo."
+      },
+      "connections": ["rome-destroys-jerusalem", "jews-of-babylonia"]
+    },
+    {
+      "id": "masada", "year": 73, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "The fall of Masada", "es": "La caída de Masada" },
+      "videoTitle": "Masada: The Last Stand", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The last rebel stronghold, in Herod's fortress above the Dead Sea.",
+        "es": "El último bastión rebelde, en la fortaleza de Herodes sobre el Mar Muerto."
+      },
+      "connections": ["rome-destroys-jerusalem", "herods-temple"]
+    },
+    {
+      "id": "pompeii", "year": 79, "approx": false, "playlist": "rom", "status": "idea",
+      "title": { "en": "Pompeii, the day before", "es": "Pompeya, el día antes" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Vesuvius erupts and freezes an entire Roman city. Ideal for AI recreations.",
+        "es": "La erupción del Vesubio congela una ciudad romana entera. Ideal para recreaciones."
+      },
+      "connections": ["pax-romana"]
+    },
+    {
+      "id": "bar-kokhba", "year": 132, "approx": false, "playlist": "jud", "status": "published",
+      "title": { "en": "The Bar Kokhba revolt (132–136)", "es": "La rebelión de Bar Kojba (132–136)" },
+      "videoTitle": "Bar Kokhba: The Last Jewish…", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The \"son of the star\" defies Hadrian. After the defeat, Judea is renamed Syria Palaestina.",
+        "es": "El \"hijo de la estrella\" desafía a Adriano. Tras la derrota, Judea pasa a llamarse Siria Palestina."
+      },
+      "connections": ["rome-destroys-jerusalem", "marcus-aurelius"]
+    },
+    {
+      "id": "marcus-aurelius", "year": 161, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Marcus Aurelius, the philosopher emperor", "es": "Marco Aurelio, el emperador filósofo" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "He writes his Meditations on military campaign. With him, the Pax Romana comes to an end.",
+        "es": "Escribe sus Meditaciones en campaña militar. Con él termina la Pax Romana."
+      },
+      "connections": ["seneca", "pax-romana"]
+    },
+    {
+      "id": "sasanians", "year": 224, "approx": false, "playlist": "per", "status": "idea",
+      "title": { "en": "The Sasanians rise; Ctesiphon becomes the capital", "es": "Nacen los sasánidas; Ctesifonte capital" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The second great Persian empire, Rome's rival for four centuries.",
+        "es": "El segundo gran imperio persa, rival de Roma durante cuatro siglos."
+      },
+      "connections": ["jews-of-babylonia"]
+    },
+    {
+      "id": "dura-europos", "year": 244, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "The painted synagogue of Dura-Europos", "es": "La sinagoga pintada de Dura-Europos" },
+      "videoTitle": "The Synagogue Covered in Paintings", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Murals of biblical scenes, preserved under the sand. Perfect for AI recreations.",
+        "es": "Murales con escenas bíblicas, conservados bajo la arena. Es perfecta para recrear con IA."
+      },
+      "connections": ["jews-of-babylonia"]
+    },
+    {
+      "id": "jews-of-babylonia", "year": 300, "approx": true, "playlist": "jud", "status": "scheduled",
+      "title": { "en": "The Jews of Babylonia: 1,000 years", "es": "Los judíos de Babilonia: 1.000 años" },
+      "videoTitle": "The Jews of Babylonia: 1,000…", "youtube": "", "publishDate": "2026-12-17",
+      "description": {
+        "en": "From exile to the academies of Sura and Pumbedita, where the Babylonian Talmud is born.",
+        "es": "Del exilio a las academias de Sura y Pumbedita, donde nace el Talmud de Babilonia."
+      },
+      "connections": ["babylonian-exile", "cyrus-the-great", "sasanians", "yohanan-ben-zakai"]
+    },
+    {
+      "id": "hypatia", "year": 415, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Hypatia is murdered in Alexandria", "es": "Asesinan a Hipatia en Alejandría" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "A mathematician and philosopher, killed by a Christian mob.",
+        "es": "Matemática y filósofa, muerta a manos de una turba cristiana."
+      },
+      "connections": ["septuagint"]
+    },
+    {
+      "id": "augustine", "year": 426, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Augustine finishes The City of God", "es": "San Agustín termina La ciudad de Dios" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Written after the sack of Rome in 410. It joins Plato to Christianity.",
+        "es": "Escrita tras el saqueo de Roma del 410. Une a Platón con el cristianismo."
+      },
+      "connections": ["plato-academy"]
+    },
+    {
+      "id": "himyar", "year": 523, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "The Jewish kingdom of Himyar (Yemen)", "es": "El reino judío de Himyar (Yemen)" },
+      "videoTitle": "The Jewish Kingdom of Yemen?", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "King Dhu Nuwas, a convert to Judaism, faces Ethiopia and Byzantium. A bridge to the Arab playlist.",
+        "es": "El rey Dhu Nuwas, convertido al judaísmo, enfrenta a Etiopía y a Bizancio. Es el puente hacia la playlist árabe."
+      },
+      "connections": ["hijra"]
+    },
+    {
+      "id": "hagia-sophia", "year": 537, "approx": false, "playlist": "rom", "status": "idea",
+      "title": { "en": "Justinian inaugurates Hagia Sophia", "es": "Justiniano inaugura Santa Sofía" },
+      "videoTitle": "What It Was Like to Live in Constantinople", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Justinian's Constantinople: the Hippodrome, the chariot races and the largest dome in the world.",
+        "es": "La Constantinopla de Justiniano: el Hipódromo, las carreras de carros y la cúpula más grande del mundo."
+      },
+      "connections": ["fall-of-constantinople"]
+    },
+    {
+      "id": "hijra", "year": 622, "approx": false, "playlist": "per", "status": "idea",
+      "title": { "en": "The Hijra: Muhammad leaves Mecca", "es": "La Hégira: Mahoma deja La Meca" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Islamic calendar begins. A video on Mecca before Islam opens the Arab playlist.",
+        "es": "Empieza el calendario islámico. Un video sobre La Meca antes del islam abre la playlist árabe."
+      },
+      "connections": ["himyar", "umayyads"]
+    },
+    {
+      "id": "umayyads", "year": 661, "approx": false, "playlist": "per", "status": "idea",
+      "title": { "en": "The Umayyads rule from Damascus", "es": "Los omeyas gobiernan desde Damasco" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The first great hereditary caliphate, stretching from the Indus to the Iberian Peninsula.",
+        "es": "El primer gran califato hereditario, del Indo a la península ibérica."
+      },
+      "connections": ["hijra", "cordoba-caliphate"]
+    },
+    {
+      "id": "khazars", "year": 740, "approx": true, "playlist": "jud", "status": "idea",
+      "title": { "en": "The Khazars adopt Judaism", "es": "Los jázaros adoptan el judaísmo" },
+      "videoTitle": "A Jewish Empire on the Steppe?", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "A Turkic steppe empire whose elite converts to Judaism. The dates are still debated.",
+        "es": "Un imperio turco de las estepas cuya élite se convierte al judaísmo. Las fechas siguen en debate."
+      },
+      "connections": ["baghdad"]
+    },
+    {
+      "id": "baghdad", "year": 762, "approx": false, "playlist": "per", "status": "idea",
+      "title": { "en": "Baghdad is founded", "es": "Fundación de Bagdad" },
+      "videoTitle": "What It Was Like to Live in Baghdad", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The round city of the Abbasids and, later, the House of Wisdom.",
+        "es": "La ciudad circular de los abasíes y, después, la Casa de la Sabiduría."
+      },
+      "connections": ["khazars", "averroes"]
+    },
+    {
+      "id": "cordoba-caliphate", "year": 929, "approx": false, "playlist": "per", "status": "idea",
+      "title": { "en": "The Caliphate of Córdoba is proclaimed", "es": "Nace el Califato de Córdoba" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The largest city in western Europe, where Muslims, Jews and Christians lived side by side.",
+        "es": "La ciudad más grande de Europa occidental, con convivencia de musulmanes, judíos y cristianos."
+      },
+      "connections": ["maimonides", "averroes", "umayyads"]
+    },
+    {
+      "id": "averroes", "year": 1126, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Averroes is born in Córdoba", "es": "Nace Averroes en Córdoba" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "He writes commentaries on Aristotle, and through them Europe rediscovers him.",
+        "es": "Comenta a Aristóteles y, a través de él, Europa lo redescubre."
+      },
+      "connections": ["maimonides", "aristotle-alexander", "aquinas", "cordoba-caliphate"]
+    },
+    {
+      "id": "maimonides", "year": 1138, "approx": false, "playlist": "jud", "status": "idea",
+      "title": { "en": "Maimonides is born in Córdoba", "es": "Nace Maimónides en Córdoba" },
+      "videoTitle": "Córdoba in the Time of Maimonides", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Physician, rabbi and philosopher. The peak of the Sephardic Golden Age and a crossroads with the philosophy playlist.",
+        "es": "Médico, rabino y filósofo. Es la cumbre de la Edad de Oro sefardí. Sirve de cruce con la playlist de filosofía."
+      },
+      "connections": ["averroes", "cordoba-caliphate", "expulsion-1492"]
+    },
+    {
+      "id": "aquinas", "year": 1265, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Aquinas begins the Summa Theologiae", "es": "Tomás de Aquino empieza la Suma teológica" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "He joins Aristotle to Christian faith.",
+        "es": "Une a Aristóteles con la fe cristiana."
+      },
+      "connections": ["aristotle-alexander", "averroes"]
+    },
+    {
+      "id": "fall-of-constantinople", "year": 1453, "approx": false, "playlist": "rom", "status": "context",
+      "title": { "en": "Constantinople falls", "es": "Cae Constantinopla" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Ottomans take the city and the Byzantine Empire ends.",
+        "es": "Los otomanos toman la ciudad y termina el Imperio bizantino."
+      },
+      "connections": ["hagia-sophia"]
+    },
+    {
+      "id": "expulsion-1492", "year": 1492, "approx": false, "playlist": "jud", "status": "idea",
+      "title": { "en": "The Jews are expelled from Spain", "es": "Expulsión de los judíos de España" },
+      "videoTitle": "Toledo Before 1492", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Catholic Monarchs expel the Jews. The immersive episode shows Toledo just before.",
+        "es": "Los Reyes Católicos expulsan a los judíos. El episodio inmersivo muestra Toledo justo antes."
+      },
+      "connections": ["maimonides", "venice-ghetto", "spinoza"]
+    },
+    {
+      "id": "machiavelli", "year": 1513, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Machiavelli writes The Prince", "es": "Maquiavelo escribe El príncipe" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Power as it is, not as it should be.",
+        "es": "El poder tal como es, no como debería ser."
+      },
+      "connections": []
+    },
+    {
+      "id": "venice-ghetto", "year": 1516, "approx": false, "playlist": "jud", "status": "idea",
+      "title": { "en": "Venice creates the first ghetto", "es": "Venecia crea el primer gueto" },
+      "videoTitle": "Why Is It Called a \"Ghetto\"?", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The word comes from the foundry district (getto) where Venice's Jews were confined.",
+        "es": "La palabra nace del barrio de la fundición (getto) donde se encerró a los judíos venecianos."
+      },
+      "connections": ["expulsion-1492"]
+    },
+    {
+      "id": "descartes", "year": 1637, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Descartes: \"I think, therefore I am\"", "es": "Descartes: \"Pienso, luego existo\"" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Discourse on Method opens modern philosophy.",
+        "es": "El Discurso del método inaugura la filosofía moderna."
+      },
+      "connections": ["spinoza"]
+    },
+    {
+      "id": "spinoza", "year": 1656, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Spinoza is excommunicated in Amsterdam", "es": "Spinoza, excomulgado en Ámsterdam" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Sephardic Jewish community, descended from those expelled in 1492, expels its most radical thinker. A crossover with the Jewish playlist.",
+        "es": "La comunidad judía sefardí, descendiente de los expulsados de 1492, expulsa a su pensador más radical. Es un cruce con la playlist judía."
+      },
+      "connections": ["expulsion-1492", "descartes"]
+    },
+    {
+      "id": "social-contract", "year": 1762, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Hobbes, Locke and Rousseau: the social contract", "es": "Hobbes, Locke y Rousseau: el contrato social" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "From Leviathan (1651) to The Social Contract (1762): the ideas behind the revolutions.",
+        "es": "Del Leviatán (1651) al Contrato social (1762): las ideas detrás de las revoluciones."
+      },
+      "connections": ["french-revolution"]
+    },
+    {
+      "id": "kant", "year": 1781, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Kant publishes the Critique of Pure Reason", "es": "Kant publica la Crítica de la razón pura" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "What can we know? Kant changes the question of philosophy. Hegel comes next.",
+        "es": "¿Qué podemos conocer? Kant cambia la pregunta de la filosofía. Después llegará Hegel."
+      },
+      "connections": []
+    },
+    {
+      "id": "french-revolution", "year": 1789, "approx": false, "playlist": "rom", "status": "context",
+      "title": { "en": "The French Revolution", "es": "La Revolución francesa" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "Enlightenment ideas move from paper to the streets.",
+        "es": "Las ideas ilustradas pasan del papel a la calle."
+      },
+      "connections": ["social-contract"]
+    },
+    {
+      "id": "communist-manifesto", "year": 1848, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Marx and Engels publish the Communist Manifesto", "es": "Marx y Engels publican el Manifiesto comunista" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "A natural crossover with the economics channel.",
+        "es": "Un cruce natural con el canal de economía."
+      },
+      "connections": ["french-revolution"]
+    },
+    {
+      "id": "nietzsche", "year": 1882, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Nietzsche: \"God is dead\"", "es": "Nietzsche: \"Dios ha muerto\"" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The line from The Gay Science, almost always quoted out of context.",
+        "es": "La frase de La gaya ciencia, casi siempre citada fuera de contexto."
+      },
+      "connections": []
+    },
+    {
+      "id": "arendt-eichmann", "year": 1961, "approx": false, "playlist": "fil", "status": "idea",
+      "title": { "en": "Arendt covers the Eichmann trial", "es": "Arendt cubre el juicio a Eichmann" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The \"banality of evil\". A crossover with the Jewish playlist.",
+        "es": "La \"banalidad del mal\". Es un cruce con la playlist judía."
+      },
+      "connections": ["spinoza"]
+    },
+    {
+      "id": "philosophy-today", "year": 2010, "approx": true, "playlist": "fil", "status": "idea",
+      "title": { "en": "Philosophy today: Byung-Chul Han, Singer and AI", "es": "Filosofía hoy: Byung-Chul Han, Singer y la IA" },
+      "videoTitle": "", "youtube": "", "publishDate": "",
+      "description": {
+        "en": "The Burnout Society (2010) and the questions artificial intelligence opens. A natural hook for a channel made with AI.",
+        "es": "La sociedad del cansancio (2010) y las preguntas que abre la inteligencia artificial. Es un gancho natural para un canal hecho con IA."
+      },
+      "connections": []
+    }
+  ]
+}
