@@ -760,28 +760,6 @@
       ]
     },
     {
-      "id": "jews-of-muslim-spain",
-      "year": 950,
-      "approx": true,
-      "playlist": "jud",
-      "status": "idea",
-      "title": {
-        "en": "The Jews of Muslim Spain: a golden age?",
-        "es": "Los judíos de la España musulmana: ¿edad de oro?"
-      },
-      "videoTitle": "The Jews of Muslim Spain: Was It Really a Golden Age?",
-      "youtube": "",
-      "publishDate": "",
-      "description": {
-        "en": "Córdoba, Hasdai ibn Shaprut and Samuel ha-Nagid: how much of the Sephardic golden age is history, and how much is myth?",
-        "es": "Córdoba, Hasdai ibn Shaprut y Samuel ha-Nagid: cuánto de la edad de oro sefardí es historia y cuánto mito."
-      },
-      "connections": [
-        "cordoba-caliphate",
-        "maimonides"
-      ]
-    },
-    {
       "id": "khazars",
       "year": 740,
       "approx": true,
@@ -845,6 +823,50 @@
         "maimonides",
         "averroes",
         "umayyads"
+      ]
+    },
+    {
+      "id": "jews-of-muslim-spain",
+      "year": 950,
+      "approx": true,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Jews of Muslim Spain: a golden age?",
+        "es": "Los judíos de la España musulmana: ¿edad de oro?"
+      },
+      "videoTitle": "The Jews of Muslim Spain: Was It Really a Golden Age?",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Córdoba, Hasdai ibn Shaprut and Samuel ha-Nagid: how much of the Sephardic golden age is history, and how much is myth?",
+        "es": "Córdoba, Hasdai ibn Shaprut y Samuel ha-Nagid: cuánto de la edad de oro sefardí es historia y cuánto mito."
+      },
+      "connections": [
+        "cordoba-caliphate",
+        "maimonides"
+      ]
+    },
+    {
+      "id": "rashi-crusades-1096",
+      "year": 1096,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Crusade of 1096 hits the Jews of the Rhineland",
+        "es": "La Cruzada de 1096 golpea a los judíos del Rin"
+      },
+      "videoTitle": "Ashkenaz: Rashi and the Crusades of 1096",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Crusader bands attack the Jewish communities of Speyer, Worms and Mainz. Rashi, the great commentator of Troyes, lived through the same era.",
+        "es": "Bandas cruzadas atacan a las comunidades judías de Espira, Worms y Maguncia. Rashi, el gran comentarista de Troyes, vivió esa misma época."
+      },
+      "connections": [
+        "jews-of-muslim-spain",
+        "expulsions-england-1290"
       ]
     },
     {
@@ -918,6 +940,28 @@
       ]
     },
     {
+      "id": "expulsions-england-1290",
+      "year": 1290,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "England expels its Jews",
+        "es": "Inglaterra expulsa a sus judíos"
+      },
+      "videoTitle": "Expelled: England 1290, France, the Blood Libel and the Black Death",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Edward I expels the Jews of England in 1290. France follows, the blood libel spreads, and the Black Death brings new massacres.",
+        "es": "Eduardo I expulsa a los judíos de Inglaterra en 1290. Francia lo imita, la acusación de crimen ritual se extiende y la peste negra trae nuevas matanzas."
+      },
+      "connections": [
+        "rashi-crusades-1096",
+        "expulsion-1492"
+      ]
+    },
+    {
       "id": "fall-of-constantinople",
       "year": 1453,
       "approx": false,
@@ -948,7 +992,7 @@
         "en": "The Jews are expelled from Spain",
         "es": "Expulsión de los judíos de España"
       },
-      "videoTitle": "Toledo Before 1492",
+      "videoTitle": "1492: The Expulsion from Spain and the Sephardic Diaspora",
       "youtube": "",
       "publishDate": "",
       "description": {
@@ -958,7 +1002,8 @@
       "connections": [
         "maimonides",
         "venice-ghetto",
-        "spinoza"
+        "spinoza",
+        "ottoman-refuge"
       ]
     },
     {
@@ -1002,6 +1047,50 @@
       ]
     },
     {
+      "id": "ottoman-refuge",
+      "year": 1553,
+      "approx": true,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Ottoman refuge: Salonica, Safed and Doña Gracia",
+        "es": "El refugio otomano: Salónica, Safed y Doña Gracia"
+      },
+      "videoTitle": "The Ottoman Refuge: Salonica, Safed and Doña Gracia",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Ottoman Empire takes in many Sephardic exiles. Salonica becomes a Jewish city, Safed a centre of Kabbalah, and Doña Gracia Mendes a powerful patron.",
+        "es": "El Imperio otomano recibe a muchos exiliados sefardíes. Salónica se vuelve una ciudad judía, Safed un centro de la cábala y Doña Gracia Mendes una poderosa mecenas."
+      },
+      "connections": [
+        "expulsion-1492",
+        "sabbatai-zevi-1648"
+      ]
+    },
+    {
+      "id": "poland-lithuania",
+      "year": 1580,
+      "approx": true,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "Poland-Lithuania: the largest Jewish community in the world",
+        "es": "Polonia-Lituania: la mayor comunidad judía del mundo"
+      },
+      "videoTitle": "Poland-Lithuania: The Largest Jewish Community in the World",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Welcomed by Polish kings since the Middle Ages, the Jews of Poland-Lithuania build their own self-government, the Council of Four Lands.",
+        "es": "Acogidos por los reyes polacos desde la Edad Media, los judíos de Polonia-Lituania arman su propio autogobierno, el Consejo de las Cuatro Tierras."
+      },
+      "connections": [
+        "ottoman-refuge",
+        "sabbatai-zevi-1648"
+      ]
+    },
+    {
       "id": "descartes",
       "year": 1637,
       "approx": false,
@@ -1019,6 +1108,29 @@
         "es": "El Discurso del método inaugura la filosofía moderna."
       },
       "connections": [
+        "spinoza"
+      ]
+    },
+    {
+      "id": "sabbatai-zevi-1648",
+      "year": 1648,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "1648 and the false messiah Sabbatai Zevi",
+        "es": "1648 y el falso mesías Sabbatai Zevi"
+      },
+      "videoTitle": "1648 and the False Messiah Sabbatai Zevi",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Khmelnytsky uprising devastates Jewish communities in Ukraine. Years later, Sabbatai Zevi claims to be the messiah and then converts to Islam in 1666.",
+        "es": "El alzamiento de Jmelnitski devasta a las comunidades judías de Ucrania. Años después, Sabbatai Zevi se proclama mesías y en 1666 se convierte al islam."
+      },
+      "connections": [
+        "poland-lithuania",
+        "ottoman-refuge",
         "spinoza"
       ]
     },
@@ -1066,6 +1178,28 @@
       ]
     },
     {
+      "id": "hasidim-vilna-gaon",
+      "year": 1772,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "Hasidim and their opponents",
+        "es": "Los jasidim y sus opositores"
+      },
+      "videoTitle": "Hasidim and Their Opponents: The Baal Shem Tov and the Vilna Gaon",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Baal Shem Tov inspires a new movement of joyful piety. The Vilna Gaon, the great scholar of Lithuania, leads the opposition, and in 1772 Vilna bans the Hasidim.",
+        "es": "El Baal Shem Tov inspira un movimiento nuevo de piedad alegre. El Gaón de Vilna, gran erudito de Lituania, encabeza la oposición y en 1772 Vilna prohíbe a los jasidim."
+      },
+      "connections": [
+        "poland-lithuania",
+        "emancipation-1791"
+      ]
+    },
+    {
       "id": "kant",
       "year": 1781,
       "approx": false,
@@ -1106,6 +1240,51 @@
       ]
     },
     {
+      "id": "emancipation-1791",
+      "year": 1791,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "Emancipation: France grants Jews equal rights",
+        "es": "Emancipación: Francia da igualdad de derechos a los judíos"
+      },
+      "videoTitle": "Emancipation: Mendelssohn, Napoleon and Equal Rights",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In 1791 revolutionary France makes Jews full citizens. Moses Mendelssohn and later Napoleon's Sanhedrin shape what it means to be both Jewish and a citizen.",
+        "es": "En 1791 la Francia revolucionaria hace a los judíos ciudadanos plenos. Moses Mendelssohn y luego el Sanedrín de Napoleón definen qué significa ser judío y ciudadano a la vez."
+      },
+      "connections": [
+        "french-revolution",
+        "hasidim-vilna-gaon",
+        "social-contract"
+      ]
+    },
+    {
+      "id": "jews-ottoman-arab-world",
+      "year": 1840,
+      "approx": true,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "Jews in the Ottoman and Arab world, 1800–1914",
+        "es": "Los judíos en el mundo otomano y árabe, 1800–1914"
+      },
+      "videoTitle": "Jews in the Ottoman and Arab World, 1800–1914",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From Baghdad to Cairo to Damascus, old communities modernize. The Damascus affair of 1840 shows both the dangers and the new international attention.",
+        "es": "De Bagdad a El Cairo y Damasco, las viejas comunidades se modernizan. El caso de Damasco, en 1840, muestra tanto los peligros como la nueva atención internacional."
+      },
+      "connections": [
+        "ottoman-refuge",
+        "exodus-arab-countries"
+      ]
+    },
+    {
       "id": "communist-manifesto",
       "year": 1848,
       "approx": false,
@@ -1127,6 +1306,28 @@
       ]
     },
     {
+      "id": "pale-of-settlement",
+      "year": 1881,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "Pogroms in the Russian Empire begin the great migration",
+        "es": "Los pogromos en el Imperio ruso inician la gran migración"
+      },
+      "videoTitle": "The Pale of Settlement, Pogroms and the Great Migration to America",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After 1881, pogroms and laws in the Pale of Settlement push millions of Jews to leave, most of them for America.",
+        "es": "Desde 1881, los pogromos y las leyes en la Zona de Asentamiento empujan a millones de judíos a irse, la mayoría a América."
+      },
+      "connections": [
+        "emancipation-1791",
+        "dreyfus-zionism"
+      ]
+    },
+    {
       "id": "nietzsche",
       "year": 1882,
       "approx": false,
@@ -1144,6 +1345,141 @@
         "es": "La frase de La gaya ciencia, casi siempre citada fuera de contexto."
       },
       "connections": []
+    },
+    {
+      "id": "dreyfus-zionism",
+      "year": 1894,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Dreyfus affair",
+        "es": "El caso Dreyfus"
+      },
+      "videoTitle": "The Dreyfus Affair and the Birth of Zionism",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Jewish officer is falsely convicted in France. The affair shakes faith in emancipation and helps drive Theodor Herzl toward political Zionism, with the First Zionist Congress in 1897.",
+        "es": "Un oficial judío es condenado injustamente en Francia. El caso sacude la fe en la emancipación y empuja a Theodor Herzl hacia el sionismo político, con el Primer Congreso Sionista en 1897."
+      },
+      "connections": [
+        "emancipation-1791",
+        "pale-of-settlement",
+        "balfour-declaration"
+      ]
+    },
+    {
+      "id": "balfour-declaration",
+      "year": 1917,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Balfour Declaration",
+        "es": "La Declaración Balfour"
+      },
+      "videoTitle": "The Balfour Declaration and the British Mandate",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Britain promises support for a \"national home for the Jewish people\" in Palestine, while making other promises to Arab leaders. The Mandate follows.",
+        "es": "Gran Bretaña promete apoyo a un \"hogar nacional para el pueblo judío\" en Palestina, mientras hace otras promesas a líderes árabes. Después llega el Mandato."
+      },
+      "connections": [
+        "dreyfus-zionism",
+        "israel-1948"
+      ]
+    },
+    {
+      "id": "holocaust-1933",
+      "year": 1933,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Holocaust, part 1: from 1933 to the ghettos",
+        "es": "El Holocausto, parte 1: de 1933 a los guetos"
+      },
+      "videoTitle": "The Holocaust, Part 1",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From the Nazi rise to power to Kristallnacht, the invasion of Poland and the ghettos: how persecution became a system.",
+        "es": "Desde el ascenso nazi hasta la Noche de los Cristales Rotos, la invasión de Polonia y los guetos: cómo la persecución se volvió un sistema."
+      },
+      "connections": [
+        "holocaust-1942",
+        "venice-ghetto"
+      ]
+    },
+    {
+      "id": "exodus-arab-countries",
+      "year": 1941,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Farhud in Baghdad and the exodus from Arab countries",
+        "es": "El Farhud en Bagdad y el éxodo de los países árabes"
+      },
+      "videoTitle": "The Forgotten Exodus: Jews Leaving Arab Countries",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Farhud of 1941 in Baghdad opens a chapter that ends with most Jews leaving Iraq and other Arab countries between the 1940s and 1970s.",
+        "es": "El Farhud de 1941 en Bagdad abre un capítulo que termina con la salida de la mayoría de los judíos de Irak y de otros países árabes entre los años 40 y 70."
+      },
+      "connections": [
+        "jews-of-babylonia",
+        "jews-ottoman-arab-world",
+        "israel-1948"
+      ]
+    },
+    {
+      "id": "holocaust-1942",
+      "year": 1942,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Holocaust, part 2: the Final Solution",
+        "es": "El Holocausto, parte 2: la Solución Final"
+      },
+      "videoTitle": "The Holocaust, Part 2",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From the Wannsee Conference to the death camps and the end of the war. Told with documents and testimony, without graphic images.",
+        "es": "De la Conferencia de Wannsee a los campos de exterminio y el final de la guerra. Contado con documentos y testimonios, sin imágenes gráficas."
+      },
+      "connections": [
+        "holocaust-1933",
+        "arendt-eichmann"
+      ]
+    },
+    {
+      "id": "israel-1948",
+      "year": 1948,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "1948: Israel is founded and the first Arab-Israeli war begins",
+        "es": "1948: nace Israel y empieza la primera guerra árabe-israelí"
+      },
+      "videoTitle": "1948: The Founding of Israel and the First Arab-Israeli War",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Israel declares independence on May 14 and five Arab states enter the war. Israelis remember independence; Palestinians remember the Nakba. This episode tells both narratives with sources from both sides.",
+        "es": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra. Los israelíes recuerdan la independencia; los palestinos, la Nakba. El episodio cuenta las dos narrativas con fuentes de ambos lados."
+      },
+      "connections": [
+        "balfour-declaration",
+        "exodus-arab-countries",
+        "wars-1967-1973"
+      ]
     },
     {
       "id": "arendt-eichmann",
@@ -1167,6 +1503,28 @@
       ]
     },
     {
+      "id": "wars-1967-1973",
+      "year": 1967,
+      "approx": false,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Six-Day War of 1967 and the Yom Kippur War of 1973",
+        "es": "La Guerra de los Seis Días (1967) y la de Yom Kipur (1973)"
+      },
+      "videoTitle": "1967 and 1973",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Two wars that redraw the map of the Middle East and change how Israelis, Palestinians and Arab states see each other.",
+        "es": "Dos guerras que redibujan el mapa de Medio Oriente y cambian cómo se ven israelíes, palestinos y estados árabes."
+      },
+      "connections": [
+        "israel-1948",
+        "jewish-world-today"
+      ]
+    },
+    {
       "id": "philosophy-today",
       "year": 2010,
       "approx": true,
@@ -1184,6 +1542,28 @@
         "es": "La sociedad del cansancio (2010) y las preguntas que abre la inteligencia artificial. Es un gancho natural para un canal hecho con IA."
       },
       "connections": []
+    },
+    {
+      "id": "jewish-world-today",
+      "year": 2020,
+      "approx": true,
+      "playlist": "jud",
+      "status": "idea",
+      "title": {
+        "en": "The Jewish world today",
+        "es": "El mundo judío hoy"
+      },
+      "videoTitle": "The Jewish World Today",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Israel, the United States, Europe and Latin America: where Jewish communities live now and what holds them together.",
+        "es": "Israel, Estados Unidos, Europa y América Latina: dónde viven hoy las comunidades judías y qué las une."
+      },
+      "connections": [
+        "wars-1967-1973",
+        "holocaust-1942"
+      ]
     }
   ]
 }
