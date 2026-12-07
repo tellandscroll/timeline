@@ -483,15 +483,15 @@
       "playlist": "jud",
       "status": "scheduled",
       "title": {
-        "en": "Yohanan ben Zakai escapes in a coffin",
-        "es": "Yojanán ben Zakai escapa en un ataúd"
+        "en": "Yohanan ben Zakai leaves besieged Jerusalem and founds Yavne",
+        "es": "Yojanán ben Zakai sale de la Jerusalén sitiada y funda Yavne"
       },
       "videoTitle": "A People Without a Land: How Judaism Survived Rome",
       "youtube": "",
       "publishDate": "2026-12-10",
       "description": {
-        "en": "He slips out of besieged Jerusalem pretending to be dead and founds the academy at Yavne. Judaism survives without a Temple.",
-        "es": "Sale de la Jerusalén sitiada haciéndose pasar por muerto y funda la academia de Yavne. El judaísmo sobrevive sin Templo."
+        "en": "According to the Talmud, he escaped the siege hidden in a coffin and asked the Romans for permission to found an academy at Yavne. Judaism survives without a Temple.",
+        "es": "Según el Talmud, escapó del sitio escondido en un ataúd y pidió a los romanos permiso para fundar una academia en Yavne. El judaísmo sobrevive sin Templo."
       },
       "connections": [
         "rome-destroys-jerusalem",
@@ -630,7 +630,8 @@
         "es": "Murales con escenas bíblicas, conservados bajo la arena. Es perfecta para recrear con IA."
       },
       "connections": [
-        "jews-of-babylonia"
+        "jews-of-babylonia",
+        "yohanan-ben-zakai"
       ],
       "place": "dura"
     },
@@ -936,7 +937,7 @@
     {
       "id": "maimonides",
       "year": 1138,
-      "approx": false,
+      "approx": true,
       "playlist": "jud",
       "status": "idea",
       "title": {
