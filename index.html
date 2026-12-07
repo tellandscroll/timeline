@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#16130f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="wrap">
@@ -31,14 +31,18 @@
 </div>
 
 <div class="controls"><div class="wrap">
+  <div class="searchrow"><input id="q" type="search" autocomplete="off" spellcheck="false"><output id="qcount" for="q"></output></div>
   <div class="chips" id="tracks"></div>
   <div class="seg" id="status"></div>
 </div></div>
 
 <section class="wrap" id="mapwrap" hidden>
-  <div class="tbar"><button class="btn ghost" id="tplay" type="button"></button><input type="range" id="tslider" min="0" max="1000" value="1000" step="1"><output id="tlabel" for="tslider"></output></div>
+  <div class="chips layers" id="layers"></div>
+  <div class="tbar"><button class="btn ghost" id="tprev" type="button">◀</button><button class="btn ghost" id="tplay" type="button"></button><button class="btn ghost" id="tnext" type="button">▶</button><input type="range" id="tslider" min="0" max="1000" value="1000" step="1"><output id="tlabel" for="tslider"></output></div>
   <div id="wmap" role="region"></div>
+  <div class="legend" id="legend" aria-live="polite"></div>
   <p class="maphint" id="wmaphint"></p>
+  <p class="maphint" id="disclaimer"></p>
 </section>
 
 <main class="wrap" id="list" aria-live="polite"></main>
@@ -51,6 +55,6 @@
 
 <footer class="wrap foot" id="foot"></footer>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -93,3 +93,15 @@ node tools/make-intro.mjs bar-kokhba
 
 Crea `intros/bar-kokhba.png`: la línea del tiempo con ese hecho marcado, en piedra oscura y letras doradas. Agregá `--lang es` para la versión en español. Para ver los ids disponibles, ejecutalo sin id. Necesita Node y tener Edge o Chrome instalado; no instala nada más.
 La imagen solo muestra hechos públicos (nunca ideas). Por eso, mientras haya pocos videos, las filas se ven vacías; se llena sola al crecer `events.json`.
+
+## Imperios y migraciones en el mapa
+
+Están en `layers.json` (separado de `events.json`):
+- `shapes`: contornos simplificados `[lat, lon]` de regiones (Arabia, Egipto, Iberia…).
+- `empires`: cada imperio tiene `stages` (año, texto EN/ES, qué `shapes` suma) y `until` (año en que esa parte se pierde). Así el mapa se "pinta" a medida que avanza el tiempo.
+- `migrations`: rutas `[lat, lon]` con `start` y `end`; la línea crece entre esos años.
+Son aproximaciones, no fronteras exactas. En el mapa: botones Imperios/Migraciones, hitos ◀ ▶ y Play.
+
+## Buscador
+
+La caja de arriba filtra por título, descripción, lugar, playlist o año; ignora tildes y mayúsculas. Atajo: tecla `/`.

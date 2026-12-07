@@ -20,7 +20,7 @@ const UI = {
     bce: "BCE", ce: "CE", today: "today",
     eras: ["Antiquity", "Classical world", "Roman Empire", "Middle Ages", "Modern era"],
     vList: "📜 Timeline", vMap: "🗺️ World map", subscribe: "Subscribe on YouTube", maphintMap: "Tap the strip to set the map's time.", series: "Watch the full series", place: "Place", showMap: "Show on map", mapHint: "Each circle is a place. Tap it to see its events. Filled = video; dashed = idea.", mapErr: "The map could not be loaded. Check your connection and try again.", events: "events", wmapAria: "World map of events",
-    play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
+    searchPh: "Search events, places, people…", results: "results", result: "result", lEvents: "Events", lEmpires: "Empires", lMigr: "Migrations", prev: "Previous milestone", next: "Next milestone", legendHint: "Move the slider back in time to see the empires and migrations of each period.", legendNone: "Nothing from these layers at this date.", disclaimer: "Empire extents and routes are simplified approximations, not exact borders.", play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     other: "ES"
   },
   es: {
@@ -39,7 +39,7 @@ const UI = {
     bce: "a. C.", ce: "d. C.", today: "hoy",
     eras: ["Antigüedad", "Mundo clásico", "Imperio romano", "Edad Media", "Edad Moderna y contemporánea"],
     vList: "📜 Línea del tiempo", vMap: "🗺️ Mapa mundi", subscribe: "Suscribirse en YouTube", maphintMap: "Tocá la franja para fijar la época del mapa.", series: "Ver la serie completa", place: "Lugar", showMap: "Ver en el mapa", mapHint: "Cada círculo es un lugar. Tocalo para ver sus hechos. Lleno = video; punteado = idea.", mapErr: "No se pudo cargar el mapa. Revisá tu conexión e intentá de nuevo.", events: "hechos", wmapAria: "Mapa mundi de los hechos",
-    play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
+    searchPh: "Buscar hechos, lugares, personajes…", results: "resultados", result: "resultado", lEvents: "Hechos", lEmpires: "Imperios", lMigr: "Migraciones", prev: "Hito anterior", next: "Hito siguiente", legendHint: "Mové el control hacia atrás en el tiempo para ver los imperios y migraciones de cada época.", legendNone: "No hay nada de estas capas en esta fecha.", disclaimer: "Las extensiones de los imperios y las rutas son aproximaciones simplificadas, no fronteras exactas.", play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
     other: "EN"
   }
 };
@@ -64,17 +64,21 @@ const ytId = u => { const m = String(u || "").match(/(?:v=|youtu\.be\/|shorts\/|
 const safeUrl = u => /^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(u || "") ? u : "";
 const today = () => new Date().toISOString().slice(0, 10);
 
+const nq = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+let qs = [];
 function normalize(raw) {
   return raw.map(r => {
     const e = { ...r, link: safeUrl(r.youtube), vid: ytId(r.youtube) };
     // A "scheduled" video whose date has passed and that already has its link counts as published.
+    e.hay = nq([tx(r.title), r.title && r.title.es, r.videoTitle, r.description && r.description.en, r.description && r.description.es, PLACES[r.place] && PLACES[r.place].name.en, PLACES[r.place] && PLACES[r.place].name.es, PL[r.playlist] && PL[r.playlist].en, PL[r.playlist] && PL[r.playlist].es, r.title && r.title.en, String(Math.abs(r.year))].join(" "));
     e.s = (r.status === "scheduled" && e.link && r.publishDate && r.publishDate <= today()) ? "published" : r.status;
     return e;
   });
 }
 const isPublic = e => e.s !== "idea";
 const shown = e => ADMIN || isPublic(e);
-const filt = e => st.tr[e.playlist] && (st.s === "all" || (st.s === "videos" ? (e.s === "published" || e.s === "scheduled") : e.s === "idea"));
+const matchQ = e => qs.every(w => e.hay.includes(w));
+const filt = e => st.tr[e.playlist] && matchQ(e) && (st.s === "all" || (st.s === "videos" ? (e.s === "published" || e.s === "scheduled") : e.s === "idea"));
 
 function fy(e) {
   const y = e.year, p = e.approx ? "c. " : "", t = T();
@@ -97,6 +101,7 @@ function drawStatic() {
   $("map").setAttribute("aria-label", t.mapAria);
   $("close").setAttribute("aria-label", t.close);
   $("lang").textContent = t.other;
+  $("q").placeholder = t.searchPh; $("q").setAttribute("aria-label", t.searchPh);
   $("lang").setAttribute("aria-label", lang === "en" ? "Cambiar a español" : "Switch to English");
   const ab = $("adminbar"); ab.hidden = !ADMIN; ab.textContent = t.admin;
   const vis = E.filter(shown), n = k => vis.filter(e => e.s === k).length;
@@ -208,7 +213,7 @@ ${near.length ? `<h3>${esc(t.meanwhile)}</h3><div class="links">${near.map(lk).j
 
 function openE(id, setHash) {
   const e = byId[id]; if (!e || !shown(e)) return;
-  if (!(filt(e))) { st.tr[e.playlist] = 1; st.s = "all"; saveSt(); render(); }
+  if (!(filt(e))) { st.tr[e.playlist] = 1; st.s = "all"; qs = []; $("q").value = ""; saveSt(); render(); }
   openId = id; lastFocus = document.activeElement;
   drawSheet();
   back.classList.add("on"); sheet.classList.add("on"); sheet.scrollTop = 0;
@@ -256,9 +261,10 @@ $("lang").addEventListener("click", () => {
 /* ---------- world map (Leaflet, loaded only when the Map tab is opened) ---------- */
 const LF = { css: ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="],
              js: ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.js", "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="] };
-let TY = Infinity, playTimer = null;
-let lmap = null, llayer = null, lload = null, fitted = false;
-const markers = {};
+let TY = Infinity, playTimer = null, tween = null, pinTimer = null;
+let lmap = null, llayer = null, lterr = null, lmig = null, lload = null, fitted = false;
+const markers = {}, terr = new Map(), layerOn = { events: true, empires: false, migrations: false };
+let LY = null;
 function loadLeaflet() {
   if (window.L) return Promise.resolve();
   if (lload) return lload;
@@ -269,43 +275,174 @@ function loadLeaflet() {
   });
   return lload;
 }
+
+/* --- time control --- */
 function tLabel() {
   const t = T(); if (!isFinite(TY)) return t.allTime;
   const y = Math.round(TY), a = Math.max(1, Math.abs(y));
-  return t.upTo + " " + a + " " + (y < 0 ? t.bce : y < 600 ? t.ce : "").trim();
+  return a + " " + (y < 0 ? t.bce : t.ce);
 }
-function syncTime() { $("tlabel").textContent = tLabel(); $("tplay").textContent = playTimer ? T().pause : T().play; }
-function stopPlay() { if (playTimer) { clearInterval(playTimer); playTimer = null; } syncTime(); }
-function setTime(v) {
-  $("tslider").value = v; TY = v >= 1000 ? Infinity : unpos(v / 1000);
-  $("tslider").setAttribute("aria-valuetext", tLabel()); syncTime(); drawMapView();
+function syncTime() {
+  $("tlabel").textContent = (isFinite(TY) ? T().upTo + " " : "") + tLabel();
+  $("tplay").textContent = playTimer ? T().pause : T().play;
+  $("tslider").setAttribute("aria-valuetext", tLabel());
+}
+function refreshTime() { syncTime(); drawLayers(); if (!pinTimer) pinTimer = setTimeout(() => { pinTimer = null; drawPins(); }, 90); }
+function cancelTween() { if (tween) { cancelAnimationFrame(tween); tween = null; } }
+function stopPlay() { if (playTimer) { clearTimeout(playTimer); playTimer = null; } syncTime(); }
+function setTime(v) { cancelTween(); $("tslider").value = v; TY = v >= 1000 ? Infinity : unpos(v / 1000); refreshTime(); }
+function animateTo(y, dur = 700) {
+  cancelTween();
+  if (!isFinite(TY)) { TY = y; $("tslider").value = Math.round(pos(y) * 1000); refreshTime(); return; }
+  const p0 = pos(TY), p1 = pos(y), t0 = performance.now();
+  const step = now => {
+    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3), p = p0 + (p1 - p0) * e;
+    TY = k >= 1 ? y : unpos(p); $("tslider").value = Math.round(p * 1000); refreshTime();
+    tween = k < 1 ? requestAnimationFrame(step) : null;
+  };
+  tween = requestAnimationFrame(step);
+}
+function keyframes() {
+  const ys = new Set();
+  if (LY && layerOn.empires) for (const m of LY.empires) for (const s of m.stages) { ys.add(s.year); if (s.until) ys.add(s.until); }
+  if (LY && layerOn.migrations) for (const m of LY.migrations) { ys.add(m.start); ys.add(m.end); }
+  if (layerOn.events) for (const e of E) if (shown(e) && filt(e) && PLACES[e.place]) ys.add(e.year);
+  return [...ys].filter(y => y >= -1250 && y <= 2030).sort((a, b) => a - b);
+}
+function stepTime(dir) {
+  const kf = keyframes(); if (!kf.length) return false;
+  let y;
+  if (!isFinite(TY)) y = dir > 0 ? kf[0] : kf[kf.length - 1];
+  else y = dir > 0 ? kf.find(k => k > TY + 0.5) : [...kf].reverse().find(k => k < TY - 0.5);
+  if (y === undefined) return false;
+  animateTo(y); return true;
+}
+function playLoop() {
+  if (!stepTime(1)) { stopPlay(); return; }
+  playTimer = setTimeout(playLoop, 1700); syncTime();
 }
 $("tslider").addEventListener("input", ev => { stopPlay(); setTime(+ev.target.value); });
+$("tprev").addEventListener("click", () => { stopPlay(); stepTime(-1); });
+$("tnext").addEventListener("click", () => { stopPlay(); stepTime(1); });
 $("tplay").addEventListener("click", () => {
   if (playTimer) { stopPlay(); return; }
-  let v = +$("tslider").value; if (v >= 1000) v = 0;
-  setTime(v);
-  playTimer = setInterval(() => { v += 4; if (v >= 1000) { v = 1000; stopPlay(); } setTime(v); }, 140);
-  syncTime();
+  if (!isFinite(TY)) { cancelTween(); TY = -1250; $("tslider").value = 0; refreshTime(); }
+  playTimer = setTimeout(playLoop, 50); syncTime();
 });
+function drawLayerBar() {
+  const t = T();
+  $("layers").innerHTML = [["events", t.lEvents], ["empires", t.lEmpires], ["migrations", t.lMigr]]
+    .filter(([k]) => k === "events" || LY)
+    .map(([k, l]) => `<button class="chip" type="button" data-l="${k}" aria-pressed="${layerOn[k]}" style="--c:var(--gold)"><i></i>${esc(l)}</button>`).join("");
+  $("tprev").setAttribute("aria-label", t.prev); $("tnext").setAttribute("aria-label", t.next);
+  $("tprev").title = t.prev; $("tnext").title = t.next;
+  $("disclaimer").textContent = LY ? t.disclaimer : "";
+}
+$("layers").addEventListener("click", ev => {
+  const b = ev.target.closest("[data-l]"); if (!b) return;
+  const k = b.dataset.l; layerOn[k] = !layerOn[k];
+  if (k !== "events" && layerOn[k] && !isFinite(TY)) { cancelTween(); $("tslider").value = Math.round(pos(750) * 1000); TY = 750; }
+  drawLayerBar(); refreshTime(); drawLegend();
+});
+
+/* --- empires and migrations --- */
+function activeStages() {
+  const out = [];
+  if (!LY || !layerOn.empires || !isFinite(TY)) return out;
+  for (const emp of LY.empires) {
+    let cur = null;
+    emp.stages.forEach((s, i) => { if (s.year <= TY && (s.until == null || TY < s.until)) { if (!cur || s.year >= cur.s.year) cur = { s, i }; } });
+    if (cur) out.push({ emp, cur: cur.s, list: emp.stages.map((s, i) => ({ s, i })).filter(x => x.s.year <= TY && (x.s.until == null || TY < x.s.until)) });
+  }
+  return out;
+}
+function drawLayers() {
+  if (!lmap || !LY) return;
+  const want = new Map(), act = activeStages();
+  for (const a of act) for (const { s, i } of a.list) for (const sh of s.shapes) want.set(a.emp.id + "|" + i + "|" + sh, { emp: a.emp, s, sh });
+  for (const [k, l] of terr) if (!want.has(k)) { lterr.removeLayer(l); terr.delete(k); }
+  for (const [k, w] of want) {
+    if (terr.has(k)) continue;
+    const poly = L.polygon(LY.shapes[w.sh], { color: w.emp.color, weight: 1.2, opacity: .7, fillColor: w.emp.color, fillOpacity: .28, className: "terr" });
+    const box = document.createElement("div"); box.className = "pop";
+    const h = document.createElement("h4"); h.textContent = tx(w.emp.name); box.appendChild(h);
+    const p = document.createElement("div"); p.textContent = tx(w.s.label); box.appendChild(p);
+    poly.bindPopup(box); poly.addTo(lterr); terr.set(k, poly);
+  }
+  drawMigrations();
+  drawLegend(act);
+}
+const dist = (a, b) => Math.hypot(b[0] - a[0], (b[1] - a[1]) * Math.cos(a[0] * Math.PI / 180));
+function partial(path, f) {
+  const segs = []; let tot = 0;
+  for (let i = 1; i < path.length; i++) { const d = dist(path[i - 1], path[i]); segs.push(d); tot += d; }
+  let need = tot * f; const pts = [path[0]];
+  for (let i = 1; i < path.length; i++) {
+    if (need >= segs[i - 1]) { pts.push(path[i]); need -= segs[i - 1]; }
+    else { const k = need / segs[i - 1]; pts.push([path[i - 1][0] + (path[i][0] - path[i - 1][0]) * k, path[i - 1][1] + (path[i][1] - path[i - 1][1]) * k]); break; }
+  }
+  return pts;
+}
+function activeMigrations() {
+  if (!LY || !layerOn.migrations || !isFinite(TY)) return [];
+  return LY.migrations.filter(m => TY >= m.start && TY < m.end + 100).map(m => ({ m, f: m.end <= m.start ? 1 : Math.max(0, Math.min(1, (TY - m.start) / (m.end - m.start))) }));
+}
+function drawMigrations() {
+  lmig.clearLayers();
+  for (const { m, f } of activeMigrations()) {
+    for (const path of m.paths) {
+      const pts = partial(path, f); if (pts.length < 2) continue;
+      const line = L.polyline(pts, { color: m.color, weight: 3, opacity: .9, dashArray: "7 8", className: "mig" });
+      const box = document.createElement("div"); box.className = "pop";
+      const h = document.createElement("h4"); h.textContent = tx(m.name); box.appendChild(h);
+      const p = document.createElement("div"); p.textContent = tx(m.description); box.appendChild(p);
+      line.bindPopup(box); line.addTo(lmig);
+      const a = pts[pts.length - 2], b = pts[pts.length - 1];
+      const ang = -Math.atan2(b[0] - a[0], (b[1] - a[1]) * Math.cos(b[0] * Math.PI / 180)) * 180 / Math.PI;
+      L.marker(b, { interactive: false, keyboard: false, icon: L.divIcon({ className: "", iconSize: [20, 20], iconAnchor: [10, 10], html: `<div class="arrow" style="transform:rotate(${ang.toFixed(0)}deg)">➤</div>` }) }).addTo(lmig);
+    }
+  }
+}
+function drawLegend(act) {
+  act = act || activeStages();
+  const t = T(), box = $("legend"), mig = activeMigrations();
+  if (!LY || (!layerOn.empires && !layerOn.migrations)) { box.innerHTML = ""; return; }
+  if (!isFinite(TY)) { box.innerHTML = `<p>${esc(t.legendHint)}</p>`; return; }
+  let h = "";
+  for (const a of act) h += `<button type="button" class="lg" data-emp="${esc(a.emp.id)}" style="--c:${a.emp.color}"><i></i><b>${esc(tx(a.emp.name))}</b><span>${esc(tx(a.cur.label))}</span></button>`;
+  for (const { m } of mig) h += `<span class="lg mg"><i></i><b>${esc(tx(m.name))}</b></span>`;
+  box.innerHTML = h || `<p>${esc(t.legendNone)}</p>`;
+}
+$("legend").addEventListener("click", ev => {
+  const b = ev.target.closest("[data-emp]"); if (!b || !lmap) return;
+  const pts = [];
+  for (const [k, l] of terr) if (k.startsWith(b.dataset.emp + "|")) pts.push(...l.getLatLngs()[0]);
+  if (pts.length) lmap.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 6 });
+});
+
+/* --- pins and view --- */
 function setView(v) {
   if (v !== "map") stopPlay(); st.v = v; saveSt(); render(); }
 async function drawMapView() {
   const on = st.v === "map";
   $("mapwrap").hidden = !on; $("list").hidden = on;
   if (!on) return;
-  syncTime();
+  drawLayerBar(); syncTime();
   $("wmaphint").textContent = T().mapHint; $("wmap").setAttribute("aria-label", T().wmapAria);
   try { await loadLeaflet(); } catch (_) { $("wmaphint").textContent = T().mapErr; return; }
   if (!lmap) {
     lmap = L.map("wmap", { worldCopyJump: true, minZoom: 2, zoomSnap: .5 }).setView([36, 25], 4);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 12, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(lmap);
-    llayer = L.layerGroup().addTo(lmap);
+    lterr = L.layerGroup().addTo(lmap); lmig = L.layerGroup().addTo(lmap); llayer = L.layerGroup().addTo(lmap);
   }
   lmap.invalidateSize();
+  drawPins(); drawLayers();
+}
+function drawPins() {
+  if (!lmap || st.v !== "map") return;
   llayer.clearLayers();
   const groups = {};
-  for (const e of E.filter(e => shown(e) && filt(e) && PLACES[e.place] && e.year <= TY)) (groups[e.place] ||= []).push(e);
+  if (layerOn.events) for (const e of E.filter(e => shown(e) && filt(e) && PLACES[e.place] && e.year <= TY)) (groups[e.place] ||= []).push(e);
   const pts = [];
   for (const [pid, es] of Object.entries(groups)) {
     es.sort((a, b) => a.year - b.year);
@@ -333,7 +470,19 @@ async function showOnMap(pid) {
   lmap.setView([p.lat, p.lon], Math.max(lmap.getZoom(), 6)); m.openPopup();
 }
 
-function render() { drawStatic(); drawFoot(); drawCtl(); drawList(); drawMap(); drawMapView(); }
+function drawCount() {
+  const n = E.filter(e => shown(e) && filt(e)).length;
+  $("qcount").textContent = qs.length ? n + " " + (n === 1 ? T().result : T().results) : "";
+}
+let qTimer = null;
+$("q").addEventListener("input", ev => {
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => { qs = nq(ev.target.value).split(/s+/).filter(Boolean); render(); }, 150);
+});
+document.addEventListener("keydown", ev => {
+  if (ev.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !openId) { ev.preventDefault(); $("q").focus(); }
+});
+function render() { drawStatic(); drawFoot(); drawCtl(); drawList(); drawCount(); drawMap(); drawMapView(); }
 
 /* ---------- hash links: index.html#bar-kokhba ---------- */
 function fromHash() {
@@ -344,9 +493,11 @@ function fromHash() {
 addEventListener("hashchange", fromHash);
 
 /* ---------- start ---------- */
+const layersP = fetch("layers.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(d => { LY = d; }).catch(() => {});
 fetch("events.json", { cache: "no-cache" })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => {
+  .then(async d => {
+    await layersP;
     PL = d.playlists; PLACES = d.places || {}; E = normalize(d.events).sort((a, b) => a.year - b.year);
     byId = Object.fromEntries(E.map(e => [e.id, e]));
     try { const k = JSON.parse(localStorage.getItem("tl-st") || "null"); if (k && k.tr) st = k; } catch (_) {}
