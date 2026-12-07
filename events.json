@@ -1,5 +1,5 @@
 {
-  "_readme": "To add a video: find its event (or add a new one) and fill in 'status', 'videoTitle', 'youtube' and 'publishDate'. status: published | scheduled | idea | context. 'idea' events only show with ?admin in the URL. year: negative = BCE. connections: ids of related events. Playlist 'url' = link to the YouTube playlist (optional).",
+  "_readme": "To add a video: find its event (or add a new one) and fill in 'status', 'videoTitle', 'youtube' and 'publishDate'. status: published | scheduled | idea | context. 'idea' events only show with ?admin in the URL. year: negative = BCE. connections: ids of related events. Playlist 'url' = link to the YouTube playlist (optional). place: id from 'places' (name + lat/lon) for the world map.",
   "playlists": {
     "jud": {
       "en": "Jewish people",
@@ -42,7 +42,8 @@
       },
       "connections": [
         "babylonian-exile"
-      ]
+      ],
+      "place": "ashkelon"
     },
     {
       "id": "babylonian-exile",
@@ -64,7 +65,8 @@
       "connections": [
         "cyrus-the-great",
         "jews-of-babylonia"
-      ]
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "thales-eclipse",
@@ -85,7 +87,8 @@
       },
       "connections": [
         "pythagoras"
-      ]
+      ],
+      "place": "miletus"
     },
     {
       "id": "cyrus-the-great",
@@ -108,7 +111,8 @@
         "babylonian-exile",
         "persepolis",
         "jews-of-babylonia"
-      ]
+      ],
+      "place": "babylon"
     },
     {
       "id": "pythagoras",
@@ -129,7 +133,8 @@
       },
       "connections": [
         "thales-eclipse"
-      ]
+      ],
+      "place": "croton"
     },
     {
       "id": "persepolis",
@@ -151,7 +156,8 @@
       "connections": [
         "cyrus-the-great",
         "persepolis-burns"
-      ]
+      ],
+      "place": "persepolis"
     },
     {
       "id": "heraclitus-parmenides",
@@ -170,7 +176,8 @@
         "en": "Does everything change, or does nothing change? The first great debate in philosophy.",
         "es": "¿Todo cambia o nada cambia? El primer gran debate de la filosofía."
       },
-      "connections": []
+      "connections": [],
+      "place": "ephesus"
     },
     {
       "id": "democritus",
@@ -189,7 +196,8 @@
         "en": "Some 2,400 years before modern physics, he imagines a world made of indivisible particles.",
         "es": "2.400 años antes de la física moderna, imagina el mundo hecho de partículas indivisibles."
       },
-      "connections": []
+      "connections": [],
+      "place": "abdera"
     },
     {
       "id": "elephantine",
@@ -210,7 +218,8 @@
       },
       "connections": [
         "cyrus-the-great"
-      ]
+      ],
+      "place": "elephantine"
     },
     {
       "id": "socrates",
@@ -231,7 +240,8 @@
       },
       "connections": [
         "plato-academy"
-      ]
+      ],
+      "place": "athens"
     },
     {
       "id": "plato-academy",
@@ -253,7 +263,8 @@
       "connections": [
         "socrates",
         "aristotle-alexander"
-      ]
+      ],
+      "place": "athens"
     },
     {
       "id": "aristotle-alexander",
@@ -277,7 +288,8 @@
         "persepolis-burns",
         "diogenes-alexander",
         "aquinas"
-      ]
+      ],
+      "place": "pella"
     },
     {
       "id": "diogenes-alexander",
@@ -299,7 +311,8 @@
       "connections": [
         "persepolis-burns",
         "aristotle-alexander"
-      ]
+      ],
+      "place": "corinth"
     },
     {
       "id": "persepolis-burns",
@@ -321,7 +334,8 @@
       "connections": [
         "aristotle-alexander",
         "persepolis"
-      ]
+      ],
+      "place": "persepolis"
     },
     {
       "id": "septuagint",
@@ -342,7 +356,8 @@
       },
       "connections": [
         "hypatia"
-      ]
+      ],
+      "place": "alexandria"
     },
     {
       "id": "pax-romana",
@@ -364,7 +379,8 @@
       "connections": [
         "marcus-aurelius",
         "rome-destroys-jerusalem"
-      ]
+      ],
+      "place": "rome"
     },
     {
       "id": "herods-temple",
@@ -386,7 +402,8 @@
       "connections": [
         "jerusalem-30",
         "masada"
-      ]
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "jerusalem-30",
@@ -408,7 +425,8 @@
       "connections": [
         "herods-temple",
         "rome-destroys-jerusalem"
-      ]
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "seneca",
@@ -430,7 +448,8 @@
       "connections": [
         "aristotle-alexander",
         "marcus-aurelius"
-      ]
+      ],
+      "place": "rome"
     },
     {
       "id": "rome-destroys-jerusalem",
@@ -454,7 +473,8 @@
         "masada",
         "bar-kokhba",
         "pax-romana"
-      ]
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "yohanan-ben-zakai",
@@ -476,7 +496,8 @@
       "connections": [
         "rome-destroys-jerusalem",
         "jews-of-babylonia"
-      ]
+      ],
+      "place": "yavne"
     },
     {
       "id": "masada",
@@ -498,7 +519,8 @@
       "connections": [
         "rome-destroys-jerusalem",
         "herods-temple"
-      ]
+      ],
+      "place": "masada"
     },
     {
       "id": "pompeii",
@@ -519,7 +541,8 @@
       },
       "connections": [
         "pax-romana"
-      ]
+      ],
+      "place": "pompeii"
     },
     {
       "id": "bar-kokhba",
@@ -541,7 +564,8 @@
       "connections": [
         "rome-destroys-jerusalem",
         "marcus-aurelius"
-      ]
+      ],
+      "place": "betar"
     },
     {
       "id": "marcus-aurelius",
@@ -563,7 +587,8 @@
       "connections": [
         "seneca",
         "pax-romana"
-      ]
+      ],
+      "place": "rome"
     },
     {
       "id": "sasanians",
@@ -584,7 +609,8 @@
       },
       "connections": [
         "jews-of-babylonia"
-      ]
+      ],
+      "place": "ctesiphon"
     },
     {
       "id": "dura-europos",
@@ -605,7 +631,8 @@
       },
       "connections": [
         "jews-of-babylonia"
-      ]
+      ],
+      "place": "dura"
     },
     {
       "id": "jews-of-babylonia",
@@ -629,7 +656,8 @@
         "cyrus-the-great",
         "sasanians",
         "yohanan-ben-zakai"
-      ]
+      ],
+      "place": "babylon"
     },
     {
       "id": "hypatia",
@@ -650,7 +678,8 @@
       },
       "connections": [
         "septuagint"
-      ]
+      ],
+      "place": "alexandria"
     },
     {
       "id": "augustine",
@@ -671,7 +700,8 @@
       },
       "connections": [
         "plato-academy"
-      ]
+      ],
+      "place": "hippo"
     },
     {
       "id": "himyar",
@@ -692,7 +722,8 @@
       },
       "connections": [
         "hijra"
-      ]
+      ],
+      "place": "zafar"
     },
     {
       "id": "hagia-sophia",
@@ -713,7 +744,8 @@
       },
       "connections": [
         "fall-of-constantinople"
-      ]
+      ],
+      "place": "constantinople"
     },
     {
       "id": "hijra",
@@ -735,7 +767,8 @@
       "connections": [
         "himyar",
         "umayyads"
-      ]
+      ],
+      "place": "mecca"
     },
     {
       "id": "umayyads",
@@ -757,7 +790,8 @@
       "connections": [
         "hijra",
         "cordoba-caliphate"
-      ]
+      ],
+      "place": "damascus"
     },
     {
       "id": "khazars",
@@ -778,7 +812,8 @@
       },
       "connections": [
         "baghdad"
-      ]
+      ],
+      "place": "itil"
     },
     {
       "id": "baghdad",
@@ -800,7 +835,8 @@
       "connections": [
         "khazars",
         "averroes"
-      ]
+      ],
+      "place": "baghdad"
     },
     {
       "id": "cordoba-caliphate",
@@ -823,7 +859,8 @@
         "maimonides",
         "averroes",
         "umayyads"
-      ]
+      ],
+      "place": "cordoba"
     },
     {
       "id": "jews-of-muslim-spain",
@@ -845,7 +882,8 @@
       "connections": [
         "cordoba-caliphate",
         "maimonides"
-      ]
+      ],
+      "place": "cordoba"
     },
     {
       "id": "rashi-crusades-1096",
@@ -867,7 +905,8 @@
       "connections": [
         "jews-of-muslim-spain",
         "expulsions-england-1290"
-      ]
+      ],
+      "place": "mainz"
     },
     {
       "id": "averroes",
@@ -891,7 +930,8 @@
         "aristotle-alexander",
         "aquinas",
         "cordoba-caliphate"
-      ]
+      ],
+      "place": "cordoba"
     },
     {
       "id": "maimonides",
@@ -915,7 +955,8 @@
         "averroes",
         "cordoba-caliphate",
         "expulsion-1492"
-      ]
+      ],
+      "place": "cordoba"
     },
     {
       "id": "aquinas",
@@ -937,7 +978,8 @@
       "connections": [
         "aristotle-alexander",
         "averroes"
-      ]
+      ],
+      "place": "rome"
     },
     {
       "id": "expulsions-england-1290",
@@ -959,7 +1001,8 @@
       "connections": [
         "rashi-crusades-1096",
         "expulsion-1492"
-      ]
+      ],
+      "place": "london"
     },
     {
       "id": "fall-of-constantinople",
@@ -980,7 +1023,8 @@
       },
       "connections": [
         "hagia-sophia"
-      ]
+      ],
+      "place": "constantinople"
     },
     {
       "id": "expulsion-1492",
@@ -1004,7 +1048,8 @@
         "venice-ghetto",
         "spinoza",
         "ottoman-refuge"
-      ]
+      ],
+      "place": "granada"
     },
     {
       "id": "machiavelli",
@@ -1023,7 +1068,8 @@
         "en": "Power as it is, not as it should be.",
         "es": "El poder tal como es, no como debería ser."
       },
-      "connections": []
+      "connections": [],
+      "place": "florence"
     },
     {
       "id": "venice-ghetto",
@@ -1044,7 +1090,8 @@
       },
       "connections": [
         "expulsion-1492"
-      ]
+      ],
+      "place": "venice"
     },
     {
       "id": "ottoman-refuge",
@@ -1066,7 +1113,8 @@
       "connections": [
         "expulsion-1492",
         "sabbatai-zevi-1648"
-      ]
+      ],
+      "place": "salonica"
     },
     {
       "id": "poland-lithuania",
@@ -1088,7 +1136,8 @@
       "connections": [
         "ottoman-refuge",
         "sabbatai-zevi-1648"
-      ]
+      ],
+      "place": "krakow"
     },
     {
       "id": "descartes",
@@ -1109,7 +1158,8 @@
       },
       "connections": [
         "spinoza"
-      ]
+      ],
+      "place": "leiden"
     },
     {
       "id": "sabbatai-zevi-1648",
@@ -1132,7 +1182,8 @@
         "poland-lithuania",
         "ottoman-refuge",
         "spinoza"
-      ]
+      ],
+      "place": "smyrna"
     },
     {
       "id": "spinoza",
@@ -1154,7 +1205,8 @@
       "connections": [
         "expulsion-1492",
         "descartes"
-      ]
+      ],
+      "place": "amsterdam"
     },
     {
       "id": "social-contract",
@@ -1175,7 +1227,8 @@
       },
       "connections": [
         "french-revolution"
-      ]
+      ],
+      "place": "geneva"
     },
     {
       "id": "hasidim-vilna-gaon",
@@ -1197,7 +1250,8 @@
       "connections": [
         "poland-lithuania",
         "emancipation-1791"
-      ]
+      ],
+      "place": "vilnius"
     },
     {
       "id": "kant",
@@ -1216,7 +1270,8 @@
         "en": "What can we know? Kant changes the question of philosophy. Hegel comes next.",
         "es": "¿Qué podemos conocer? Kant cambia la pregunta de la filosofía. Después llegará Hegel."
       },
-      "connections": []
+      "connections": [],
+      "place": "konigsberg"
     },
     {
       "id": "french-revolution",
@@ -1237,7 +1292,8 @@
       },
       "connections": [
         "social-contract"
-      ]
+      ],
+      "place": "paris"
     },
     {
       "id": "emancipation-1791",
@@ -1260,7 +1316,8 @@
         "french-revolution",
         "hasidim-vilna-gaon",
         "social-contract"
-      ]
+      ],
+      "place": "paris"
     },
     {
       "id": "jews-ottoman-arab-world",
@@ -1282,7 +1339,8 @@
       "connections": [
         "ottoman-refuge",
         "exodus-arab-countries"
-      ]
+      ],
+      "place": "damascus"
     },
     {
       "id": "communist-manifesto",
@@ -1303,7 +1361,8 @@
       },
       "connections": [
         "french-revolution"
-      ]
+      ],
+      "place": "london"
     },
     {
       "id": "pale-of-settlement",
@@ -1325,7 +1384,8 @@
       "connections": [
         "emancipation-1791",
         "dreyfus-zionism"
-      ]
+      ],
+      "place": "odesa"
     },
     {
       "id": "nietzsche",
@@ -1344,7 +1404,8 @@
         "en": "The line from The Gay Science, almost always quoted out of context.",
         "es": "La frase de La gaya ciencia, casi siempre citada fuera de contexto."
       },
-      "connections": []
+      "connections": [],
+      "place": "genoa"
     },
     {
       "id": "dreyfus-zionism",
@@ -1367,7 +1428,8 @@
         "emancipation-1791",
         "pale-of-settlement",
         "balfour-declaration"
-      ]
+      ],
+      "place": "paris"
     },
     {
       "id": "balfour-declaration",
@@ -1389,7 +1451,8 @@
       "connections": [
         "dreyfus-zionism",
         "israel-1948"
-      ]
+      ],
+      "place": "london"
     },
     {
       "id": "holocaust-1933",
@@ -1411,7 +1474,8 @@
       "connections": [
         "holocaust-1942",
         "venice-ghetto"
-      ]
+      ],
+      "place": "berlin"
     },
     {
       "id": "exodus-arab-countries",
@@ -1434,7 +1498,8 @@
         "jews-of-babylonia",
         "jews-ottoman-arab-world",
         "israel-1948"
-      ]
+      ],
+      "place": "baghdad"
     },
     {
       "id": "holocaust-1942",
@@ -1456,7 +1521,8 @@
       "connections": [
         "holocaust-1933",
         "arendt-eichmann"
-      ]
+      ],
+      "place": "auschwitz"
     },
     {
       "id": "israel-1948",
@@ -1479,7 +1545,8 @@
         "balfour-declaration",
         "exodus-arab-countries",
         "wars-1967-1973"
-      ]
+      ],
+      "place": "telaviv"
     },
     {
       "id": "arendt-eichmann",
@@ -1500,7 +1567,8 @@
       },
       "connections": [
         "spinoza"
-      ]
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "wars-1967-1973",
@@ -1522,7 +1590,8 @@
       "connections": [
         "israel-1948",
         "jewish-world-today"
-      ]
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "philosophy-today",
@@ -1541,7 +1610,8 @@
         "en": "The Burnout Society (2010) and the questions artificial intelligence opens. A natural hook for a channel made with AI.",
         "es": "La sociedad del cansancio (2010) y las preguntas que abre la inteligencia artificial. Es un gancho natural para un canal hecho con IA."
       },
-      "connections": []
+      "connections": [],
+      "place": "berlin"
     },
     {
       "id": "jewish-world-today",
@@ -1563,7 +1633,386 @@
       "connections": [
         "wars-1967-1973",
         "holocaust-1942"
-      ]
+      ],
+      "place": "telaviv"
     }
-  ]
+  ],
+  "places": {
+    "ashkelon": {
+      "lat": 31.66,
+      "lon": 34.57,
+      "name": {
+        "en": "Ashkelon",
+        "es": "Ascalón"
+      }
+    },
+    "jerusalem": {
+      "lat": 31.78,
+      "lon": 35.22,
+      "name": {
+        "en": "Jerusalem",
+        "es": "Jerusalén"
+      }
+    },
+    "babylon": {
+      "lat": 32.54,
+      "lon": 44.42,
+      "name": {
+        "en": "Babylon (Iraq)",
+        "es": "Babilonia (Irak)"
+      }
+    },
+    "miletus": {
+      "lat": 37.53,
+      "lon": 27.28,
+      "name": {
+        "en": "Miletus",
+        "es": "Mileto"
+      }
+    },
+    "croton": {
+      "lat": 39.08,
+      "lon": 17.13,
+      "name": {
+        "en": "Croton",
+        "es": "Crotona"
+      }
+    },
+    "persepolis": {
+      "lat": 29.93,
+      "lon": 52.89,
+      "name": {
+        "en": "Persepolis",
+        "es": "Persépolis"
+      }
+    },
+    "ephesus": {
+      "lat": 37.94,
+      "lon": 27.34,
+      "name": {
+        "en": "Ephesus",
+        "es": "Éfeso"
+      }
+    },
+    "abdera": {
+      "lat": 40.95,
+      "lon": 24.97,
+      "name": {
+        "en": "Abdera",
+        "es": "Abdera"
+      }
+    },
+    "elephantine": {
+      "lat": 24.09,
+      "lon": 32.89,
+      "name": {
+        "en": "Elephantine, Egypt",
+        "es": "Elefantina, Egipto"
+      }
+    },
+    "athens": {
+      "lat": 37.98,
+      "lon": 23.73,
+      "name": {
+        "en": "Athens",
+        "es": "Atenas"
+      }
+    },
+    "corinth": {
+      "lat": 37.91,
+      "lon": 22.88,
+      "name": {
+        "en": "Corinth",
+        "es": "Corinto"
+      }
+    },
+    "pella": {
+      "lat": 40.76,
+      "lon": 22.52,
+      "name": {
+        "en": "Pella, Macedonia",
+        "es": "Pela, Macedonia"
+      }
+    },
+    "alexandria": {
+      "lat": 31.2,
+      "lon": 29.92,
+      "name": {
+        "en": "Alexandria",
+        "es": "Alejandría"
+      }
+    },
+    "rome": {
+      "lat": 41.9,
+      "lon": 12.5,
+      "name": {
+        "en": "Rome",
+        "es": "Roma"
+      }
+    },
+    "masada": {
+      "lat": 31.31,
+      "lon": 35.35,
+      "name": {
+        "en": "Masada",
+        "es": "Masada"
+      }
+    },
+    "pompeii": {
+      "lat": 40.75,
+      "lon": 14.49,
+      "name": {
+        "en": "Pompeii",
+        "es": "Pompeya"
+      }
+    },
+    "yavne": {
+      "lat": 31.87,
+      "lon": 34.74,
+      "name": {
+        "en": "Yavne",
+        "es": "Yavne"
+      }
+    },
+    "betar": {
+      "lat": 31.72,
+      "lon": 35.12,
+      "name": {
+        "en": "Betar",
+        "es": "Betar"
+      }
+    },
+    "ctesiphon": {
+      "lat": 33.09,
+      "lon": 44.58,
+      "name": {
+        "en": "Ctesiphon",
+        "es": "Ctesifonte"
+      }
+    },
+    "dura": {
+      "lat": 34.75,
+      "lon": 40.73,
+      "name": {
+        "en": "Dura-Europos",
+        "es": "Dura-Europos"
+      }
+    },
+    "hippo": {
+      "lat": 36.9,
+      "lon": 7.76,
+      "name": {
+        "en": "Hippo (Annaba)",
+        "es": "Hipona (Annaba)"
+      }
+    },
+    "zafar": {
+      "lat": 14.2,
+      "lon": 44.39,
+      "name": {
+        "en": "Zafar, Himyar (Yemen)",
+        "es": "Zafar, Himyar (Yemen)"
+      }
+    },
+    "constantinople": {
+      "lat": 41.01,
+      "lon": 28.98,
+      "name": {
+        "en": "Constantinople (Istanbul)",
+        "es": "Constantinopla (Estambul)"
+      }
+    },
+    "mecca": {
+      "lat": 21.42,
+      "lon": 39.83,
+      "name": {
+        "en": "Mecca",
+        "es": "La Meca"
+      }
+    },
+    "damascus": {
+      "lat": 33.51,
+      "lon": 36.29,
+      "name": {
+        "en": "Damascus",
+        "es": "Damasco"
+      }
+    },
+    "itil": {
+      "lat": 46.35,
+      "lon": 48.05,
+      "name": {
+        "en": "Itil (Khazar capital)",
+        "es": "Itil (capital jázara)"
+      }
+    },
+    "baghdad": {
+      "lat": 33.31,
+      "lon": 44.36,
+      "name": {
+        "en": "Baghdad",
+        "es": "Bagdad"
+      }
+    },
+    "cordoba": {
+      "lat": 37.89,
+      "lon": -4.78,
+      "name": {
+        "en": "Córdoba",
+        "es": "Córdoba"
+      }
+    },
+    "granada": {
+      "lat": 37.18,
+      "lon": -3.6,
+      "name": {
+        "en": "Granada",
+        "es": "Granada"
+      }
+    },
+    "florence": {
+      "lat": 43.77,
+      "lon": 11.26,
+      "name": {
+        "en": "Florence",
+        "es": "Florencia"
+      }
+    },
+    "venice": {
+      "lat": 45.44,
+      "lon": 12.32,
+      "name": {
+        "en": "Venice",
+        "es": "Venecia"
+      }
+    },
+    "leiden": {
+      "lat": 52.16,
+      "lon": 4.49,
+      "name": {
+        "en": "Leiden",
+        "es": "Leiden"
+      }
+    },
+    "amsterdam": {
+      "lat": 52.37,
+      "lon": 4.9,
+      "name": {
+        "en": "Amsterdam",
+        "es": "Ámsterdam"
+      }
+    },
+    "geneva": {
+      "lat": 46.2,
+      "lon": 6.14,
+      "name": {
+        "en": "Geneva",
+        "es": "Ginebra"
+      }
+    },
+    "konigsberg": {
+      "lat": 54.71,
+      "lon": 20.51,
+      "name": {
+        "en": "Königsberg",
+        "es": "Königsberg"
+      }
+    },
+    "paris": {
+      "lat": 48.86,
+      "lon": 2.35,
+      "name": {
+        "en": "Paris",
+        "es": "París"
+      }
+    },
+    "london": {
+      "lat": 51.51,
+      "lon": -0.13,
+      "name": {
+        "en": "London",
+        "es": "Londres"
+      }
+    },
+    "genoa": {
+      "lat": 44.41,
+      "lon": 8.93,
+      "name": {
+        "en": "Genoa",
+        "es": "Génova"
+      }
+    },
+    "berlin": {
+      "lat": 52.52,
+      "lon": 13.4,
+      "name": {
+        "en": "Berlin",
+        "es": "Berlín"
+      }
+    },
+    "mainz": {
+      "lat": 49.99,
+      "lon": 8.27,
+      "name": {
+        "en": "Mainz",
+        "es": "Maguncia"
+      }
+    },
+    "salonica": {
+      "lat": 40.64,
+      "lon": 22.94,
+      "name": {
+        "en": "Salonica",
+        "es": "Salónica"
+      }
+    },
+    "krakow": {
+      "lat": 50.06,
+      "lon": 19.94,
+      "name": {
+        "en": "Kraków",
+        "es": "Cracovia"
+      }
+    },
+    "smyrna": {
+      "lat": 38.42,
+      "lon": 27.14,
+      "name": {
+        "en": "Smyrna (Izmir)",
+        "es": "Esmirna (Izmir)"
+      }
+    },
+    "vilnius": {
+      "lat": 54.69,
+      "lon": 25.28,
+      "name": {
+        "en": "Vilnius",
+        "es": "Vilna"
+      }
+    },
+    "odesa": {
+      "lat": 46.48,
+      "lon": 30.73,
+      "name": {
+        "en": "Odesa",
+        "es": "Odesa"
+      }
+    },
+    "auschwitz": {
+      "lat": 50.03,
+      "lon": 19.18,
+      "name": {
+        "en": "Auschwitz",
+        "es": "Auschwitz"
+      }
+    },
+    "telaviv": {
+      "lat": 32.08,
+      "lon": 34.78,
+      "name": {
+        "en": "Tel Aviv",
+        "es": "Tel Aviv"
+      }
+    }
+  }
 }

@@ -18,8 +18,10 @@ Editá solo `events.json`. Cada evento tiene:
 | `youtube` | Link del video (la miniatura sale sola) |
 | `publishDate` | `"2026-12-10"`. En un programado se muestra como "Coming soon" |
 | `description` | `{ "en": "...", "es": "..." }` |
+| `place` | Lugar del hecho para el mapa mundi. Es un id de la lista `places` (arriba en el archivo), con nombre EN/ES y `lat`/`lon`. Si el lugar no existe, agregalo ahí |
 | `connections` | Lista de `id` relacionados. Los links van en ambos sentidos |
 
+- Hay un botón **List / Map**. El mapa (Leaflet + OpenStreetMap, se carga solo al abrirlo) agrupa los hechos por lugar; también se abre con `?view=map`.
 - `idea` **no se ve** en la web pública. Para verlas, agregá `?admin` a la URL: `.../index.html?admin`.
   Ojo: es un modo para planificar, no una clave. `events.json` es público y cualquiera que lo abra puede leer las ideas.
 - Idioma: botón EN/ES arriba a la derecha. También `?lang=es`.

@@ -19,6 +19,7 @@ const UI = {
     err: "Could not load events.json. If you opened index.html straight from a folder, run a local server (see README).",
     bce: "BCE", ce: "CE", today: "today",
     eras: ["Antiquity", "Classical world", "Roman Empire", "Middle Ages", "Modern era"],
+    vList: "List", vMap: "Map", place: "Place", showMap: "Show on map", mapHint: "Each circle is a place. Tap it to see its events. Filled = video; dashed = idea.", mapErr: "The map could not be loaded. Check your connection and try again.", events: "events", wmapAria: "World map of events",
     other: "ES"
   },
   es: {
@@ -36,6 +37,7 @@ const UI = {
     err: "No se pudo cargar events.json. Si abriste index.html directo desde la carpeta, usá un servidor local (ver README).",
     bce: "a. C.", ce: "d. C.", today: "hoy",
     eras: ["Antigüedad", "Mundo clásico", "Imperio romano", "Edad Media", "Edad Moderna y contemporánea"],
+    vList: "Lista", vMap: "Mapa", place: "Lugar", showMap: "Ver en el mapa", mapHint: "Cada círculo es un lugar. Tocalo para ver sus hechos. Lleno = video; punteado = idea.", mapErr: "No se pudo cargar el mapa. Revisá tu conexión e intentá de nuevo.", events: "hechos", wmapAria: "Mapa mundi de los hechos",
     other: "EN"
   }
 };
@@ -49,8 +51,8 @@ try {
 } catch (_) {}
 const T = () => UI[lang];
 
-let st = { tr: {}, s: "all" };
-let PL = {}, E = [], byId = {};
+let st = { tr: {}, s: "all", v: "list" };
+let PL = {}, PLACES = {}, E = [], byId = {};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const tx = o => (o && (o[lang] || o.en)) || "";
@@ -107,6 +109,7 @@ function drawCtl() {
   const opts = [["all", t.fAll], ["videos", t.fVideos]];
   if (ADMIN) opts.push(["ideas", t.fIdeas]);
   $("status").innerHTML = opts.map(([k, l]) => `<button type="button" data-s="${k}" aria-pressed="${st.s === k}">${esc(l)}</button>`).join("");
+  $("view").innerHTML = [["list", t.vList], ["map", t.vMap]].map(([k, l]) => `<button type="button" data-v="${k}" aria-pressed="${st.v === k}">${esc(l)}</button>`).join("");
 }
 
 /* ---------- list ---------- */
@@ -191,6 +194,7 @@ function drawSheet() {
 ${e.videoTitle ? `<div class="vid">${esc(t.video)}: ${esc(e.videoTitle)}</div>` : ""}${pub}${media}
 <div class="actions">${watch}${pu}<button class="btn ghost" type="button" data-copy>${esc(t.copy)}</button></div>
 <p>${esc(tx(e.description))}</p>
+${PLACES[e.place] ? `<div class="where">📍 ${esc(t.place)}: ${esc(tx(PLACES[e.place].name))}<button type="button" data-map="${esc(e.place)}">${esc(t.showMap)}</button></div>` : ""}
 ${con.length ? `<h3>${esc(t.connects)}</h3><div class="links">${con.map(lk).join("")}</div>` : ""}
 ${near.length ? `<h3>${esc(t.meanwhile)}</h3><div class="links">${near.map(lk).join("")}</div>` : ""}`;
 }
@@ -219,6 +223,8 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape" && openId) 
 body.addEventListener("click", ev => {
   const g = ev.target.closest("[data-go]");
   if (g) { openE(g.dataset.go, true); return; }
+  const m = ev.target.closest("[data-map]");
+  if (m) { closeS(); showOnMap(m.dataset.map); return; }
   const c = ev.target.closest("[data-copy]");
   if (c && openId) {
     const url = location.origin + location.pathname + "#" + openId;
@@ -231,6 +237,7 @@ $("list").addEventListener("click", ev => { const b = ev.target.closest("[data-i
 /* ---------- filters, language ---------- */
 const saveSt = () => { try { localStorage.setItem("tl-st", JSON.stringify(st)); } catch (_) {} };
 $("tracks").addEventListener("click", ev => { const b = ev.target.closest("[data-t]"); if (!b) return; st.tr[b.dataset.t] = st.tr[b.dataset.t] ? 0 : 1; saveSt(); render(); });
+$("view").addEventListener("click", ev => { const b = ev.target.closest("[data-v]"); if (b) setView(b.dataset.v); });
 $("status").addEventListener("click", ev => { const b = ev.target.closest("[data-s]"); if (!b) return; st.s = b.dataset.s; saveSt(); render(); });
 $("lang").addEventListener("click", () => {
   lang = lang === "en" ? "es" : "en";
@@ -239,7 +246,64 @@ $("lang").addEventListener("click", () => {
   document.title = openId ? tx(byId[openId].title) + " — " + T().h1 : T().h1;
 });
 
-function render() { drawStatic(); drawCtl(); drawList(); drawMap(); }
+/* ---------- world map (Leaflet, loaded only when the Map tab is opened) ---------- */
+const LF = { css: ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="],
+             js: ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.js", "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="] };
+let lmap = null, llayer = null, lload = null, fitted = false;
+const markers = {};
+function loadLeaflet() {
+  if (window.L) return Promise.resolve();
+  if (lload) return lload;
+  lload = new Promise((res, rej) => {
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = LF.css[0]; l.integrity = LF.css[1]; l.crossOrigin = ""; document.head.appendChild(l);
+    const sc = document.createElement("script"); sc.src = LF.js[0]; sc.integrity = LF.js[1]; sc.crossOrigin = "";
+    sc.onload = res; sc.onerror = () => { lload = null; rej(new Error("leaflet")); }; document.head.appendChild(sc);
+  });
+  return lload;
+}
+function setView(v) { st.v = v; saveSt(); render(); }
+async function drawMapView() {
+  const on = st.v === "map";
+  $("mapwrap").hidden = !on; $("list").hidden = on;
+  if (!on) return;
+  $("wmaphint").textContent = T().mapHint; $("wmap").setAttribute("aria-label", T().wmapAria);
+  try { await loadLeaflet(); } catch (_) { $("wmaphint").textContent = T().mapErr; return; }
+  if (!lmap) {
+    lmap = L.map("wmap", { worldCopyJump: true, minZoom: 2, zoomSnap: .5 }).setView([36, 25], 4);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 12, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(lmap);
+    llayer = L.layerGroup().addTo(lmap);
+  }
+  lmap.invalidateSize();
+  llayer.clearLayers();
+  const groups = {};
+  for (const e of E.filter(e => shown(e) && filt(e) && PLACES[e.place])) (groups[e.place] ||= []).push(e);
+  const pts = [];
+  for (const [pid, es] of Object.entries(groups)) {
+    es.sort((a, b) => a.year - b.year);
+    const p = PLACES[pid], pls = new Set(es.map(e => e.playlist)), done = es.some(e => e.s === "published" || e.s === "scheduled");
+    const c = pls.size === 1 ? [...pls][0] : "";
+    const icon = L.divIcon({ className: "", iconSize: [30, 30], html: `<div class="pin${done ? "" : " hollow"}${c ? "" : " mixed"}" style="--c:var(--${c || "gold"})">${es.length}</div>` });
+    const m = L.marker([p.lat, p.lon], { icon, title: tx(p.name), keyboard: true });
+    const box = document.createElement("div"); box.className = "pop";
+    const h = document.createElement("h4"); h.textContent = tx(p.name); box.appendChild(h);
+    for (const e of es) {
+      const [y, u] = fy(e), b = document.createElement("button");
+      b.type = "button"; b.style.setProperty("--c", `var(--${e.playlist})`);
+      const bb = document.createElement("b"); bb.textContent = y + " " + u; b.appendChild(bb); b.appendChild(document.createTextNode(tx(e.title)));
+      b.addEventListener("click", () => openE(e.id, true)); box.appendChild(b);
+    }
+    m.bindPopup(box, { maxWidth: 300 }); m.addTo(llayer); markers[pid] = m; pts.push([p.lat, p.lon]);
+  }
+  if (!fitted && pts.length) { lmap.fitBounds(pts, { padding: [30, 30], maxZoom: 5 }); fitted = true; }
+}
+async function showOnMap(pid) {
+  st.v = "map"; saveSt(); render(); await drawMapView();
+  const m = markers[pid], p = PLACES[pid]; if (!m || !lmap) return;
+  $("mapwrap").scrollIntoView({ block: "start" });
+  lmap.setView([p.lat, p.lon], Math.max(lmap.getZoom(), 6)); m.openPopup();
+}
+
+function render() { drawStatic(); drawCtl(); drawList(); drawMap(); drawMapView(); }
 
 /* ---------- hash links: index.html#bar-kokhba ---------- */
 function fromHash() {
@@ -253,11 +317,13 @@ addEventListener("hashchange", fromHash);
 fetch("events.json", { cache: "no-cache" })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(d => {
-    PL = d.playlists; E = normalize(d.events).sort((a, b) => a.year - b.year);
+    PL = d.playlists; PLACES = d.places || {}; E = normalize(d.events).sort((a, b) => a.year - b.year);
     byId = Object.fromEntries(E.map(e => [e.id, e]));
     try { const k = JSON.parse(localStorage.getItem("tl-st") || "null"); if (k && k.tr) st = k; } catch (_) {}
     for (const k in PL) if (st.tr[k] === undefined) st.tr[k] = 1;
     if (st.s === "ideas" && !ADMIN) st.s = "all";
+    const qv = new URLSearchParams(location.search).get("view"); if (qv === "map" || qv === "list") st.v = qv;
+    if (st.v !== "map") st.v = "list";
     document.title = T().h1;
     render();
     fromHash();
