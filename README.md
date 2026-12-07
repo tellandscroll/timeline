@@ -19,6 +19,8 @@ Editá solo `events.json`. Cada evento tiene:
 | `publishDate` | `"2026-12-10"`. En un programado se muestra como "Coming soon" |
 | `description` | `{ "en": "...", "es": "..." }` |
 | `place` | Lugar del hecho para el mapa mundi. Es un id de la lista `places` (arriba en el archivo), con nombre EN/ES y `lat`/`lon`. Si el lugar no existe, agregalo ahí |
+| `kind`, `episode` | Solo serie judía: `episode` (con número en `episode`) o `special` (sin número) |
+| `folder` | Carpeta de producción dentro de `canal-youtube-3` (las nuevas: `produccion/<id>`). Se muestra solo con `?admin` |
 | `connections` | Lista de `id` relacionados. Los links van en ambos sentidos |
 
 - Hay un botón **List / Map**. El mapa (Leaflet + OpenStreetMap, se carga solo al abrirlo) agrupa los hechos por lugar; también se abre con `?view=map`.
@@ -105,3 +107,10 @@ Son aproximaciones, no fronteras exactas. En el mapa: botones Imperios/Migracion
 ## Buscador
 
 La caja de arriba filtra por título, descripción, lugar, playlist o año; ignora tildes y mayúsculas. Atajo: tecla `/`.
+
+## Quién edita qué (acordado el 7/12/2026)
+
+- `events.json` es la **lista maestra** de episodios del canal; reemplaza al plan en `.md`.
+- La sesión "Tercer canal YouTube" actualiza solo los campos de producción de cada hecho: `status`, `videoTitle`, `publishDate`, `youtube`, `folder`.
+- La sesión de la web se ocupa del código, `layers.json` y `tools/`.
+- Nunca editar `events.json` las dos a la vez: avisar antes y subir los cambios (`git push`) al terminar.

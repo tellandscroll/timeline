@@ -20,7 +20,7 @@ const UI = {
     bce: "BCE", ce: "CE", today: "today",
     eras: ["Antiquity", "Classical world", "Roman Empire", "Middle Ages", "Modern era"],
     vList: "📜 Timeline", vMap: "🗺️ World map", subscribe: "Subscribe on YouTube", maphintMap: "Tap the strip to set the map's time.", series: "Watch the full series", place: "Place", showMap: "Show on map", mapHint: "Each circle is a place. Tap it to see its events. Filled = video; dashed = idea.", mapErr: "The map could not be loaded. Check your connection and try again.", events: "events", wmapAria: "World map of events",
-    searchPh: "Search events, places, people…", results: "results", result: "result", lEvents: "Events", lEmpires: "Empires", lMigr: "Migrations", prev: "Previous milestone", next: "Next milestone", legendHint: "Move the slider back in time to see the empires and migrations of each period.", legendNone: "Nothing from these layers at this date.", disclaimer: "Empire extents and routes are simplified approximations, not exact borders.", play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
+    searchPh: "Search events, places, people…", results: "results", result: "result", episode: "Episode", special: "Special", folder: "Production folder", lEvents: "Events", lEmpires: "Empires", lMigr: "Migrations", prev: "Previous milestone", next: "Next milestone", legendHint: "Move the slider back in time to see the empires and migrations of each period.", legendNone: "Nothing from these layers at this date.", disclaimer: "Empire extents and routes are simplified approximations, not exact borders.", play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     other: "ES"
   },
   es: {
@@ -39,7 +39,7 @@ const UI = {
     bce: "a. C.", ce: "d. C.", today: "hoy",
     eras: ["Antigüedad", "Mundo clásico", "Imperio romano", "Edad Media", "Edad Moderna y contemporánea"],
     vList: "📜 Línea del tiempo", vMap: "🗺️ Mapa mundi", subscribe: "Suscribirse en YouTube", maphintMap: "Tocá la franja para fijar la época del mapa.", series: "Ver la serie completa", place: "Lugar", showMap: "Ver en el mapa", mapHint: "Cada círculo es un lugar. Tocalo para ver sus hechos. Lleno = video; punteado = idea.", mapErr: "No se pudo cargar el mapa. Revisá tu conexión e intentá de nuevo.", events: "hechos", wmapAria: "Mapa mundi de los hechos",
-    searchPh: "Buscar hechos, lugares, personajes…", results: "resultados", result: "resultado", lEvents: "Hechos", lEmpires: "Imperios", lMigr: "Migraciones", prev: "Hito anterior", next: "Hito siguiente", legendHint: "Mové el control hacia atrás en el tiempo para ver los imperios y migraciones de cada época.", legendNone: "No hay nada de estas capas en esta fecha.", disclaimer: "Las extensiones de los imperios y las rutas son aproximaciones simplificadas, no fronteras exactas.", play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
+    searchPh: "Buscar hechos, lugares, personajes…", results: "resultados", result: "resultado", episode: "Episodio", special: "Especial", folder: "Carpeta de producción", lEvents: "Hechos", lEmpires: "Imperios", lMigr: "Migraciones", prev: "Hito anterior", next: "Hito siguiente", legendHint: "Mové el control hacia atrás en el tiempo para ver los imperios y migraciones de cada época.", legendNone: "No hay nada de estas capas en esta fecha.", disclaimer: "Las extensiones de los imperios y las rutas son aproximaciones simplificadas, no fronteras exactas.", play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
     other: "EN"
   }
 };
@@ -85,6 +85,7 @@ function fy(e) {
   return y < 0 ? [p + (-y), t.bce] : y < 600 ? [p + y, t.ce] : [p + y, ""];
 }
 const fdate = d => { try { return new Intl.DateTimeFormat(lang, { dateStyle: "medium" }).format(new Date(d + "T12:00:00")); } catch (_) { return d; } };
+const epTag = e => e.kind === "episode" && e.episode ? ` · ${T().episode} ${e.episode}` : e.kind === "special" ? ` · ${T().special}` : "";
 const badge = e => {
   const t = T();
   const extra = e.s === "scheduled" && e.publishDate ? ` · ${esc(fdate(e.publishDate))}` : "";
@@ -132,7 +133,7 @@ function drawList() {
     if (!es.length) return;
     h += `<div class="era">${esc(t.eras[i])}</div>` + es.map(e => {
       const [y, u] = fy(e);
-      return `<div class="ev ${e.s}" id="e-${esc(e.id)}" style="--c:var(--${e.playlist})"><div class="yr">${esc(y)}<small>${esc(u)}</small></div><div class="dot"></div><button class="card" type="button" data-id="${esc(e.id)}"><div class="cbody"><div class="trk">${esc(tx(PL[e.playlist]))}${badge(e)}</div><div class="ttl">${esc(tx(e.title))}</div>${e.videoTitle ? `<div class="vid">${esc(e.videoTitle)}</div>` : ""}</div>${e.vid ? `<img class="th" src="https://i.ytimg.com/vi/${e.vid}/mqdefault.jpg" alt="" loading="lazy">` : ""}</button></div>`;
+      return `<div class="ev ${e.s}" id="e-${esc(e.id)}" style="--c:var(--${e.playlist})"><div class="yr">${esc(y)}<small>${esc(u)}</small></div><div class="dot"></div><button class="card" type="button" data-id="${esc(e.id)}"><div class="cbody"><div class="trk">${esc(tx(PL[e.playlist]) + epTag(e))}${badge(e)}</div><div class="ttl">${esc(tx(e.title))}</div>${e.videoTitle ? `<div class="vid">${esc(e.videoTitle)}</div>` : ""}</div>${e.vid ? `<img class="th" src="https://i.ytimg.com/vi/${e.vid}/mqdefault.jpg" alt="" loading="lazy">` : ""}</button></div>`;
     }).join("");
   });
   $("list").innerHTML = h || `<p class="empty">${esc(t.empty)}</p>`;
@@ -201,12 +202,13 @@ function drawSheet() {
   const pu = safeUrl(PL[e.playlist].url) ? `<a class="btn ghost" href="${esc(PL[e.playlist].url)}" target="_blank" rel="noopener">${esc(t.more)}</a>` : "";
   const pub = e.s === "published" && e.publishDate ? `<div class="vid">${esc(t.publishedOn)} ${esc(fdate(e.publishDate))}</div>` : "";
 
-  body.innerHTML = `<div class="trk" style="--c:var(--${e.playlist})">${esc(tx(PL[e.playlist]))} · ${esc(y)} ${esc(u)}${badge(e)}</div>
+  body.innerHTML = `<div class="trk" style="--c:var(--${e.playlist})">${esc(tx(PL[e.playlist]) + epTag(e))} · ${esc(y)} ${esc(u)}${badge(e)}</div>
 <h2 id="sh-t">${esc(tx(e.title))}</h2>
 ${e.videoTitle ? `<div class="vid">${esc(t.video)}: ${esc(e.videoTitle)}</div>` : ""}${pub}${media}
 <div class="actions">${watch}${pu}<button class="btn ghost" type="button" data-copy>${esc(t.copy)}</button></div>
 <p>${esc(tx(e.description))}</p>
 ${PLACES[e.place] ? `<div class="where">📍 ${esc(t.place)}: ${esc(tx(PLACES[e.place].name))}<button type="button" data-map="${esc(e.place)}">${esc(t.showMap)}</button></div>` : ""}
+${ADMIN && e.folder ? `<div class="where">📁 ${esc(t.folder)}: ${esc(e.folder)}</div>` : ""}
 ${con.length ? `<h3>${esc(t.connects)}</h3><div class="links">${con.map(lk).join("")}</div>` : ""}
 ${near.length ? `<h3>${esc(t.meanwhile)}</h3><div class="links">${near.map(lk).join("")}</div>` : ""}`;
 }

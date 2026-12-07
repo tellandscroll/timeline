@@ -1,5 +1,5 @@
 {
-  "_readme": "To add a video: find its event (or add a new one) and fill in 'status', 'videoTitle', 'youtube' and 'publishDate'. status: published | scheduled | idea | context. 'idea' events only show with ?admin in the URL. year: negative = BCE. connections: ids of related events. Playlist 'url' = link to the YouTube playlist (optional). place: id from 'places' (name + lat/lon) for the world map.",
+  "_readme": "To add a video: find its event (or add a new one) and fill in 'status', 'videoTitle', 'youtube' and 'publishDate'. status: published | scheduled | idea | context. 'idea' events only show with ?admin in the URL. year: negative = BCE. connections: ids of related events. Playlist 'url' = link to the YouTube playlist (optional). place: id from 'places' (name + lat/lon) for the world map. Jewish People series: kind = episode (with 'episode' number) | special (no number). folder = production folder inside canal-youtube-3 (new ones: produccion/<id>). events.json is the master list of the channel's episodes.",
   "playlists": {
     "jud": {
       "en": "Jewish people",
@@ -43,7 +43,10 @@
       "connections": [
         "babylonian-exile"
       ],
-      "place": "ashkelon"
+      "place": "ashkelon",
+      "kind": "episode",
+      "episode": 1,
+      "folder": "produccion/video-01"
     },
     {
       "id": "babylonian-exile",
@@ -66,7 +69,9 @@
         "cyrus-the-great",
         "jews-of-babylonia"
       ],
-      "place": "jerusalem"
+      "place": "jerusalem",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "thales-eclipse",
@@ -112,7 +117,10 @@
         "persepolis",
         "jews-of-babylonia"
       ],
-      "place": "babylon"
+      "place": "babylon",
+      "kind": "episode",
+      "episode": 2,
+      "folder": "produccion/video-02"
     },
     {
       "id": "pythagoras",
@@ -219,7 +227,9 @@
       "connections": [
         "cyrus-the-great"
       ],
-      "place": "elephantine"
+      "place": "elephantine",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "socrates",
@@ -357,7 +367,9 @@
       "connections": [
         "hypatia"
       ],
-      "place": "alexandria"
+      "place": "alexandria",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "pax-romana",
@@ -403,7 +415,9 @@
         "jerusalem-30",
         "masada"
       ],
-      "place": "jerusalem"
+      "place": "jerusalem",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "jerusalem-30",
@@ -426,7 +440,9 @@
         "herods-temple",
         "rome-destroys-jerusalem"
       ],
-      "place": "jerusalem"
+      "place": "jerusalem",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "seneca",
@@ -474,7 +490,10 @@
         "bar-kokhba",
         "pax-romana"
       ],
-      "place": "jerusalem"
+      "place": "jerusalem",
+      "kind": "episode",
+      "episode": 3,
+      "folder": "produccion/video-03"
     },
     {
       "id": "yohanan-ben-zakai",
@@ -497,7 +516,10 @@
         "rome-destroys-jerusalem",
         "jews-of-babylonia"
       ],
-      "place": "yavne"
+      "place": "yavne",
+      "kind": "episode",
+      "episode": 5,
+      "folder": "produccion/video-05"
     },
     {
       "id": "masada",
@@ -520,7 +542,9 @@
         "rome-destroys-jerusalem",
         "herods-temple"
       ],
-      "place": "masada"
+      "place": "masada",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "pompeii",
@@ -565,7 +589,10 @@
         "rome-destroys-jerusalem",
         "marcus-aurelius"
       ],
-      "place": "betar"
+      "place": "betar",
+      "kind": "episode",
+      "episode": 4,
+      "folder": "produccion/video-04"
     },
     {
       "id": "marcus-aurelius",
@@ -633,7 +660,9 @@
         "jews-of-babylonia",
         "yohanan-ben-zakai"
       ],
-      "place": "dura"
+      "place": "dura",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "jews-of-babylonia",
@@ -658,7 +687,10 @@
         "sasanians",
         "yohanan-ben-zakai"
       ],
-      "place": "babylon"
+      "place": "babylon",
+      "kind": "episode",
+      "episode": 6,
+      "folder": "produccion/video-06"
     },
     {
       "id": "hypatia",
@@ -724,7 +756,9 @@
       "connections": [
         "hijra"
       ],
-      "place": "zafar"
+      "place": "zafar",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "hagia-sophia",
@@ -814,7 +848,9 @@
       "connections": [
         "baghdad"
       ],
-      "place": "itil"
+      "place": "itil",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "baghdad",
@@ -884,7 +920,10 @@
         "cordoba-caliphate",
         "maimonides"
       ],
-      "place": "cordoba"
+      "place": "cordoba",
+      "kind": "episode",
+      "episode": 7,
+      "folder": "produccion/video-07"
     },
     {
       "id": "rashi-crusades-1096",
@@ -907,7 +946,10 @@
         "jews-of-muslim-spain",
         "expulsions-england-1290"
       ],
-      "place": "mainz"
+      "place": "mainz",
+      "kind": "episode",
+      "episode": 9,
+      "folder": ""
     },
     {
       "id": "averroes",
@@ -957,7 +999,10 @@
         "cordoba-caliphate",
         "expulsion-1492"
       ],
-      "place": "cordoba"
+      "place": "cordoba",
+      "kind": "episode",
+      "episode": 8,
+      "folder": "produccion/video-08"
     },
     {
       "id": "aquinas",
@@ -1003,7 +1048,10 @@
         "rashi-crusades-1096",
         "expulsion-1492"
       ],
-      "place": "london"
+      "place": "london",
+      "kind": "episode",
+      "episode": 10,
+      "folder": ""
     },
     {
       "id": "fall-of-constantinople",
@@ -1050,7 +1098,10 @@
         "spinoza",
         "ottoman-refuge"
       ],
-      "place": "granada"
+      "place": "granada",
+      "kind": "episode",
+      "episode": 11,
+      "folder": ""
     },
     {
       "id": "machiavelli",
@@ -1092,7 +1143,9 @@
       "connections": [
         "expulsion-1492"
       ],
-      "place": "venice"
+      "place": "venice",
+      "kind": "special",
+      "folder": ""
     },
     {
       "id": "ottoman-refuge",
@@ -1115,7 +1168,10 @@
         "expulsion-1492",
         "sabbatai-zevi-1648"
       ],
-      "place": "salonica"
+      "place": "salonica",
+      "kind": "episode",
+      "episode": 12,
+      "folder": ""
     },
     {
       "id": "poland-lithuania",
@@ -1138,7 +1194,10 @@
         "ottoman-refuge",
         "sabbatai-zevi-1648"
       ],
-      "place": "krakow"
+      "place": "krakow",
+      "kind": "episode",
+      "episode": 13,
+      "folder": ""
     },
     {
       "id": "descartes",
@@ -1184,7 +1243,10 @@
         "ottoman-refuge",
         "spinoza"
       ],
-      "place": "smyrna"
+      "place": "smyrna",
+      "kind": "episode",
+      "episode": 14,
+      "folder": ""
     },
     {
       "id": "spinoza",
@@ -1252,7 +1314,10 @@
         "poland-lithuania",
         "emancipation-1791"
       ],
-      "place": "vilnius"
+      "place": "vilnius",
+      "kind": "episode",
+      "episode": 15,
+      "folder": ""
     },
     {
       "id": "kant",
@@ -1318,7 +1383,10 @@
         "hasidim-vilna-gaon",
         "social-contract"
       ],
-      "place": "paris"
+      "place": "paris",
+      "kind": "episode",
+      "episode": 16,
+      "folder": ""
     },
     {
       "id": "jews-ottoman-arab-world",
@@ -1341,7 +1409,10 @@
         "ottoman-refuge",
         "exodus-arab-countries"
       ],
-      "place": "damascus"
+      "place": "damascus",
+      "kind": "episode",
+      "episode": 19,
+      "folder": ""
     },
     {
       "id": "communist-manifesto",
@@ -1386,7 +1457,10 @@
         "emancipation-1791",
         "dreyfus-zionism"
       ],
-      "place": "odesa"
+      "place": "odesa",
+      "kind": "episode",
+      "episode": 17,
+      "folder": ""
     },
     {
       "id": "nietzsche",
@@ -1430,7 +1504,10 @@
         "pale-of-settlement",
         "balfour-declaration"
       ],
-      "place": "paris"
+      "place": "paris",
+      "kind": "episode",
+      "episode": 18,
+      "folder": ""
     },
     {
       "id": "balfour-declaration",
@@ -1453,7 +1530,10 @@
         "dreyfus-zionism",
         "israel-1948"
       ],
-      "place": "london"
+      "place": "london",
+      "kind": "episode",
+      "episode": 20,
+      "folder": ""
     },
     {
       "id": "holocaust-1933",
@@ -1476,7 +1556,10 @@
         "holocaust-1942",
         "venice-ghetto"
       ],
-      "place": "berlin"
+      "place": "berlin",
+      "kind": "episode",
+      "episode": 21,
+      "folder": ""
     },
     {
       "id": "exodus-arab-countries",
@@ -1500,7 +1583,10 @@
         "jews-ottoman-arab-world",
         "israel-1948"
       ],
-      "place": "baghdad"
+      "place": "baghdad",
+      "kind": "episode",
+      "episode": 24,
+      "folder": ""
     },
     {
       "id": "holocaust-1942",
@@ -1523,7 +1609,10 @@
         "holocaust-1933",
         "arendt-eichmann"
       ],
-      "place": "auschwitz"
+      "place": "auschwitz",
+      "kind": "episode",
+      "episode": 22,
+      "folder": ""
     },
     {
       "id": "israel-1948",
@@ -1547,7 +1636,10 @@
         "exodus-arab-countries",
         "wars-1967-1973"
       ],
-      "place": "telaviv"
+      "place": "telaviv",
+      "kind": "episode",
+      "episode": 23,
+      "folder": ""
     },
     {
       "id": "arendt-eichmann",
@@ -1592,7 +1684,10 @@
         "israel-1948",
         "jewish-world-today"
       ],
-      "place": "jerusalem"
+      "place": "jerusalem",
+      "kind": "episode",
+      "episode": 25,
+      "folder": ""
     },
     {
       "id": "philosophy-today",
@@ -1635,7 +1730,10 @@
         "wars-1967-1973",
         "holocaust-1942"
       ],
-      "place": "telaviv"
+      "place": "telaviv",
+      "kind": "episode",
+      "episode": 26,
+      "folder": ""
     }
   ],
   "places": {
