@@ -104,3 +104,14 @@ main{padding:8px 0 80px}
 #tlabel{flex:none;min-width:96px;text-align:right;font:600 16px/1.2 Cinzel,Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}
 .pin.old{opacity:.4}
 @media(max-width:520px){#tlabel{min-width:76px;font-size:14px}}
+
+.tabs{display:flex;gap:8px;margin:18px 0 0}
+.tabs button{flex:1;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font:600 15px/1.2 Cinzel,Georgia,serif;letter-spacing:.02em}
+.tabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1307}
+.card{display:flex;gap:12px;align-items:center}
+.cbody{flex:1;min-width:0}
+.th{flex:none;width:104px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+@media(max-width:520px){.th{width:84px}}
+.foot{padding:28px 0 60px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--mute);font-size:14px}
+.foot .btn{min-height:42px}
+.foot span{margin-left:auto}

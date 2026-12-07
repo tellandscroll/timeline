@@ -19,7 +19,7 @@ const UI = {
     err: "Could not load events.json. If you opened index.html straight from a folder, run a local server (see README).",
     bce: "BCE", ce: "CE", today: "today",
     eras: ["Antiquity", "Classical world", "Roman Empire", "Middle Ages", "Modern era"],
-    vList: "List", vMap: "Map", place: "Place", showMap: "Show on map", mapHint: "Each circle is a place. Tap it to see its events. Filled = video; dashed = idea.", mapErr: "The map could not be loaded. Check your connection and try again.", events: "events", wmapAria: "World map of events",
+    vList: "📜 Timeline", vMap: "🗺️ World map", subscribe: "Subscribe on YouTube", maphintMap: "Tap the strip to set the map's time.", series: "Watch the full series", place: "Place", showMap: "Show on map", mapHint: "Each circle is a place. Tap it to see its events. Filled = video; dashed = idea.", mapErr: "The map could not be loaded. Check your connection and try again.", events: "events", wmapAria: "World map of events",
     play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     other: "ES"
   },
@@ -38,7 +38,7 @@ const UI = {
     err: "No se pudo cargar events.json. Si abriste index.html directo desde la carpeta, usá un servidor local (ver README).",
     bce: "a. C.", ce: "d. C.", today: "hoy",
     eras: ["Antigüedad", "Mundo clásico", "Imperio romano", "Edad Media", "Edad Moderna y contemporánea"],
-    vList: "Lista", vMap: "Mapa", place: "Lugar", showMap: "Ver en el mapa", mapHint: "Cada círculo es un lugar. Tocalo para ver sus hechos. Lleno = video; punteado = idea.", mapErr: "No se pudo cargar el mapa. Revisá tu conexión e intentá de nuevo.", events: "hechos", wmapAria: "Mapa mundi de los hechos",
+    vList: "📜 Línea del tiempo", vMap: "🗺️ Mapa mundi", subscribe: "Suscribirse en YouTube", maphintMap: "Tocá la franja para fijar la época del mapa.", series: "Ver la serie completa", place: "Lugar", showMap: "Ver en el mapa", mapHint: "Cada círculo es un lugar. Tocalo para ver sus hechos. Lleno = video; punteado = idea.", mapErr: "No se pudo cargar el mapa. Revisá tu conexión e intentá de nuevo.", events: "hechos", wmapAria: "Mapa mundi de los hechos",
     play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
     other: "EN"
   }
@@ -93,7 +93,7 @@ function drawStatic() {
   document.documentElement.lang = lang;
   $("h1").textContent = t.h1;
   $("lead").textContent = t.lead;
-  $("maphint").textContent = t.maphint;
+  $("maphint").textContent = st.v === "map" ? t.maphintMap : t.maphint;
   $("map").setAttribute("aria-label", t.mapAria);
   $("close").setAttribute("aria-label", t.close);
   $("lang").textContent = t.other;
@@ -104,6 +104,10 @@ function drawStatic() {
     (ADMIN ? `<span><b>${n("idea")}</b>${esc(t.stIdea)}</span>` : "");
 }
 
+function drawFoot() {
+  const t = T(), pl = safeUrl(PL.jud && PL.jud.url);
+  $("foot").innerHTML = `<a class="btn" href="https://www.youtube.com/@TellAndScroll" target="_blank" rel="noopener">▶ ${esc(t.subscribe)}</a>${pl ? `<a class="btn ghost" href="${esc(pl)}" target="_blank" rel="noopener">${esc(t.series)}</a>` : ""}<span>Tell &amp; Scroll</span>`;
+}
 function drawCtl() {
   const t = T();
   $("tracks").innerHTML = Object.keys(PL).map(k =>
@@ -123,7 +127,7 @@ function drawList() {
     if (!es.length) return;
     h += `<div class="era">${esc(t.eras[i])}</div>` + es.map(e => {
       const [y, u] = fy(e);
-      return `<div class="ev ${e.s}" id="e-${esc(e.id)}" style="--c:var(--${e.playlist})"><div class="yr">${esc(y)}<small>${esc(u)}</small></div><div class="dot"></div><button class="card" type="button" data-id="${esc(e.id)}"><div class="trk">${esc(tx(PL[e.playlist]))}${badge(e)}</div><div class="ttl">${esc(tx(e.title))}</div>${e.videoTitle ? `<div class="vid">${esc(e.videoTitle)}</div>` : ""}</button></div>`;
+      return `<div class="ev ${e.s}" id="e-${esc(e.id)}" style="--c:var(--${e.playlist})"><div class="yr">${esc(y)}<small>${esc(u)}</small></div><div class="dot"></div><button class="card" type="button" data-id="${esc(e.id)}"><div class="cbody"><div class="trk">${esc(tx(PL[e.playlist]))}${badge(e)}</div><div class="ttl">${esc(tx(e.title))}</div>${e.videoTitle ? `<div class="vid">${esc(e.videoTitle)}</div>` : ""}</div>${e.vid ? `<img class="th" src="https://i.ytimg.com/vi/${e.vid}/mqdefault.jpg" alt="" loading="lazy">` : ""}</button></div>`;
     }).join("");
   });
   $("list").innerHTML = h || `<p class="empty">${esc(t.empty)}</p>`;
@@ -156,6 +160,7 @@ function drawMap() {
 new ResizeObserver(drawMap).observe(svg);
 svg.addEventListener("click", ev => {
   const r = svg.getBoundingClientRect(), x = (ev.clientX - r.left - 8) / (r.width - 16), y = unpos(Math.max(0, Math.min(1, x)));
+  if (st.v === "map") { stopPlay(); setTime(Math.round(Math.max(0, Math.min(1, x)) * 1000)); return; }
   const c = E.filter(e => shown(e) && filt(e)).sort((a, b) => Math.abs(a.year - y) - Math.abs(b.year - y))[0];
   if (c) jump(c.id);
 });
@@ -328,7 +333,7 @@ async function showOnMap(pid) {
   lmap.setView([p.lat, p.lon], Math.max(lmap.getZoom(), 6)); m.openPopup();
 }
 
-function render() { drawStatic(); drawCtl(); drawList(); drawMap(); drawMapView(); }
+function render() { drawStatic(); drawFoot(); drawCtl(); drawList(); drawMap(); drawMapView(); }
 
 /* ---------- hash links: index.html#bar-kokhba ---------- */
 function fromHash() {
@@ -348,7 +353,7 @@ fetch("events.json", { cache: "no-cache" })
     for (const k in PL) if (st.tr[k] === undefined) st.tr[k] = 1;
     if (st.s === "ideas" && !ADMIN) st.s = "all";
     const qv = new URLSearchParams(location.search).get("view"); if (qv === "map" || qv === "list") st.v = qv;
-    if (st.v !== "map") st.v = "list";
+    st.v = qv === "map" ? "map" : "list";
     document.title = T().h1;
     render();
     fromHash();
