@@ -20,6 +20,7 @@ const UI = {
     bce: "BCE", ce: "CE", today: "today",
     eras: ["Antiquity", "Classical world", "Roman Empire", "Middle Ages", "Modern era"],
     vList: "List", vMap: "Map", place: "Place", showMap: "Show on map", mapHint: "Each circle is a place. Tap it to see its events. Filled = video; dashed = idea.", mapErr: "The map could not be loaded. Check your connection and try again.", events: "events", wmapAria: "World map of events",
+    play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     other: "ES"
   },
   es: {
@@ -38,6 +39,7 @@ const UI = {
     bce: "a. C.", ce: "d. C.", today: "hoy",
     eras: ["Antigüedad", "Mundo clásico", "Imperio romano", "Edad Media", "Edad Moderna y contemporánea"],
     vList: "Lista", vMap: "Mapa", place: "Lugar", showMap: "Ver en el mapa", mapHint: "Cada círculo es un lugar. Tocalo para ver sus hechos. Lleno = video; punteado = idea.", mapErr: "No se pudo cargar el mapa. Revisá tu conexión e intentá de nuevo.", events: "hechos", wmapAria: "Mapa mundi de los hechos",
+    play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
     other: "EN"
   }
 };
@@ -249,6 +251,7 @@ $("lang").addEventListener("click", () => {
 /* ---------- world map (Leaflet, loaded only when the Map tab is opened) ---------- */
 const LF = { css: ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="],
              js: ["https://unpkg.com/leaflet@1.9.4/dist/leaflet.js", "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="] };
+let TY = Infinity, playTimer = null;
 let lmap = null, llayer = null, lload = null, fitted = false;
 const markers = {};
 function loadLeaflet() {
@@ -261,11 +264,32 @@ function loadLeaflet() {
   });
   return lload;
 }
-function setView(v) { st.v = v; saveSt(); render(); }
+function tLabel() {
+  const t = T(); if (!isFinite(TY)) return t.allTime;
+  const y = Math.round(TY), a = Math.max(1, Math.abs(y));
+  return t.upTo + " " + a + " " + (y < 0 ? t.bce : y < 600 ? t.ce : "").trim();
+}
+function syncTime() { $("tlabel").textContent = tLabel(); $("tplay").textContent = playTimer ? T().pause : T().play; }
+function stopPlay() { if (playTimer) { clearInterval(playTimer); playTimer = null; } syncTime(); }
+function setTime(v) {
+  $("tslider").value = v; TY = v >= 1000 ? Infinity : unpos(v / 1000);
+  $("tslider").setAttribute("aria-valuetext", tLabel()); syncTime(); drawMapView();
+}
+$("tslider").addEventListener("input", ev => { stopPlay(); setTime(+ev.target.value); });
+$("tplay").addEventListener("click", () => {
+  if (playTimer) { stopPlay(); return; }
+  let v = +$("tslider").value; if (v >= 1000) v = 0;
+  setTime(v);
+  playTimer = setInterval(() => { v += 4; if (v >= 1000) { v = 1000; stopPlay(); } setTime(v); }, 140);
+  syncTime();
+});
+function setView(v) {
+  if (v !== "map") stopPlay(); st.v = v; saveSt(); render(); }
 async function drawMapView() {
   const on = st.v === "map";
   $("mapwrap").hidden = !on; $("list").hidden = on;
   if (!on) return;
+  syncTime();
   $("wmaphint").textContent = T().mapHint; $("wmap").setAttribute("aria-label", T().wmapAria);
   try { await loadLeaflet(); } catch (_) { $("wmaphint").textContent = T().mapErr; return; }
   if (!lmap) {
@@ -276,13 +300,14 @@ async function drawMapView() {
   lmap.invalidateSize();
   llayer.clearLayers();
   const groups = {};
-  for (const e of E.filter(e => shown(e) && filt(e) && PLACES[e.place])) (groups[e.place] ||= []).push(e);
+  for (const e of E.filter(e => shown(e) && filt(e) && PLACES[e.place] && e.year <= TY)) (groups[e.place] ||= []).push(e);
   const pts = [];
   for (const [pid, es] of Object.entries(groups)) {
     es.sort((a, b) => a.year - b.year);
     const p = PLACES[pid], pls = new Set(es.map(e => e.playlist)), done = es.some(e => e.s === "published" || e.s === "scheduled");
+    const recent = !isFinite(TY) || es[es.length - 1].year >= TY - 150;
     const c = pls.size === 1 ? [...pls][0] : "";
-    const icon = L.divIcon({ className: "", iconSize: [30, 30], html: `<div class="pin${done ? "" : " hollow"}${c ? "" : " mixed"}" style="--c:var(--${c || "gold"})">${es.length}</div>` });
+    const icon = L.divIcon({ className: "", iconSize: [30, 30], html: `<div class="pin${recent ? "" : " old"}${done ? "" : " hollow"}${c ? "" : " mixed"}" style="--c:var(--${c || "gold"})">${es.length}</div>` });
     const m = L.marker([p.lat, p.lon], { icon, title: tx(p.name), keyboard: true });
     const box = document.createElement("div"); box.className = "pop";
     const h = document.createElement("h4"); h.textContent = tx(p.name); box.appendChild(h);

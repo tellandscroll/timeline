@@ -97,3 +97,10 @@ main{padding:8px 0 80px}
 .pop button b{color:var(--c);margin-right:6px;white-space:nowrap}
 .where{margin:6px 0 0;font-size:14px;color:var(--mute)}
 .where button{border:0;background:none;color:var(--gold);cursor:pointer;text-decoration:underline;padding:0 0 0 6px;font-size:14px}
+
+.tbar{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.tbar .btn{min-height:40px;padding:4px 14px;flex:none}
+#tslider{flex:1;accent-color:var(--gold);min-width:0;height:32px}
+#tlabel{flex:none;min-width:96px;text-align:right;font:600 16px/1.2 Cinzel,Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.pin.old{opacity:.4}
+@media(max-width:520px){#tlabel{min-width:76px;font-size:14px}}
