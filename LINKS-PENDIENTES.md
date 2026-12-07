@@ -4,7 +4,7 @@ Buscá cada `id` en `events.json` y completá los campos vacíos.
 
 ## Videos (títulos y fechas ya cargados desde el canal 3)
 
-Solo falta el campo `youtube` (link completo de cada video):
+Los 4 videos publicados ya tienen su link (sacados del canal @TellAndScroll). Faltan los de los 2 programados, que aún no son públicos: cargá `youtube` cuando salgan.
 
 | id | Video | Fecha cargada |
 |---|---|---|
