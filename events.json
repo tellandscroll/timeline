@@ -451,6 +451,28 @@
       "place": "bantuland"
     },
     {
+      "id": "yayoi-rice",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Rice farming transforms Japan",
+        "es": "El arroz transforma Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the Yayoi period, people arriving from the Asian mainland spread irrigated rice, bronze and iron. When it began is still debated.",
+        "es": "En el período Yayoi, gente llegada del continente difunde el arroz de regadío, el bronce y el hierro. Todavía se discute cuándo empezó."
+      },
+      "connections": [
+        "yamato-court"
+      ],
+      "place": "fukuoka"
+    },
+    {
       "id": "peloponnesian-war",
       "year": -431,
       "approx": false,
@@ -1470,6 +1492,29 @@
       "place": "ctesiphon"
     },
     {
+      "id": "queen-himiko",
+      "year": 239,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Queen Himiko sends envoys to China",
+        "es": "La reina Himiko envía embajadores a China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Chinese chronicles describe a ruler of the land of Wa who receives the title of queen from the Wei court. Where her kingdom lay is a mystery.",
+        "es": "Las crónicas chinas describen a una soberana del país de Wa que recibe de la corte Wei el título de reina. Dónde estaba su reino es un misterio."
+      },
+      "connections": [
+        "yayoi-rice",
+        "yamato-court"
+      ],
+      "place": "yamato"
+    },
+    {
       "id": "dura-europos",
       "year": 244,
       "approx": true,
@@ -1543,6 +1588,29 @@
       "kind": "episode",
       "episode": 6,
       "folder": "produccion/video-06"
+    },
+    {
+      "id": "yamato-court",
+      "year": 300,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Yamato court and the great tombs",
+        "es": "La corte de Yamato y las grandes tumbas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A ruling line based in Yamato gains power, and huge keyhole-shaped burial mounds are built.",
+        "es": "Una dinastía asentada en Yamato gana poder y se levantan enormes túmulos con forma de cerradura."
+      },
+      "connections": [
+        "queen-himiko",
+        "buddhism-to-japan"
+      ],
+      "place": "yamato"
     },
     {
       "id": "great-persecution",
@@ -1955,6 +2023,29 @@
       "place": "constantinople"
     },
     {
+      "id": "buddhism-to-japan",
+      "year": 538,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Buddhism reaches Japan",
+        "es": "El budismo llega a Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Korean kingdom, Baekje, sends an image of the Buddha and scriptures to the court. Some sources give the date as 552.",
+        "es": "El reino coreano de Baekje envía a la corte una imagen de Buda y textos sagrados. Algunas fuentes dan la fecha de 552."
+      },
+      "connections": [
+        "buddha",
+        "prince-shotoku"
+      ],
+      "place": "yamato"
+    },
+    {
       "id": "muhammad-birth",
       "year": 570,
       "approx": true,
@@ -1975,6 +2066,29 @@
         "first-revelation"
       ],
       "place": "mecca"
+    },
+    {
+      "id": "prince-shotoku",
+      "year": 604,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Prince Shotoku's Seventeen Articles",
+        "es": "Los Diecisiete Artículos del príncipe Shotoku"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A set of principles for officials, inspired by Confucianism and Buddhism, is attributed to the prince. It begins by praising harmony.",
+        "es": "Se atribuye al príncipe un conjunto de principios para los funcionarios, inspirado en el confucianismo y el budismo. Empieza elogiando la armonía."
+      },
+      "connections": [
+        "buddhism-to-japan",
+        "taika-reform"
+      ],
+      "place": "nara"
     },
     {
       "id": "first-revelation",
@@ -2136,6 +2250,29 @@
       "place": "jerusalem"
     },
     {
+      "id": "taika-reform",
+      "year": 645,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Taika Reform",
+        "es": "La reforma Taika"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After a palace coup, the court reorganizes land, taxes and government following the model of Tang China.",
+        "es": "Tras un golpe palaciego, la corte reorganiza la tierra, los impuestos y el gobierno según el modelo de la China Tang."
+      },
+      "connections": [
+        "tang-dynasty",
+        "nara-capital"
+      ],
+      "place": "yamato"
+    },
+    {
       "id": "umayyads",
       "year": 661,
       "approx": false,
@@ -2201,6 +2338,29 @@
         "umayyads"
       ],
       "place": "jerusalem"
+    },
+    {
+      "id": "nara-capital",
+      "year": 710,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Nara, the first lasting capital",
+        "es": "Nara, la primera capital estable"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A city planned like the Chinese capital becomes the seat of court and great temples. Japan's oldest chronicles are written there.",
+        "es": "Una ciudad trazada al estilo de la capital china se vuelve sede de la corte y de grandes templos. Allí se escriben las crónicas japonesas más antiguas."
+      },
+      "connections": [
+        "taika-reform",
+        "heian-kyo"
+      ],
+      "place": "nara"
     },
     {
       "id": "conquest-of-iberia",
@@ -2340,6 +2500,29 @@
         "charlemagne"
       ],
       "place": "lindisfarne"
+    },
+    {
+      "id": "heian-kyo",
+      "year": 794,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Heian-kyo (Kyoto) becomes the capital",
+        "es": "Heian-kyo (Kioto), nueva capital"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The court moves to the city that will be the imperial residence for more than a thousand years.",
+        "es": "La corte se traslada a la ciudad que será residencia imperial durante más de mil años."
+      },
+      "connections": [
+        "nara-capital",
+        "tale-of-genji"
+      ],
+      "place": "kyoto"
     },
     {
       "id": "charlemagne",
@@ -2568,6 +2751,28 @@
         "constantinople-founded"
       ],
       "place": "kyiv"
+    },
+    {
+      "id": "tale-of-genji",
+      "year": 1008,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Murasaki Shikibu writes The Tale of Genji",
+        "es": "Murasaki Shikibu escribe el Genji Monogatari"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A lady of the court narrates the life and loves of a prince in a long and subtle work, written in Japanese.",
+        "es": "Una dama de la corte narra la vida y los amores de un príncipe en una obra extensa y sutil, escrita en japonés."
+      },
+      "connections": [
+        "heian-kyo"
+      ],
+      "place": "kyoto"
     },
     {
       "id": "avicenna",
@@ -2937,6 +3142,29 @@
       "place": "angkor"
     },
     {
+      "id": "kamakura-shogunate",
+      "year": 1185,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first shogunate: Kamakura",
+        "es": "El primer shogunato: Kamakura"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Minamoto no Yoritomo wins the war between warrior clans and sets up a military government. He is named shogun in 1192.",
+        "es": "Minamoto no Yoritomo gana la guerra entre clanes guerreros e instala un gobierno militar. Es nombrado shogun en 1192."
+      },
+      "connections": [
+        "heian-kyo",
+        "mongol-invasions-japan"
+      ],
+      "place": "kamakura"
+    },
+    {
       "id": "saladin-jerusalem",
       "year": 1187,
       "approx": false,
@@ -3205,6 +3433,29 @@
       "place": "frankfurt"
     },
     {
+      "id": "mongol-invasions-japan",
+      "year": 1274,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan repels the Mongol invasions",
+        "es": "Japón rechaza las invasiones mongolas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Kublai Khan's fleets attack in 1274 and 1281. The defenders resist and typhoons wreck the ships.",
+        "es": "Las flotas de Kublai Kan atacan en 1274 y 1281. Los defensores resisten y los tifones destrozan los barcos."
+      },
+      "connections": [
+        "yuan-dynasty",
+        "kamakura-shogunate"
+      ],
+      "place": "fukuoka"
+    },
+    {
       "id": "habsburg-austria",
       "year": 1278,
       "approx": false,
@@ -3362,6 +3613,29 @@
         "marco-polo"
       ],
       "place": "tangier"
+    },
+    {
+      "id": "ashikaga-shogunate",
+      "year": 1336,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Ashikaga shogunate",
+        "es": "El shogunato Ashikaga"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Ashikaga Takauji takes power and founds a new military government in Kyoto. Zen, Noh theatre and the tea ceremony flourish.",
+        "es": "Ashikaga Takauji toma el poder y funda un nuevo gobierno militar en Kioto. Florecen el zen, el teatro Noh y la ceremonia del té."
+      },
+      "connections": [
+        "kamakura-shogunate",
+        "onin-war"
+      ],
+      "place": "kyoto"
     },
     {
       "id": "hundred-years-war",
@@ -3582,6 +3856,29 @@
         "hagia-sophia"
       ],
       "place": "constantinople"
+    },
+    {
+      "id": "onin-war",
+      "year": 1467,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Onin War and the age of warring states",
+        "es": "La guerra Onin y la era de los Estados en guerra"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A succession dispute devastates Kyoto, central authority collapses and regional lords fight each other for more than a century.",
+        "es": "Una disputa sucesoria arrasa Kioto, se derrumba la autoridad central y los señores regionales se combaten durante más de un siglo."
+      },
+      "connections": [
+        "ashikaga-shogunate",
+        "hideyoshi-unifies"
+      ],
+      "place": "kyoto"
     },
     {
       "id": "songhai-empire",
@@ -4087,6 +4384,29 @@
       "place": "frombork"
     },
     {
+      "id": "portuguese-reach-japan",
+      "year": 1543,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Portuguese arrive with firearms",
+        "es": "Llegan los portugueses con armas de fuego"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Merchants land on the island of Tanegashima. Japanese smiths soon manufacture arquebuses in quantity.",
+        "es": "Unos mercaderes desembarcan en la isla de Tanegashima. Los herreros japoneses pronto fabrican arcabuces en cantidad."
+      },
+      "connections": [
+        "vasco-da-gama",
+        "xavier-japan"
+      ],
+      "place": "tanegashima"
+    },
+    {
       "id": "council-of-trent",
       "year": 1545,
       "approx": false,
@@ -4129,6 +4449,29 @@
         "conquest-of-peru"
       ],
       "place": "potosi"
+    },
+    {
+      "id": "xavier-japan",
+      "year": 1549,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Francis Xavier brings Christianity",
+        "es": "Francisco Javier lleva el cristianismo a Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Jesuit missionary lands at Kagoshima. In the following decades there are hundreds of thousands of converts.",
+        "es": "El misionero jesuita desembarca en Kagoshima. En las décadas siguientes hay cientos de miles de conversos."
+      },
+      "connections": [
+        "portuguese-reach-japan",
+        "sakoku"
+      ],
+      "place": "kagoshima"
     },
     {
       "id": "ottoman-refuge",
@@ -4271,6 +4614,30 @@
       "place": "plymouth"
     },
     {
+      "id": "hideyoshi-unifies",
+      "year": 1590,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Hideyoshi unifies Japan",
+        "es": "Hideyoshi unifica Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Continuing the work of Oda Nobunaga, Toyotomi Hideyoshi, a man of humble birth, brings all the lords under his authority.",
+        "es": "Continuando la obra de Oda Nobunaga, Toyotomi Hideyoshi, un hombre de origen humilde, somete a todos los señores."
+      },
+      "connections": [
+        "onin-war",
+        "japan-invades-korea",
+        "battle-of-sekigahara"
+      ],
+      "place": "osaka"
+    },
+    {
       "id": "songhai-falls",
       "year": 1591,
       "approx": false,
@@ -4291,6 +4658,52 @@
         "songhai-empire"
       ],
       "place": "tondibi"
+    },
+    {
+      "id": "japan-invades-korea",
+      "year": 1592,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan invades Korea",
+        "es": "Japón invade Corea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Hideyoshi sends a huge army with China as the goal. Korean resistance, Admiral Yi Sun-sin and Ming troops stop him.",
+        "es": "Hideyoshi envía un enorme ejército con China como meta. La resistencia coreana, el almirante Yi Sun-sin y las tropas Ming lo frenan."
+      },
+      "connections": [
+        "hideyoshi-unifies",
+        "hangul"
+      ],
+      "place": "seoul"
+    },
+    {
+      "id": "battle-of-sekigahara",
+      "year": 1600,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Battle of Sekigahara",
+        "es": "La batalla de Sekigahara"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Tokugawa Ieyasu defeats his rivals in the decisive fight for succession.",
+        "es": "Tokugawa Ieyasu derrota a sus rivales en el combate decisivo por la sucesión."
+      },
+      "connections": [
+        "hideyoshi-unifies",
+        "tokugawa-japan"
+      ],
+      "place": "sekigahara"
     },
     {
       "id": "tokugawa-japan",
@@ -4532,6 +4945,30 @@
       "place": "leiden"
     },
     {
+      "id": "sakoku",
+      "year": 1639,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan closes its doors",
+        "es": "Japón cierra sus puertas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The shogunate expels the Portuguese and tightly restricts foreign contact. The Dutch and Chinese keep trading in Nagasaki.",
+        "es": "El shogunato expulsa a los portugueses y restringe con dureza el contacto exterior. Holandeses y chinos siguen comerciando en Nagasaki."
+      },
+      "connections": [
+        "tokugawa-japan",
+        "xavier-japan",
+        "perry-expedition"
+      ],
+      "place": "nagasaki"
+    },
+    {
       "id": "qing-dynasty",
       "year": 1644,
       "approx": false,
@@ -4716,6 +5153,28 @@
         "social-contract"
       ],
       "place": "london"
+    },
+    {
+      "id": "basho-haiku",
+      "year": 1689,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Basho and the art of haiku",
+        "es": "Basho y el arte del haiku"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The poet sets out on foot for the north of Japan. From that journey comes The Narrow Road to the Deep North, mixing prose and brief poems.",
+        "es": "El poeta parte a pie hacia el norte de Japón. De ese viaje nace Sendas de Oku, que mezcla prosa y poemas breves."
+      },
+      "connections": [
+        "tokugawa-japan"
+      ],
+      "place": "tokyo"
     },
     {
       "id": "spanish-succession",
@@ -5303,6 +5762,28 @@
       "place": "washington"
     },
     {
+      "id": "great-wave",
+      "year": 1831,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Hokusai's The Great Wave",
+        "es": "La gran ola de Hokusai"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The woodblock print belongs to a series of views of Mount Fuji.",
+        "es": "La estampa forma parte de una serie de vistas del monte Fuji."
+      },
+      "connections": [
+        "basho-haiku"
+      ],
+      "place": "tokyo"
+    },
+    {
       "id": "opium-war",
       "year": 1839,
       "approx": false,
@@ -5417,6 +5898,29 @@
         "french-revolution"
       ],
       "place": "paris"
+    },
+    {
+      "id": "perry-expedition",
+      "year": 1853,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Commodore Perry's black ships",
+        "es": "Los barcos negros del comodoro Perry"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A United States squadron demands that Japan open up. A treaty is signed the following year.",
+        "es": "Una escuadra de Estados Unidos exige que Japón se abra. Al año siguiente se firma un tratado."
+      },
+      "connections": [
+        "sakoku",
+        "meiji-restoration"
+      ],
+      "place": "uraga"
     },
     {
       "id": "indian-rebellion-1857",
@@ -5793,6 +6297,29 @@
       "folder": ""
     },
     {
+      "id": "first-sino-japanese-war",
+      "year": 1894,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan defeats China",
+        "es": "Japón derrota a China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In a war over influence in Korea, the modernized Japanese army wins and obtains Taiwan.",
+        "es": "En una guerra por la influencia en Corea, el ejército japonés modernizado vence y obtiene Taiwán."
+      },
+      "connections": [
+        "meiji-restoration",
+        "russo-japanese-war"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "battle-of-adwa",
       "year": 1896,
       "approx": false,
@@ -5881,6 +6408,30 @@
       "place": "kittyhawk"
     },
     {
+      "id": "russo-japanese-war",
+      "year": 1904,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan defeats Russia",
+        "es": "Japón derrota a Rusia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Japan wins on land and sinks the Russian fleet at Tsushima.",
+        "es": "Japón vence en tierra y hunde la flota rusa en Tsushima."
+      },
+      "connections": [
+        "first-sino-japanese-war",
+        "japan-annexes-korea",
+        "russian-revolution"
+      ],
+      "place": "tsushima"
+    },
+    {
       "id": "einstein-1905",
       "year": 1905,
       "approx": false,
@@ -5922,6 +6473,28 @@
       },
       "connections": [],
       "place": "tenochtitlan"
+    },
+    {
+      "id": "japan-annexes-korea",
+      "year": 1910,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan annexes Korea",
+        "es": "Japón anexa Corea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Korea becomes a colony, with repression and policies of forced assimilation.",
+        "es": "Corea pasa a ser colonia, con represión y políticas de asimilación forzosa."
+      },
+      "connections": [
+        "russo-japanese-war"
+      ],
+      "place": "seoul"
     },
     {
       "id": "qing-falls",
@@ -6084,6 +6657,26 @@
       "place": "vienna"
     },
     {
+      "id": "kanto-earthquake",
+      "year": 1923,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Great Kanto Earthquake",
+        "es": "El gran terremoto de Kanto"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Tremors and fires destroy much of Tokyo and Yokohama, with more than a hundred thousand dead. Rumours unleash massacres of Koreans.",
+        "es": "El sismo y los incendios destruyen gran parte de Tokio y Yokohama, con más de cien mil muertos. Los rumores desatan matanzas de coreanos."
+      },
+      "connections": [],
+      "place": "tokyo"
+    },
+    {
       "id": "crash-1929",
       "year": 1929,
       "approx": false,
@@ -6126,6 +6719,28 @@
         "india-independence"
       ],
       "place": "dandi"
+    },
+    {
+      "id": "japan-invades-manchuria",
+      "year": 1931,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan seizes Manchuria",
+        "es": "Japón ocupa Manchuria"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The army stages an attack on a railway as a pretext, occupies the region and creates the puppet state of Manchukuo.",
+        "es": "El ejército fabrica un atentado contra un ferrocarril como pretexto, ocupa la región y crea el Estado títere de Manchukuo."
+      },
+      "connections": [
+        "japan-war-with-china"
+      ],
+      "place": "shenyang"
     },
     {
       "id": "holocaust-1933",
@@ -6199,6 +6814,30 @@
       "place": "addis"
     },
     {
+      "id": "japan-war-with-china",
+      "year": 1937,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Total war against China",
+        "es": "Guerra total contra China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Japan launches a full-scale invasion. In Nanjing its troops massacre tens of thousands of people or more.",
+        "es": "Japón lanza una invasión a gran escala. En Nankín sus tropas masacran a decenas de miles de personas o más."
+      },
+      "connections": [
+        "japan-invades-manchuria",
+        "pearl-harbor",
+        "china-1949"
+      ],
+      "place": "nanjing"
+    },
+    {
       "id": "world-war-two",
       "year": 1939,
       "approx": false,
@@ -6248,6 +6887,30 @@
       "kind": "episode",
       "episode": 24,
       "folder": ""
+    },
+    {
+      "id": "pearl-harbor",
+      "year": 1941,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Attack on Pearl Harbor",
+        "es": "El ataque a Pearl Harbor"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Japanese aircraft bomb the United States naval base in Hawaii.",
+        "es": "Aviones japoneses bombardean la base naval estadounidense en Hawái."
+      },
+      "connections": [
+        "japan-war-with-china",
+        "world-war-two",
+        "hiroshima"
+      ],
+      "place": "pearlharbor"
     },
     {
       "id": "holocaust-1942",
@@ -6386,6 +7049,29 @@
       "place": "moscow"
     },
     {
+      "id": "japan-constitution-1947",
+      "year": 1947,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan's new constitution",
+        "es": "La nueva constitución de Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Under United States occupation, the emperor becomes a symbol of the state, women have equal rights and article 9 renounces war.",
+        "es": "Bajo la ocupación estadounidense, el emperador pasa a ser un símbolo del Estado, las mujeres tienen igualdad de derechos y el artículo 9 renuncia a la guerra."
+      },
+      "connections": [
+        "hiroshima",
+        "japan-economic-miracle"
+      ],
+      "place": "tokyo"
+    },
+    {
       "id": "israel-1948",
       "year": 1948,
       "approx": false,
@@ -6501,6 +7187,29 @@
         "cold-war"
       ],
       "place": "saigon"
+    },
+    {
+      "id": "japan-economic-miracle",
+      "year": 1955,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Japanese economic miracle",
+        "es": "El milagro económico japonés"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Years of very fast growth turn a ruined country into an industrial power. The 1964 Tokyo Olympics and the bullet train show it to the world.",
+        "es": "Años de crecimiento muy rápido convierten un país en ruinas en una potencia industrial. Los Juegos de Tokio 1964 y el tren bala lo muestran al mundo."
+      },
+      "connections": [
+        "japan-constitution-1947",
+        "japan-lost-decade"
+      ],
+      "place": "tokyo"
     },
     {
       "id": "suez-crisis",
@@ -6927,6 +7636,29 @@
       "place": "moscow"
     },
     {
+      "id": "japan-lost-decade",
+      "year": 1991,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The bubble bursts",
+        "es": "Estalla la burbuja japonesa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the collapse of share and property prices come years of stagnation, weak banks and falling prices.",
+        "es": "Tras el derrumbe de las acciones y los inmuebles llegan años de estancamiento, bancos debilitados y precios en baja."
+      },
+      "connections": [
+        "japan-economic-miracle",
+        "financial-crisis-2008"
+      ],
+      "place": "tokyo"
+    },
+    {
       "id": "mandela-president",
       "year": 1994,
       "approx": false,
@@ -7097,6 +7829,28 @@
         "iranian-revolution"
       ],
       "place": "tunis"
+    },
+    {
+      "id": "fukushima-2011",
+      "year": 2011,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Earthquake, tsunami and Fukushima",
+        "es": "Terremoto, tsunami y Fukushima"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "One of the strongest earthquakes ever recorded causes a tsunami that kills some 18,000 people, counting the missing, and triggers a nuclear accident.",
+        "es": "Uno de los sismos más fuertes registrados provoca un tsunami que deja unos 18.000 muertos y desaparecidos y desencadena un accidente nuclear."
+      },
+      "connections": [
+        "japan-economic-miracle"
+      ],
+      "place": "fukushima"
     },
     {
       "id": "jewish-world-today",
@@ -8698,6 +9452,126 @@
       "name": {
         "en": "Durban",
         "es": "Durban"
+      }
+    },
+    "fukuoka": {
+      "lat": 33.59,
+      "lon": 130.4,
+      "name": {
+        "en": "Fukuoka",
+        "es": "Fukuoka"
+      }
+    },
+    "yamato": {
+      "lat": 34.51,
+      "lon": 135.84,
+      "name": {
+        "en": "Yamato",
+        "es": "Yamato"
+      }
+    },
+    "nara": {
+      "lat": 34.69,
+      "lon": 135.8,
+      "name": {
+        "en": "Nara",
+        "es": "Nara"
+      }
+    },
+    "kyoto": {
+      "lat": 35.01,
+      "lon": 135.77,
+      "name": {
+        "en": "Kyoto",
+        "es": "Kioto"
+      }
+    },
+    "kamakura": {
+      "lat": 35.32,
+      "lon": 139.55,
+      "name": {
+        "en": "Kamakura",
+        "es": "Kamakura"
+      }
+    },
+    "tanegashima": {
+      "lat": 30.61,
+      "lon": 130.98,
+      "name": {
+        "en": "Tanegashima",
+        "es": "Tanegashima"
+      }
+    },
+    "kagoshima": {
+      "lat": 31.6,
+      "lon": 130.56,
+      "name": {
+        "en": "Kagoshima",
+        "es": "Kagoshima"
+      }
+    },
+    "osaka": {
+      "lat": 34.69,
+      "lon": 135.5,
+      "name": {
+        "en": "Osaka",
+        "es": "Osaka"
+      }
+    },
+    "sekigahara": {
+      "lat": 35.36,
+      "lon": 136.47,
+      "name": {
+        "en": "Sekigahara",
+        "es": "Sekigahara"
+      }
+    },
+    "nagasaki": {
+      "lat": 32.75,
+      "lon": 129.88,
+      "name": {
+        "en": "Nagasaki",
+        "es": "Nagasaki"
+      }
+    },
+    "uraga": {
+      "lat": 35.25,
+      "lon": 139.72,
+      "name": {
+        "en": "Uraga Bay",
+        "es": "Bahía de Uraga"
+      }
+    },
+    "tsushima": {
+      "lat": 34.4,
+      "lon": 129.35,
+      "name": {
+        "en": "Tsushima Strait",
+        "es": "Estrecho de Tsushima"
+      }
+    },
+    "shenyang": {
+      "lat": 41.81,
+      "lon": 123.43,
+      "name": {
+        "en": "Mukden (Shenyang)",
+        "es": "Mukden (Shenyang)"
+      }
+    },
+    "pearlharbor": {
+      "lat": 21.36,
+      "lon": -157.95,
+      "name": {
+        "en": "Pearl Harbor",
+        "es": "Pearl Harbor"
+      }
+    },
+    "fukushima": {
+      "lat": 37.42,
+      "lon": 141.03,
+      "name": {
+        "en": "Fukushima",
+        "es": "Fukushima"
       }
     }
   }

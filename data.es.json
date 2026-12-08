@@ -869,7 +869,8 @@
    "context": "En el norte de la India, Siddhartha Gautama enseña un camino para salir del sufrimiento. Los historiadores discuten las fechas exactas de su vida.",
    "keyTakeaway": "Por esos mismos siglos, Grecia, India y China se preguntaban cómo debe vivir una persona.",
    "relatedEventIds": [
-    "ashoka"
+    "ashoka",
+    "buddhism-to-japan"
    ],
    "media": {
     "imageUrl": "",
@@ -936,6 +937,51 @@
     "id": "bantuland",
     "lat": 5.96,
     "lon": 10.15
+   }
+  },
+  {
+   "id": "yayoi-rice",
+   "sortKey": -500,
+   "displayDate": "500 a. C.",
+   "endSortKey": 250,
+   "displayEndDate": "250 d. C.",
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "El arroz transforma Japón",
+   "location": "Fukuoka",
+   "summary": "En el período Yayoi, gente llegada del continente difunde el arroz de regadío, el bronce y el hierro.",
+   "context": "En el período Yayoi, gente llegada del continente difunde el arroz de regadío, el bronce y el hierro. Todavía se discute cuándo empezó.",
+   "keyTakeaway": "La agricultura trajo aldeas estables, excedentes y las primeras jefaturas.",
+   "relatedEventIds": [
+    "yamato-court",
+    "queen-himiko"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "fukuoka",
+    "lat": 33.59,
+    "lon": 130.4
    }
   },
   {
@@ -2951,6 +2997,51 @@
    }
   },
   {
+   "id": "queen-himiko",
+   "sortKey": 239,
+   "displayDate": "239 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La reina Himiko envía embajadores a China",
+   "location": "Yamato",
+   "summary": "Las crónicas chinas describen a una soberana del país de Wa que recibe de la corte Wei el título de reina.",
+   "context": "Las crónicas chinas describen a una soberana del país de Wa que recibe de la corte Wei el título de reina. Dónde estaba su reino es un misterio.",
+   "keyTakeaway": "Es la primera gobernante japonesa que conocemos por su nombre.",
+   "relatedEventIds": [
+    "yayoi-rice",
+    "yamato-court"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "yamato",
+    "lat": 34.51,
+    "lon": 135.84
+   }
+  },
+  {
    "id": "dura-europos",
    "sortKey": 244,
    "displayDate": "244 d. C.",
@@ -3084,6 +3175,52 @@
     "id": "babylon",
     "lat": 32.54,
     "lon": 44.42
+   }
+  },
+  {
+   "id": "yamato-court",
+   "sortKey": 300,
+   "displayDate": "300 d. C.",
+   "endSortKey": 538,
+   "displayEndDate": "538 d. C.",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La corte de Yamato y las grandes tumbas",
+   "location": "Yamato",
+   "summary": "Una dinastía asentada en Yamato gana poder y se levantan enormes túmulos con forma de cerradura.",
+   "context": "Una dinastía asentada en Yamato gana poder y se levantan enormes túmulos con forma de cerradura.",
+   "keyTakeaway": "La familia imperial japonesa viene de esta corte: es la monarquía hereditaria más antigua que sigue reinando.",
+   "relatedEventIds": [
+    "queen-himiko",
+    "buddhism-to-japan",
+    "yayoi-rice"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "yamato",
+    "lat": 34.51,
+    "lon": 135.84
    }
   },
   {
@@ -3918,6 +4055,52 @@
    }
   },
   {
+   "id": "buddhism-to-japan",
+   "sortKey": 538,
+   "displayDate": "538 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "El budismo llega a Japón",
+   "location": "Yamato",
+   "summary": "El reino coreano de Baekje envía a la corte una imagen de Buda y textos sagrados.",
+   "context": "El reino coreano de Baekje envía a la corte una imagen de Buda y textos sagrados. Algunas fuentes dan la fecha de 552.",
+   "keyTakeaway": "El budismo terminó conviviendo con los cultos propios que luego se llamarían sintoísmo.",
+   "relatedEventIds": [
+    "buddha",
+    "prince-shotoku",
+    "yamato-court"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "yamato",
+    "lat": 34.51,
+    "lon": 135.84
+   }
+  },
+  {
    "id": "muhammad-birth",
    "sortKey": 570,
    "displayDate": "570 d. C.",
@@ -3959,6 +4142,52 @@
     "id": "mecca",
     "lat": 21.42,
     "lon": 39.83
+   }
+  },
+  {
+   "id": "prince-shotoku",
+   "sortKey": 604,
+   "displayDate": "604",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Los Diecisiete Artículos del príncipe Shotoku",
+   "location": "Nara",
+   "summary": "Se atribuye al príncipe un conjunto de principios para los funcionarios, inspirado en el confucianismo y el budismo.",
+   "context": "Se atribuye al príncipe un conjunto de principios para los funcionarios, inspirado en el confucianismo y el budismo. Empieza elogiando la armonía.",
+   "keyTakeaway": "Japón adaptaba ideas chinas para construir un Estado centralizado.",
+   "relatedEventIds": [
+    "buddhism-to-japan",
+    "taika-reform"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nara",
+    "lat": 34.69,
+    "lon": 135.8
    }
   },
   {
@@ -4074,7 +4303,8 @@
    "context": "Chang'an llega a ser una de las ciudades más grandes del mundo, abierta a mercaderes, monjes y poetas.",
    "keyTakeaway": "Mientras Europa occidental estaba fragmentada, China vivía una de sus épocas más brillantes.",
    "relatedEventIds": [
-    "silk-road"
+    "silk-road",
+    "taika-reform"
    ],
    "media": {
     "imageUrl": "",
@@ -4286,6 +4516,53 @@
    }
   },
   {
+   "id": "taika-reform",
+   "sortKey": 645,
+   "displayDate": "645",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La reforma Taika",
+   "location": "Yamato",
+   "summary": "Tras un golpe palaciego, la corte reorganiza la tierra, los impuestos y el gobierno según el modelo de la China Tang.",
+   "context": "Tras un golpe palaciego, la corte reorganiza la tierra, los impuestos y el gobierno según el modelo de la China Tang.",
+   "keyTakeaway": "En los papeles, toda la tierra pasó a ser del soberano.",
+   "relatedEventIds": [
+    "tang-dynasty",
+    "nara-capital",
+    "prince-shotoku"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "yamato",
+    "lat": 34.51,
+    "lon": 135.84
+   }
+  },
+  {
    "id": "umayyads",
    "sortKey": 661,
    "displayDate": "661",
@@ -4422,6 +4699,52 @@
     "id": "jerusalem",
     "lat": 31.78,
     "lon": 35.22
+   }
+  },
+  {
+   "id": "nara-capital",
+   "sortKey": 710,
+   "displayDate": "710",
+   "endSortKey": 794,
+   "displayEndDate": "794",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Nara, la primera capital estable",
+   "location": "Nara",
+   "summary": "Una ciudad trazada al estilo de la capital china se vuelve sede de la corte y de grandes templos.",
+   "context": "Una ciudad trazada al estilo de la capital china se vuelve sede de la corte y de grandes templos. Allí se escriben las crónicas japonesas más antiguas.",
+   "keyTakeaway": "El Kojiki, de 712, registró los mitos sobre el origen divino de los emperadores.",
+   "relatedEventIds": [
+    "taika-reform",
+    "heian-kyo"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "cultura",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nara",
+    "lat": 34.69,
+    "lon": 135.8
    }
   },
   {
@@ -4695,6 +5018,53 @@
     "id": "lindisfarne",
     "lat": 55.67,
     "lon": -1.8
+   }
+  },
+  {
+   "id": "heian-kyo",
+   "sortKey": 794,
+   "displayDate": "794",
+   "endSortKey": 1185,
+   "displayEndDate": "1185",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Heian-kyo (Kioto), nueva capital",
+   "location": "Kioto",
+   "summary": "La corte se traslada a la ciudad que será residencia imperial durante más de mil años.",
+   "context": "La corte se traslada a la ciudad que será residencia imperial durante más de mil años.",
+   "keyTakeaway": "En la época Heian el poder real solía estar en manos de la familia Fujiwara más que del emperador.",
+   "relatedEventIds": [
+    "nara-capital",
+    "tale-of-genji",
+    "kamakura-shogunate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyoto",
+    "lat": 35.01,
+    "lon": 135.77
    }
   },
   {
@@ -5153,6 +5523,50 @@
     "id": "kyiv",
     "lat": 50.45,
     "lon": 30.52
+   }
+  },
+  {
+   "id": "tale-of-genji",
+   "sortKey": 1008,
+   "displayDate": "1008",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Murasaki Shikibu escribe el Genji Monogatari",
+   "location": "Kioto",
+   "summary": "Una dama de la corte narra la vida y los amores de un príncipe en una obra extensa y sutil, escrita en japonés.",
+   "context": "Una dama de la corte narra la vida y los amores de un príncipe en una obra extensa y sutil, escrita en japonés.",
+   "keyTakeaway": "Suele considerarse la primera gran novela del mundo.",
+   "relatedEventIds": [
+    "heian-kyo"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyoto",
+    "lat": 35.01,
+    "lon": 135.77
    }
   },
   {
@@ -5881,6 +6295,53 @@
    }
   },
   {
+   "id": "kamakura-shogunate",
+   "sortKey": 1185,
+   "displayDate": "1185",
+   "endSortKey": 1333,
+   "displayEndDate": "1333",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "El primer shogunato: Kamakura",
+   "location": "Kamakura",
+   "summary": "Minamoto no Yoritomo gana la guerra entre clanes guerreros e instala un gobierno militar.",
+   "context": "Minamoto no Yoritomo gana la guerra entre clanes guerreros e instala un gobierno militar. Es nombrado shogun en 1192.",
+   "keyTakeaway": "Durante casi siete siglos el emperador reinó y los guerreros gobernaron.",
+   "relatedEventIds": [
+    "heian-kyo",
+    "mongol-invasions-japan",
+    "ashikaga-shogunate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "samuráis",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kamakura",
+    "lat": 35.32,
+    "lon": 139.55
+   }
+  },
+  {
    "id": "saladin-jerusalem",
    "sortKey": 1187,
    "displayDate": "1187",
@@ -6360,7 +6821,8 @@
    "relatedEventIds": [
     "marco-polo",
     "ming-dynasty",
-    "genghis-khan"
+    "genghis-khan",
+    "mongol-invasions-japan"
    ],
    "media": {
     "imageUrl": "",
@@ -6427,6 +6889,52 @@
     "id": "frankfurt",
     "lat": 50.11,
     "lon": 8.68
+   }
+  },
+  {
+   "id": "mongol-invasions-japan",
+   "sortKey": 1274,
+   "displayDate": "1274",
+   "endSortKey": 1281,
+   "displayEndDate": "1281",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Japón rechaza las invasiones mongolas",
+   "location": "Fukuoka",
+   "summary": "Las flotas de Kublai Kan atacan en 1274 y 1281.",
+   "context": "Las flotas de Kublai Kan atacan en 1274 y 1281. Los defensores resisten y los tifones destrozan los barcos.",
+   "keyTakeaway": "Las tormentas quedaron en la memoria como kamikaze, el viento divino.",
+   "relatedEventIds": [
+    "yuan-dynasty",
+    "kamakura-shogunate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "samuráis",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "fukuoka",
+    "lat": 33.59,
+    "lon": 130.4
    }
   },
   {
@@ -6741,6 +7249,52 @@
     "id": "tangier",
     "lat": 35.77,
     "lon": -5.8
+   }
+  },
+  {
+   "id": "ashikaga-shogunate",
+   "sortKey": 1336,
+   "displayDate": "1336",
+   "endSortKey": 1573,
+   "displayEndDate": "1573",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "El shogunato Ashikaga",
+   "location": "Kioto",
+   "summary": "Ashikaga Takauji toma el poder y funda un nuevo gobierno militar en Kioto.",
+   "context": "Ashikaga Takauji toma el poder y funda un nuevo gobierno militar en Kioto. Florecen el zen, el teatro Noh y la ceremonia del té.",
+   "keyTakeaway": "Buena parte de lo que entendemos por estética clásica japonesa se formó entonces.",
+   "relatedEventIds": [
+    "kamakura-shogunate",
+    "onin-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "samuráis",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyoto",
+    "lat": 35.01,
+    "lon": 135.77
    }
   },
   {
@@ -7083,7 +7637,9 @@
    "summary": "El rey Sejong promulga una escritura sencilla, pensada para que la gente común aprenda a leer.",
    "context": "El rey Sejong promulga una escritura sencilla, pensada para que la gente común aprenda a leer.",
    "keyTakeaway": "Es un raro caso de alfabeto diseñado a propósito y que sigue en uso.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "japan-invades-korea"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -7198,6 +7754,52 @@
     "id": "constantinople",
     "lat": 41.01,
     "lon": 28.98
+   }
+  },
+  {
+   "id": "onin-war",
+   "sortKey": 1467,
+   "displayDate": "1467",
+   "endSortKey": 1477,
+   "displayEndDate": "1477",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La guerra Onin y la era de los Estados en guerra",
+   "location": "Kioto",
+   "summary": "Una disputa sucesoria arrasa Kioto, se derrumba la autoridad central y los señores regionales se combaten durante más de un siglo.",
+   "context": "Una disputa sucesoria arrasa Kioto, se derrumba la autoridad central y los señores regionales se combaten durante más de un siglo.",
+   "keyTakeaway": "Es el período Sengoku, escenario de innumerables historias de samuráis.",
+   "relatedEventIds": [
+    "ashikaga-shogunate",
+    "hideyoshi-unifies"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "samuráis",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyoto",
+    "lat": 35.01,
+    "lon": 135.77
    }
   },
   {
@@ -7555,7 +8157,8 @@
     "marco-polo",
     "swahili-coast",
     "zheng-he",
-    "cabral-brazil"
+    "cabral-brazil",
+    "portuguese-reach-japan"
    ],
    "media": {
     "imageUrl": "",
@@ -8225,6 +8828,53 @@
    }
   },
   {
+   "id": "portuguese-reach-japan",
+   "sortKey": 1543,
+   "displayDate": "1543",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "europe"
+   ],
+   "title": "Llegan los portugueses con armas de fuego",
+   "location": "Tanegashima",
+   "summary": "Unos mercaderes desembarcan en la isla de Tanegashima.",
+   "context": "Unos mercaderes desembarcan en la isla de Tanegashima. Los herreros japoneses pronto fabrican arcabuces en cantidad.",
+   "keyTakeaway": "Las nuevas armas cambiaron la forma de combatir y ayudaron a unificar el país.",
+   "relatedEventIds": [
+    "vasco-da-gama",
+    "xavier-japan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "comercio",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tanegashima",
+    "lat": 30.61,
+    "lon": 130.98
+   }
+  },
+  {
    "id": "council-of-trent",
    "sortKey": 1545,
    "displayDate": "1545",
@@ -8310,6 +8960,52 @@
     "id": "potosi",
     "lat": -19.58,
     "lon": -65.75
+   }
+  },
+  {
+   "id": "xavier-japan",
+   "sortKey": 1549,
+   "displayDate": "1549",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Francisco Javier lleva el cristianismo a Japón",
+   "location": "Kagoshima",
+   "summary": "El misionero jesuita desembarca en Kagoshima.",
+   "context": "El misionero jesuita desembarca en Kagoshima. En las décadas siguientes hay cientos de miles de conversos.",
+   "keyTakeaway": "Los gobernantes terminaron viendo esa fe como una amenaza extranjera y la persiguieron.",
+   "relatedEventIds": [
+    "portuguese-reach-japan",
+    "sakoku"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "religión",
+    "cristianismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kagoshima",
+    "lat": 31.6,
+    "lon": 130.56
    }
   },
   {
@@ -8582,6 +9278,53 @@
    }
   },
   {
+   "id": "hideyoshi-unifies",
+   "sortKey": 1590,
+   "displayDate": "1590",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Hideyoshi unifica Japón",
+   "location": "Osaka",
+   "summary": "Continuando la obra de Oda Nobunaga, Toyotomi Hideyoshi, un hombre de origen humilde, somete a todos los señores.",
+   "context": "Continuando la obra de Oda Nobunaga, Toyotomi Hideyoshi, un hombre de origen humilde, somete a todos los señores.",
+   "keyTakeaway": "Desarmó a los campesinos y los separó de los samuráis.",
+   "relatedEventIds": [
+    "onin-war",
+    "japan-invades-korea",
+    "battle-of-sekigahara"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "samuráis",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "osaka",
+    "lat": 34.69,
+    "lon": 135.5
+   }
+  },
+  {
    "id": "songhai-falls",
    "sortKey": 1591,
    "displayDate": "1591",
@@ -8626,6 +9369,97 @@
    }
   },
   {
+   "id": "japan-invades-korea",
+   "sortKey": 1592,
+   "displayDate": "1592",
+   "endSortKey": 1598,
+   "displayEndDate": "1598",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Japón invade Corea",
+   "location": "Seúl",
+   "summary": "Hideyoshi envía un enorme ejército con China como meta.",
+   "context": "Hideyoshi envía un enorme ejército con China como meta. La resistencia coreana, el almirante Yi Sun-sin y las tropas Ming lo frenan.",
+   "keyTakeaway": "La guerra devastó Corea y terminó con la muerte de Hideyoshi.",
+   "relatedEventIds": [
+    "hideyoshi-unifies",
+    "hangul"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "seoul",
+    "lat": 37.57,
+    "lon": 126.98
+   }
+  },
+  {
+   "id": "battle-of-sekigahara",
+   "sortKey": 1600,
+   "displayDate": "1600",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La batalla de Sekigahara",
+   "location": "Sekigahara",
+   "summary": "Tokugawa Ieyasu derrota a sus rivales en el combate decisivo por la sucesión.",
+   "context": "Tokugawa Ieyasu derrota a sus rivales en el combate decisivo por la sucesión.",
+   "keyTakeaway": "Abrió el camino a dos siglos y medio de gobierno Tokugawa.",
+   "relatedEventIds": [
+    "hideyoshi-unifies",
+    "tokugawa-japan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "samuráis",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sekigahara",
+    "lat": 35.36,
+    "lon": 136.47
+   }
+  },
+  {
    "id": "tokugawa-japan",
    "sortKey": 1603,
    "displayDate": "1603",
@@ -8645,7 +9479,10 @@
    "context": "Los shogunes traen más de dos siglos de paz y limitan estrictamente el contacto con los extranjeros.",
    "keyTakeaway": "Cuando Japón se abrió en el siglo XIX, se modernizó desde una sociedad unificada y alfabetizada.",
    "relatedEventIds": [
-    "meiji-restoration"
+    "meiji-restoration",
+    "battle-of-sekigahara",
+    "sakoku",
+    "basho-haiku"
    ],
    "media": {
     "imageUrl": "",
@@ -9116,6 +9953,53 @@
    }
   },
   {
+   "id": "sakoku",
+   "sortKey": 1639,
+   "displayDate": "1639",
+   "endSortKey": 1853,
+   "displayEndDate": "1853",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Japón cierra sus puertas",
+   "location": "Nagasaki",
+   "summary": "El shogunato expulsa a los portugueses y restringe con dureza el contacto exterior.",
+   "context": "El shogunato expulsa a los portugueses y restringe con dureza el contacto exterior. Holandeses y chinos siguen comerciando en Nagasaki.",
+   "keyTakeaway": "No fue un aislamiento total: el gobierno controlaba quién y qué entraba.",
+   "relatedEventIds": [
+    "tokugawa-japan",
+    "xavier-japan",
+    "perry-expedition"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política",
+    "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nagasaki",
+    "lat": 32.75,
+    "lon": 129.88
+   }
+  },
+  {
    "id": "qing-dynasty",
    "sortKey": 1644,
    "displayDate": "1644",
@@ -9481,6 +10365,51 @@
     "id": "london",
     "lat": 51.51,
     "lon": -0.13
+   }
+  },
+  {
+   "id": "basho-haiku",
+   "sortKey": 1689,
+   "displayDate": "1689",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Basho y el arte del haiku",
+   "location": "Tokio",
+   "summary": "El poeta parte a pie hacia el norte de Japón.",
+   "context": "El poeta parte a pie hacia el norte de Japón. De ese viaje nace Sendas de Oku, que mezcla prosa y poemas breves.",
+   "keyTakeaway": "La paz de los Tokugawa permitió el crecimiento de una intensa cultura urbana.",
+   "relatedEventIds": [
+    "tokugawa-japan",
+    "great-wave"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
    }
   },
   {
@@ -10667,6 +11596,51 @@
    }
   },
   {
+   "id": "great-wave",
+   "sortKey": 1831,
+   "displayDate": "1831",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La gran ola de Hokusai",
+   "location": "Tokio",
+   "summary": "La estampa forma parte de una serie de vistas del monte Fuji.",
+   "context": "La estampa forma parte de una serie de vistas del monte Fuji.",
+   "keyTakeaway": "Las estampas japonesas deslumbraron después a pintores como Van Gogh y Monet.",
+   "relatedEventIds": [
+    "basho-haiku"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "cultura",
+    "arte"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
+   }
+  },
+  {
    "id": "opium-war",
    "sortKey": 1839,
    "displayDate": "1839",
@@ -10890,6 +11864,52 @@
     "id": "paris",
     "lat": 48.86,
     "lon": 2.35
+   }
+  },
+  {
+   "id": "perry-expedition",
+   "sortKey": 1853,
+   "displayDate": "1853",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "americas"
+   ],
+   "title": "Los barcos negros del comodoro Perry",
+   "location": "Bahía de Uraga",
+   "summary": "Una escuadra de Estados Unidos exige que Japón se abra.",
+   "context": "Una escuadra de Estados Unidos exige que Japón se abra. Al año siguiente se firma un tratado.",
+   "keyTakeaway": "El impacto desprestigió al shogunato y condujo a la Restauración Meiji.",
+   "relatedEventIds": [
+    "sakoku",
+    "meiji-restoration"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "uraga",
+    "lat": 35.25,
+    "lon": 139.72
    }
   },
   {
@@ -11181,7 +12201,9 @@
    "keyTakeaway": "Un país no occidental se industrializó y pasó a ser potencia.",
    "relatedEventIds": [
     "tokugawa-japan",
-    "opium-war"
+    "opium-war",
+    "perry-expedition",
+    "first-sino-japanese-war"
    ],
    "media": {
     "imageUrl": "",
@@ -11650,6 +12672,51 @@
    }
   },
   {
+   "id": "first-sino-japanese-war",
+   "sortKey": 1894,
+   "displayDate": "1894",
+   "endSortKey": 1895,
+   "displayEndDate": "1895",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Japón derrota a China",
+   "location": "Pekín",
+   "summary": "En una guerra por la influencia en Corea, el ejército japonés modernizado vence y obtiene Taiwán.",
+   "context": "En una guerra por la influencia en Corea, el ejército japonés modernizado vence y obtiene Taiwán.",
+   "keyTakeaway": "El equilibrio de poder en Asia oriental se dio vuelta.",
+   "relatedEventIds": [
+    "meiji-restoration",
+    "russo-japanese-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "battle-of-adwa",
    "sortKey": 1896,
    "displayDate": "1896",
@@ -11833,6 +12900,53 @@
    }
   },
   {
+   "id": "russo-japanese-war",
+   "sortKey": 1904,
+   "displayDate": "1904",
+   "endSortKey": 1905,
+   "displayEndDate": "1905",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "europe"
+   ],
+   "title": "Japón derrota a Rusia",
+   "location": "Estrecho de Tsushima",
+   "summary": "Japón vence en tierra y hunde la flota rusa en Tsushima.",
+   "context": "Japón vence en tierra y hunde la flota rusa en Tsushima.",
+   "keyTakeaway": "Una potencia asiática moderna venció a una europea, y el zar quedó debilitado en su país.",
+   "relatedEventIds": [
+    "first-sino-japanese-war",
+    "japan-annexes-korea",
+    "russian-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tsushima",
+    "lat": 34.4,
+    "lon": 129.35
+   }
+  },
+  {
    "id": "einstein-1905",
    "sortKey": 1905,
    "displayDate": "1905",
@@ -11917,6 +13031,50 @@
     "id": "tenochtitlan",
     "lat": 19.43,
     "lon": -99.13
+   }
+  },
+  {
+   "id": "japan-annexes-korea",
+   "sortKey": 1910,
+   "displayDate": "1910",
+   "endSortKey": 1945,
+   "displayEndDate": "1945",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Japón anexa Corea",
+   "location": "Seúl",
+   "summary": "Corea pasa a ser colonia, con represión y políticas de asimilación forzosa.",
+   "context": "Corea pasa a ser colonia, con represión y políticas de asimilación forzosa.",
+   "keyTakeaway": "La dominación colonial todavía pesa en la relación entre ambos países.",
+   "relatedEventIds": [
+    "russo-japanese-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "seoul",
+    "lat": 37.57,
+    "lon": 126.98
    }
   },
   {
@@ -12175,6 +13333,7 @@
     "communist-manifesto",
     "world-war-one",
     "cold-war",
+    "russo-japanese-war",
     "ussr-dissolves"
    ],
    "media": {
@@ -12243,6 +13402,48 @@
     "id": "vienna",
     "lat": 48.21,
     "lon": 16.37
+   }
+  },
+  {
+   "id": "kanto-earthquake",
+   "sortKey": 1923,
+   "displayDate": "1923",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "El gran terremoto de Kanto",
+   "location": "Tokio",
+   "summary": "El sismo y los incendios destruyen gran parte de Tokio y Yokohama, con más de cien mil muertos.",
+   "context": "El sismo y los incendios destruyen gran parte de Tokio y Yokohama, con más de cien mil muertos. Los rumores desatan matanzas de coreanos.",
+   "keyTakeaway": "La ciudad se reconstruyó en años de creciente tensión política.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "catástrofe"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
    }
   },
   {
@@ -12334,6 +13535,51 @@
     "id": "dandi",
     "lat": 20.89,
     "lon": 72.8
+   }
+  },
+  {
+   "id": "japan-invades-manchuria",
+   "sortKey": 1931,
+   "displayDate": "1931",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Japón ocupa Manchuria",
+   "location": "Mukden (Shenyang)",
+   "summary": "El ejército fabrica un atentado contra un ferrocarril como pretexto, ocupa la región y crea el Estado títere de Manchukuo.",
+   "context": "El ejército fabrica un atentado contra un ferrocarril como pretexto, ocupa la región y crea el Estado títere de Manchukuo.",
+   "keyTakeaway": "Los militares empezaron a imponer su política al gobierno civil.",
+   "relatedEventIds": [
+    "japan-war-with-china"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "guerra",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "shenyang",
+    "lat": 41.81,
+    "lon": 123.43
    }
   },
   {
@@ -12475,6 +13721,52 @@
    }
   },
   {
+   "id": "japan-war-with-china",
+   "sortKey": 1937,
+   "displayDate": "1937",
+   "endSortKey": 1945,
+   "displayEndDate": "1945",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Guerra total contra China",
+   "location": "Nankín",
+   "summary": "Japón lanza una invasión a gran escala.",
+   "context": "Japón lanza una invasión a gran escala. En Nankín sus tropas masacran a decenas de miles de personas o más.",
+   "keyTakeaway": "Para Asia, la Segunda Guerra Mundial empezó antes de 1939.",
+   "relatedEventIds": [
+    "japan-invades-manchuria",
+    "pearl-harbor",
+    "china-1949"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nanjing",
+    "lat": 32.06,
+    "lon": 118.8
+   }
+  },
+  {
    "id": "world-war-two",
    "sortKey": 1939,
    "displayDate": "1939",
@@ -12502,6 +13794,7 @@
     "world-war-one",
     "crash-1929",
     "italy-invades-ethiopia",
+    "pearl-harbor",
     "hiroshima",
     "united-nations",
     "india-independence",
@@ -12575,6 +13868,53 @@
    }
   },
   {
+   "id": "pearl-harbor",
+   "sortKey": 1941,
+   "displayDate": "1941",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "americas"
+   ],
+   "title": "El ataque a Pearl Harbor",
+   "location": "Pearl Harbor",
+   "summary": "Aviones japoneses bombardean la base naval estadounidense en Hawái.",
+   "context": "Aviones japoneses bombardean la base naval estadounidense en Hawái.",
+   "keyTakeaway": "Estados Unidos entró en la guerra y el conflicto se volvió realmente mundial.",
+   "relatedEventIds": [
+    "japan-war-with-china",
+    "world-war-two",
+    "hiroshima"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pearlharbor",
+    "lat": 21.36,
+    "lon": -157.95
+   }
+  },
+  {
    "id": "holocaust-1942",
    "sortKey": 1942,
    "displayDate": "1942",
@@ -12644,6 +13984,8 @@
     "world-war-two",
     "cold-war",
     "einstein-1905",
+    "pearl-harbor",
+    "japan-constitution-1947",
     "cuban-missile-crisis"
    ],
    "media": {
@@ -12858,6 +14200,51 @@
    }
   },
   {
+   "id": "japan-constitution-1947",
+   "sortKey": 1947,
+   "displayDate": "1947",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "La nueva constitución de Japón",
+   "location": "Tokio",
+   "summary": "Bajo la ocupación estadounidense, el emperador pasa a ser un símbolo del Estado, las mujeres tienen igualdad de derechos y el artículo 9 renuncia a la guerra.",
+   "context": "Bajo la ocupación estadounidense, el emperador pasa a ser un símbolo del Estado, las mujeres tienen igualdad de derechos y el artículo 9 renuncia a la guerra.",
+   "keyTakeaway": "El texto nunca fue reformado.",
+   "relatedEventIds": [
+    "hiroshima",
+    "japan-economic-miracle"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
+   }
+  },
+  {
    "id": "israel-1948",
    "sortKey": 1948,
    "displayDate": "1948",
@@ -12974,6 +14361,7 @@
     "qin-unifies-china",
     "cold-war",
     "qing-falls",
+    "japan-war-with-china",
     "deng-reforms"
    ],
    "media": {
@@ -13084,6 +14472,52 @@
     "id": "saigon",
     "lat": 10.82,
     "lon": 106.63
+   }
+  },
+  {
+   "id": "japan-economic-miracle",
+   "sortKey": 1955,
+   "displayDate": "1955",
+   "endSortKey": 1973,
+   "displayEndDate": "1973",
+   "isApproximate": true,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "El milagro económico japonés",
+   "location": "Tokio",
+   "summary": "Años de crecimiento muy rápido convierten un país en ruinas en una potencia industrial.",
+   "context": "Años de crecimiento muy rápido convierten un país en ruinas en una potencia industrial. Los Juegos de Tokio 1964 y el tren bala lo muestran al mundo.",
+   "keyTakeaway": "A fines de los años sesenta era la segunda economía del mundo capitalista.",
+   "relatedEventIds": [
+    "japan-constitution-1947",
+    "japan-lost-decade",
+    "fukushima-2011"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
    }
   },
   {
@@ -13950,6 +15384,51 @@
    }
   },
   {
+   "id": "japan-lost-decade",
+   "sortKey": 1991,
+   "displayDate": "1991",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Estalla la burbuja japonesa",
+   "location": "Tokio",
+   "summary": "Tras el derrumbe de las acciones y los inmuebles llegan años de estancamiento, bancos debilitados y precios en baja.",
+   "context": "Tras el derrumbe de las acciones y los inmuebles llegan años de estancamiento, bancos debilitados y precios en baja.",
+   "keyTakeaway": "Es la advertencia clásica sobre las burbujas con deuda y la deflación.",
+   "relatedEventIds": [
+    "japan-economic-miracle",
+    "financial-crisis-2008"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
+   }
+  },
+  {
    "id": "mandela-president",
    "sortKey": 1994,
    "displayDate": "1994",
@@ -14191,6 +15670,7 @@
    "keyTakeaway": "Los estados salieron a rescatar el sistema, con consecuencias que todavía se discuten.",
    "relatedEventIds": [
     "crash-1929",
+    "japan-lost-decade",
     "argentina-2001"
    ],
    "media": {
@@ -14297,6 +15777,50 @@
     "id": "tunis",
     "lat": 36.81,
     "lon": 10.18
+   }
+  },
+  {
+   "id": "fukushima-2011",
+   "sortKey": 2011,
+   "displayDate": "2011",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia"
+   ],
+   "title": "Terremoto, tsunami y Fukushima",
+   "location": "Fukushima",
+   "summary": "Uno de los sismos más fuertes registrados provoca un tsunami que deja unos 18.000 muertos y desaparecidos y desencadena un accidente nuclear.",
+   "context": "Uno de los sismos más fuertes registrados provoca un tsunami que deja unos 18.000 muertos y desaparecidos y desencadena un accidente nuclear.",
+   "keyTakeaway": "Reabrió en todo el mundo el debate sobre la energía nuclear.",
+   "relatedEventIds": [
+    "japan-economic-miracle"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "catástrofe"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "fukushima",
+    "lat": 37.42,
+    "lon": 141.03
    }
   },
   {
