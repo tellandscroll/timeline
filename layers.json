@@ -1128,6 +1128,994 @@
     36.7,
     38.5
    ]
+  ],
+  "chinaNorth": [
+   [
+    40,
+    108
+   ],
+   [
+    41,
+    117
+   ],
+   [
+    39.5,
+    119
+   ],
+   [
+    37,
+    122.5
+   ],
+   [
+    34.5,
+    119.5
+   ],
+   [
+    32.5,
+    118
+   ],
+   [
+    32.5,
+    111
+   ],
+   [
+    33.5,
+    105
+   ],
+   [
+    37,
+    106
+   ]
+  ],
+  "chinaSouth": [
+   [
+    32.5,
+    111
+   ],
+   [
+    32.5,
+    118
+   ],
+   [
+    34.5,
+    119.5
+   ],
+   [
+    31,
+    122
+   ],
+   [
+    27,
+    120.5
+   ],
+   [
+    23,
+    117
+   ],
+   [
+    21.5,
+    110
+   ],
+   [
+    22,
+    106
+   ],
+   [
+    23,
+    99
+   ],
+   [
+    28,
+    98.5
+   ],
+   [
+    31,
+    102
+   ],
+   [
+    33.5,
+    105
+   ]
+  ],
+  "gansu": [
+   [
+    37,
+    106
+   ],
+   [
+    40,
+    101
+   ],
+   [
+    41.5,
+    95.5
+   ],
+   [
+    39.5,
+    93.5
+   ],
+   [
+    37.5,
+    99
+   ],
+   [
+    33.5,
+    105
+   ]
+  ],
+  "tarim": [
+   [
+    41.5,
+    95.5
+   ],
+   [
+    44,
+    88
+   ],
+   [
+    42.5,
+    80
+   ],
+   [
+    39.5,
+    74
+   ],
+   [
+    36,
+    77
+   ],
+   [
+    36.5,
+    86
+   ],
+   [
+    39.5,
+    93.5
+   ]
+  ],
+  "manchuria": [
+   [
+    41,
+    117
+   ],
+   [
+    45,
+    119.5
+   ],
+   [
+    49,
+    118
+   ],
+   [
+    53,
+    122
+   ],
+   [
+    48,
+    134
+   ],
+   [
+    43,
+    131
+   ],
+   [
+    40,
+    124.5
+   ],
+   [
+    39.5,
+    119
+   ]
+  ],
+  "mongolia": [
+   [
+    42,
+    97
+   ],
+   [
+    45,
+    91
+   ],
+   [
+    49,
+    88
+   ],
+   [
+    52,
+    99
+   ],
+   [
+    50,
+    108
+   ],
+   [
+    50,
+    116
+   ],
+   [
+    46,
+    119
+   ],
+   [
+    42.5,
+    112
+   ],
+   [
+    41.5,
+    105
+   ]
+  ],
+  "tibet": [
+   [
+    36,
+    79
+   ],
+   [
+    36.5,
+    90
+   ],
+   [
+    37.5,
+    99
+   ],
+   [
+    33.5,
+    105
+   ],
+   [
+    31,
+    102
+   ],
+   [
+    28,
+    98.5
+   ],
+   [
+    27.8,
+    91
+   ],
+   [
+    28,
+    85
+   ],
+   [
+    31,
+    79
+   ]
+  ],
+  "rus": [
+   [
+    48,
+    35
+   ],
+   [
+    51,
+    30
+   ],
+   [
+    56,
+    31
+   ],
+   [
+    59,
+    40
+   ],
+   [
+    58,
+    52
+   ],
+   [
+    54,
+    58
+   ],
+   [
+    49,
+    52
+   ],
+   [
+    47,
+    45
+   ]
+  ],
+  "kabul": [
+   [
+    36.5,
+    66
+   ],
+   [
+    36.5,
+    71.5
+   ],
+   [
+    34,
+    71.5
+   ],
+   [
+    31,
+    67
+   ],
+   [
+    32.5,
+    65
+   ]
+  ],
+  "northIndia": [
+   [
+    34,
+    71.5
+   ],
+   [
+    33,
+    75
+   ],
+   [
+    31,
+    79
+   ],
+   [
+    28,
+    81
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    24.5,
+    83
+   ],
+   [
+    24,
+    78
+   ],
+   [
+    24.5,
+    72
+   ],
+   [
+    27,
+    70
+   ],
+   [
+    31,
+    70
+   ]
+  ],
+  "bengal": [
+   [
+    27,
+    84
+   ],
+   [
+    26.8,
+    89
+   ],
+   [
+    25,
+    92
+   ],
+   [
+    21.8,
+    90.5
+   ],
+   [
+    21.5,
+    86.8
+   ],
+   [
+    24.5,
+    83
+   ]
+  ],
+  "gujarat": [
+   [
+    24.5,
+    69
+   ],
+   [
+    24.5,
+    72
+   ],
+   [
+    24,
+    74.5
+   ],
+   [
+    21,
+    74
+   ],
+   [
+    20.5,
+    72.5
+   ],
+   [
+    21,
+    70
+   ],
+   [
+    23,
+    68.5
+   ]
+  ],
+  "deccan": [
+   [
+    21,
+    74
+   ],
+   [
+    24,
+    78
+   ],
+   [
+    24.5,
+    83
+   ],
+   [
+    21.5,
+    86.8
+   ],
+   [
+    18,
+    83.5
+   ],
+   [
+    15,
+    80
+   ],
+   [
+    13.5,
+    78
+   ],
+   [
+    15.5,
+    74
+   ],
+   [
+    20.5,
+    72.8
+   ]
+  ],
+  "austria": [
+   [
+    48.8,
+    14
+   ],
+   [
+    48.7,
+    17
+   ],
+   [
+    46.8,
+    16.2
+   ],
+   [
+    45.8,
+    14
+   ],
+   [
+    46.5,
+    10.3
+   ],
+   [
+    47.5,
+    9.7
+   ],
+   [
+    48.3,
+    13
+   ]
+  ],
+  "lowCountries": [
+   [
+    51.1,
+    2.5
+   ],
+   [
+    53.3,
+    4.8
+   ],
+   [
+    53.4,
+    7
+   ],
+   [
+    51,
+    6
+   ],
+   [
+    49.5,
+    5.8
+   ],
+   [
+    50,
+    4
+   ]
+  ],
+  "spain": [
+   [
+    43.8,
+    -7.8
+   ],
+   [
+    43.4,
+    -1.8
+   ],
+   [
+    42.4,
+    3.2
+   ],
+   [
+    39.5,
+    -0.3
+   ],
+   [
+    36.7,
+    -2.2
+   ],
+   [
+    36,
+    -5.6
+   ],
+   [
+    37.2,
+    -7.4
+   ],
+   [
+    39.7,
+    -7
+   ],
+   [
+    41.9,
+    -6.3
+   ],
+   [
+    42,
+    -8.9
+   ],
+   [
+    43.2,
+    -9.2
+   ]
+  ],
+  "portugal": [
+   [
+    42,
+    -8.9
+   ],
+   [
+    41.9,
+    -6.3
+   ],
+   [
+    39.7,
+    -7
+   ],
+   [
+    37.2,
+    -7.4
+   ],
+   [
+    37,
+    -9
+   ],
+   [
+    39.4,
+    -9.4
+   ]
+  ],
+  "southItaly": [
+   [
+    42.8,
+    13.8
+   ],
+   [
+    41.9,
+    16
+   ],
+   [
+    40,
+    18.4
+   ],
+   [
+    39,
+    17
+   ],
+   [
+    38,
+    15.8
+   ],
+   [
+    40,
+    15.6
+   ],
+   [
+    40.8,
+    14
+   ],
+   [
+    41.3,
+    13
+   ]
+  ],
+  "milan": [
+   [
+    46.4,
+    8.6
+   ],
+   [
+    46.3,
+    10.4
+   ],
+   [
+    45.1,
+    11
+   ],
+   [
+    44.8,
+    9.4
+   ],
+   [
+    45.2,
+    8.5
+   ]
+  ],
+  "bohemia": [
+   [
+    51,
+    14.3
+   ],
+   [
+    50.3,
+    16.8
+   ],
+   [
+    49.5,
+    18.8
+   ],
+   [
+    48.7,
+    17
+   ],
+   [
+    48.8,
+    14
+   ],
+   [
+    49.7,
+    12.4
+   ],
+   [
+    50.3,
+    12.2
+   ]
+  ],
+  "royalHungary": [
+   [
+    48.7,
+    17
+   ],
+   [
+    49.5,
+    19.5
+   ],
+   [
+    49,
+    22
+   ],
+   [
+    48.2,
+    19
+   ],
+   [
+    46,
+    17
+   ],
+   [
+    46.8,
+    16.2
+   ]
+  ],
+  "hungary": [
+   [
+    48.7,
+    17
+   ],
+   [
+    49.5,
+    19.5
+   ],
+   [
+    49,
+    22.5
+   ],
+   [
+    47.8,
+    25
+   ],
+   [
+    45.5,
+    25.5
+   ],
+   [
+    44.7,
+    22
+   ],
+   [
+    45,
+    19
+   ],
+   [
+    45.5,
+    16.5
+   ],
+   [
+    46.8,
+    16.2
+   ]
+  ],
+  "galicia": [
+   [
+    50.2,
+    19
+   ],
+   [
+    50.5,
+    24
+   ],
+   [
+    48.5,
+    26.5
+   ],
+   [
+    48,
+    24.5
+   ],
+   [
+    49,
+    22
+   ],
+   [
+    49.5,
+    19
+   ]
+  ],
+  "bosnia": [
+   [
+    45.2,
+    15.8
+   ],
+   [
+    45,
+    19
+   ],
+   [
+    43.3,
+    19.5
+   ],
+   [
+    42.5,
+    18.4
+   ],
+   [
+    43.8,
+    16.3
+   ]
+  ],
+  "newSpain": [
+   [
+    33,
+    -117
+   ],
+   [
+    31,
+    -106
+   ],
+   [
+    26,
+    -97
+   ],
+   [
+    21.5,
+    -97.5
+   ],
+   [
+    21.5,
+    -87
+   ],
+   [
+    15.8,
+    -88
+   ],
+   [
+    9.5,
+    -79
+   ],
+   [
+    8,
+    -80
+   ],
+   [
+    8.5,
+    -83.5
+   ],
+   [
+    14,
+    -92
+   ],
+   [
+    16,
+    -98
+   ],
+   [
+    20,
+    -106
+   ],
+   [
+    28,
+    -115
+   ]
+  ],
+  "spanishSouthAmerica": [
+   [
+    11,
+    -74
+   ],
+   [
+    10.5,
+    -62
+   ],
+   [
+    7,
+    -60
+   ],
+   [
+    3,
+    -67
+   ],
+   [
+    -4,
+    -70
+   ],
+   [
+    -11,
+    -68
+   ],
+   [
+    -17,
+    -61
+   ],
+   [
+    -22,
+    -58
+   ],
+   [
+    -34,
+    -54
+   ],
+   [
+    -38,
+    -62
+   ],
+   [
+    -38,
+    -73
+   ],
+   [
+    -30,
+    -71.5
+   ],
+   [
+    -18,
+    -70.5
+   ],
+   [
+    -14,
+    -76
+   ],
+   [
+    -5,
+    -81
+   ],
+   [
+    1,
+    -80
+   ],
+   [
+    8,
+    -77.5
+   ]
+  ],
+  "kazakhSteppe": [
+   [
+    47,
+    52
+   ],
+   [
+    49,
+    52
+   ],
+   [
+    54,
+    58
+   ],
+   [
+    54,
+    70
+   ],
+   [
+    52,
+    85
+   ],
+   [
+    49,
+    88
+   ],
+   [
+    45,
+    91
+   ],
+   [
+    42,
+    97
+   ],
+   [
+    41.5,
+    95.5
+   ],
+   [
+    44,
+    88
+   ],
+   [
+    42.5,
+    80
+   ],
+   [
+    41,
+    70
+   ],
+   [
+    43,
+    60
+   ],
+   [
+    45,
+    52
+   ]
+  ],
+  "innerMongolia": [
+   [
+    41.5,
+    105
+   ],
+   [
+    42.5,
+    112
+   ],
+   [
+    46,
+    119
+   ],
+   [
+    45,
+    119.5
+   ],
+   [
+    41,
+    117
+   ],
+   [
+    40,
+    108
+   ],
+   [
+    37,
+    106
+   ],
+   [
+    40,
+    101
+   ]
   ]
  },
  "empires": [
@@ -1942,6 +2930,511 @@
       "maghrebEast"
      ],
      "until": 1912
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "color": "#f08a3c",
+   "name": {
+    "en": "Imperial China",
+    "es": "China imperial"
+   },
+   "stages": [
+    {
+     "year": -221,
+     "label": {
+      "en": "Qin unifies China",
+      "es": "Qin unifica China"
+     },
+     "shapes": [
+      "chinaNorth",
+      "chinaSouth"
+     ],
+     "until": -206
+    },
+    {
+     "year": -202,
+     "label": {
+      "en": "Han dynasty",
+      "es": "Dinastía Han"
+     },
+     "shapes": [
+      "chinaNorth",
+      "chinaSouth"
+     ],
+     "until": 220
+    },
+    {
+     "year": -121,
+     "label": {
+      "en": "Han: the road west",
+      "es": "Han: el camino al oeste"
+     },
+     "shapes": [
+      "gansu"
+     ],
+     "until": 220
+    },
+    {
+     "year": -60,
+     "label": {
+      "en": "Han in Central Asia",
+      "es": "Han en Asia Central"
+     },
+     "shapes": [
+      "tarim"
+     ],
+     "until": 220
+    },
+    {
+     "year": 618,
+     "label": {
+      "en": "Tang dynasty",
+      "es": "Dinastía Tang"
+     },
+     "shapes": [
+      "chinaNorth",
+      "chinaSouth",
+      "gansu"
+     ],
+     "until": 907
+    },
+    {
+     "year": 640,
+     "label": {
+      "en": "Tang in Central Asia",
+      "es": "Tang en Asia Central"
+     },
+     "shapes": [
+      "tarim"
+     ],
+     "until": 790
+    },
+    {
+     "year": 960,
+     "label": {
+      "en": "Song dynasty",
+      "es": "Dinastía Song"
+     },
+     "shapes": [
+      "chinaNorth"
+     ],
+     "until": 1127
+    },
+    {
+     "year": 960,
+     "label": {
+      "en": "Song dynasty",
+      "es": "Dinastía Song"
+     },
+     "shapes": [
+      "chinaSouth"
+     ],
+     "until": 1279
+    },
+    {
+     "year": 1368,
+     "label": {
+      "en": "Ming dynasty",
+      "es": "Dinastía Ming"
+     },
+     "shapes": [
+      "chinaNorth",
+      "chinaSouth"
+     ],
+     "until": 1644
+    },
+    {
+     "year": 1644,
+     "label": {
+      "en": "Qing dynasty",
+      "es": "Dinastía Qing"
+     },
+     "shapes": [
+      "chinaNorth",
+      "chinaSouth",
+      "gansu",
+      "manchuria"
+     ],
+     "until": 1912
+    },
+    {
+     "year": 1691,
+     "label": {
+      "en": "Qing: Mongolia",
+      "es": "Qing: Mongolia"
+     },
+     "shapes": [
+      "mongolia"
+     ],
+     "until": 1912
+    },
+    {
+     "year": 1720,
+     "label": {
+      "en": "Qing: Tibet",
+      "es": "Qing: Tíbet"
+     },
+     "shapes": [
+      "tibet"
+     ],
+     "until": 1912
+    },
+    {
+     "year": 1759,
+     "label": {
+      "en": "Qing: Xinjiang",
+      "es": "Qing: Xinjiang"
+     },
+     "shapes": [
+      "tarim"
+     ],
+     "until": 1912
+    }
+   ]
+  },
+  {
+   "id": "mongol",
+   "color": "#d05fd0",
+   "name": {
+    "en": "Mongol Empire and khanates",
+    "es": "Imperio mongol y sus kanatos"
+   },
+   "stages": [
+    {
+     "year": 1206,
+     "label": {
+      "en": "Genghis Khan unites the Mongols",
+      "es": "Gengis Kan une a los mongoles"
+     },
+     "shapes": [
+      "mongolia"
+     ],
+     "until": 1368
+    },
+    {
+     "year": 1215,
+     "label": {
+      "en": "Northern China",
+      "es": "El norte de China"
+     },
+     "shapes": [
+      "innerMongolia"
+     ],
+     "until": 1368
+    },
+    {
+     "year": 1215,
+     "label": {
+      "en": "Northern China",
+      "es": "El norte de China"
+     },
+     "shapes": [
+      "chinaNorth",
+      "manchuria"
+     ],
+     "until": 1368
+    },
+    {
+     "year": 1221,
+     "label": {
+      "en": "Central Asia",
+      "es": "Asia Central"
+     },
+     "shapes": [
+      "centralAsia"
+     ],
+     "until": 1370
+    },
+    {
+     "year": 1221,
+     "label": {
+      "en": "Central Asia",
+      "es": "Asia Central"
+     },
+     "shapes": [
+      "kazakhSteppe",
+      "tarim"
+     ],
+     "until": 1370
+    },
+    {
+     "year": 1237,
+     "label": {
+      "en": "Russia and the steppe (Golden Horde)",
+      "es": "Rusia y la estepa (Horda de Oro)"
+     },
+     "shapes": [
+      "rus",
+      "steppe"
+     ],
+     "until": 1480
+    },
+    {
+     "year": 1258,
+     "label": {
+      "en": "Persia and Baghdad (Ilkhanate)",
+      "es": "Persia y Bagdad (Ilkanato)"
+     },
+     "shapes": [
+      "iran",
+      "mesopotamia"
+     ],
+     "until": 1335
+    },
+    {
+     "year": 1279,
+     "label": {
+      "en": "All of China (Yuan)",
+      "es": "Toda China (Yuan)"
+     },
+     "shapes": [
+      "chinaSouth",
+      "tibet",
+      "gansu"
+     ],
+     "until": 1368
+    }
+   ]
+  },
+  {
+   "id": "mughal",
+   "color": "#35c9d6",
+   "name": {
+    "en": "Mughal Empire",
+    "es": "Imperio mogol"
+   },
+   "stages": [
+    {
+     "year": 1526,
+     "label": {
+      "en": "Babur, from Kabul",
+      "es": "Babur, desde Kabul"
+     },
+     "shapes": [
+      "kabul"
+     ],
+     "until": 1739
+    },
+    {
+     "year": 1526,
+     "label": {
+      "en": "Delhi and the north",
+      "es": "Delhi y el norte"
+     },
+     "shapes": [
+      "northIndia"
+     ],
+     "until": 1803
+    },
+    {
+     "year": 1573,
+     "label": {
+      "en": "Gujarat",
+      "es": "Guyarat"
+     },
+     "shapes": [
+      "gujarat"
+     ],
+     "until": 1750
+    },
+    {
+     "year": 1576,
+     "label": {
+      "en": "Bengal",
+      "es": "Bengala"
+     },
+     "shapes": [
+      "bengal"
+     ],
+     "until": 1757
+    },
+    {
+     "year": 1592,
+     "label": {
+      "en": "Sindh",
+      "es": "Sind"
+     },
+     "shapes": [
+      "sindh"
+     ],
+     "until": 1739
+    },
+    {
+     "year": 1687,
+     "label": {
+      "en": "The Deccan: greatest extent",
+      "es": "El Decán: máxima extensión"
+     },
+     "shapes": [
+      "deccan"
+     ],
+     "until": 1724
+    }
+   ]
+  },
+  {
+   "id": "habsburg",
+   "color": "#f4f0a0",
+   "name": {
+    "en": "Habsburg lands",
+    "es": "Dominios de los Habsburgo"
+   },
+   "stages": [
+    {
+     "year": 1278,
+     "label": {
+      "en": "Austria",
+      "es": "Austria"
+     },
+     "shapes": [
+      "austria"
+     ],
+     "until": 1918
+    },
+    {
+     "year": 1482,
+     "label": {
+      "en": "The Low Countries",
+      "es": "Los Países Bajos"
+     },
+     "shapes": [
+      "lowCountries"
+     ],
+     "until": 1795
+    },
+    {
+     "year": 1516,
+     "label": {
+      "en": "Spain",
+      "es": "España"
+     },
+     "shapes": [
+      "spain"
+     ],
+     "until": 1700
+    },
+    {
+     "year": 1516,
+     "label": {
+      "en": "Naples",
+      "es": "Nápoles"
+     },
+     "shapes": [
+      "southItaly"
+     ],
+     "until": 1734
+    },
+    {
+     "year": 1516,
+     "label": {
+      "en": "Sicily",
+      "es": "Sicilia"
+     },
+     "shapes": [
+      "sicily"
+     ],
+     "until": 1713
+    },
+    {
+     "year": 1521,
+     "label": {
+      "en": "Mexico and Central America",
+      "es": "México y América Central"
+     },
+     "shapes": [
+      "newSpain"
+     ],
+     "until": 1700
+    },
+    {
+     "year": 1526,
+     "label": {
+      "en": "Bohemia",
+      "es": "Bohemia"
+     },
+     "shapes": [
+      "bohemia"
+     ],
+     "until": 1918
+    },
+    {
+     "year": 1526,
+     "label": {
+      "en": "Part of Hungary",
+      "es": "Parte de Hungría"
+     },
+     "shapes": [
+      "royalHungary"
+     ],
+     "until": 1699
+    },
+    {
+     "year": 1533,
+     "label": {
+      "en": "South America",
+      "es": "América del Sur"
+     },
+     "shapes": [
+      "spanishSouthAmerica"
+     ],
+     "until": 1700
+    },
+    {
+     "year": 1535,
+     "label": {
+      "en": "Milan",
+      "es": "Milán"
+     },
+     "shapes": [
+      "milan"
+     ],
+     "until": 1859
+    },
+    {
+     "year": 1580,
+     "label": {
+      "en": "Portugal",
+      "es": "Portugal"
+     },
+     "shapes": [
+      "portugal"
+     ],
+     "until": 1640
+    },
+    {
+     "year": 1699,
+     "label": {
+      "en": "All of Hungary",
+      "es": "Toda Hungría"
+     },
+     "shapes": [
+      "hungary"
+     ],
+     "until": 1918
+    },
+    {
+     "year": 1772,
+     "label": {
+      "en": "Galicia (from Poland)",
+      "es": "Galitzia (de Polonia)"
+     },
+     "shapes": [
+      "galicia"
+     ],
+     "until": 1918
+    },
+    {
+     "year": 1878,
+     "label": {
+      "en": "Bosnia",
+      "es": "Bosnia"
+     },
+     "shapes": [
+      "bosnia"
+     ],
+     "until": 1918
     }
    ]
   }
