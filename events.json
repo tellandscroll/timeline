@@ -137,6 +137,29 @@
       "folder": "produccion/video-01"
     },
     {
+      "id": "zhou-mandate-of-heaven",
+      "year": -1046,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Zhou and the Mandate of Heaven",
+        "es": "Los Zhou y el Mandato del Cielo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Zhou overthrow the Shang and justify it: Heaven grants power to the virtuous ruler and withdraws it from the tyrant.",
+        "es": "Los Zhou derrocan a los Shang y lo justifican: el Cielo da el poder al gobernante virtuoso y se lo quita al tirano."
+      },
+      "connections": [
+        "shang-oracle-bones",
+        "confucius"
+      ],
+      "place": "changan"
+    },
+    {
       "id": "chavin",
       "year": -900,
       "approx": true,
@@ -201,6 +224,29 @@
         "punic-wars"
       ],
       "place": "carthage"
+    },
+    {
+      "id": "spring-and-autumn",
+      "year": -770,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Spring and Autumn period",
+        "es": "El período de Primaveras y Otoños"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Zhou king loses real power and dozens of states compete with one another.",
+        "es": "El rey Zhou pierde poder efectivo y decenas de Estados compiten entre sí."
+      },
+      "connections": [
+        "zhou-mandate-of-heaven",
+        "warring-states"
+      ],
+      "place": "luoyang"
     },
     {
       "id": "kush-rules-egypt",
@@ -539,6 +585,73 @@
         "upanishads"
       ],
       "place": "vaishali"
+    },
+    {
+      "id": "laozi-daoism",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Laozi and Daoism",
+        "es": "Laozi y el taoísmo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Daodejing, attributed to Laozi, proposes living in harmony with the Dao, without forcing things. Its author and date are debated.",
+        "es": "El Tao Te Ching, atribuido a Laozi, propone vivir en armonía con el Tao, sin forzar las cosas. Su autor y su fecha se discuten."
+      },
+      "connections": [
+        "confucius"
+      ],
+      "place": "luoyang"
+    },
+    {
+      "id": "art-of-war",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Sun Tzu's The Art of War",
+        "es": "El arte de la guerra, de Sun Tzu"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A short treatise holds that the best victory is the one won without fighting.",
+        "es": "Un breve tratado sostiene que la mejor victoria es la que se logra sin combatir."
+      },
+      "connections": [
+        "warring-states"
+      ],
+      "place": "qufu"
+    },
+    {
+      "id": "warring-states",
+      "year": -475,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Warring States",
+        "es": "Los Reinos Combatientes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Seven great kingdoms fight with mass armies, iron weapons and administrative reforms.",
+        "es": "Siete grandes reinos combaten con ejércitos de masas, armas de hierro y reformas administrativas."
+      },
+      "connections": [
+        "spring-and-autumn",
+        "qin-unifies-china"
+      ],
+      "place": "xianyang"
     },
     {
       "id": "peloponnesian-war",
@@ -1086,6 +1199,51 @@
       "place": "xianyang"
     },
     {
+      "id": "great-wall-qin",
+      "year": -214,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first Great Wall",
+        "es": "La primera Gran Muralla"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The First Emperor orders old walls joined and extended to hold back the peoples of the north.",
+        "es": "El Primer Emperador manda unir y ampliar viejas murallas para contener a los pueblos del norte."
+      },
+      "connections": [
+        "qin-unifies-china",
+        "forbidden-city"
+      ],
+      "place": "beijing"
+    },
+    {
+      "id": "terracotta-army",
+      "year": -210,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Terracotta Army",
+        "es": "Los guerreros de terracota"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Thousands of life-size soldiers are buried to guard the tomb of the First Emperor.",
+        "es": "Miles de soldados de tamaño natural son enterrados para custodiar la tumba del Primer Emperador."
+      },
+      "connections": [
+        "qin-unifies-china"
+      ],
+      "place": "xianyang"
+    },
+    {
       "id": "han-dynasty",
       "year": -202,
       "approx": false,
@@ -1131,6 +1289,30 @@
       "place": "kurukshetra"
     },
     {
+      "id": "emperor-wu-han",
+      "year": -141,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Emperor Wu of Han",
+        "es": "El emperador Wu de Han"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He expands the empire towards Central Asia and makes Confucianism the doctrine of the state.",
+        "es": "Expande el imperio hacia Asia Central y convierte al confucianismo en doctrina del Estado."
+      },
+      "connections": [
+        "han-dynasty",
+        "silk-road",
+        "confucius"
+      ],
+      "place": "changan"
+    },
+    {
       "id": "silk-road",
       "year": -130,
       "approx": true,
@@ -1150,6 +1332,28 @@
       "connections": [
         "pax-romana",
         "marco-polo"
+      ],
+      "place": "changan"
+    },
+    {
+      "id": "sima-qian",
+      "year": -94,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Sima Qian writes China's history",
+        "es": "Sima Qian escribe la historia de China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The court historian completes his Records, which run from the legendary kings to his own time.",
+        "es": "El historiador de la corte termina sus Memorias históricas, que van desde los reyes legendarios hasta su época."
+      },
+      "connections": [
+        "han-dynasty"
       ],
       "place": "changan"
     },
@@ -1383,6 +1587,29 @@
         "crucifixion-of-jesus"
       ],
       "place": "rome"
+    },
+    {
+      "id": "buddhism-reaches-china",
+      "year": 65,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Buddhism reaches China",
+        "es": "El budismo llega a China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Merchants and monks from Central Asia bring the new religion along the Silk Road.",
+        "es": "Comerciantes y monjes de Asia Central traen la nueva religión por la Ruta de la Seda."
+      },
+      "connections": [
+        "buddha",
+        "xuanzang"
+      ],
+      "place": "luoyang"
     },
     {
       "id": "rome-destroys-jerusalem",
@@ -1624,6 +1851,29 @@
         "pax-romana"
       ],
       "place": "rome"
+    },
+    {
+      "id": "three-kingdoms",
+      "year": 220,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Three Kingdoms",
+        "es": "Los Tres Reinos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Han fall and China splits into three states at war.",
+        "es": "Caen los Han y China se divide en tres Estados en guerra."
+      },
+      "connections": [
+        "han-dynasty",
+        "grand-canal"
+      ],
+      "place": "chengdu"
     },
     {
       "id": "sasanians",
@@ -2315,6 +2565,29 @@
       "place": "nara"
     },
     {
+      "id": "grand-canal",
+      "year": 605,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Grand Canal",
+        "es": "El Gran Canal"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Sui dynasty, which had reunified China, links the rice-growing south with the north by water.",
+        "es": "La dinastía Sui, que había reunificado China, une por agua el sur arrocero con el norte."
+      },
+      "connections": [
+        "three-kingdoms",
+        "tang-dynasty"
+      ],
+      "place": "hangzhou"
+    },
+    {
       "id": "harsha",
       "year": 606,
       "approx": false,
@@ -2448,6 +2721,30 @@
         "al-khwarizmi"
       ],
       "place": "kannauj"
+    },
+    {
+      "id": "xuanzang",
+      "year": 629,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Xuanzang's journey to India",
+        "es": "El viaje de Xuanzang a la India"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A monk sets out in search of Buddhist texts, studies at Nalanda and returns with hundreds of manuscripts.",
+        "es": "Un monje parte en busca de textos budistas, estudia en Nalanda y vuelve con cientos de manuscritos."
+      },
+      "connections": [
+        "buddhism-reaches-china",
+        "nalanda-university",
+        "harsha"
+      ],
+      "place": "dunhuang"
     },
     {
       "id": "muhammad-dies",
@@ -2587,6 +2884,28 @@
       "place": "karbala"
     },
     {
+      "id": "wu-zetian",
+      "year": 690,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Wu Zetian, China's only female emperor",
+        "es": "Wu Zetian, la única emperatriz que reinó en China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After decades of influence at court, she proclaims her own dynasty and takes the title of emperor.",
+        "es": "Tras décadas de influencia en la corte, proclama su propia dinastía y toma el título de emperador."
+      },
+      "connections": [
+        "tang-dynasty"
+      ],
+      "place": "luoyang"
+    },
+    {
       "id": "dome-of-the-rock",
       "year": 691,
       "approx": false,
@@ -2724,6 +3043,28 @@
         "cordoba-caliphate"
       ],
       "place": "damascus"
+    },
+    {
+      "id": "an-lushan-rebellion",
+      "year": 755,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The An Lushan rebellion",
+        "es": "La rebelión de An Lushan"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A frontier general rises against the Tang. The war devastates the country and kills millions.",
+        "es": "Un general de frontera se alza contra los Tang. La guerra arrasa el país y causa millones de muertes."
+      },
+      "connections": [
+        "tang-dynasty"
+      ],
+      "place": "changan"
     },
     {
       "id": "baghdad",
@@ -2928,6 +3269,29 @@
       "place": "verdun"
     },
     {
+      "id": "gunpowder",
+      "year": 850,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The discovery of gunpowder",
+        "es": "El descubrimiento de la pólvora"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Alchemists looking for elixirs describe a mixture that burns violently.",
+        "es": "Alquimistas que buscaban elixires describen una mezcla que arde con violencia."
+      },
+      "connections": [
+        "song-inventions",
+        "fall-of-constantinople"
+      ],
+      "place": "changan"
+    },
+    {
       "id": "rurik-novgorod",
       "year": 862,
       "approx": true,
@@ -2949,6 +3313,29 @@
         "baptism-of-rus"
       ],
       "place": "novgorod"
+    },
+    {
+      "id": "diamond-sutra",
+      "year": 868,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The oldest dated printed book",
+        "es": "El libro impreso fechado más antiguo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A copy of the Diamond Sutra is printed with carved wooden blocks.",
+        "es": "Se imprime con planchas de madera una copia del Sutra del Diamante."
+      },
+      "connections": [
+        "gutenberg-press",
+        "chinese-paper"
+      ],
+      "place": "dunhuang"
     },
     {
       "id": "cordoba-caliphate",
@@ -3133,6 +3520,28 @@
       "place": "kyiv"
     },
     {
+      "id": "paper-money",
+      "year": 1024,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first government paper money",
+        "es": "El primer papel moneda estatal"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Song state takes over the issue of the notes that merchants in Sichuan were already using.",
+        "es": "El Estado Song asume la emisión de los billetes que ya usaban los comerciantes de Sichuan."
+      },
+      "connections": [
+        "song-inventions"
+      ],
+      "place": "chengdu"
+    },
+    {
       "id": "avicenna",
       "year": 1025,
       "approx": true,
@@ -3263,6 +3672,28 @@
         "magna-carta"
       ],
       "place": "hastings"
+    },
+    {
+      "id": "wang-anshi-reforms",
+      "year": 1069,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Wang Anshi's reforms",
+        "es": "Las reformas de Wang Anshi"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A minister tries to strengthen the state with loans to peasants, tax changes and price controls.",
+        "es": "Un ministro intenta fortalecer al Estado con préstamos a campesinos, cambios impositivos y control de precios."
+      },
+      "connections": [
+        "paper-money"
+      ],
+      "place": "kaifeng"
     },
     {
       "id": "almoravids",
@@ -3452,6 +3883,29 @@
         "cordoba-caliphate"
       ],
       "place": "cordoba"
+    },
+    {
+      "id": "jurchen-take-north",
+      "year": 1127,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Song lose the north",
+        "es": "Los Song pierden el norte"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Jurchen take Kaifeng and the court takes refuge in the south, with its capital at Hangzhou.",
+        "es": "Los yurchen toman Kaifeng y la corte se refugia en el sur, con capital en Hangzhou."
+      },
+      "connections": [
+        "song-inventions",
+        "yuan-dynasty"
+      ],
+      "place": "kaifeng"
     },
     {
       "id": "maimonides",
@@ -4241,6 +4695,29 @@
         "vasco-da-gama"
       ],
       "place": "nanjing"
+    },
+    {
+      "id": "forbidden-city",
+      "year": 1420,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Forbidden City is completed",
+        "es": "Se termina la Ciudad Prohibida"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Yongle emperor moves the capital to Beijing and opens an immense palace complex.",
+        "es": "El emperador Yongle traslada la capital a Pekín e inaugura un inmenso conjunto de palacios."
+      },
+      "connections": [
+        "ming-dynasty",
+        "great-wall-qin"
+      ],
+      "place": "beijing"
     },
     {
       "id": "joan-of-arc",
@@ -5154,6 +5631,29 @@
       "place": "agra"
     },
     {
+      "id": "macau-portuguese",
+      "year": 1557,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Portuguese settle in Macau",
+        "es": "Los portugueses se instalan en Macao"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Ming allow a permanent trading post on a small peninsula in the south.",
+        "es": "Los Ming permiten un puesto comercial permanente en una pequeña península del sur."
+      },
+      "connections": [
+        "vasco-da-gama",
+        "portuguese-reach-japan"
+      ],
+      "place": "macau"
+    },
+    {
       "id": "lepanto",
       "year": 1571,
       "approx": false,
@@ -5856,6 +6356,29 @@
       "place": "delhi"
     },
     {
+      "id": "kangxi",
+      "year": 1661,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Kangxi emperor",
+        "es": "El emperador Kangxi"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In a reign of six decades he consolidates Qing rule, takes Taiwan and welcomes Jesuit scholars.",
+        "es": "En un reinado de seis décadas afianza el poder Qing, incorpora Taiwán y recibe a sabios jesuitas."
+      },
+      "connections": [
+        "qing-dynasty",
+        "qianlong-macartney"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "shivaji",
       "year": 1674,
       "approx": false,
@@ -6465,6 +6988,51 @@
       "place": "haiti"
     },
     {
+      "id": "dream-of-red-chamber",
+      "year": 1791,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Dream of the Red Chamber",
+        "es": "Sueño en el pabellón rojo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The great novel by Cao Xueqin, about the rise and decline of an aristocratic family, is printed.",
+        "es": "Se imprime la gran novela de Cao Xueqin sobre el esplendor y la decadencia de una familia aristocrática."
+      },
+      "connections": [
+        "qing-dynasty"
+      ],
+      "place": "nanjing"
+    },
+    {
+      "id": "qianlong-macartney",
+      "year": 1793,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "China rejects the British embassy",
+        "es": "China rechaza la embajada británica"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Qianlong emperor turns down Lord Macartney's requests to open up trade.",
+        "es": "El emperador Qianlong desestima los pedidos de lord Macartney para abrir el comercio."
+      },
+      "connections": [
+        "kangxi",
+        "opium-war"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "louisiana-purchase",
       "year": 1803,
       "approx": false,
@@ -6874,6 +7442,29 @@
       "place": "paris"
     },
     {
+      "id": "taiping-rebellion",
+      "year": 1850,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Taiping Rebellion",
+        "es": "La rebelión Taiping"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A visionary who calls himself the brother of Jesus founds a rival kingdom. The war kills some twenty million people or more.",
+        "es": "Un visionario que se dice hermano de Jesús funda un reino rival. La guerra deja unos veinte millones de muertos o más."
+      },
+      "connections": [
+        "opium-war",
+        "boxer-rebellion"
+      ],
+      "place": "nanjing"
+    },
+    {
       "id": "perry-expedition",
       "year": 1853,
       "approx": false,
@@ -6918,6 +7509,28 @@
         "emancipation-of-serfs"
       ],
       "place": "sevastopol"
+    },
+    {
+      "id": "second-opium-war",
+      "year": 1856,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Second Opium War",
+        "es": "La segunda guerra del Opio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Britain and France force more concessions and troops burn the Summer Palace.",
+        "es": "Gran Bretaña y Francia arrancan nuevas concesiones y las tropas incendian el Palacio de Verano."
+      },
+      "connections": [
+        "opium-war"
+      ],
+      "place": "guangzhou"
     },
     {
       "id": "indian-rebellion-1857",
@@ -7568,6 +8181,29 @@
       "place": "havana"
     },
     {
+      "id": "hundred-days-reform",
+      "year": 1898,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Hundred Days' Reform",
+        "es": "La Reforma de los Cien Días"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The young emperor tries to modernize education, army and government. The Empress Dowager Cixi stops it.",
+        "es": "El joven emperador intenta modernizar la educación, el ejército y el gobierno. La emperatriz viuda Cixi la frena."
+      },
+      "connections": [
+        "first-sino-japanese-war",
+        "qing-falls"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "boer-war",
       "year": 1899,
       "approx": false,
@@ -7589,6 +8225,29 @@
         "apartheid"
       ],
       "place": "pretoria"
+    },
+    {
+      "id": "boxer-rebellion",
+      "year": 1899,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Boxer Rebellion",
+        "es": "La rebelión de los bóxers"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A movement against foreigners and Christians besieges the legations. An alliance of eight powers crushes it.",
+        "es": "Un movimiento contra extranjeros y cristianos sitia las legaciones. Una alianza de ocho potencias lo aplasta."
+      },
+      "connections": [
+        "taiping-rebellion",
+        "qing-falls"
+      ],
+      "place": "beijing"
     },
     {
       "id": "wright-brothers",
@@ -7929,6 +8588,53 @@
       "place": "amritsar"
     },
     {
+      "id": "may-fourth-movement",
+      "year": 1919,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The May Fourth Movement",
+        "es": "El Movimiento del Cuatro de Mayo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Students protest because the peace treaty hands German rights in China to Japan.",
+        "es": "Los estudiantes protestan porque el tratado de paz entrega a Japón los derechos alemanes en China."
+      },
+      "connections": [
+        "qing-falls",
+        "chinese-communist-party"
+      ],
+      "place": "beijing"
+    },
+    {
+      "id": "chinese-communist-party",
+      "year": 1921,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Chinese Communist Party is founded",
+        "es": "Se funda el Partido Comunista Chino"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A handful of delegates meets in Shanghai, with support from the Soviets.",
+        "es": "Un puñado de delegados se reúne en Shanghái, con apoyo de los soviéticos."
+      },
+      "connections": [
+        "may-fourth-movement",
+        "long-march",
+        "russian-revolution"
+      ],
+      "place": "shanghai"
+    },
+    {
       "id": "ussr-founded",
       "year": 1922,
       "approx": false,
@@ -8131,6 +8837,29 @@
         "crash-1929"
       ],
       "place": "washington"
+    },
+    {
+      "id": "long-march",
+      "year": 1934,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Long March",
+        "es": "La Larga Marcha"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Encircled by the Nationalists, the communists retreat for thousands of kilometres. Mao emerges as their leader.",
+        "es": "Cercados por los nacionalistas, los comunistas se retiran miles de kilómetros. Mao emerge como su líder."
+      },
+      "connections": [
+        "chinese-communist-party",
+        "china-1949"
+      ],
+      "place": "yanan"
     },
     {
       "id": "italy-invades-ethiopia",
@@ -8805,6 +9534,29 @@
       "place": "baikonur"
     },
     {
+      "id": "great-leap-forward",
+      "year": 1958,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Great Leap Forward and famine",
+        "es": "El Gran Salto Adelante y la hambruna"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Forced collectivization and impossible production targets cause a famine with tens of millions of deaths.",
+        "es": "La colectivización forzada y metas de producción imposibles provocan una hambruna con decenas de millones de muertos."
+      },
+      "connections": [
+        "china-1949",
+        "cultural-revolution"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "cuban-revolution",
       "year": 1959,
       "approx": false,
@@ -8848,6 +9600,29 @@
         "berlin-conference"
       ],
       "place": "leopoldville"
+    },
+    {
+      "id": "sino-soviet-split",
+      "year": 1960,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "China breaks with the Soviet Union",
+        "es": "La ruptura entre China y la Unión Soviética"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Moscow withdraws its technicians and the two communist powers become rivals.",
+        "es": "Moscú retira a sus técnicos y las dos potencias comunistas se vuelven rivales."
+      },
+      "connections": [
+        "china-1949",
+        "nixon-in-china"
+      ],
+      "place": "beijing"
     },
     {
       "id": "arendt-eichmann",
@@ -8961,6 +9736,29 @@
       "place": "washington"
     },
     {
+      "id": "china-atomic-bomb",
+      "year": 1964,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "China's first atomic bomb",
+        "es": "La primera bomba atómica china"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The test in the western desert makes China the fifth nuclear power.",
+        "es": "El ensayo en el desierto del oeste convierte a China en la quinta potencia nuclear."
+      },
+      "connections": [
+        "sino-soviet-split",
+        "hiroshima"
+      ],
+      "place": "lopnur"
+    },
+    {
       "id": "green-revolution-india",
       "year": 1965,
       "approx": true,
@@ -8981,6 +9779,29 @@
         "india-constitution"
       ],
       "place": "punjab"
+    },
+    {
+      "id": "cultural-revolution",
+      "year": 1966,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Cultural Revolution",
+        "es": "La Revolución Cultural"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Mao mobilizes the young Red Guards against his rivals and the old culture. There are persecutions, deaths and destruction of heritage.",
+        "es": "Mao lanza a los jóvenes Guardias Rojos contra sus rivales y la vieja cultura. Hay persecuciones, muertes y destrucción del patrimonio."
+      },
+      "connections": [
+        "great-leap-forward",
+        "deng-reforms"
+      ],
+      "place": "beijing"
     },
     {
       "id": "wars-1967-1973",
@@ -9075,6 +9896,29 @@
         "partition-of-india"
       ],
       "place": "dhaka"
+    },
+    {
+      "id": "nixon-in-china",
+      "year": 1972,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Nixon visits China",
+        "es": "Nixon visita China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The president of the United States meets Mao and relations begin to normalize.",
+        "es": "El presidente de Estados Unidos se reúne con Mao y empieza a normalizarse la relación."
+      },
+      "connections": [
+        "sino-soviet-split",
+        "deng-reforms"
+      ],
+      "place": "beijing"
     },
     {
       "id": "chile-coup",
@@ -9321,6 +10165,29 @@
       "place": "berlin"
     },
     {
+      "id": "tiananmen",
+      "year": 1989,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Tiananmen Square",
+        "es": "Tiananmén"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The army crushes weeks of protests that demanded reforms. Hundreds of people or more die; the government restricts discussion of the events.",
+        "es": "El ejército reprime semanas de protestas que pedían reformas. Mueren cientos de personas o más; el gobierno restringe que se hable de lo ocurrido."
+      },
+      "connections": [
+        "deng-reforms",
+        "berlin-wall-falls"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "world-wide-web",
       "year": 1991,
       "approx": false,
@@ -9455,6 +10322,29 @@
       "place": "kigali"
     },
     {
+      "id": "hong-kong-handover",
+      "year": 1997,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Hong Kong returns to China",
+        "es": "Hong Kong vuelve a China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Britain hands back the territory under the formula of one country, two systems.",
+        "es": "Gran Bretaña devuelve el territorio bajo la fórmula de un país, dos sistemas."
+      },
+      "connections": [
+        "opium-war",
+        "second-opium-war"
+      ],
+      "place": "hongkong"
+    },
+    {
       "id": "russian-default-1998",
       "year": 1998,
       "approx": false,
@@ -9543,6 +10433,29 @@
       "place": "buenosaires"
     },
     {
+      "id": "china-joins-wto",
+      "year": 2001,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "China joins the World Trade Organization",
+        "es": "China entra en la Organización Mundial del Comercio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Its entry opens markets and speeds up its role as the factory of the world.",
+        "es": "El ingreso le abre mercados y acelera su papel de fábrica del mundo."
+      },
+      "connections": [
+        "deng-reforms",
+        "belt-and-road"
+      ],
+      "place": "shenzhen"
+    },
+    {
       "id": "african-union",
       "year": 2002,
       "approx": false,
@@ -9585,6 +10498,28 @@
         "crash-1929"
       ],
       "place": "newyork"
+    },
+    {
+      "id": "beijing-olympics",
+      "year": 2008,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Beijing Olympics",
+        "es": "Los Juegos Olímpicos de Pekín"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "China hosts the games and displays its new weight in the world.",
+        "es": "China organiza los juegos y exhibe su nuevo peso en el mundo."
+      },
+      "connections": [
+        "china-joins-wto"
+      ],
+      "place": "beijing"
     },
     {
       "id": "philosophy-today",
@@ -9649,6 +10584,29 @@
         "japan-economic-miracle"
       ],
       "place": "fukushima"
+    },
+    {
+      "id": "belt-and-road",
+      "year": 2013,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Belt and Road Initiative",
+        "es": "La Franja y la Ruta"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "China launches a vast plan of loans and works in ports, railways and energy in many countries.",
+        "es": "China lanza un vasto plan de préstamos y obras en puertos, ferrocarriles y energía en muchos países."
+      },
+      "connections": [
+        "silk-road",
+        "china-joins-wto"
+      ],
+      "place": "beijing"
     },
     {
       "id": "russia-takes-crimea-2014",
@@ -11741,6 +12699,70 @@
       "name": {
         "en": "Sriharikota",
         "es": "Sriharikota"
+      }
+    },
+    "dunhuang": {
+      "lat": 40.14,
+      "lon": 94.66,
+      "name": {
+        "en": "Dunhuang",
+        "es": "Dunhuang"
+      }
+    },
+    "hangzhou": {
+      "lat": 30.27,
+      "lon": 120.15,
+      "name": {
+        "en": "Hangzhou",
+        "es": "Hangzhou"
+      }
+    },
+    "chengdu": {
+      "lat": 30.57,
+      "lon": 104.07,
+      "name": {
+        "en": "Sichuan",
+        "es": "Sichuan"
+      }
+    },
+    "macau": {
+      "lat": 22.2,
+      "lon": 113.54,
+      "name": {
+        "en": "Macau",
+        "es": "Macao"
+      }
+    },
+    "hongkong": {
+      "lat": 22.32,
+      "lon": 114.17,
+      "name": {
+        "en": "Hong Kong",
+        "es": "Hong Kong"
+      }
+    },
+    "shanghai": {
+      "lat": 31.23,
+      "lon": 121.47,
+      "name": {
+        "en": "Shanghai",
+        "es": "Shanghái"
+      }
+    },
+    "yanan": {
+      "lat": 36.59,
+      "lon": 109.49,
+      "name": {
+        "en": "Yan'an",
+        "es": "Yan'an"
+      }
+    },
+    "lopnur": {
+      "lat": 40.8,
+      "lon": 89.8,
+      "name": {
+        "en": "Lop Nur",
+        "es": "Lop Nor"
       }
     }
   }

@@ -54,7 +54,8 @@ const OVERRIDES = {
   "portuguese-reach-japan": [AS, EU], "perry-expedition": [AS, AM], "russo-japanese-war": [AS, EU], "pearl-harbor": [AS, AM],
   "conquest-of-siberia": [AS, EU], "alaska-sale": [AM, EU], "trans-siberian": [EU, AS], "sputnik": [EU, AS], "gagarin": [EU, AS],
   "soviet-afghan-war": [AS, EU],
-  "east-india-company": [EU, AS]
+  "east-india-company": [EU, AS],
+  "macau-portuguese": [AS, EU], "qianlong-macartney": [AS, EU], "hong-kong-handover": [AS, EU], "nixon-in-china": [AS, AM]
 };
 
 export function regionsOf(event, place, tags = []) {

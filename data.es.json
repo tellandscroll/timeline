@@ -227,7 +227,8 @@
    "context": "Los reyes Shang consultan a sus antepasados escribiendo preguntas en huesos y caparazones de tortuga.",
    "keyTakeaway": "Esos signos son los antepasados directos más antiguos de los caracteres chinos actuales.",
    "relatedEventIds": [
-    "confucius"
+    "confucius",
+    "zhou-mandate-of-heaven"
    ],
    "media": {
     "imageUrl": "",
@@ -389,6 +390,56 @@
    }
   },
   {
+   "id": "zhou-mandate-of-heaven",
+   "sortKey": -1046,
+   "displayDate": "1046 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "politics",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Los Zhou y el Mandato del Cielo",
+   "location": "Chang'an (Xi'an)",
+   "summary": "Los Zhou derrocan a los Shang y lo justifican: el Cielo da el poder al gobernante virtuoso y se lo quita al tirano.",
+   "context": "Los Zhou derrocan a los Shang y lo justifican: el Cielo da el poder al gobernante virtuoso y se lo quita al tirano.",
+   "keyTakeaway": "Durante tres mil años la idea sirvió tanto para legitimar dinastías como para derribarlas.",
+   "relatedEventIds": [
+    "shang-oracle-bones",
+    "confucius",
+    "spring-and-autumn"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "dinastía",
+    "ideas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
+   }
+  },
+  {
    "id": "chavin",
    "sortKey": -900,
    "displayDate": "900 a. C.",
@@ -520,6 +571,54 @@
     "id": "carthage",
     "lat": 36.85,
     "lon": 10.32
+   }
+  },
+  {
+   "id": "spring-and-autumn",
+   "sortKey": -770,
+   "displayDate": "770 a. C.",
+   "endSortKey": -476,
+   "displayEndDate": "476 a. C.",
+   "isApproximate": false,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El período de Primaveras y Otoños",
+   "location": "Luoyang",
+   "summary": "El rey Zhou pierde poder efectivo y decenas de Estados compiten entre sí.",
+   "context": "El rey Zhou pierde poder efectivo y decenas de Estados compiten entre sí.",
+   "keyTakeaway": "En ese desorden nacieron las grandes escuelas de pensamiento chinas.",
+   "relatedEventIds": [
+    "zhou-mandate-of-heaven",
+    "warring-states"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "luoyang",
+    "lat": 34.62,
+    "lon": 112.45
    }
   },
   {
@@ -727,7 +826,10 @@
    "keyTakeaway": "Sus ideas marcaron el gobierno y la familia en Asia oriental durante más de dos mil años.",
    "relatedEventIds": [
     "qin-unifies-china",
-    "shang-oracle-bones"
+    "shang-oracle-bones",
+    "zhou-mandate-of-heaven",
+    "laozi-daoism",
+    "emperor-wu-han"
    ],
    "media": {
     "imageUrl": "",
@@ -1036,6 +1138,7 @@
     "upanishads",
     "mahavira-jainism",
     "ashoka",
+    "buddhism-reaches-china",
     "kanishka-kushan",
     "nalanda-university",
     "buddhism-to-japan"
@@ -1198,6 +1301,147 @@
     "id": "vaishali",
     "lat": 25.99,
     "lon": 85.13
+   }
+  },
+  {
+   "id": "laozi-daoism",
+   "sortKey": -500,
+   "displayDate": "500 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "religion",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Laozi y el taoísmo",
+   "location": "Luoyang",
+   "summary": "El Tao Te Ching, atribuido a Laozi, propone vivir en armonía con el Tao, sin forzar las cosas.",
+   "context": "El Tao Te Ching, atribuido a Laozi, propone vivir en armonía con el Tao, sin forzar las cosas. Su autor y su fecha se discuten.",
+   "keyTakeaway": "Junto con el confucianismo y el budismo, moldeó la cultura china.",
+   "relatedEventIds": [
+    "confucius"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "ideas",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "luoyang",
+    "lat": 34.62,
+    "lon": 112.45
+   }
+  },
+  {
+   "id": "art-of-war",
+   "sortKey": -500,
+   "displayDate": "500 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "war",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El arte de la guerra, de Sun Tzu",
+   "location": "Qufu",
+   "summary": "Un breve tratado sostiene que la mejor victoria es la que se logra sin combatir.",
+   "context": "Un breve tratado sostiene que la mejor victoria es la que se logra sin combatir.",
+   "keyTakeaway": "Todavía se lee en ejércitos y escuelas de negocios.",
+   "relatedEventIds": [
+    "warring-states"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "ideas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "qufu",
+    "lat": 35.6,
+    "lon": 116.99
+   }
+  },
+  {
+   "id": "warring-states",
+   "sortKey": -475,
+   "displayDate": "475 a. C.",
+   "endSortKey": -221,
+   "displayEndDate": "221 a. C.",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Los Reinos Combatientes",
+   "location": "Xianyang",
+   "summary": "Siete grandes reinos combaten con ejércitos de masas, armas de hierro y reformas administrativas.",
+   "context": "Siete grandes reinos combaten con ejércitos de masas, armas de hierro y reformas administrativas.",
+   "keyTakeaway": "Las severas leyes de Qin le dieron la ventaja para vencer a todos.",
+   "relatedEventIds": [
+    "spring-and-autumn",
+    "qin-unifies-china",
+    "art-of-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "xianyang",
+    "lat": 34.33,
+    "lon": 108.71
    }
   },
   {
@@ -2286,6 +2530,9 @@
    "keyTakeaway": "Mientras Roma peleaba por el Mediterráneo, otro imperio tomaba forma en la otra punta de Asia.",
    "relatedEventIds": [
     "confucius",
+    "warring-states",
+    "great-wall-qin",
+    "terracotta-army",
     "han-dynasty",
     "china-1949"
    ],
@@ -2296,6 +2543,103 @@
    },
    "tags": [
     "China",
+    "imperio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "xianyang",
+    "lat": 34.33,
+    "lon": 108.71
+   }
+  },
+  {
+   "id": "great-wall-qin",
+   "sortKey": -214,
+   "displayDate": "214 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "war",
+    "politics",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La primera Gran Muralla",
+   "location": "Pekín",
+   "summary": "El Primer Emperador manda unir y ampliar viejas murallas para contener a los pueblos del norte.",
+   "context": "El Primer Emperador manda unir y ampliar viejas murallas para contener a los pueblos del norte.",
+   "keyTakeaway": "La mayor parte de la muralla que se visita hoy la hicieron los Ming, muchos siglos después.",
+   "relatedEventIds": [
+    "qin-unifies-china",
+    "forbidden-city"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "arquitectura",
+    "imperio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
+   "id": "terracotta-army",
+   "sortKey": -210,
+   "displayDate": "210 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "politics",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Los guerreros de terracota",
+   "location": "Xianyang",
+   "summary": "Miles de soldados de tamaño natural son enterrados para custodiar la tumba del Primer Emperador.",
+   "context": "Miles de soldados de tamaño natural son enterrados para custodiar la tumba del Primer Emperador.",
+   "keyTakeaway": "Los descubrieron en 1974 unos campesinos que cavaban un pozo.",
+   "relatedEventIds": [
+    "qin-unifies-china"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "arte",
     "imperio"
    ],
    "status": "context",
@@ -2334,7 +2678,10 @@
    "relatedEventIds": [
     "qin-unifies-china",
     "silk-road",
-    "chinese-paper"
+    "emperor-wu-han",
+    "sima-qian",
+    "chinese-paper",
+    "three-kingdoms"
    ],
    "media": {
     "imageUrl": "",
@@ -2407,6 +2754,54 @@
    }
   },
   {
+   "id": "emperor-wu-han",
+   "sortKey": -141,
+   "displayDate": "141 a. C.",
+   "endSortKey": -87,
+   "displayEndDate": "87 a. C.",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El emperador Wu de Han",
+   "location": "Chang'an (Xi'an)",
+   "summary": "Expande el imperio hacia Asia Central y convierte al confucianismo en doctrina del Estado.",
+   "context": "Expande el imperio hacia Asia Central y convierte al confucianismo en doctrina del Estado.",
+   "keyTakeaway": "Estudiar los clásicos pasó a ser el camino a los cargos públicos.",
+   "relatedEventIds": [
+    "han-dynasty",
+    "silk-road",
+    "confucius"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "imperio",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
+   }
+  },
+  {
    "id": "silk-road",
    "sortKey": -130,
    "displayDate": "130 a. C.",
@@ -2431,8 +2826,10 @@
     "pax-romana",
     "marco-polo",
     "han-dynasty",
+    "emperor-wu-han",
     "kanishka-kushan",
-    "tang-dynasty"
+    "tang-dynasty",
+    "belt-and-road"
    ],
    "media": {
     "imageUrl": "",
@@ -2443,6 +2840,52 @@
     "China",
     "Asia",
     "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
+   }
+  },
+  {
+   "id": "sima-qian",
+   "sortKey": -94,
+   "displayDate": "94 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Sima Qian escribe la historia de China",
+   "location": "Chang'an (Xi'an)",
+   "summary": "El historiador de la corte termina sus Memorias históricas, que van desde los reyes legendarios hasta su época.",
+   "context": "El historiador de la corte termina sus Memorias históricas, que van desde los reyes legendarios hasta su época.",
+   "keyTakeaway": "Fijó el modelo de las historias oficiales chinas.",
+   "relatedEventIds": [
+    "han-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "cultura",
+    "literatura"
    ],
    "status": "context",
    "videoTitle": "",
@@ -2927,6 +3370,53 @@
    }
   },
   {
+   "id": "buddhism-reaches-china",
+   "sortKey": 65,
+   "displayDate": "65 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "religion"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El budismo llega a China",
+   "location": "Luoyang",
+   "summary": "Comerciantes y monjes de Asia Central traen la nueva religión por la Ruta de la Seda.",
+   "context": "Comerciantes y monjes de Asia Central traen la nueva religión por la Ruta de la Seda.",
+   "keyTakeaway": "Traducido y adaptado, se volvió profundamente chino.",
+   "relatedEventIds": [
+    "buddha",
+    "xuanzang"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "religión",
+    "budismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "luoyang",
+    "lat": 34.62,
+    "lon": 112.45
+   }
+  },
+  {
    "id": "rome-destroys-jerusalem",
    "sortKey": 70,
    "displayDate": "70 d. C.",
@@ -3221,6 +3711,7 @@
    "relatedEventIds": [
     "han-dynasty",
     "gutenberg-press",
+    "diamond-sutra",
     "song-inventions"
    ],
    "media": {
@@ -3383,6 +3874,54 @@
     "id": "rome",
     "lat": 41.9,
     "lon": 12.5
+   }
+  },
+  {
+   "id": "three-kingdoms",
+   "sortKey": 220,
+   "displayDate": "220 d. C.",
+   "endSortKey": 280,
+   "displayEndDate": "280 d. C.",
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Los Tres Reinos",
+   "location": "Sichuan",
+   "summary": "Caen los Han y China se divide en tres Estados en guerra.",
+   "context": "Caen los Han y China se divide en tres Estados en guerra.",
+   "keyTakeaway": "El período inspiró una de las novelas más populares de la literatura china.",
+   "relatedEventIds": [
+    "han-dynasty",
+    "grand-canal"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "chengdu",
+    "lat": 30.57,
+    "lon": 104.07
    }
   },
   {
@@ -4207,7 +4746,8 @@
    "relatedEventIds": [
     "buddha",
     "university-of-bologna",
-    "harsha"
+    "harsha",
+    "xuanzang"
    ],
    "media": {
     "imageUrl": "",
@@ -4783,6 +5323,55 @@
    }
   },
   {
+   "id": "grand-canal",
+   "sortKey": 605,
+   "displayDate": "605",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El Gran Canal",
+   "location": "Hangzhou",
+   "summary": "La dinastía Sui, que había reunificado China, une por agua el sur arrocero con el norte.",
+   "context": "La dinastía Sui, que había reunificado China, une por agua el sur arrocero con el norte.",
+   "keyTakeaway": "Es la vía de agua artificial más larga del mundo.",
+   "relatedEventIds": [
+    "three-kingdoms",
+    "tang-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "comercio",
+    "economía",
+    "dinastía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hangzhou",
+    "lat": 30.27,
+    "lon": 120.15
+   }
+  },
+  {
    "id": "harsha",
    "sortKey": 606,
    "displayDate": "606",
@@ -4803,7 +5392,8 @@
    "context": "Une gran parte del norte de la India y protege a los sabios. El peregrino chino Xuanzang describe su reino.",
    "keyTakeaway": "Después de él el norte volvió a fragmentarse.",
    "relatedEventIds": [
-    "nalanda-university"
+    "nalanda-university",
+    "xuanzang"
    ],
    "media": {
     "imageUrl": "",
@@ -4944,7 +5534,10 @@
    "keyTakeaway": "Mientras Europa occidental estaba fragmentada, China vivía una de sus épocas más brillantes.",
    "relatedEventIds": [
     "silk-road",
-    "taika-reform"
+    "grand-canal",
+    "taika-reform",
+    "wu-zetian",
+    "an-lushan-rebellion"
    ],
    "media": {
     "imageUrl": "",
@@ -5061,6 +5654,55 @@
     "id": "kannauj",
     "lat": 27.05,
     "lon": 79.92
+   }
+  },
+  {
+   "id": "xuanzang",
+   "sortKey": 629,
+   "displayDate": "629",
+   "endSortKey": 645,
+   "displayEndDate": "645",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "religion",
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El viaje de Xuanzang a la India",
+   "location": "Dunhuang",
+   "summary": "Un monje parte en busca de textos budistas, estudia en Nalanda y vuelve con cientos de manuscritos.",
+   "context": "Un monje parte en busca de textos budistas, estudia en Nalanda y vuelve con cientos de manuscritos.",
+   "keyTakeaway": "Su viaje inspiró la novela Viaje al Oeste.",
+   "relatedEventIds": [
+    "buddhism-reaches-china",
+    "nalanda-university",
+    "harsha"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "religión",
+    "exploración"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "dunhuang",
+    "lat": 40.14,
+    "lon": 94.66
    }
   },
   {
@@ -5346,6 +5988,53 @@
    }
   },
   {
+   "id": "wu-zetian",
+   "sortKey": 690,
+   "displayDate": "690",
+   "endSortKey": 705,
+   "displayEndDate": "705",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "politics",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Wu Zetian, la única emperatriz que reinó en China",
+   "location": "Luoyang",
+   "summary": "Tras décadas de influencia en la corte, proclama su propia dinastía y toma el título de emperador.",
+   "context": "Tras décadas de influencia en la corte, proclama su propia dinastía y toma el título de emperador.",
+   "keyTakeaway": "Amplió los exámenes como vía de acceso al gobierno.",
+   "relatedEventIds": [
+    "tang-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "mujeres"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "luoyang",
+    "lat": 34.62,
+    "lon": 112.45
+   }
+  },
+  {
    "id": "dome-of-the-rock",
    "sortKey": 691,
    "displayDate": "691",
@@ -5617,6 +6306,51 @@
     "id": "damascus",
     "lat": 33.51,
     "lon": 36.29
+   }
+  },
+  {
+   "id": "an-lushan-rebellion",
+   "sortKey": 755,
+   "displayDate": "755",
+   "endSortKey": 763,
+   "displayEndDate": "763",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La rebelión de An Lushan",
+   "location": "Chang'an (Xi'an)",
+   "summary": "Un general de frontera se alza contra los Tang.",
+   "context": "Un general de frontera se alza contra los Tang. La guerra arrasa el país y causa millones de muertes.",
+   "keyTakeaway": "La dinastía sobrevivió, pero no recuperó su antigua fuerza.",
+   "relatedEventIds": [
+    "tang-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
    }
   },
   {
@@ -6042,6 +6776,53 @@
    }
   },
   {
+   "id": "gunpowder",
+   "sortKey": 850,
+   "displayDate": "850",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El descubrimiento de la pólvora",
+   "location": "Chang'an (Xi'an)",
+   "summary": "Alquimistas que buscaban elixires describen una mezcla que arde con violencia.",
+   "context": "Alquimistas que buscaban elixires describen una mezcla que arde con violencia.",
+   "keyTakeaway": "Terminó cambiando la guerra en todo el mundo.",
+   "relatedEventIds": [
+    "song-inventions",
+    "fall-of-constantinople"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "tecnología",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
+   }
+  },
+  {
    "id": "rurik-novgorod",
    "sortKey": 862,
    "displayDate": "862",
@@ -6086,6 +6867,55 @@
     "id": "novgorod",
     "lat": 58.52,
     "lon": 31.27
+   }
+  },
+  {
+   "id": "diamond-sutra",
+   "sortKey": 868,
+   "displayDate": "868",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "religion",
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El libro impreso fechado más antiguo",
+   "location": "Dunhuang",
+   "summary": "Se imprime con planchas de madera una copia del Sutra del Diamante.",
+   "context": "Se imprime con planchas de madera una copia del Sutra del Diamante.",
+   "keyTakeaway": "China imprimía casi seis siglos antes que Gutenberg.",
+   "relatedEventIds": [
+    "gutenberg-press",
+    "chinese-paper"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "tecnología",
+    "imprenta",
+    "budismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "dunhuang",
+    "lat": 40.14,
+    "lon": 94.66
    }
   },
   {
@@ -6458,6 +7288,53 @@
    }
   },
   {
+   "id": "paper-money",
+   "sortKey": 1024,
+   "displayDate": "1024",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El primer papel moneda estatal",
+   "location": "Sichuan",
+   "summary": "El Estado Song asume la emisión de los billetes que ya usaban los comerciantes de Sichuan.",
+   "context": "El Estado Song asume la emisión de los billetes que ya usaban los comerciantes de Sichuan.",
+   "keyTakeaway": "China también aprendió temprano qué pasa cuando se emite de más.",
+   "relatedEventIds": [
+    "song-inventions",
+    "wang-anshi-reforms"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "economía",
+    "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "chengdu",
+    "lat": 30.57,
+    "lon": 104.07
+   }
+  },
+  {
    "id": "avicenna",
    "sortKey": 1025,
    "displayDate": "1025",
@@ -6571,7 +7448,10 @@
    "keyTakeaway": "Varios inventos que cambiaron Europa habían aparecido en China siglos antes.",
    "relatedEventIds": [
     "gutenberg-press",
-    "chinese-paper"
+    "chinese-paper",
+    "gunpowder",
+    "paper-money",
+    "jurchen-take-north"
    ],
    "media": {
     "imageUrl": "",
@@ -6729,6 +7609,53 @@
     "id": "hastings",
     "lat": 50.91,
     "lon": 0.49
+   }
+  },
+  {
+   "id": "wang-anshi-reforms",
+   "sortKey": 1069,
+   "displayDate": "1069",
+   "endSortKey": 1085,
+   "displayEndDate": "1085",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Las reformas de Wang Anshi",
+   "location": "Kaifeng",
+   "summary": "Un ministro intenta fortalecer al Estado con préstamos a campesinos, cambios impositivos y control de precios.",
+   "context": "Un ministro intenta fortalecer al Estado con préstamos a campesinos, cambios impositivos y control de precios.",
+   "keyTakeaway": "El debate sobre cuánto debe intervenir el Estado es muy antiguo.",
+   "relatedEventIds": [
+    "paper-money"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "economía",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kaifeng",
+    "lat": 34.8,
+    "lon": 114.31
    }
   },
   {
@@ -7102,6 +8029,52 @@
     "id": "cordoba",
     "lat": 37.89,
     "lon": -4.78
+   }
+  },
+  {
+   "id": "jurchen-take-north",
+   "sortKey": 1127,
+   "displayDate": "1127",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Los Song pierden el norte",
+   "location": "Kaifeng",
+   "summary": "Los yurchen toman Kaifeng y la corte se refugia en el sur, con capital en Hangzhou.",
+   "context": "Los yurchen toman Kaifeng y la corte se refugia en el sur, con capital en Hangzhou.",
+   "keyTakeaway": "Los Song del sur prosperaron gracias al comercio marítimo.",
+   "relatedEventIds": [
+    "song-inventions",
+    "yuan-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kaifeng",
+    "lat": 34.8,
+    "lon": 114.31
    }
   },
   {
@@ -7907,6 +8880,7 @@
    "relatedEventIds": [
     "marco-polo",
     "ming-dynasty",
+    "jurchen-take-north",
     "genghis-khan",
     "mongol-invasions-japan"
    ],
@@ -8554,7 +9528,8 @@
    "relatedEventIds": [
     "zheng-he",
     "qing-dynasty",
-    "yuan-dynasty"
+    "yuan-dynasty",
+    "forbidden-city"
    ],
    "media": {
     "imageUrl": "",
@@ -8718,6 +9693,54 @@
    }
   },
   {
+   "id": "forbidden-city",
+   "sortKey": 1420,
+   "displayDate": "1420",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "politics",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Se termina la Ciudad Prohibida",
+   "location": "Pekín",
+   "summary": "El emperador Yongle traslada la capital a Pekín e inaugura un inmenso conjunto de palacios.",
+   "context": "El emperador Yongle traslada la capital a Pekín e inaugura un inmenso conjunto de palacios.",
+   "keyTakeaway": "Fue el centro del poder imperial durante casi cinco siglos.",
+   "relatedEventIds": [
+    "ming-dynasty",
+    "great-wall-qin"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "arquitectura",
+    "imperio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "joan-of-arc",
    "sortKey": 1429,
    "displayDate": "1429",
@@ -8874,6 +9897,7 @@
    "relatedEventIds": [
     "luther-reformation",
     "chinese-paper",
+    "diamond-sutra",
     "song-inventions",
     "sistine-chapel",
     "world-wide-web"
@@ -8924,6 +9948,7 @@
    "relatedEventIds": [
     "hagia-sophia",
     "constantinople-founded",
+    "gunpowder",
     "fourth-crusade",
     "third-rome",
     "siege-of-vienna-1529"
@@ -9401,7 +10426,8 @@
     "swahili-coast",
     "zheng-he",
     "cabral-brazil",
-    "portuguese-reach-japan"
+    "portuguese-reach-japan",
+    "macau-portuguese"
    ],
    "media": {
     "imageUrl": "",
@@ -10193,7 +11219,8 @@
    "keyTakeaway": "Las nuevas armas cambiaron la forma de combatir y ayudaron a unificar el país.",
    "relatedEventIds": [
     "vasco-da-gama",
-    "xavier-japan"
+    "xavier-japan",
+    "macau-portuguese"
    ],
    "media": {
     "imageUrl": "",
@@ -10589,6 +11616,55 @@
     "id": "agra",
     "lat": 27.18,
     "lon": 78.04
+   }
+  },
+  {
+   "id": "macau-portuguese",
+   "sortKey": 1557,
+   "displayDate": "1557",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "europe",
+    "china"
+   ],
+   "title": "Los portugueses se instalan en Macao",
+   "location": "Macao",
+   "summary": "Los Ming permiten un puesto comercial permanente en una pequeña península del sur.",
+   "context": "Los Ming permiten un puesto comercial permanente en una pequeña península del sur.",
+   "keyTakeaway": "La plata americana empezó a fluir hacia China.",
+   "relatedEventIds": [
+    "vasco-da-gama",
+    "portuguese-reach-japan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "comercio",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "macau",
+    "lat": 22.2,
+    "lon": 113.54
    }
   },
   {
@@ -11719,7 +12795,9 @@
    "relatedEventIds": [
     "opium-war",
     "qing-falls",
-    "ming-dynasty"
+    "ming-dynasty",
+    "kangxi",
+    "dream-of-red-chamber"
    ],
    "media": {
     "imageUrl": "",
@@ -12018,6 +13096,53 @@
     "id": "delhi",
     "lat": 28.61,
     "lon": 77.21
+   }
+  },
+  {
+   "id": "kangxi",
+   "sortKey": 1661,
+   "displayDate": "1661",
+   "endSortKey": 1722,
+   "displayEndDate": "1722",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El emperador Kangxi",
+   "location": "Pekín",
+   "summary": "En un reinado de seis décadas afianza el poder Qing, incorpora Taiwán y recibe a sabios jesuitas.",
+   "context": "En un reinado de seis décadas afianza el poder Qing, incorpora Taiwán y recibe a sabios jesuitas.",
+   "keyTakeaway": "El siglo XVIII fue una época de prosperidad y gran crecimiento de la población.",
+   "relatedEventIds": [
+    "qing-dynasty",
+    "qianlong-macartney"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "imperio",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -13278,6 +14403,101 @@
    }
   },
   {
+   "id": "dream-of-red-chamber",
+   "sortKey": 1791,
+   "displayDate": "1791",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Sueño en el pabellón rojo",
+   "location": "Nankín",
+   "summary": "Se imprime la gran novela de Cao Xueqin sobre el esplendor y la decadencia de una familia aristocrática.",
+   "context": "Se imprime la gran novela de Cao Xueqin sobre el esplendor y la decadencia de una familia aristocrática.",
+   "keyTakeaway": "Se la considera la cumbre de la novela clásica china.",
+   "relatedEventIds": [
+    "qing-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "literatura",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nanjing",
+    "lat": 32.06,
+    "lon": 118.8
+   }
+  },
+  {
+   "id": "qianlong-macartney",
+   "sortKey": 1793,
+   "displayDate": "1793",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "europe",
+    "china"
+   ],
+   "title": "China rechaza la embajada británica",
+   "location": "Pekín",
+   "summary": "El emperador Qianlong desestima los pedidos de lord Macartney para abrir el comercio.",
+   "context": "El emperador Qianlong desestima los pedidos de lord Macartney para abrir el comercio.",
+   "keyTakeaway": "Medio siglo después Gran Bretaña impuso por la guerra lo que no consiguió hablando.",
+   "relatedEventIds": [
+    "kangxi",
+    "opium-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "diplomacia",
+    "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "louisiana-purchase",
    "sortKey": 1803,
    "displayDate": "1803",
@@ -13907,7 +15127,11 @@
    "keyTakeaway": "Abrió lo que China recuerda como un siglo de humillación.",
    "relatedEventIds": [
     "meiji-restoration",
-    "qing-dynasty"
+    "qing-dynasty",
+    "qianlong-macartney",
+    "taiping-rebellion",
+    "second-opium-war",
+    "hong-kong-handover"
    ],
    "media": {
     "imageUrl": "",
@@ -14114,6 +15338,55 @@
    }
   },
   {
+   "id": "taiping-rebellion",
+   "sortKey": 1850,
+   "displayDate": "1850",
+   "endSortKey": 1864,
+   "displayEndDate": "1864",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "religion",
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La rebelión Taiping",
+   "location": "Nankín",
+   "summary": "Un visionario que se dice hermano de Jesús funda un reino rival.",
+   "context": "Un visionario que se dice hermano de Jesús funda un reino rival. La guerra deja unos veinte millones de muertos o más.",
+   "keyTakeaway": "Es uno de los conflictos más sangrientos de la historia.",
+   "relatedEventIds": [
+    "opium-war",
+    "boxer-rebellion"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "religión",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nanjing",
+    "lat": 32.06,
+    "lon": 118.8
+   }
+  },
+  {
    "id": "perry-expedition",
    "sortKey": 1853,
    "displayDate": "1853",
@@ -14205,6 +15478,54 @@
     "id": "sevastopol",
     "lat": 44.62,
     "lon": 33.53
+   }
+  },
+  {
+   "id": "second-opium-war",
+   "sortKey": 1856,
+   "displayDate": "1856",
+   "endSortKey": 1860,
+   "displayEndDate": "1860",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La segunda guerra del Opio",
+   "location": "Cantón",
+   "summary": "Gran Bretaña y Francia arrancan nuevas concesiones y las tropas incendian el Palacio de Verano.",
+   "context": "Gran Bretaña y Francia arrancan nuevas concesiones y las tropas incendian el Palacio de Verano.",
+   "keyTakeaway": "China recuerda esta etapa como el siglo de la humillación.",
+   "relatedEventIds": [
+    "opium-war",
+    "hong-kong-handover"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "guangzhou",
+    "lat": 23.13,
+    "lon": 113.26
    }
   },
   {
@@ -15425,7 +16746,8 @@
    "keyTakeaway": "El equilibrio de poder en Asia oriental se dio vuelta.",
    "relatedEventIds": [
     "meiji-restoration",
-    "russo-japanese-war"
+    "russo-japanese-war",
+    "hundred-days-reform"
    ],
    "media": {
     "imageUrl": "",
@@ -15544,6 +16866,52 @@
    }
   },
   {
+   "id": "hundred-days-reform",
+   "sortKey": 1898,
+   "displayDate": "1898",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La Reforma de los Cien Días",
+   "location": "Pekín",
+   "summary": "El joven emperador intenta modernizar la educación, el ejército y el gobierno.",
+   "context": "El joven emperador intenta modernizar la educación, el ejército y el gobierno. La emperatriz viuda Cixi la frena.",
+   "keyTakeaway": "El fracaso empujó a muchos hacia la revolución.",
+   "relatedEventIds": [
+    "first-sino-japanese-war",
+    "qing-falls"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "boer-war",
    "sortKey": 1899,
    "displayDate": "1899",
@@ -15588,6 +16956,54 @@
     "id": "pretoria",
     "lat": -25.75,
     "lon": 28.19
+   }
+  },
+  {
+   "id": "boxer-rebellion",
+   "sortKey": 1899,
+   "displayDate": "1899",
+   "endSortKey": 1901,
+   "displayEndDate": "1901",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La rebelión de los bóxers",
+   "location": "Pekín",
+   "summary": "Un movimiento contra extranjeros y cristianos sitia las legaciones.",
+   "context": "Un movimiento contra extranjeros y cristianos sitia las legaciones. Una alianza de ocho potencias lo aplasta.",
+   "keyTakeaway": "La enorme indemnización dejó a la dinastía herida de muerte.",
+   "relatedEventIds": [
+    "taiping-rebellion",
+    "qing-falls"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -15886,7 +17302,10 @@
    "keyTakeaway": "Terminaron más de dos mil años de gobierno imperial.",
    "relatedEventIds": [
     "china-1949",
-    "qing-dynasty"
+    "qing-dynasty",
+    "hundred-days-reform",
+    "boxer-rebellion",
+    "may-fourth-movement"
    ],
    "media": {
     "imageUrl": "",
@@ -16128,6 +17547,7 @@
     "russo-japanese-war",
     "revolution-1905",
     "russian-civil-war",
+    "chinese-communist-party",
     "ussr-dissolves"
    ],
    "media": {
@@ -16291,6 +17711,103 @@
     "id": "amritsar",
     "lat": 31.62,
     "lon": 74.88
+   }
+  },
+  {
+   "id": "may-fourth-movement",
+   "sortKey": 1919,
+   "displayDate": "1919",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El Movimiento del Cuatro de Mayo",
+   "location": "Pekín",
+   "summary": "Los estudiantes protestan porque el tratado de paz entrega a Japón los derechos alemanes en China.",
+   "context": "Los estudiantes protestan porque el tratado de paz entrega a Japón los derechos alemanes en China.",
+   "keyTakeaway": "Fue el nacimiento de un nuevo nacionalismo y de una renovación cultural.",
+   "relatedEventIds": [
+    "qing-falls",
+    "chinese-communist-party"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
+   "id": "chinese-communist-party",
+   "sortKey": 1921,
+   "displayDate": "1921",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Se funda el Partido Comunista Chino",
+   "location": "Shanghái",
+   "summary": "Un puñado de delegados se reúne en Shanghái, con apoyo de los soviéticos.",
+   "context": "Un puñado de delegados se reúne en Shanghái, con apoyo de los soviéticos.",
+   "keyTakeaway": "Aquel pequeño grupo tomaría el poder veintiocho años después.",
+   "relatedEventIds": [
+    "may-fourth-movement",
+    "long-march",
+    "russian-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "shanghai",
+    "lat": 31.23,
+    "lon": 121.47
    }
   },
   {
@@ -16711,6 +18228,53 @@
     "id": "washington",
     "lat": 38.9,
     "lon": -77.04
+   }
+  },
+  {
+   "id": "long-march",
+   "sortKey": 1934,
+   "displayDate": "1934",
+   "endSortKey": 1935,
+   "displayEndDate": "1935",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La Larga Marcha",
+   "location": "Yan'an",
+   "summary": "Cercados por los nacionalistas, los comunistas se retiran miles de kilómetros.",
+   "context": "Cercados por los nacionalistas, los comunistas se retiran miles de kilómetros. Mao emerge como su líder.",
+   "keyTakeaway": "Se convirtió en la epopeya fundacional de la nueva China.",
+   "relatedEventIds": [
+    "chinese-communist-party",
+    "china-1949"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "guerra",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "yanan",
+    "lat": 36.59,
+    "lon": 109.49
    }
   },
   {
@@ -17224,6 +18788,7 @@
     "pearl-harbor",
     "japan-constitution-1947",
     "cuban-missile-crisis",
+    "china-atomic-bomb",
     "india-nuclear-test"
    ],
    "media": {
@@ -17710,7 +19275,10 @@
     "qin-unifies-china",
     "cold-war",
     "qing-falls",
+    "long-march",
     "japan-war-with-china",
+    "great-leap-forward",
+    "sino-soviet-split",
     "deng-reforms"
    ],
    "media": {
@@ -18109,6 +19677,54 @@
    }
   },
   {
+   "id": "great-leap-forward",
+   "sortKey": 1958,
+   "displayDate": "1958",
+   "endSortKey": 1962,
+   "displayEndDate": "1962",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "economy",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "El Gran Salto Adelante y la hambruna",
+   "location": "Pekín",
+   "summary": "La colectivización forzada y metas de producción imposibles provocan una hambruna con decenas de millones de muertos.",
+   "context": "La colectivización forzada y metas de producción imposibles provocan una hambruna con decenas de millones de muertos.",
+   "keyTakeaway": "Las cifras falsas que se informaban hacia arriba agravaron el desastre.",
+   "relatedEventIds": [
+    "china-1949",
+    "cultural-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "economía",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "cuban-revolution",
    "sortKey": 1959,
    "displayDate": "1959",
@@ -18200,6 +19816,57 @@
     "id": "leopoldville",
     "lat": -4.32,
     "lon": 15.31
+   }
+  },
+  {
+   "id": "sino-soviet-split",
+   "sortKey": 1960,
+   "displayDate": "1960",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "russia",
+    "china"
+   ],
+   "title": "La ruptura entre China y la Unión Soviética",
+   "location": "Pekín",
+   "summary": "Moscú retira a sus técnicos y las dos potencias comunistas se vuelven rivales.",
+   "context": "Moscú retira a sus técnicos y las dos potencias comunistas se vuelven rivales.",
+   "keyTakeaway": "El bloque socialista no era un solo bloque.",
+   "relatedEventIds": [
+    "china-1949",
+    "nixon-in-china",
+    "china-atomic-bomb"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "diplomacia",
+    "Guerra Fría",
+    "Unión Soviética"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -18437,6 +20104,53 @@
    }
   },
   {
+   "id": "china-atomic-bomb",
+   "sortKey": 1964,
+   "displayDate": "1964",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La primera bomba atómica china",
+   "location": "Lop Nor",
+   "summary": "El ensayo en el desierto del oeste convierte a China en la quinta potencia nuclear.",
+   "context": "El ensayo en el desierto del oeste convierte a China en la quinta potencia nuclear.",
+   "keyTakeaway": "Reforzó su independencia frente a las dos superpotencias.",
+   "relatedEventIds": [
+    "sino-soviet-split",
+    "hiroshima"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "nuclear",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "lopnur",
+    "lat": 40.8,
+    "lon": 89.8
+   }
+  },
+  {
    "id": "green-revolution-india",
    "sortKey": 1965,
    "displayDate": "1965",
@@ -18481,6 +20195,56 @@
     "id": "punjab",
     "lat": 31.55,
     "lon": 74.34
+   }
+  },
+  {
+   "id": "cultural-revolution",
+   "sortKey": 1966,
+   "displayDate": "1966",
+   "endSortKey": 1976,
+   "displayEndDate": "1976",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La Revolución Cultural",
+   "location": "Pekín",
+   "summary": "Mao lanza a los jóvenes Guardias Rojos contra sus rivales y la vieja cultura.",
+   "context": "Mao lanza a los jóvenes Guardias Rojos contra sus rivales y la vieja cultura. Hay persecuciones, muertes y destrucción del patrimonio.",
+   "keyTakeaway": "El propio partido la calificó después como un grave error.",
+   "relatedEventIds": [
+    "great-leap-forward",
+    "deng-reforms"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "derechos humanos",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -18672,6 +20436,55 @@
    }
   },
   {
+   "id": "nixon-in-china",
+   "sortKey": 1972,
+   "displayDate": "1972",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "americas",
+    "china"
+   ],
+   "title": "Nixon visita China",
+   "location": "Pekín",
+   "summary": "El presidente de Estados Unidos se reúne con Mao y empieza a normalizarse la relación.",
+   "context": "El presidente de Estados Unidos se reúne con Mao y empieza a normalizarse la relación.",
+   "keyTakeaway": "Cambió el equilibrio de la Guerra Fría.",
+   "relatedEventIds": [
+    "sino-soviet-split",
+    "deng-reforms"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "diplomacia",
+    "Guerra Fría"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "chile-coup",
    "sortKey": 1973,
    "displayDate": "1973",
@@ -18833,8 +20646,12 @@
    "keyTakeaway": "Cientos de millones de personas salieron de la pobreza y China pasó a ser una economía de primer orden.",
    "relatedEventIds": [
     "china-1949",
+    "cultural-revolution",
+    "nixon-in-china",
     "perestroika",
-    "india-reforms-1991"
+    "tiananmen",
+    "india-reforms-1991",
+    "china-joins-wto"
    ],
    "media": {
     "imageUrl": "",
@@ -19165,7 +20982,8 @@
     "world-war-two",
     "cold-war",
     "prague-spring",
-    "perestroika"
+    "perestroika",
+    "tiananmen"
    ],
    "media": {
     "imageUrl": "",
@@ -19187,6 +21005,54 @@
     "id": "berlin",
     "lat": 52.52,
     "lon": 13.4
+   }
+  },
+  {
+   "id": "tiananmen",
+   "sortKey": 1989,
+   "displayDate": "1989",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Tiananmén",
+   "location": "Pekín",
+   "summary": "El ejército reprime semanas de protestas que pedían reformas.",
+   "context": "El ejército reprime semanas de protestas que pedían reformas. Mueren cientos de personas o más; el gobierno restringe que se hable de lo ocurrido.",
+   "keyTakeaway": "China siguió abriendo la economía sin abrir el sistema político.",
+   "relatedEventIds": [
+    "deng-reforms",
+    "berlin-wall-falls"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "política",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -19466,6 +21332,54 @@
    }
   },
   {
+   "id": "hong-kong-handover",
+   "sortKey": 1997,
+   "displayDate": "1997",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "europe",
+    "china"
+   ],
+   "title": "Hong Kong vuelve a China",
+   "location": "Hong Kong",
+   "summary": "Gran Bretaña devuelve el territorio bajo la fórmula de un país, dos sistemas.",
+   "context": "Gran Bretaña devuelve el territorio bajo la fórmula de un país, dos sistemas.",
+   "keyTakeaway": "La autonomía prometida por cincuenta años se redujo fuertemente.",
+   "relatedEventIds": [
+    "opium-war",
+    "second-opium-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "diplomacia",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hongkong",
+    "lat": 22.32,
+    "lon": 114.17
+   }
+  },
+  {
    "id": "russian-default-1998",
    "sortKey": 1998,
    "displayDate": "1998",
@@ -19648,6 +21562,54 @@
    }
   },
   {
+   "id": "china-joins-wto",
+   "sortKey": 2001,
+   "displayDate": "2001",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "China entra en la Organización Mundial del Comercio",
+   "location": "Shenzhen",
+   "summary": "El ingreso le abre mercados y acelera su papel de fábrica del mundo.",
+   "context": "El ingreso le abre mercados y acelera su papel de fábrica del mundo.",
+   "keyTakeaway": "Transformó el comercio, los precios y el empleo en todo el mundo.",
+   "relatedEventIds": [
+    "deng-reforms",
+    "belt-and-road",
+    "beijing-olympics"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "comercio",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "shenzhen",
+    "lat": 22.54,
+    "lon": 114.06
+   }
+  },
+  {
    "id": "african-union",
    "sortKey": 2002,
    "displayDate": "2002",
@@ -19736,6 +21698,53 @@
     "id": "newyork",
     "lat": 40.71,
     "lon": -74.01
+   }
+  },
+  {
+   "id": "beijing-olympics",
+   "sortKey": 2008,
+   "displayDate": "2008",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "Los Juegos Olímpicos de Pekín",
+   "location": "Pekín",
+   "summary": "China organiza los juegos y exhibe su nuevo peso en el mundo.",
+   "context": "China organiza los juegos y exhibe su nuevo peso en el mundo.",
+   "keyTakeaway": "Fue su presentación como gran potencia.",
+   "relatedEventIds": [
+    "china-joins-wto"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "cultura",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -19865,6 +21874,55 @@
     "id": "fukushima",
     "lat": 37.42,
     "lon": 141.03
+   }
+  },
+  {
+   "id": "belt-and-road",
+   "sortKey": 2013,
+   "displayDate": "2013",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "china"
+   ],
+   "title": "La Franja y la Ruta",
+   "location": "Pekín",
+   "summary": "China lanza un vasto plan de préstamos y obras en puertos, ferrocarriles y energía en muchos países.",
+   "context": "China lanza un vasto plan de préstamos y obras en puertos, ferrocarriles y energía en muchos países.",
+   "keyTakeaway": "Evoca la Ruta de la Seda, y genera debate sobre la deuda y la influencia.",
+   "relatedEventIds": [
+    "silk-road",
+    "china-joins-wto"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "comercio",
+    "economía",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
