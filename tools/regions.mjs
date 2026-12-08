@@ -3,11 +3,25 @@
 // to more than one region are listed in OVERRIDES.
 export const REGIONS = [
   ["europe", "Europe", "Europa"],
+  ["russia", "Russia", "Rusia"],
   ["middle-east", "Middle East", "Medio Oriente"],
   ["asia", "Asia", "Asia"],
+  ["india", "India", "India"],
+  ["china", "China", "China"],
+  ["japan", "Japan", "Japón"],
   ["africa", "Africa", "África"],
-  ["americas", "Americas", "América"]
+  ["americas", "Americas", "América"],
+  ["argentina", "Argentina", "Argentina"]
 ];
+
+// Country filters, on top of the region: by English tag or by the place of the event.
+const COUNTRIES = {
+  russia: { tags: ["Russia", "Soviet Union"], places: ["moscow", "petersburg", "novgorod"] },
+  india: { tags: ["India"], places: ["delhi", "agra", "pataliputra", "sarnath", "plassey", "meerut", "dandi", "calicut"] },
+  china: { tags: ["China"], places: ["qufu", "anyang", "xianyang", "changan", "luoyang", "kaifeng", "nanjing", "guangzhou", "shenzhen", "beijing", "wuhan"] },
+  japan: { tags: ["Japan"], places: ["tokyo", "hiroshima", "kyoto", "nara"] },
+  argentina: { tags: ["Argentina"], places: ["buenosaires", "tucuman", "mendoza"] }
+};
 const AFRICAN_PLACES = new Set(["alexandria", "elephantine", "hippo", "elmina", "pretoria",
   "carthage", "tunis", "algiers", "marrakesh", "tangier", "cairo", "suez", "aksum", "lalibela", "adwa", "addis", "kilwa"]);
 
@@ -39,11 +53,13 @@ const OVERRIDES = {
   "italy-invades-ethiopia": [AF, EU], "arab-spring": [AF, ME],
   "portuguese-reach-japan": [AS, EU], "perry-expedition": [AS, AM], "russo-japanese-war": [AS, EU], "pearl-harbor": [AS, AM],
   "conquest-of-siberia": [AS, EU], "alaska-sale": [AM, EU], "trans-siberian": [EU, AS], "sputnik": [EU, AS], "gagarin": [EU, AS],
-  "soviet-afghan-war": [AS, EU]
+  "soviet-afghan-war": [AS, EU],
+  "east-india-company": [EU, AS]
 };
 
-export function regionsOf(event, place) {
-  if (OVERRIDES[event.id]) return OVERRIDES[event.id];
+export function regionsOf(event, place, tags = []) {
   const r = fromPlace(event.place, place);
-  return r ? [r] : [];
+  const out = [...(OVERRIDES[event.id] || (r ? [r] : []))];
+  for (const [id, c] of Object.entries(COUNTRIES)) if (c.tags.some(t => tags.includes(t)) || c.places.includes(event.place)) out.push(id);
+  return out;
 }

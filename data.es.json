@@ -56,6 +56,10 @@
    "label": "Europa"
   },
   {
+   "id": "russia",
+   "label": "Rusia"
+  },
+  {
    "id": "middle-east",
    "label": "Medio Oriente"
   },
@@ -64,12 +68,28 @@
    "label": "Asia"
   },
   {
+   "id": "india",
+   "label": "India"
+  },
+  {
+   "id": "china",
+   "label": "China"
+  },
+  {
+   "id": "japan",
+   "label": "Japón"
+  },
+  {
    "id": "africa",
    "label": "África"
   },
   {
    "id": "americas",
    "label": "América"
+  },
+  {
+   "id": "argentina",
+   "label": "Argentina"
   }
  ],
  "categories": [
@@ -92,9 +112,51 @@
    "url": ""
   },
   {
-   "id": "rom",
-   "label": "Grecia, Roma y el mundo",
+   "id": "greco-roman",
+   "label": "Grecia y Roma",
    "badgeColor": "#d9a54a",
+   "url": ""
+  },
+  {
+   "id": "religion",
+   "label": "Religiones",
+   "badgeColor": "#b08cf0",
+   "url": ""
+  },
+  {
+   "id": "war",
+   "label": "Guerras y revoluciones",
+   "badgeColor": "#ee6f55",
+   "url": ""
+  },
+  {
+   "id": "politics",
+   "label": "Imperios y política",
+   "badgeColor": "#a9b4c6",
+   "url": ""
+  },
+  {
+   "id": "science",
+   "label": "Ciencia y tecnología",
+   "badgeColor": "#4fc3f7",
+   "url": ""
+  },
+  {
+   "id": "art",
+   "label": "Arte y cultura",
+   "badgeColor": "#f28cc8",
+   "url": ""
+  },
+  {
+   "id": "economy",
+   "label": "Economía y comercio",
+   "badgeColor": "#9ccc65",
+   "url": ""
+  },
+  {
+   "id": "society",
+   "label": "Sociedad y derechos",
+   "badgeColor": "#ffd166",
    "url": ""
   }
  ],
@@ -108,7 +170,7 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "middle-east"
@@ -153,10 +215,11 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La primera escritura china: los huesos oraculares",
    "location": "Anyang",
@@ -197,7 +260,7 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -231,6 +294,52 @@
     "id": "sanlorenzo",
     "lat": 17.75,
     "lon": -94.76
+   }
+  },
+  {
+   "id": "rigveda",
+   "sortKey": -1200,
+   "displayDate": "1200 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "religion"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Los himnos del Rigveda",
+   "location": "Punyab",
+   "summary": "En el noroeste de la India, sacerdotes componen los himnos del más antiguo de los Vedas, transmitidos de memoria durante siglos.",
+   "context": "En el noroeste de la India, sacerdotes componen los himnos del más antiguo de los Vedas, transmitidos de memoria durante siglos.",
+   "keyTakeaway": "Son una de las raíces del hinduismo.",
+   "relatedEventIds": [
+    "upanishads"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "hinduismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "punjab",
+    "lat": 31.55,
+    "lon": 74.34
    }
   },
   {
@@ -288,7 +397,7 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -334,7 +443,7 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
     "africa"
@@ -378,7 +487,7 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -422,7 +531,7 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -455,6 +564,58 @@
     "id": "napata",
     "lat": 18.54,
     "lon": 31.83
+   }
+  },
+  {
+   "id": "upanishads",
+   "sortKey": -700,
+   "displayDate": "700 a. C.",
+   "endSortKey": -500,
+   "displayEndDate": "500 a. C.",
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "religion",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Las Upanishads",
+   "location": "Benarés",
+   "summary": "Textos en forma de diálogo se preguntan qué es el yo y cómo se relaciona con la realidad última.",
+   "context": "Textos en forma de diálogo se preguntan qué es el yo y cómo se relaciona con la realidad última.",
+   "keyTakeaway": "En ese mundo de ideas toman forma nociones como el karma y el renacimiento.",
+   "relatedEventIds": [
+    "rigveda",
+    "buddha",
+    "mahavira-jainism",
+    "bhagavad-gita",
+    "adi-shankara"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "hinduismo",
+    "ideas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "varanasi",
+    "lat": 25.32,
+    "lon": 82.97
    }
   },
   {
@@ -553,10 +714,11 @@
    "isApproximate": false,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La vida de Confucio",
    "location": "Qufu",
@@ -730,7 +892,8 @@
    "isApproximate": true,
    "eraId": "antiquity",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -858,10 +1021,11 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "Buda empieza a enseñar",
    "location": "Sarnath",
@@ -869,7 +1033,11 @@
    "context": "En el norte de la India, Siddhartha Gautama enseña un camino para salir del sufrimiento. Los historiadores discuten las fechas exactas de su vida.",
    "keyTakeaway": "Por esos mismos siglos, Grecia, India y China se preguntaban cómo debe vivir una persona.",
    "relatedEventIds": [
+    "upanishads",
+    "mahavira-jainism",
     "ashoka",
+    "kanishka-kushan",
+    "nalanda-university",
     "buddhism-to-japan"
    ],
    "media": {
@@ -903,7 +1071,7 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "africa"
@@ -948,10 +1116,11 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El arroz transforma Japón",
    "location": "Fukuoka",
@@ -982,6 +1151,53 @@
     "id": "fukuoka",
     "lat": 33.59,
     "lon": 130.4
+   }
+  },
+  {
+   "id": "mahavira-jainism",
+   "sortKey": -500,
+   "displayDate": "500 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "religion"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Mahavira y el jainismo",
+   "location": "Vaishali",
+   "summary": "Un maestro de familia noble predica la renuncia y la no violencia hacia todo ser vivo.",
+   "context": "Un maestro de familia noble predica la renuncia y la no violencia hacia todo ser vivo.",
+   "keyTakeaway": "Su idea de la no violencia influiría mucho en Gandhi.",
+   "relatedEventIds": [
+    "buddha",
+    "upanishads"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "jainismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vaishali",
+    "lat": 25.99,
+    "lon": 85.13
    }
   },
   {
@@ -1108,6 +1324,51 @@
     "id": "elephantine",
     "lat": 24.09,
     "lon": 32.89
+   }
+  },
+  {
+   "id": "panini-grammar",
+   "sortKey": -400,
+   "displayDate": "400 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "science",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Panini describe el sánscrito",
+   "location": "Taxila",
+   "summary": "Un gramático fija las reglas de la lengua con una precisión cercana a la de un sistema formal.",
+   "context": "Un gramático fija las reglas de la lengua con una precisión cercana a la de un sistema formal.",
+   "keyTakeaway": "La lingüística moderna aprendió mucho de él.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "ciencia",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "taxila",
+    "lat": 33.75,
+    "lon": 72.79
    }
   },
   {
@@ -1357,7 +1618,9 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "per",
+    "greco-roman",
+    "war"
    ],
    "regionIds": [
     "middle-east"
@@ -1405,7 +1668,8 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "science"
    ],
    "regionIds": [
     "africa"
@@ -1453,7 +1717,9 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "per",
+    "greco-roman",
+    "war"
    ],
    "regionIds": [
     "middle-east"
@@ -1499,7 +1765,8 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "war"
    ],
    "regionIds": [
     "middle-east"
@@ -1543,10 +1810,11 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "Alejandro llega a la India",
    "location": "Río Hidaspes",
@@ -1555,6 +1823,7 @@
    "keyTakeaway": "La conquista se detuvo donde sus soldados dijeron basta.",
    "relatedEventIds": [
     "alexander-dies",
+    "chandragupta-maurya",
     "ashoka"
    ],
    "media": {
@@ -1588,7 +1857,7 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman"
    ],
    "regionIds": [
     "middle-east"
@@ -1634,7 +1903,7 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman"
    ],
    "regionIds": [
     "middle-east",
@@ -1720,6 +1989,53 @@
    }
   },
   {
+   "id": "chandragupta-maurya",
+   "sortKey": -321,
+   "displayDate": "321 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Chandragupta funda el Imperio maurya",
+   "location": "Pataliputra (Patna)",
+   "summary": "Poco después de la campaña de Alejandro, Chandragupta toma el poder en el valle del Ganges y forma el primer gran imperio indio.",
+   "context": "Poco después de la campaña de Alejandro, Chandragupta toma el poder en el valle del Ganges y forma el primer gran imperio indio.",
+   "keyTakeaway": "Su nieto Ashoka lo llevaría a su máxima extensión.",
+   "relatedEventIds": [
+    "alexander-india",
+    "ashoka"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pataliputra",
+    "lat": 25.61,
+    "lon": 85.14
+   }
+  },
+  {
    "id": "epicurus-stoics",
    "sortKey": -300,
    "displayDate": "300 a. C.",
@@ -1775,7 +2091,7 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "africa"
@@ -1820,10 +2136,11 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "Ashoka y el Imperio maurya",
    "location": "Pataliputra (Patna)",
@@ -1832,7 +2149,8 @@
    "keyTakeaway": "Su apoyo ayudó a que el budismo saliera de la India.",
    "relatedEventIds": [
     "buddha",
-    "alexander-india"
+    "alexander-india",
+    "chandragupta-maurya"
    ],
    "media": {
     "imageUrl": "",
@@ -1865,7 +2183,8 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "war"
    ],
    "regionIds": [
     "africa",
@@ -1954,10 +2273,11 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "Qin unifica China",
    "location": "Xianyang",
@@ -2000,10 +2320,11 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La dinastía Han",
    "location": "Chang'an (Xi'an)",
@@ -2038,6 +2359,54 @@
    }
   },
   {
+   "id": "bhagavad-gita",
+   "sortKey": -150,
+   "displayDate": "150 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "religion",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La Bhagavad Gita",
+   "location": "Kurukshetra",
+   "summary": "Dentro de la epopeya Mahabharata, el dios Krishna conversa con el guerrero Arjuna sobre el deber, la acción y la devoción.",
+   "context": "Dentro de la epopeya Mahabharata, el dios Krishna conversa con el guerrero Arjuna sobre el deber, la acción y la devoción. Su fecha se discute.",
+   "keyTakeaway": "Es uno de los textos más leídos del hinduismo.",
+   "relatedEventIds": [
+    "upanishads"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "hinduismo",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kurukshetra",
+    "lat": 29.97,
+    "lon": 76.88
+   }
+  },
+  {
    "id": "silk-road",
    "sortKey": -130,
    "displayDate": "130 a. C.",
@@ -2046,11 +2415,12 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "asia",
-    "middle-east"
+    "middle-east",
+    "china"
    ],
    "title": "Se abre la Ruta de la Seda",
    "location": "Chang'an (Xi'an)",
@@ -2061,6 +2431,7 @@
     "pax-romana",
     "marco-polo",
     "han-dynasty",
+    "kanishka-kushan",
     "tang-dynasty"
    ],
    "media": {
@@ -2095,7 +2466,9 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -2141,7 +2514,7 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman"
    ],
    "regionIds": [
     "africa",
@@ -2188,7 +2561,8 @@
    "isApproximate": false,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "politics"
    ],
    "regionIds": [
     "europe",
@@ -2283,7 +2657,9 @@
    "isApproximate": true,
    "eraId": "classical",
    "categoryIds": [
-    "rom"
+    "jud",
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "middle-east"
@@ -2371,7 +2747,8 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "middle-east"
@@ -2419,7 +2796,8 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "middle-east"
@@ -2509,7 +2887,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -2653,7 +3032,8 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "middle-east"
@@ -2741,7 +3121,7 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman"
    ],
    "regionIds": [
     "europe"
@@ -2782,7 +3162,7 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -2827,10 +3207,11 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "China perfecciona el papel",
    "location": "Luoyang",
@@ -2862,6 +3243,56 @@
     "id": "luoyang",
     "lat": 34.62,
     "lon": 112.45
+   }
+  },
+  {
+   "id": "kanishka-kushan",
+   "sortKey": 127,
+   "displayDate": "127 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "religion",
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Kanishka y el Imperio kushán",
+   "location": "Mathura",
+   "summary": "Desde el norte de la India hasta Asia Central, un imperio de cruce de caminos favorece el budismo y el comercio de la Ruta de la Seda.",
+   "context": "Desde el norte de la India hasta Asia Central, un imperio de cruce de caminos favorece el budismo y el comercio de la Ruta de la Seda.",
+   "keyTakeaway": "Por esas rutas el budismo viajó a China.",
+   "relatedEventIds": [
+    "silk-road",
+    "buddha"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "comercio",
+    "budismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mathura",
+    "lat": 27.49,
+    "lon": 77.67
    }
   },
   {
@@ -3005,10 +3436,11 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La reina Himiko envía embajadores a China",
    "location": "Yamato",
@@ -3092,7 +3524,8 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "science",
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -3186,10 +3619,11 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La corte de Yamato y las grandes tumbas",
    "location": "Yamato",
@@ -3232,7 +3666,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "middle-east"
@@ -3279,7 +3714,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -3327,7 +3763,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -3376,10 +3813,11 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "La era Gupta: matemática y el cero",
    "location": "Pataliputra (Patna)",
@@ -3387,7 +3825,9 @@
    "context": "Florecen la ciencia, la literatura y el arte. Los matemáticos indios desarrollan el sistema decimal con el cero.",
    "keyTakeaway": "Los números que usamos hoy nacieron en la India y llegaron a Europa a través de los árabes.",
    "relatedEventIds": [
-    "al-khwarizmi"
+    "al-khwarizmi",
+    "ajanta-caves",
+    "aryabhata"
    ],
    "media": {
     "imageUrl": "",
@@ -3420,7 +3860,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "middle-east"
@@ -3468,7 +3909,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -3517,7 +3959,8 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "religion",
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -3563,7 +4006,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -3611,7 +4055,8 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -3739,6 +4184,103 @@
    }
   },
   {
+   "id": "nalanda-university",
+   "sortKey": 427,
+   "displayDate": "427 d. C.",
+   "endSortKey": 1200,
+   "displayEndDate": "1200",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "religion",
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Nalanda, gran centro de estudios",
+   "location": "Nalanda",
+   "summary": "Un monasterio budista crece hasta convertirse en una universidad que atrae estudiantes de China, Corea y Asia Central.",
+   "context": "Un monasterio budista crece hasta convertirse en una universidad que atrae estudiantes de China, Corea y Asia Central.",
+   "keyTakeaway": "Funcionó unos siete siglos, mucho antes de las universidades europeas.",
+   "relatedEventIds": [
+    "buddha",
+    "university-of-bologna",
+    "harsha"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "ciencia",
+    "religión",
+    "budismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nalanda",
+    "lat": 25.14,
+    "lon": 85.44
+   }
+  },
+  {
+   "id": "ajanta-caves",
+   "sortKey": 460,
+   "displayDate": "460 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "religion",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Las pinturas de las cuevas de Ajanta",
+   "location": "Ajanta",
+   "summary": "En santuarios excavados en la roca, los artistas pintan escenas de las vidas de Buda.",
+   "context": "En santuarios excavados en la roca, los artistas pintan escenas de las vidas de Buda.",
+   "keyTakeaway": "Son una cumbre del arte indio antiguo.",
+   "relatedEventIds": [
+    "gupta-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "arte",
+    "budismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ajanta",
+    "lat": 20.55,
+    "lon": 75.7
+   }
+  },
+  {
    "id": "fall-of-western-rome",
    "sortKey": 476,
    "displayDate": "476 d. C.",
@@ -3747,7 +4289,7 @@
    "isApproximate": false,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "greco-roman"
    ],
    "regionIds": [
     "europe"
@@ -3796,7 +4338,7 @@
    "isApproximate": true,
    "eraId": "roman",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -3833,6 +4375,53 @@
    }
   },
   {
+   "id": "aryabhata",
+   "sortKey": 499,
+   "displayDate": "499 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Aryabhata, matemática y astronomía",
+   "location": "Pataliputra (Patna)",
+   "summary": "A los 23 años escribe un tratado con un valor muy preciso de pi y sostiene que la Tierra gira sobre su eje.",
+   "context": "A los 23 años escribe un tratado con un valor muy preciso de pi y sostiene que la Tierra gira sobre su eje.",
+   "keyTakeaway": "El primer satélite de la India llevó su nombre.",
+   "relatedEventIds": [
+    "gupta-empire",
+    "brahmagupta-zero"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "ciencia",
+    "matemática"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pataliputra",
+    "lat": 25.61,
+    "lon": 85.14
+   }
+  },
+  {
    "id": "tiwanaku",
    "sortKey": 500,
    "displayDate": "500 d. C.",
@@ -3841,7 +4430,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -3928,7 +4517,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -3972,7 +4561,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -4017,7 +4606,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -4063,10 +4652,11 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El budismo llega a Japón",
    "location": "Yamato",
@@ -4153,10 +4743,12 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion",
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Los Diecisiete Artículos del príncipe Shotoku",
    "location": "Nara",
@@ -4188,6 +4780,52 @@
     "id": "nara",
     "lat": 34.69,
     "lon": 135.8
+   }
+  },
+  {
+   "id": "harsha",
+   "sortKey": 606,
+   "displayDate": "606",
+   "endSortKey": 647,
+   "displayEndDate": "647",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "El emperador Harsha",
+   "location": "Kannauj",
+   "summary": "Une gran parte del norte de la India y protege a los sabios.",
+   "context": "Une gran parte del norte de la India y protege a los sabios. El peregrino chino Xuanzang describe su reino.",
+   "keyTakeaway": "Después de él el norte volvió a fragmentarse.",
+   "relatedEventIds": [
+    "nalanda-university"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kannauj",
+    "lat": 27.05,
+    "lon": 79.92
    }
   },
   {
@@ -4245,7 +4883,8 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per",
+    "religion"
    ],
    "regionIds": [
     "africa",
@@ -4292,10 +4931,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La dinastía Tang",
    "location": "Chang'an (Xi'an)",
@@ -4374,6 +5014,53 @@
     "id": "mecca",
     "lat": 21.42,
     "lon": 39.83
+   }
+  },
+  {
+   "id": "brahmagupta-zero",
+   "sortKey": 628,
+   "displayDate": "628",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Brahmagupta da reglas para el cero",
+   "location": "Kannauj",
+   "summary": "Su tratado considera al cero un número y explica cómo operar con él y con cantidades negativas.",
+   "context": "Su tratado considera al cero un número y explica cómo operar con él y con cantidades negativas.",
+   "keyTakeaway": "Los números indios llegaron a Europa a través de los árabes.",
+   "relatedEventIds": [
+    "aryabhata",
+    "al-khwarizmi"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "ciencia",
+    "matemática"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kannauj",
+    "lat": 27.05,
+    "lon": 79.92
    }
   },
   {
@@ -4524,10 +5211,12 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics",
+    "economy"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La reforma Taika",
    "location": "Yamato",
@@ -4710,10 +5399,12 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion",
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Nara, la primera capital estable",
    "location": "Nara",
@@ -4985,7 +5676,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -5030,10 +5721,12 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics",
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Heian-kyo (Kioto), nueva capital",
    "location": "Kioto",
@@ -5077,7 +5770,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -5127,7 +5821,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -5163,6 +5857,54 @@
    }
   },
   {
+   "id": "adi-shankara",
+   "sortKey": 800,
+   "displayDate": "800",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "religion",
+    "art"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Adi Shankara y el advaita",
+   "location": "Kerala",
+   "summary": "Un filósofo del sur enseña que el yo individual y la realidad última no son dos.",
+   "context": "Un filósofo del sur enseña que el yo individual y la realidad última no son dos.",
+   "keyTakeaway": "Dio al hinduismo una de sus escuelas más influyentes.",
+   "relatedEventIds": [
+    "upanishads"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "hinduismo",
+    "ideas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kerala",
+    "lat": 10.17,
+    "lon": 76.43
+   }
+  },
+  {
    "id": "al-khwarizmi",
    "sortKey": 820,
    "displayDate": "820",
@@ -5183,7 +5925,8 @@
    "keyTakeaway": "El álgebra, el algoritmo y la difusión de los números indios vienen de este mundo.",
    "relatedEventIds": [
     "house-of-wisdom",
-    "gupta-empire"
+    "gupta-empire",
+    "brahmagupta-zero"
    ],
    "media": {
     "imageUrl": "",
@@ -5263,7 +6006,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -5307,10 +6050,11 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rúrik y los orígenes de la Rus",
    "location": "Nóvgorod",
@@ -5446,7 +6190,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -5491,7 +6235,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per"
    ],
    "regionIds": [
     "africa",
@@ -5537,7 +6281,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -5575,6 +6319,53 @@
    }
   },
   {
+   "id": "mahmud-of-ghazni",
+   "sortKey": 1001,
+   "displayDate": "1001",
+   "endSortKey": 1027,
+   "displayEndDate": "1027",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per",
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Las incursiones de Mahmud de Gazni",
+   "location": "Somnath",
+   "summary": "Desde Afganistán lanza repetidas campañas sobre el norte de la India y saquea templos muy ricos, entre ellos Somnath.",
+   "context": "Desde Afganistán lanza repetidas campañas sobre el norte de la India y saquea templos muy ricos, entre ellos Somnath.",
+   "keyTakeaway": "Abrieron el camino a las dinastías musulmanas posteriores.",
+   "relatedEventIds": [
+    "delhi-sultanate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "guerra",
+    "islam"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "somnath",
+    "lat": 20.89,
+    "lon": 70.4
+   }
+  },
+  {
    "id": "tale-of-genji",
    "sortKey": 1008,
    "displayDate": "1008",
@@ -5583,10 +6374,11 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Murasaki Shikibu escribe el Genji Monogatari",
    "location": "Kioto",
@@ -5627,10 +6419,12 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics",
+    "art"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Yaroslav el Sabio",
    "location": "Kiev",
@@ -5709,6 +6503,53 @@
    }
   },
   {
+   "id": "chola-expedition",
+   "sortKey": 1025,
+   "displayDate": "1025",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "war",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Los chola dominan los mares",
+   "location": "Thanjavur",
+   "summary": "El reino tamil de Rajendra I envía una flota contra Srivijaya, en las actuales Indonesia y Malasia.",
+   "context": "El reino tamil de Rajendra I envía una flota contra Srivijaya, en las actuales Indonesia y Malasia.",
+   "keyTakeaway": "El sur de la India fue una potencia naval y comercial del océano Índico.",
+   "relatedEventIds": [
+    "angkor-wat"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "guerra",
+    "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "thanjavur",
+    "lat": 10.79,
+    "lon": 79.14
+   }
+  },
+  {
    "id": "song-inventions",
    "sortKey": 1040,
    "displayDate": "1040",
@@ -5717,10 +6558,11 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La China Song: tipos móviles y pólvora",
    "location": "Kaifeng",
@@ -5762,7 +6604,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -5805,7 +6647,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "greco-roman",
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -5853,7 +6696,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -5897,7 +6740,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per"
    ],
    "regionIds": [
     "africa",
@@ -5942,7 +6785,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -5988,7 +6831,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "europe"
@@ -6000,7 +6843,8 @@
    "keyTakeaway": "La universidad, con sus títulos y facultades, es un invento medieval.",
    "relatedEventIds": [
     "justinian-code",
-    "aquinas"
+    "aquinas",
+    "nalanda-university"
    ],
    "media": {
     "imageUrl": "",
@@ -6033,7 +6877,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe",
@@ -6171,7 +7015,8 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per",
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -6313,7 +7158,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
     "europe"
@@ -6355,10 +7200,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Moscú aparece en las crónicas",
    "location": "Moscú",
@@ -6399,7 +7245,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
     "asia"
@@ -6409,7 +7255,9 @@
    "summary": "El Imperio jemer construye un templo gigantesco, primero hindú y después budista.",
    "context": "El Imperio jemer construye un templo gigantesco, primero hindú y después budista.",
    "keyTakeaway": "El sudeste asiático tuvo sus propias grandes potencias, con influencias de la India.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "chola-expedition"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -6441,10 +7289,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El primer shogunato: Kamakura",
    "location": "Kamakura",
@@ -6533,7 +7382,8 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion",
+    "art"
    ],
    "regionIds": [
     "africa"
@@ -6578,7 +7428,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -6623,7 +7473,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "asia"
@@ -6669,10 +7519,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "El Sultanato de Delhi",
    "location": "Delhi",
@@ -6680,7 +7531,9 @@
    "context": "Dinastías musulmanas de origen centroasiático gobiernan buena parte del norte de la India.",
    "keyTakeaway": "Las culturas hindú y musulmana empezaron una convivencia larga y compleja.",
    "relatedEventIds": [
-    "mughal-empire"
+    "mughal-empire",
+    "mahmud-of-ghazni",
+    "vijayanagara"
    ],
    "media": {
     "imageUrl": "",
@@ -6713,7 +7566,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -6758,7 +7611,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -6804,10 +7657,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Los mongoles conquistan la Rus",
    "location": "Kiev",
@@ -6851,10 +7705,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Alejandro Nevski y la batalla del hielo",
    "location": "Lago Peipus",
@@ -6988,7 +7843,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "europe",
@@ -7038,10 +7893,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "Kublai Kan funda la dinastía Yuan",
    "location": "Pekín",
@@ -7085,7 +7941,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -7130,10 +7986,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Japón rechaza las invasiones mongolas",
    "location": "Fukuoka",
@@ -7176,7 +8033,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -7263,7 +8120,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -7308,7 +8165,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -7352,7 +8209,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per",
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -7398,7 +8256,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -7443,7 +8301,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per",
+    "science"
    ],
    "regionIds": [
     "africa",
@@ -7490,10 +8349,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El shogunato Ashikaga",
    "location": "Kioto",
@@ -7528,6 +8388,55 @@
    }
   },
   {
+   "id": "vijayanagara",
+   "sortKey": 1336,
+   "displayDate": "1336",
+   "endSortKey": 1646,
+   "displayEndDate": "1646",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "religion",
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "El Imperio de Vijayanagara",
+   "location": "Vijayanagara (Hampi)",
+   "summary": "En el sur surge un Estado hindú cuya capital asombra a viajeros persas y portugueses.",
+   "context": "En el sur surge un Estado hindú cuya capital asombra a viajeros persas y portugueses.",
+   "keyTakeaway": "Dominó el Decán hasta su derrota en 1565.",
+   "relatedEventIds": [
+    "delhi-sultanate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "hinduismo",
+    "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hampi",
+    "lat": 15.33,
+    "lon": 76.46
+   }
+  },
+  {
    "id": "hundred-years-war",
    "sortKey": 1337,
    "displayDate": "1337",
@@ -7536,7 +8445,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -7581,7 +8490,9 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion",
+    "economy",
+    "society"
    ],
    "regionIds": [
     "europe"
@@ -7629,10 +8540,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La dinastía Ming",
    "location": "Nankín",
@@ -7675,7 +8587,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per",
+    "art"
    ],
    "regionIds": [
     "africa"
@@ -7720,10 +8633,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La batalla de Kulikovo",
    "location": "Kulikovo",
@@ -7765,10 +8679,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "Las flotas del almirante Zheng He",
    "location": "Nankín",
@@ -7811,7 +8726,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -7855,7 +8770,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -7902,7 +8817,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "asia"
@@ -7946,7 +8861,7 @@
    "isApproximate": true,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "europe"
@@ -7995,7 +8910,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe",
@@ -8041,10 +8956,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La guerra Onin y la era de los Estados en guerra",
    "location": "Kioto",
@@ -8087,7 +9003,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "per",
+    "economy"
    ],
    "regionIds": [
     "africa"
@@ -8133,7 +9050,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -8178,10 +9095,11 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Moscú se libera de la Horda",
    "location": "Río Ugra",
@@ -8224,7 +9142,8 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "religion",
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -8317,7 +9236,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "americas",
@@ -8416,7 +9335,7 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe",
@@ -8462,12 +9381,14 @@
    "isApproximate": false,
    "eraId": "medieval",
    "categoryIds": [
-    "rom"
+    "science",
+    "economy"
    ],
    "regionIds": [
     "asia",
     "europe",
-    "africa"
+    "africa",
+    "india"
    ],
    "title": "Vasco da Gama llega a la India por mar",
    "location": "Calicut",
@@ -8505,6 +9426,52 @@
    }
   },
   {
+   "id": "guru-nanak",
+   "sortKey": 1499,
+   "displayDate": "1499",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "religion"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Guru Nanak y el nacimiento del sijismo",
+   "location": "Amritsar",
+   "summary": "Predica un Dios único y la igualdad entre las personas, por encima de las castas y de la división entre hindúes y musulmanes.",
+   "context": "Predica un Dios único y la igualdad entre las personas, por encima de las castas y de la división entre hindúes y musulmanes.",
+   "keyTakeaway": "Hoy hay más de veinte millones de sijs.",
+   "relatedEventIds": [
+    "khalsa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "sijismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "amritsar",
+    "lat": 31.62,
+    "lon": 74.88
+   }
+  },
+  {
    "id": "cabral-brazil",
    "sortKey": 1500,
    "displayDate": "1500",
@@ -8513,7 +9480,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "americas",
@@ -8560,7 +9527,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
     "europe"
@@ -8605,10 +9572,12 @@
    "isApproximate": true,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Moscú, la Tercera Roma",
    "location": "Moscú",
@@ -8737,7 +9706,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion",
+    "science"
    ],
    "regionIds": [
     "europe"
@@ -8788,7 +9758,7 @@
    "isApproximate": true,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "africa",
@@ -8837,7 +9807,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "europe",
@@ -8882,7 +9852,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -8930,7 +9900,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -8976,10 +9946,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "Babur funda el Imperio mogol",
    "location": "Delhi",
@@ -8989,7 +9960,8 @@
    "relatedEventIds": [
     "taj-mahal",
     "plassey",
-    "delhi-sultanate"
+    "delhi-sultanate",
+    "akbar"
    ],
    "media": {
     "imageUrl": "",
@@ -9070,7 +10042,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -9116,7 +10088,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -9206,11 +10178,13 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "economy"
    ],
    "regionIds": [
     "asia",
-    "europe"
+    "europe",
+    "japan"
    ],
    "title": "Llegan los portugueses con armas de fuego",
    "location": "Tanegashima",
@@ -9253,7 +10227,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "europe"
@@ -9296,7 +10270,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "economy",
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -9341,10 +10316,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Iván el Terrible, primer zar",
    "location": "Moscú",
@@ -9388,10 +10364,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Francisco Javier lleva el cristianismo a Japón",
    "location": "Kagoshima",
@@ -9434,10 +10411,12 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rusia toma Kazán",
    "location": "Kazán",
@@ -9525,7 +10504,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -9563,6 +10542,56 @@
    }
   },
   {
+   "id": "akbar",
+   "sortKey": 1556,
+   "displayDate": "1556",
+   "endSortKey": 1605,
+   "displayEndDate": "1605",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "religion",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Akbar el Grande",
+   "location": "Agra",
+   "summary": "Expande enormemente el Imperio mogol, suma hindúes al gobierno y elimina el impuesto a los no musulmanes.",
+   "context": "Expande enormemente el Imperio mogol, suma hindúes al gobierno y elimina el impuesto a los no musulmanes.",
+   "keyTakeaway": "Se lo recuerda por los debates entre religiones en su corte.",
+   "relatedEventIds": [
+    "mughal-empire",
+    "taj-mahal",
+    "aurangzeb"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "política",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "agra",
+    "lat": 27.18,
+    "lon": 78.04
+   }
+  },
+  {
    "id": "lepanto",
    "sortKey": 1571,
    "displayDate": "1571",
@@ -9571,7 +10600,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe",
@@ -9661,10 +10690,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "Se funda definitivamente Buenos Aires",
    "location": "Buenos Aires",
@@ -9705,11 +10735,13 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics",
+    "science"
    ],
    "regionIds": [
     "asia",
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Comienza la conquista de Siberia",
    "location": "Siberia occidental",
@@ -9752,7 +10784,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -9796,10 +10828,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Hideyoshi unifica Japón",
    "location": "Osaka",
@@ -9843,7 +10876,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "africa"
@@ -9887,10 +10920,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Japón invade Corea",
    "location": "Seúl",
@@ -9932,10 +10966,12 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "El Período Tumultuoso",
    "location": "Moscú",
@@ -9978,10 +11014,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La batalla de Sekigahara",
    "location": "Sekigahara",
@@ -10016,6 +11053,56 @@
    }
   },
   {
+   "id": "east-india-company",
+   "sortKey": 1600,
+   "displayDate": "1600",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "politics",
+    "economy"
+   ],
+   "regionIds": [
+    "europe",
+    "asia",
+    "india"
+   ],
+   "title": "Nace la Compañía de las Indias Orientales",
+   "location": "Londres",
+   "summary": "Isabel I concede a un grupo de comerciantes el monopolio del comercio con Asia.",
+   "context": "Isabel I concede a un grupo de comerciantes el monopolio del comercio con Asia.",
+   "keyTakeaway": "Una empresa con accionistas terminó gobernando la India con ejército propio.",
+   "relatedEventIds": [
+    "plassey",
+    "british-raj"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "comercio",
+    "colonialismo",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
    "id": "tokugawa-japan",
    "sortKey": 1603,
    "displayDate": "1603",
@@ -10024,10 +11111,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El Japón de los Tokugawa",
    "location": "Tokio",
@@ -10071,7 +11159,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
     "europe"
@@ -10115,7 +11203,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "americas"
@@ -10161,7 +11249,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "americas"
@@ -10205,10 +11293,12 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion",
+    "society"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "Las misiones jesuíticas guaraníes",
    "location": "Misiones",
@@ -10249,10 +11339,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Los Romanov llegan al trono",
    "location": "Moscú",
@@ -10294,7 +11385,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion",
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -10339,7 +11431,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
     "americas"
@@ -10384,7 +11476,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -10428,10 +11520,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "Se construye el Taj Mahal",
    "location": "Agra",
@@ -10439,7 +11532,8 @@
    "context": "Shah Jahan levanta un mausoleo para su esposa Mumtaz Mahal.",
    "keyTakeaway": "Resume la fusión de arte persa e indio de la corte mogola.",
    "relatedEventIds": [
-    "mughal-empire"
+    "mughal-empire",
+    "akbar"
    ],
    "media": {
     "imageUrl": "",
@@ -10562,10 +11656,12 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics",
+    "economy"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Japón cierra sus puertas",
    "location": "Nagasaki",
@@ -10609,10 +11705,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La dinastía Qing",
    "location": "Pekín",
@@ -10698,7 +11795,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -10744,7 +11842,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -10790,10 +11888,11 @@
    "isApproximate": true,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "religion"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "El cisma de los viejos creyentes",
    "location": "Moscú",
@@ -10873,6 +11972,102 @@
    }
   },
   {
+   "id": "aurangzeb",
+   "sortKey": 1658,
+   "displayDate": "1658",
+   "endSortKey": 1707,
+   "displayEndDate": "1707",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Aurangzeb llega al trono",
+   "location": "Delhi",
+   "summary": "El Imperio mogol alcanza su máximo tamaño, con una política religiosa más estricta y costosas guerras en el sur.",
+   "context": "El Imperio mogol alcanza su máximo tamaño, con una política religiosa más estricta y costosas guerras en el sur.",
+   "keyTakeaway": "Tras su muerte, en 1707, el imperio empezó a desarmarse.",
+   "relatedEventIds": [
+    "akbar",
+    "shivaji",
+    "khalsa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
+   "id": "shivaji",
+   "sortKey": 1674,
+   "displayDate": "1674",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Shivaji y los marathas",
+   "location": "Raigad",
+   "summary": "Shivaji se corona rey de un Estado maratha nacido en la resistencia al poder mogol.",
+   "context": "Shivaji se corona rey de un Estado maratha nacido en la resistencia al poder mogol.",
+   "keyTakeaway": "Los marathas fueron la principal potencia india del siglo XVIII.",
+   "relatedEventIds": [
+    "aurangzeb"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "imperio",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "raigad",
+    "lat": 18.23,
+    "lon": 73.44
+   }
+  },
+  {
    "id": "siege-of-vienna-1683",
    "sortKey": 1683,
    "displayDate": "1683",
@@ -10881,7 +12076,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe",
@@ -10977,7 +12173,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -11022,10 +12218,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Basho y el arte del haiku",
    "location": "Tokio",
@@ -11059,6 +12256,53 @@
    }
   },
   {
+   "id": "khalsa",
+   "sortKey": 1699,
+   "displayDate": "1699",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "religion"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Guru Gobind Singh funda la Khalsa",
+   "location": "Anandpur Sahib",
+   "summary": "El décimo guru sij crea una comunidad de iniciados, con reglas y símbolos propios.",
+   "context": "El décimo guru sij crea una comunidad de iniciados, con reglas y símbolos propios.",
+   "keyTakeaway": "Dio al sijismo la identidad que conserva hoy.",
+   "relatedEventIds": [
+    "guru-nanak",
+    "aurangzeb"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "religión",
+    "sijismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "anandpur",
+    "lat": 31.24,
+    "lon": 76.5
+   }
+  },
+  {
    "id": "spanish-succession",
    "sortKey": 1701,
    "displayDate": "1701",
@@ -11067,7 +12311,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -11112,10 +12357,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Pedro el Grande funda San Petersburgo",
    "location": "San Petersburgo",
@@ -11157,10 +12403,12 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Poltava: Rusia derrota a Suecia",
    "location": "Poltava",
@@ -11202,7 +12450,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -11292,10 +12540,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "Plassey: la Compañía de las Indias toma Bengala",
    "location": "Plassey",
@@ -11304,7 +12553,8 @@
    "keyTakeaway": "El dominio colonial de la India empezó en manos de una empresa privada.",
    "relatedEventIds": [
     "indian-rebellion-1857",
-    "mughal-empire"
+    "mughal-empire",
+    "east-india-company"
    ],
    "media": {
     "imageUrl": "",
@@ -11385,10 +12635,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Catalina la Grande",
    "location": "San Petersburgo",
@@ -11433,7 +12684,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "science",
+    "economy"
    ],
    "regionIds": [
     "europe"
@@ -11520,10 +12772,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Los repartos de Polonia",
    "location": "Varsovia",
@@ -11565,10 +12818,11 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La rebelión de Pugachov",
    "location": "Oremburgo",
@@ -11610,7 +12864,9 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "art",
+    "economy"
    ],
    "regionIds": [
     "americas"
@@ -11661,7 +12917,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -11750,7 +13007,8 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics",
+    "society"
    ],
    "regionIds": [
     "europe"
@@ -11795,10 +13053,12 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rusia anexa Crimea",
    "location": "Sebastopol",
@@ -11842,7 +13102,7 @@
    "isApproximate": false,
    "eraId": "modern",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "americas"
@@ -11887,7 +13147,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -11980,7 +13240,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -12025,7 +13286,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "americas"
@@ -12070,7 +13331,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -12118,10 +13380,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La independencia de Hispanoamérica",
    "location": "Buenos Aires",
@@ -12166,10 +13429,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La Revolución de Mayo",
    "location": "Buenos Aires",
@@ -12213,10 +13477,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Napoleón invade Rusia",
    "location": "Moscú",
@@ -12260,7 +13525,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -12305,10 +13571,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La Argentina declara su independencia",
    "location": "Tucumán",
@@ -12351,7 +13618,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "africa"
@@ -12395,10 +13662,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "San Martín cruza los Andes",
    "location": "Mendoza",
@@ -12441,7 +13709,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -12487,7 +13755,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "americas"
@@ -12532,10 +13800,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La revuelta de los decembristas",
    "location": "San Petersburgo",
@@ -12577,10 +13847,11 @@
    "isApproximate": true,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La gran ola de Hokusai",
    "location": "Tokio",
@@ -12622,10 +13893,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "La Primera Guerra del Opio",
    "location": "Cantón",
@@ -12711,7 +13984,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -12803,7 +14076,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "society"
    ],
    "regionIds": [
     "europe"
@@ -12848,11 +14122,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "asia",
-    "americas"
+    "americas",
+    "japan"
    ],
    "title": "Los barcos negros del comodoro Perry",
    "location": "Bahía de Uraga",
@@ -12894,10 +14169,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La guerra de Crimea",
    "location": "Sebastopol",
@@ -12940,10 +14216,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "La rebelión de 1857 en la India",
    "location": "Meerut",
@@ -12952,7 +14229,8 @@
    "keyTakeaway": "En la India se la recuerda como una temprana lucha por la independencia.",
    "relatedEventIds": [
     "india-independence",
-    "plassey"
+    "plassey",
+    "british-raj"
    ],
    "media": {
     "imageUrl": "",
@@ -12974,6 +14252,56 @@
     "id": "meerut",
     "lat": 28.98,
     "lon": 77.71
+   }
+  },
+  {
+   "id": "british-raj",
+   "sortKey": 1858,
+   "displayDate": "1858",
+   "endSortKey": 1947,
+   "displayEndDate": "1947",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La India pasa a la Corona británica",
+   "location": "Bombay",
+   "summary": "Tras la rebelión de 1857 se desplaza a la Compañía y el gobierno de Londres manda en forma directa.",
+   "context": "Tras la rebelión de 1857 se desplaza a la Compañía y el gobierno de Londres manda en forma directa.",
+   "keyTakeaway": "Es el Raj británico, que duró hasta 1947.",
+   "relatedEventIds": [
+    "indian-rebellion-1857",
+    "indian-national-congress",
+    "india-independence",
+    "east-india-company",
+    "amritsar-massacre"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "colonialismo",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mumbai",
+    "lat": 19.08,
+    "lon": 72.88
    }
   },
   {
@@ -13029,7 +14357,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -13076,7 +14405,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -13120,10 +14449,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy",
+    "society"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rusia libera a los siervos",
    "location": "San Petersburgo",
@@ -13167,10 +14498,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La guerra del Paraguay",
    "location": "Asunción",
@@ -13210,7 +14542,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -13255,11 +14587,13 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics",
+    "economy"
    ],
    "regionIds": [
     "americas",
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rusia vende Alaska",
    "location": "Sitka, Alaska",
@@ -13301,10 +14635,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La Restauración Meiji en Japón",
    "location": "Tokio",
@@ -13348,7 +14683,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "africa",
@@ -13395,10 +14730,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "art"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Tolstói completa Guerra y paz",
    "location": "Moscú",
@@ -13440,10 +14776,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La tabla periódica de Mendeléiev",
    "location": "San Petersburgo",
@@ -13484,7 +14821,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -13530,7 +14867,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "americas"
@@ -13574,10 +14911,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La gran inmigración europea",
    "location": "Buenos Aires",
@@ -13617,10 +14955,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "religion",
+    "art"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Los hermanos Karamázov, de Dostoievski",
    "location": "San Petersburgo",
@@ -13706,10 +15046,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Asesinan a Alejandro II",
    "location": "San Petersburgo",
@@ -13797,7 +15138,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "africa",
@@ -13836,6 +15177,54 @@
    }
   },
   {
+   "id": "indian-national-congress",
+   "sortKey": 1885,
+   "displayDate": "1885",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "politics"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "El Congreso Nacional Indio",
+   "location": "Bombay",
+   "summary": "Delegados se reúnen para pedir más participación en el gobierno.",
+   "context": "Delegados se reúnen para pedir más participación en el gobierno.",
+   "keyTakeaway": "Se convirtió en el gran movimiento por la independencia.",
+   "relatedEventIds": [
+    "british-raj",
+    "salt-march"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "independencia",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mumbai",
+    "lat": 19.08,
+    "lon": 72.88
+   }
+  },
+  {
    "id": "brazil-abolition",
    "sortKey": 1888,
    "displayDate": "1888",
@@ -13844,7 +15233,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -13890,11 +15279,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "europe",
-    "asia"
+    "asia",
+    "russia"
    ],
    "title": "El ferrocarril Transiberiano",
    "location": "Vladivostok",
@@ -13936,7 +15326,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [],
    "title": "Nueva Zelanda aprueba el voto femenino",
@@ -14021,10 +15411,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china",
+    "japan"
    ],
    "title": "Japón derrota a China",
    "location": "Pekín",
@@ -14066,7 +15458,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -14112,7 +15505,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas",
@@ -14159,7 +15552,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -14205,7 +15599,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "americas"
@@ -14249,11 +15643,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "asia",
-    "europe"
+    "europe",
+    "japan"
    ],
    "title": "Japón derrota a Rusia",
    "location": "Estrecho de Tsushima",
@@ -14343,10 +15738,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "El Domingo Sangriento y la revolución de 1905",
    "location": "San Petersburgo",
@@ -14389,7 +15786,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -14431,10 +15828,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Japón anexa Corea",
    "location": "Seúl",
@@ -14475,10 +15873,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "Termina el imperio: la República de China",
    "location": "Nankín",
@@ -14520,10 +15919,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La ley Sáenz Peña: voto secreto y obligatorio",
    "location": "Buenos Aires",
@@ -14565,7 +15965,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "europe",
@@ -14615,7 +16016,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "americas"
@@ -14708,10 +16109,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La Revolución rusa",
    "location": "San Petersburgo",
@@ -14759,7 +16161,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "europe"
@@ -14805,10 +16207,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La guerra civil rusa",
    "location": "Moscú",
@@ -14843,6 +16246,54 @@
    }
   },
   {
+   "id": "amritsar-massacre",
+   "sortKey": 1919,
+   "displayDate": "1919",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La masacre de Amritsar",
+   "location": "Amritsar",
+   "summary": "Tropas británicas disparan contra una multitud desarmada encerrada en un jardín y matan a cientos de personas.",
+   "context": "Tropas británicas disparan contra una multitud desarmada encerrada en un jardín y matan a cientos de personas.",
+   "keyTakeaway": "Volvió contra el dominio británico a muchos moderados.",
+   "relatedEventIds": [
+    "salt-march",
+    "british-raj"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "colonialismo",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "amritsar",
+    "lat": 31.62,
+    "lon": 74.88
+   }
+  },
+  {
    "id": "ussr-founded",
    "sortKey": 1922,
    "displayDate": "1922",
@@ -14851,10 +16302,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Nace la Unión Soviética",
    "location": "Moscú",
@@ -14899,10 +16351,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El gran terremoto de Kanto",
    "location": "Tokio",
@@ -14941,10 +16394,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Planes quinquenales y colectivización",
    "location": "Moscú",
@@ -14988,7 +16442,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "americas",
@@ -15036,10 +16490,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "La Marcha de la Sal de Gandhi",
    "location": "Dandi",
@@ -15047,7 +16502,10 @@
    "context": "Gandhi camina hasta el mar para fabricar sal y desafía el monopolio británico.",
    "keyTakeaway": "La desobediencia civil no violenta mostró al mundo su fuerza política.",
    "relatedEventIds": [
-    "india-independence"
+    "india-independence",
+    "indian-national-congress",
+    "amritsar-massacre",
+    "gandhi-assassinated"
    ],
    "media": {
     "imageUrl": "",
@@ -15080,10 +16538,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Japón ocupa Manchuria",
    "location": "Mukden (Shenyang)",
@@ -15125,10 +16585,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La gran hambruna y el Holodomor",
    "location": "Kiev",
@@ -15216,7 +16677,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "americas"
@@ -15261,7 +16722,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "africa",
@@ -15308,10 +16770,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La Gran Purga",
    "location": "Moscú",
@@ -15354,10 +16817,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china",
+    "japan"
    ],
    "title": "Guerra total contra China",
    "location": "Nankín",
@@ -15400,7 +16865,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "jud",
+    "war"
    ],
    "regionIds": [
     "europe",
@@ -15459,10 +16925,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "El pacto entre Hitler y Stalin",
    "location": "Moscú",
@@ -15549,11 +17016,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "asia",
-    "americas"
+    "americas",
+    "japan"
    ],
    "title": "El ataque a Pearl Harbor",
    "location": "Pearl Harbor",
@@ -15596,10 +17064,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Alemania invade la Unión Soviética",
    "location": "Moscú",
@@ -15689,10 +17158,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La batalla de Stalingrado",
    "location": "Stalingrado (Volgogrado)",
@@ -15735,10 +17205,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "science"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La bomba atómica sobre Hiroshima",
    "location": "Hiroshima",
@@ -15751,7 +17223,8 @@
     "einstein-1905",
     "pearl-harbor",
     "japan-constitution-1947",
-    "cuban-missile-crisis"
+    "cuban-missile-crisis",
+    "india-nuclear-test"
    ],
    "media": {
     "imageUrl": "",
@@ -15784,7 +17257,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics",
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -15829,10 +17303,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "Perón llega a la presidencia",
    "location": "Buenos Aires",
@@ -15871,10 +17346,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "india"
    ],
    "title": "La India se independiza",
    "location": "Delhi",
@@ -15884,7 +17360,10 @@
    "relatedEventIds": [
     "world-war-two",
     "indian-rebellion-1857",
-    "salt-march"
+    "british-raj",
+    "salt-march",
+    "partition-of-india",
+    "india-constitution"
    ],
    "media": {
     "imageUrl": "",
@@ -15917,12 +17396,13 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe",
     "americas",
-    "asia"
+    "asia",
+    "russia"
    ],
    "title": "La Guerra Fría",
    "location": "Moscú",
@@ -15976,10 +17456,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "La nueva constitución de Japón",
    "location": "Tokio",
@@ -16010,6 +17491,56 @@
     "id": "tokyo",
     "lat": 35.68,
     "lon": 139.69
+   }
+  },
+  {
+   "id": "partition-of-india",
+   "sortKey": 1947,
+   "displayDate": "1947",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La partición entre India y Pakistán",
+   "location": "Punyab",
+   "summary": "La frontera trazada según la religión provoca el desplazamiento de más de diez millones de personas y una violencia terrible.",
+   "context": "La frontera trazada según la religión provoca el desplazamiento de más de diez millones de personas y una violencia terrible.",
+   "keyTakeaway": "La rivalidad nacida entonces continúa, con Cachemira en el centro.",
+   "relatedEventIds": [
+    "india-independence",
+    "gandhi-assassinated",
+    "bangladesh-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "independencia",
+    "guerra",
+    "migración"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "punjab",
+    "lat": 31.55,
+    "lon": 74.34
    }
   },
   {
@@ -16069,7 +17600,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "africa"
@@ -16107,6 +17638,55 @@
    }
   },
   {
+   "id": "gandhi-assassinated",
+   "sortKey": 1948,
+   "displayDate": "1948",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Asesinan a Gandhi",
+   "location": "Delhi",
+   "summary": "Un nacionalista hindú lo mata a tiros por considerarlo demasiado conciliador con los musulmanes.",
+   "context": "Un nacionalista hindú lo mata a tiros por considerarlo demasiado conciliador con los musulmanes.",
+   "keyTakeaway": "Su método de la no violencia inspiró movimientos en todo el mundo.",
+   "relatedEventIds": [
+    "partition-of-india",
+    "salt-march",
+    "civil-rights-march"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "política",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
    "id": "china-1949",
    "sortKey": 1949,
    "displayDate": "1949",
@@ -16115,10 +17695,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "Se proclama la República Popular China",
    "location": "Pekín",
@@ -16163,7 +17744,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "asia"
@@ -16199,6 +17780,54 @@
    }
   },
   {
+   "id": "india-constitution",
+   "sortKey": 1950,
+   "displayDate": "1950",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La India se convierte en república",
+   "location": "Delhi",
+   "summary": "La constitución, cuya comisión redactora presidió B.",
+   "context": "La constitución, cuya comisión redactora presidió B. R. Ambedkar, suprime la intocabilidad y establece el voto universal.",
+   "keyTakeaway": "Creó la democracia más grande del mundo.",
+   "relatedEventIds": [
+    "india-independence",
+    "green-revolution-india"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "democracia",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
    "id": "vietnam-war",
    "sortKey": 1955,
    "displayDate": "1955",
@@ -16207,7 +17836,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "asia"
@@ -16251,10 +17880,11 @@
    "isApproximate": true,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "El milagro económico japonés",
    "location": "Tokio",
@@ -16297,7 +17927,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "africa",
@@ -16344,10 +17974,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Jrushchov denuncia a Stalin",
    "location": "Moscú",
@@ -16390,7 +18021,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -16435,11 +18067,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "europe",
-    "asia"
+    "asia",
+    "russia"
    ],
    "title": "Sputnik, el primer satélite",
    "location": "Baikonur",
@@ -16449,7 +18082,8 @@
    "relatedEventIds": [
     "gagarin",
     "cold-war",
-    "moon-landing"
+    "moon-landing",
+    "chandrayaan-3"
    ],
    "media": {
     "imageUrl": "",
@@ -16483,7 +18117,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -16528,7 +18162,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -16576,7 +18211,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "fil"
+    "fil",
+    "jud"
    ],
    "regionIds": [
     "middle-east"
@@ -16621,11 +18257,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "europe",
-    "asia"
+    "asia",
+    "russia"
    ],
    "title": "Gagarin, el primer ser humano en el espacio",
    "location": "Baikonur",
@@ -16668,7 +18305,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "science"
    ],
    "regionIds": [
     "americas"
@@ -16714,7 +18352,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -16760,7 +18399,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "americas"
@@ -16771,7 +18410,8 @@
    "context": "En la Marcha sobre Washington, King pronuncia su discurso \"Tengo un sueño\". En 1964 y 1965 llegan las leyes de derechos civiles.",
    "keyTakeaway": "La lucha no violenta desmanteló la segregación legal.",
    "relatedEventIds": [
-    "us-civil-war"
+    "us-civil-war",
+    "gandhi-assassinated"
    ],
    "media": {
     "imageUrl": "",
@@ -16794,6 +18434,53 @@
     "id": "washington",
     "lat": 38.9,
     "lon": -77.04
+   }
+  },
+  {
+   "id": "green-revolution-india",
+   "sortKey": 1965,
+   "displayDate": "1965",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "science",
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La Revolución Verde en la India",
+   "location": "Punyab",
+   "summary": "Nuevas semillas, riego y fertilizantes aumentan mucho las cosechas de trigo y arroz.",
+   "context": "Nuevas semillas, riego y fertilizantes aumentan mucho las cosechas de trigo y arroz.",
+   "keyTakeaway": "El país pasó de la escasez recurrente a producir excedentes, con costos ambientales.",
+   "relatedEventIds": [
+    "india-constitution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "ciencia",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "punjab",
+    "lat": 31.55,
+    "lon": 74.34
    }
   },
   {
@@ -16851,10 +18538,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Los tanques soviéticos aplastan la Primavera de Praga",
    "location": "Praga",
@@ -16897,7 +18585,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "science"
    ],
    "regionIds": [
     "americas"
@@ -16911,7 +18600,8 @@
     "cold-war",
     "wright-brothers",
     "sputnik",
-    "gagarin"
+    "gagarin",
+    "chandrayaan-3"
    ],
    "media": {
     "imageUrl": "",
@@ -16936,6 +18626,52 @@
    }
   },
   {
+   "id": "bangladesh-war",
+   "sortKey": 1971,
+   "displayDate": "1971",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "war"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La guerra y el nacimiento de Bangladesh",
+   "location": "Daca",
+   "summary": "Tras una brutal represión del ejército pakistaní y la intervención de la India, Pakistán Oriental se convierte en Bangladesh.",
+   "context": "Tras una brutal represión del ejército pakistaní y la intervención de la India, Pakistán Oriental se convierte en Bangladesh.",
+   "keyTakeaway": "Redibujó el mapa del sur de Asia.",
+   "relatedEventIds": [
+    "partition-of-india"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "guerra",
+    "independencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "dhaka",
+    "lat": 23.81,
+    "lon": 90.41
+   }
+  },
+  {
    "id": "chile-coup",
    "sortKey": 1973,
    "displayDate": "1973",
@@ -16944,7 +18680,8 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
     "americas"
@@ -16981,6 +18718,53 @@
    }
   },
   {
+   "id": "india-nuclear-test",
+   "sortKey": 1974,
+   "displayDate": "1974",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "politics",
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "Primer ensayo nuclear de la India",
+   "location": "Pokhran",
+   "summary": "El gobierno realiza una explosión subterránea en el desierto y la presenta como pacífica.",
+   "context": "El gobierno realiza una explosión subterránea en el desierto y la presenta como pacífica.",
+   "keyTakeaway": "En 1998 la India y luego Pakistán hicieron pruebas abiertamente militares.",
+   "relatedEventIds": [
+    "hiroshima"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "nuclear",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pokhran",
+    "lat": 26.92,
+    "lon": 71.91
+   }
+  },
+  {
    "id": "argentine-dictatorship",
    "sortKey": 1976,
    "displayDate": "1976",
@@ -16989,10 +18773,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La dictadura militar en la Argentina",
    "location": "Buenos Aires",
@@ -17035,10 +18820,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "china"
    ],
    "title": "China abre su economía",
    "location": "Shenzhen",
@@ -17047,7 +18833,8 @@
    "keyTakeaway": "Cientos de millones de personas salieron de la pobreza y China pasó a ser una economía de primer orden.",
    "relatedEventIds": [
     "china-1949",
-    "perestroika"
+    "perestroika",
+    "india-reforms-1991"
    ],
    "media": {
     "imageUrl": "",
@@ -17125,11 +18912,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "asia",
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La guerra soviética en Afganistán",
    "location": "Kabul",
@@ -17173,11 +18961,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas",
-    "europe"
+    "europe",
+    "argentina"
    ],
    "title": "La guerra de Malvinas",
    "location": "Islas Malvinas",
@@ -17219,10 +19008,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La Argentina vuelve a la democracia",
    "location": "Buenos Aires",
@@ -17264,10 +19054,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics",
+    "economy"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Gorbachov: perestroika y glásnost",
    "location": "Moscú",
@@ -17313,10 +19105,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "El desastre de Chernóbil",
    "location": "Chernóbil",
@@ -17358,7 +19151,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "europe"
@@ -17405,7 +19198,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science"
    ],
    "regionIds": [
     "europe"
@@ -17449,10 +19242,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Se disuelve la Unión Soviética",
    "location": "Moscú",
@@ -17498,10 +19293,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Estalla la burbuja japonesa",
    "location": "Tokio",
@@ -17535,6 +19331,52 @@
    }
   },
   {
+   "id": "india-reforms-1991",
+   "sortKey": 1991,
+   "displayDate": "1991",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "economy"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La India abre su economía",
+   "location": "Delhi",
+   "summary": "Ante una crisis de balanza de pagos, el gobierno baja barreras y desmonta buena parte del sistema de permisos.",
+   "context": "Ante una crisis de balanza de pagos, el gobierno baja barreras y desmonta buena parte del sistema de permisos.",
+   "keyTakeaway": "Siguieron décadas de crecimiento acelerado.",
+   "relatedEventIds": [
+    "deng-reforms",
+    "india-most-populous"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
    "id": "mandela-president",
    "sortKey": 1994,
    "displayDate": "1994",
@@ -17543,7 +19385,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "africa"
@@ -17588,7 +19430,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
     "africa"
@@ -17632,10 +19474,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "La crisis financiera rusa",
    "location": "Moscú",
@@ -17677,10 +19520,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Putin llega a la presidencia",
    "location": "Moscú",
@@ -17722,7 +19566,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "americas"
@@ -17766,10 +19610,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
-    "americas"
+    "americas",
+    "argentina"
    ],
    "title": "La crisis argentina de 2001",
    "location": "Buenos Aires",
@@ -17811,7 +19656,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "politics"
    ],
    "regionIds": [
     "africa"
@@ -17855,7 +19700,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "economy"
    ],
    "regionIds": [
     "americas",
@@ -17941,7 +19786,7 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
     "africa",
@@ -17986,10 +19831,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "society"
    ],
    "regionIds": [
-    "asia"
+    "asia",
+    "japan"
    ],
    "title": "Terremoto, tsunami y Fukushima",
    "location": "Fukushima",
@@ -18030,10 +19876,12 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war",
+    "politics"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rusia anexa la Crimea ucraniana",
    "location": "Sebastopol",
@@ -18119,14 +19967,16 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "science",
+    "society"
    ],
    "regionIds": [
     "asia",
     "europe",
     "americas",
     "africa",
-    "middle-east"
+    "middle-east",
+    "china"
    ],
    "title": "La pandemia de COVID-19",
    "location": "Wuhan",
@@ -18167,10 +20017,11 @@
    "isApproximate": false,
    "eraId": "contemporary",
    "categoryIds": [
-    "rom"
+    "war"
    ],
    "regionIds": [
-    "europe"
+    "europe",
+    "russia"
    ],
    "title": "Rusia invade Ucrania",
    "location": "Kiev",
@@ -18201,6 +20052,100 @@
     "id": "kyiv",
     "lat": 50.45,
     "lon": 30.52
+   }
+  },
+  {
+   "id": "india-most-populous",
+   "sortKey": 2023,
+   "displayDate": "2023",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "economy",
+    "society"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La India pasa a ser el país más poblado",
+   "location": "Delhi",
+   "summary": "Según las estimaciones de las Naciones Unidas, supera a China.",
+   "context": "Según las estimaciones de las Naciones Unidas, supera a China.",
+   "keyTakeaway": "Una población joven es su gran oportunidad y su gran desafío.",
+   "relatedEventIds": [
+    "india-reforms-1991"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "economía",
+    "migración"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
+   "id": "chandrayaan-3",
+   "sortKey": 2023,
+   "displayDate": "2023",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "science"
+   ],
+   "regionIds": [
+    "asia",
+    "india"
+   ],
+   "title": "La India llega a la Luna",
+   "location": "Sriharikota",
+   "summary": "La sonda Chandrayaan-3 se posa cerca del polo sur lunar.",
+   "context": "La sonda Chandrayaan-3 se posa cerca del polo sur lunar.",
+   "keyTakeaway": "Fue la primera en lograrlo en esa región.",
+   "relatedEventIds": [
+    "moon-landing",
+    "sputnik"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "ciencia",
+    "espacio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sriharikota",
+    "lat": 13.72,
+    "lon": 80.23
    }
   }
  ]

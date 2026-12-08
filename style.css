@@ -44,11 +44,15 @@ select{flex:0 1 230px;cursor:pointer}
 .chip i{width:11px;height:11px;border-radius:50%;background:var(--c)}
 .chip[aria-pressed=false]{opacity:.45}
 .chip[aria-pressed=false] i{background:transparent;border:1.5px solid var(--c)}
-.chips.regions{flex-basis:100%}
+.chips.regions,#cats{flex-basis:100%;gap:6px}
+#cats .chip,.chips.regions .chip{min-height:34px;padding:3px 11px;font-size:.88em}
+.chip.topic[aria-pressed=false]{opacity:1;color:var(--mute)}
+.chip.topic[aria-pressed=false] i{background:var(--c)}
+.chip.topic[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 25%,var(--card));font-weight:700}
 .chip.region[aria-pressed=false]{opacity:1;color:var(--mute)}
 .chip.region[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:700}
 
-@media(max-height:800px){.toolbar{position:static}}
+@media(max-height:950px){.toolbar{position:static}}
 
 /* horizontal timeline */
 .nav{display:flex;align-items:center;gap:10px}

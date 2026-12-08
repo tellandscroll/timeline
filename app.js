@@ -11,7 +11,7 @@ const smooth = () => matchMedia("(prefers-reduced-motion:reduce)").matches ? "au
 const compact = matchMedia("(max-width:600px)");
 
 const UI = {
-  en: { timeline: "Timeline", map: "World map", search: "Search events, places, tags…", allEras: "All eras", regions: "Region", allRegions: "All regions", jump: "Jump to…", all: "All", videos: "Videos", ideas: "Ideas",
+  en: { timeline: "Timeline", map: "World map", search: "Search events, places, tags…", allEras: "All eras", regions: "Region", allRegions: "All regions", topics: "Topic", allTopics: "All topics", jump: "Jump to…", all: "All", videos: "Videos", ideas: "Ideas",
     prev: "Previous event", next: "Next event", of: "of", hint: "Scroll with the mouse wheel or trackpad, drag, or use the ← → keys. Click a card for details.",
     empty: "No events match these filters.", close: "Close", context: "Context", take: "Key takeaway", location: "Location", tags: "Tags", related: "Related events",
     source: "Source", watch: "Watch on YouTube", soon: "Coming soon", published: "Published", scheduled: "Coming soon", idea: "Idea", context_: "Context",
@@ -19,7 +19,7 @@ const UI = {
     folder: "Production folder", lEvents: "Events", lEmpires: "Empires", lMigr: "Migrations", play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     bce: "BCE", ce: "CE", legendHint: "Move the slider back in time to see empires and migrations.", disclaimer: "Empire extents and routes are simplified approximations, not exact borders.",
     mapErr: "The map could not be loaded. Check your connection.", other: "ES" },
-  es: { timeline: "Línea de tiempo", map: "Mapa mundi", search: "Buscar hechos, lugares, etiquetas…", allEras: "Todas las épocas", regions: "Región", allRegions: "Todas las regiones", jump: "Saltar a…", all: "Todo", videos: "Videos", ideas: "Ideas",
+  es: { timeline: "Línea de tiempo", map: "Mapa mundi", search: "Buscar hechos, lugares, etiquetas…", allEras: "Todas las épocas", regions: "Región", allRegions: "Todas las regiones", topics: "Tema", allTopics: "Todos los temas", jump: "Saltar a…", all: "Todo", videos: "Videos", ideas: "Ideas",
     prev: "Hito anterior", next: "Hito siguiente", of: "de", hint: "Desplazate con la rueda o el trackpad, arrastrando o con las teclas ← →. Tocá una tarjeta para ver el detalle.",
     empty: "No hay hechos con estos filtros.", close: "Cerrar", context: "Contexto", take: "Idea clave", location: "Lugar", tags: "Etiquetas", related: "Hechos relacionados",
     source: "Fuente", watch: "Ver en YouTube", soon: "Próximamente", published: "Publicado", scheduled: "Próximamente", idea: "Idea", context_: "Contexto",
@@ -34,7 +34,7 @@ if (!lang) { try { lang = localStorage.getItem("tl-lang") || ""; } catch (_) {} 
 const T = () => UI[lang] || UI.en;
 
 const S = { meta: {}, eras: [], cats: [], regions: [], events: [], byId: {}, catById: {}, eraById: {} };
-const F = { cats: new Set(), era: "", region: "", status: "all", words: [] };
+const F = { cat: "", era: "", region: "", status: "all", words: [] };
 let current = null, openId = null, lastFocus = null, view = params.get("view") === "map" ? "map" : "timeline";
 let layout = { xs: [], list: [], X: () => 0 };
 
@@ -115,14 +115,13 @@ async function load() {
     return { ...e, link, vid, st, hay };
   }).sort((a, b) => dir * (a.sortKey - b.sortKey));
   S.byId = Object.fromEntries(S.events.map(e => [e.id, e]));
-  F.cats = new Set(S.cats.map(c => c.id));
   if (warn.length) showNotice("data.json has " + warn.length + " problem(s)", "<ul>" + warn.slice(0, 8).map(w => `<li>${esc(w)}</li>`).join("") + "</ul>");
 }
 
 /* ---------- filtering and labels ---------- */
 const shown = e => ADMIN || e.st !== "idea";
 const filt = e => shown(e)
-  && (!e.categoryIds.length || e.categoryIds.some(c => F.cats.has(c)))
+  && (!F.cat || e.categoryIds.includes(F.cat))
   && (!F.era || e.eraId === F.era)
   && (!F.region || (e.regionIds || []).includes(F.region))
   && (F.status === "all" || (F.status === "videos" ? (e.st === "published" || e.st === "scheduled") : e.st === "idea"))
@@ -130,11 +129,12 @@ const filt = e => shown(e)
 const visible = () => S.events.filter(filt);
 
 const when = e => (e.isApproximate ? "c. " : "") + e.displayDate + (e.displayEndDate ? " – " + e.displayEndDate : "");
-const colorOf = e => color(S.catById[e.categoryIds[0]]?.badgeColor);
+const topicsFirst = e => F.cat && e.categoryIds.includes(F.cat) ? [F.cat, ...e.categoryIds.filter(c => c !== F.cat)] : e.categoryIds;
+const colorOf = e => color(S.catById[topicsFirst(e)[0]]?.badgeColor);
 const fdate = d => { try { return new Intl.DateTimeFormat(lang, { dateStyle: "medium" }).format(new Date(d + "T12:00:00")); } catch (_) { return d; } };
 const statusText = e => e.st === "context" ? T().context_ : e.st === "scheduled" && e.publishDate ? T().soon + " · " + fdate(e.publishDate) : T()[e.st] || "";
 function badges(e, onCard) {
-  let h = e.categoryIds.map(c => `<span class="badge" style="--c:${color(S.catById[c].badgeColor)}">${esc(S.catById[c].label)}</span>`).join("");
+  let h = (onCard ? topicsFirst(e).slice(0, F.cat ? 1 : 2) : e.categoryIds).map(c => `<span class="badge" style="--c:${color(S.catById[c].badgeColor)}">${esc(S.catById[c].label)}</span>`).join("");
   if (e.st !== "context" && e.kind === "episode" && e.episode) h += `<span class="badge" style="--c:var(--mute)">${esc(T().episode)} ${esc(e.episode)}</span>`;
   else if (e.st !== "context" && e.kind === "special") h += `<span class="badge" style="--c:var(--mute)">${esc(T().special)}</span>`;
   // on a card the video thumbnail already says it is published
@@ -161,7 +161,8 @@ function drawChrome() {
   const opts = [["all", t.all], ["videos", t.videos]]; if (ADMIN) opts.push(["ideas", t.ideas]);
   $("status").hidden = !hasStatus;
   $("status").innerHTML = opts.map(([k, l]) => `<button type="button" data-s="${k}" aria-pressed="${F.status === k}">${esc(l)}</button>`).join("");
-  $("cats").innerHTML = S.cats.map(c => `<button class="chip" type="button" data-c="${esc(c.id)}" aria-pressed="${F.cats.has(c.id)}" style="--c:${color(c.badgeColor)}"><i></i>${esc(c.label)}</button>`).join("");
+  $("cats").setAttribute("aria-label", t.topics);
+  $("cats").innerHTML = `<button class="chip region" type="button" data-c="" aria-pressed="${!F.cat}">${esc(t.allTopics)}</button>` + S.cats.map(c => `<button class="chip topic" type="button" data-c="${esc(c.id)}" aria-pressed="${F.cat === c.id}" style="--c:${color(c.badgeColor)}"><i></i>${esc(c.label)}</button>`).join("");
   $("regions").hidden = !S.regions.length;
   $("regions").setAttribute("aria-label", t.regions);
   $("regions").innerHTML = [{ id: "", label: t.allRegions }, ...S.regions].map(r => `<button class="chip region" type="button" data-r="${esc(r.id)}" aria-pressed="${F.region === r.id}">${esc(r.label)}</button>`).join("");
@@ -376,7 +377,7 @@ ${ADMIN && e.folder ? `<p>📁 ${esc(t.folder)}: ${esc(e.folder)}</p>` : ""}`;
 }
 function openEvent(id) {
   const e = S.byId[id]; if (!e || !shown(e)) return;
-  if (!filt(e)) { F.era = ""; F.region = ""; F.status = "all"; F.words = []; $("q").value = ""; e.categoryIds.forEach(c => F.cats.add(c)); drawChrome(); drawTimeline(); }
+  if (!filt(e)) { F.era = ""; F.region = ""; F.status = "all"; F.words = []; $("q").value = ""; F.cat = ""; drawChrome(); drawTimeline(); }
   if (!openId) lastFocus = document.activeElement;
   openId = id; drawPanel();
   $("back").classList.add("on"); $("panel").classList.add("on"); $("panel").scrollTop = 0;
@@ -424,8 +425,7 @@ function render() {
 $("tabs").addEventListener("click", ev => { const b = ev.target.closest("[data-v]"); if (b) { view = b.dataset.v; render(); } });
 $("cats").addEventListener("click", ev => {
   const b = ev.target.closest("[data-c]"); if (!b) return;
-  const id = b.dataset.c; if (F.cats.has(id)) F.cats.delete(id); else F.cats.add(id);
-  render();
+  F.cat = b.dataset.c; current = null; render(); $("cats").querySelector(`[data-c="${F.cat}"]`)?.focus();
 });
 $("regions").addEventListener("click", ev => { const b = ev.target.closest("[data-r]"); if (b) { F.region = b.dataset.r; current = null; render(); $("regions").querySelector(`[data-r="${F.region}"]`)?.focus(); } });
 $("status").addEventListener("click", ev => { const b = ev.target.closest("[data-s]"); if (b) { F.status = b.dataset.s; render(); } });
@@ -436,9 +436,8 @@ $("lang").addEventListener("click", async () => {
   lang = lang === "es" ? "en" : "es";
   try { localStorage.setItem("tl-lang", lang); } catch (_) {}
   const u = new URL(location.href); u.searchParams.delete("lang"); history.replaceState(null, "", u);
-  const keep = { cats: new Set(F.cats) };
   try { await load(); } catch (e) { showNotice("Error", e.message); return; }
-  F.cats = keep.cats; F.words = nq($("q").value).split(/\s+/).filter(Boolean);
+  F.words = nq($("q").value).split(/\s+/).filter(Boolean);
   render();
 });
 let rTimer;

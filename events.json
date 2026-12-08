@@ -90,6 +90,28 @@
       "place": "sanlorenzo"
     },
     {
+      "id": "rigveda",
+      "year": -1200,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The hymns of the Rigveda",
+        "es": "Los himnos del Rigveda"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the northwest of India, priests compose the hymns of the oldest of the Vedas, passed down by heart for centuries.",
+        "es": "En el noroeste de la India, sacerdotes componen los himnos del más antiguo de los Vedas, transmitidos de memoria durante siglos."
+      },
+      "connections": [
+        "upanishads"
+      ],
+      "place": "punjab"
+    },
+    {
       "id": "philistines",
       "year": -1175,
       "approx": true,
@@ -201,6 +223,29 @@
         "meroe"
       ],
       "place": "napata"
+    },
+    {
+      "id": "upanishads",
+      "year": -700,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Upanishads",
+        "es": "Las Upanishads"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Texts in dialogue form ask what the self is and how it relates to the ultimate reality.",
+        "es": "Textos en forma de diálogo se preguntan qué es el yo y cómo se relaciona con la realidad última."
+      },
+      "connections": [
+        "rigveda",
+        "buddha"
+      ],
+      "place": "varanasi"
     },
     {
       "id": "babylonian-exile",
@@ -473,6 +518,29 @@
       "place": "fukuoka"
     },
     {
+      "id": "mahavira-jainism",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Mahavira and Jainism",
+        "es": "Mahavira y el jainismo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A teacher from a noble family preaches renunciation and non-violence towards every living being.",
+        "es": "Un maestro de familia noble predica la renuncia y la no violencia hacia todo ser vivo."
+      },
+      "connections": [
+        "buddha",
+        "upanishads"
+      ],
+      "place": "vaishali"
+    },
+    {
       "id": "peloponnesian-war",
       "year": -431,
       "approx": false,
@@ -537,6 +605,26 @@
       "place": "elephantine",
       "kind": "special",
       "folder": ""
+    },
+    {
+      "id": "panini-grammar",
+      "year": -400,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Panini describes Sanskrit",
+        "es": "Panini describe el sánscrito"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A grammarian sets out the rules of the language with a precision close to that of a formal system.",
+        "es": "Un gramático fija las reglas de la lengua con una precisión cercana a la de un sistema formal."
+      },
+      "connections": [],
+      "place": "taxila"
     },
     {
       "id": "socrates",
@@ -840,6 +928,29 @@
       "place": "athens"
     },
     {
+      "id": "chandragupta-maurya",
+      "year": -321,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Chandragupta founds the Maurya Empire",
+        "es": "Chandragupta funda el Imperio maurya"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Shortly after Alexander's campaign, Chandragupta takes power in the Ganges valley and builds the first great Indian empire.",
+        "es": "Poco después de la campaña de Alejandro, Chandragupta toma el poder en el valle del Ganges y forma el primer gran imperio indio."
+      },
+      "connections": [
+        "alexander-india",
+        "ashoka"
+      ],
+      "place": "pataliputra"
+    },
+    {
       "id": "epicurus-stoics",
       "year": -300,
       "approx": true,
@@ -996,6 +1107,28 @@
         "silk-road"
       ],
       "place": "changan"
+    },
+    {
+      "id": "bhagavad-gita",
+      "year": -150,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Bhagavad Gita",
+        "es": "La Bhagavad Gita"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Inside the epic Mahabharata, the god Krishna talks with the warrior Arjuna about duty, action and devotion. Its date is debated.",
+        "es": "Dentro de la epopeya Mahabharata, el dios Krishna conversa con el guerrero Arjuna sobre el deber, la acción y la devoción. Su fecha se discute."
+      },
+      "connections": [
+        "upanishads"
+      ],
+      "place": "kurukshetra"
     },
     {
       "id": "silk-road",
@@ -1419,6 +1552,29 @@
         "gutenberg-press"
       ],
       "place": "luoyang"
+    },
+    {
+      "id": "kanishka-kushan",
+      "year": 127,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Kanishka and the Kushan Empire",
+        "es": "Kanishka y el Imperio kushán"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From northern India to Central Asia, a crossroads empire favours Buddhism and trade along the Silk Road.",
+        "es": "Desde el norte de la India hasta Asia Central, un imperio de cruce de caminos favorece el budismo y el comercio de la Ruta de la Seda."
+      },
+      "connections": [
+        "silk-road",
+        "buddha"
+      ],
+      "place": "mathura"
     },
     {
       "id": "bar-kokhba",
@@ -1864,6 +2020,51 @@
       "place": "hippo"
     },
     {
+      "id": "nalanda-university",
+      "year": 427,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Nalanda, a great center of learning",
+        "es": "Nalanda, gran centro de estudios"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Buddhist monastery grows into a university that draws students from China, Korea and Central Asia.",
+        "es": "Un monasterio budista crece hasta convertirse en una universidad que atrae estudiantes de China, Corea y Asia Central."
+      },
+      "connections": [
+        "buddha",
+        "university-of-bologna"
+      ],
+      "place": "nalanda"
+    },
+    {
+      "id": "ajanta-caves",
+      "year": 460,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The paintings of the Ajanta caves",
+        "es": "Las pinturas de las cuevas de Ajanta"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In shrines carved into the rock, artists paint scenes from the lives of the Buddha.",
+        "es": "En santuarios excavados en la roca, los artistas pintan escenas de las vidas de Buda."
+      },
+      "connections": [
+        "gupta-empire"
+      ],
+      "place": "ajanta"
+    },
+    {
       "id": "fall-of-western-rome",
       "year": 476,
       "approx": false,
@@ -1908,6 +2109,29 @@
         "charlemagne"
       ],
       "place": "reims"
+    },
+    {
+      "id": "aryabhata",
+      "year": 499,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Aryabhata, mathematics and astronomy",
+        "es": "Aryabhata, matemática y astronomía"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "At 23 he writes a treatise with a close value of pi and holds that the Earth turns on its axis.",
+        "es": "A los 23 años escribe un tratado con un valor muy preciso de pi y sostiene que la Tierra gira sobre su eje."
+      },
+      "connections": [
+        "gupta-empire",
+        "brahmagupta-zero"
+      ],
+      "place": "pataliputra"
     },
     {
       "id": "tiwanaku",
@@ -2091,6 +2315,28 @@
       "place": "nara"
     },
     {
+      "id": "harsha",
+      "year": 606,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Emperor Harsha",
+        "es": "El emperador Harsha"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He unites much of northern India and protects scholars. The Chinese pilgrim Xuanzang describes his realm.",
+        "es": "Une gran parte del norte de la India y protege a los sabios. El peregrino chino Xuanzang describe su reino."
+      },
+      "connections": [
+        "nalanda-university"
+      ],
+      "place": "kannauj"
+    },
+    {
       "id": "first-revelation",
       "year": 610,
       "approx": true,
@@ -2179,6 +2425,29 @@
         "umayyads"
       ],
       "place": "mecca"
+    },
+    {
+      "id": "brahmagupta-zero",
+      "year": 628,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Brahmagupta sets rules for zero",
+        "es": "Brahmagupta da reglas para el cero"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "His treatise treats zero as a number and explains how to operate with it and with negative quantities.",
+        "es": "Su tratado considera al cero un número y explica cómo operar con él y con cantidades negativas."
+      },
+      "connections": [
+        "aryabhata",
+        "al-khwarizmi"
+      ],
+      "place": "kannauj"
     },
     {
       "id": "muhammad-dies",
@@ -2569,6 +2838,28 @@
       "place": "koumbi"
     },
     {
+      "id": "adi-shankara",
+      "year": 800,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Adi Shankara and Advaita",
+        "es": "Adi Shankara y el advaita"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A philosopher from the south teaches that the individual self and the ultimate reality are not two.",
+        "es": "Un filósofo del sur enseña que el yo individual y la realidad última no son dos."
+      },
+      "connections": [
+        "upanishads"
+      ],
+      "place": "kerala"
+    },
+    {
       "id": "al-khwarizmi",
       "year": 820,
       "approx": true,
@@ -2776,6 +3067,28 @@
       "place": "kyiv"
     },
     {
+      "id": "mahmud-of-ghazni",
+      "year": 1001,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Mahmud of Ghazni's raids",
+        "es": "Las incursiones de Mahmud de Gazni"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From Afghanistan he launches repeated campaigns into northern India and plunders rich temples, among them Somnath.",
+        "es": "Desde Afganistán lanza repetidas campañas sobre el norte de la India y saquea templos muy ricos, entre ellos Somnath."
+      },
+      "connections": [
+        "delhi-sultanate"
+      ],
+      "place": "somnath"
+    },
+    {
       "id": "tale-of-genji",
       "year": 1008,
       "approx": true,
@@ -2840,6 +3153,28 @@
         "averroes"
       ],
       "place": "isfahan"
+    },
+    {
+      "id": "chola-expedition",
+      "year": 1025,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Cholas rule the seas",
+        "es": "Los chola dominan los mares"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Tamil kingdom of Rajendra I sends a fleet against Srivijaya, in today's Indonesia and Malaysia.",
+        "es": "El reino tamil de Rajendra I envía una flota contra Srivijaya, en las actuales Indonesia y Malasia."
+      },
+      "connections": [
+        "angkor-wat"
+      ],
+      "place": "thanjavur"
     },
     {
       "id": "song-inventions",
@@ -3751,6 +4086,28 @@
       "place": "kyoto"
     },
     {
+      "id": "vijayanagara",
+      "year": 1336,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Vijayanagara Empire",
+        "es": "El Imperio de Vijayanagara"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the south arises a Hindu state whose capital amazes Persian and Portuguese travellers.",
+        "es": "En el sur surge un Estado hindú cuya capital asombra a viajeros persas y portugueses."
+      },
+      "connections": [
+        "delhi-sultanate"
+      ],
+      "place": "hampi"
+    },
+    {
       "id": "hundred-years-war",
       "year": 1337,
       "approx": false,
@@ -4226,6 +4583,28 @@
         "marco-polo"
       ],
       "place": "calicut"
+    },
+    {
+      "id": "guru-nanak",
+      "year": 1499,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Guru Nanak and the birth of Sikhism",
+        "es": "Guru Nanak y el nacimiento del sijismo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He preaches one God and the equality of people, beyond caste and the division between Hindus and Muslims.",
+        "es": "Predica un Dios único y la igualdad entre las personas, por encima de las castas y de la división entre hindúes y musulmanes."
+      },
+      "connections": [
+        "khalsa"
+      ],
+      "place": "amritsar"
     },
     {
       "id": "cabral-brazil",
@@ -4751,6 +5130,30 @@
       "place": "brussels"
     },
     {
+      "id": "akbar",
+      "year": 1556,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Akbar the Great",
+        "es": "Akbar el Grande"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He greatly expands the Mughal Empire, includes Hindus in government and abolishes the tax on non-Muslims.",
+        "es": "Expande enormemente el Imperio mogol, suma hindúes al gobierno y elimina el impuesto a los no musulmanes."
+      },
+      "connections": [
+        "mughal-empire",
+        "taj-mahal",
+        "aurangzeb"
+      ],
+      "place": "agra"
+    },
+    {
       "id": "lepanto",
       "year": 1571,
       "approx": false,
@@ -4978,6 +5381,29 @@
         "tokugawa-japan"
       ],
       "place": "sekigahara"
+    },
+    {
+      "id": "east-india-company",
+      "year": 1600,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The East India Company is born",
+        "es": "Nace la Compañía de las Indias Orientales"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Elizabeth I grants a group of merchants a monopoly on trade with Asia.",
+        "es": "Isabel I concede a un grupo de comerciantes el monopolio del comercio con Asia."
+      },
+      "connections": [
+        "plassey",
+        "british-raj"
+      ],
+      "place": "london"
     },
     {
       "id": "tokugawa-japan",
@@ -5406,6 +5832,52 @@
       "place": "amsterdam"
     },
     {
+      "id": "aurangzeb",
+      "year": 1658,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Aurangzeb takes the throne",
+        "es": "Aurangzeb llega al trono"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Mughal Empire reaches its greatest size, with a stricter religious policy and costly wars in the south.",
+        "es": "El Imperio mogol alcanza su máximo tamaño, con una política religiosa más estricta y costosas guerras en el sur."
+      },
+      "connections": [
+        "akbar",
+        "shivaji",
+        "khalsa"
+      ],
+      "place": "delhi"
+    },
+    {
+      "id": "shivaji",
+      "year": 1674,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Shivaji and the Marathas",
+        "es": "Shivaji y los marathas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Shivaji is crowned king of a Maratha state born of resistance to Mughal power.",
+        "es": "Shivaji se corona rey de un Estado maratha nacido en la resistencia al poder mogol."
+      },
+      "connections": [
+        "aurangzeb"
+      ],
+      "place": "raigad"
+    },
+    {
       "id": "siege-of-vienna-1683",
       "year": 1683,
       "approx": false,
@@ -5494,6 +5966,29 @@
         "tokugawa-japan"
       ],
       "place": "tokyo"
+    },
+    {
+      "id": "khalsa",
+      "year": 1699,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Guru Gobind Singh founds the Khalsa",
+        "es": "Guru Gobind Singh funda la Khalsa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The tenth Sikh guru creates a community of the initiated, with its own rules and symbols.",
+        "es": "El décimo guru sij crea una comunidad de iniciados, con reglas y símbolos propios."
+      },
+      "connections": [
+        "guru-nanak",
+        "aurangzeb"
+      ],
+      "place": "anandpur"
     },
     {
       "id": "spanish-succession",
@@ -6447,6 +6942,30 @@
       "place": "meerut"
     },
     {
+      "id": "british-raj",
+      "year": 1858,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India passes to the British Crown",
+        "es": "La India pasa a la Corona británica"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the 1857 rebellion the Company is removed and the government in London rules directly.",
+        "es": "Tras la rebelión de 1857 se desplaza a la Compañía y el gobierno de Londres manda en forma directa."
+      },
+      "connections": [
+        "indian-rebellion-1857",
+        "indian-national-congress",
+        "india-independence"
+      ],
+      "place": "mumbai"
+    },
+    {
       "id": "darwin-origin",
       "year": 1859,
       "approx": false,
@@ -6864,6 +7383,29 @@
       },
       "connections": [],
       "place": "berlin"
+    },
+    {
+      "id": "indian-national-congress",
+      "year": 1885,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Indian National Congress",
+        "es": "El Congreso Nacional Indio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Delegates meet to demand a greater share in government.",
+        "es": "Delegados se reúnen para pedir más participación en el gobierno."
+      },
+      "connections": [
+        "british-raj",
+        "salt-march"
+      ],
+      "place": "mumbai"
     },
     {
       "id": "brazil-abolition",
@@ -7362,6 +7904,29 @@
         "ussr-founded"
       ],
       "place": "moscow"
+    },
+    {
+      "id": "amritsar-massacre",
+      "year": 1919,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Amritsar massacre",
+        "es": "La masacre de Amritsar"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "British troops fire on an unarmed crowd shut in a garden, killing hundreds.",
+        "es": "Tropas británicas disparan contra una multitud desarmada encerrada en un jardín y matan a cientos de personas."
+      },
+      "connections": [
+        "salt-march",
+        "british-raj"
+      ],
+      "place": "amritsar"
     },
     {
       "id": "ussr-founded",
@@ -7940,6 +8505,29 @@
       "place": "tokyo"
     },
     {
+      "id": "partition-of-india",
+      "year": 1947,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Partition of India and Pakistan",
+        "es": "La partición entre India y Pakistán"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The border drawn by religion causes the displacement of more than ten million people and terrible violence.",
+        "es": "La frontera trazada según la religión provoca el desplazamiento de más de diez millones de personas y una violencia terrible."
+      },
+      "connections": [
+        "india-independence",
+        "gandhi-assassinated"
+      ],
+      "place": "punjab"
+    },
+    {
       "id": "israel-1948",
       "year": 1948,
       "approx": false,
@@ -7990,6 +8578,30 @@
       "place": "pretoria"
     },
     {
+      "id": "gandhi-assassinated",
+      "year": 1948,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gandhi is assassinated",
+        "es": "Asesinan a Gandhi"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Hindu nationalist shoots him for considering him too conciliatory towards Muslims.",
+        "es": "Un nacionalista hindú lo mata a tiros por considerarlo demasiado conciliador con los musulmanes."
+      },
+      "connections": [
+        "partition-of-india",
+        "salt-march",
+        "civil-rights-march"
+      ],
+      "place": "delhi"
+    },
+    {
       "id": "china-1949",
       "year": 1949,
       "approx": false,
@@ -8033,6 +8645,28 @@
         "cold-war"
       ],
       "place": "seoul"
+    },
+    {
+      "id": "india-constitution",
+      "year": 1950,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India becomes a republic",
+        "es": "La India se convierte en república"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The constitution, whose drafting committee was chaired by B. R. Ambedkar, abolishes untouchability and establishes universal suffrage.",
+        "es": "La constitución, cuya comisión redactora presidió B. R. Ambedkar, suprime la intocabilidad y establece el voto universal."
+      },
+      "connections": [
+        "india-independence"
+      ],
+      "place": "delhi"
     },
     {
       "id": "vietnam-war",
@@ -8327,6 +8961,28 @@
       "place": "washington"
     },
     {
+      "id": "green-revolution-india",
+      "year": 1965,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India's Green Revolution",
+        "es": "La Revolución Verde en la India"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "New seeds, irrigation and fertilizers greatly raise wheat and rice harvests.",
+        "es": "Nuevas semillas, riego y fertilizantes aumentan mucho las cosechas de trigo y arroz."
+      },
+      "connections": [
+        "india-constitution"
+      ],
+      "place": "punjab"
+    },
+    {
       "id": "wars-1967-1973",
       "year": 1967,
       "approx": false,
@@ -8399,6 +9055,28 @@
       "place": "canaveral"
     },
     {
+      "id": "bangladesh-war",
+      "year": 1971,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "War and the birth of Bangladesh",
+        "es": "La guerra y el nacimiento de Bangladesh"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After a brutal repression by the Pakistani army and India's intervention, East Pakistan becomes Bangladesh.",
+        "es": "Tras una brutal represión del ejército pakistaní y la intervención de la India, Pakistán Oriental se convierte en Bangladesh."
+      },
+      "connections": [
+        "partition-of-india"
+      ],
+      "place": "dhaka"
+    },
+    {
       "id": "chile-coup",
       "year": 1973,
       "approx": false,
@@ -8419,6 +9097,28 @@
         "cold-war"
       ],
       "place": "santiago"
+    },
+    {
+      "id": "india-nuclear-test",
+      "year": 1974,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India's first nuclear test",
+        "es": "Primer ensayo nuclear de la India"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The government carries out an underground explosion in the desert and calls it peaceful.",
+        "es": "El gobierno realiza una explosión subterránea en el desierto y la presenta como pacífica."
+      },
+      "connections": [
+        "hiroshima"
+      ],
+      "place": "pokhran"
     },
     {
       "id": "argentine-dictatorship",
@@ -8687,6 +9387,28 @@
         "financial-crisis-2008"
       ],
       "place": "tokyo"
+    },
+    {
+      "id": "india-reforms-1991",
+      "year": 1991,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India opens its economy",
+        "es": "La India abre su economía"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Facing a balance of payments crisis, the government lowers barriers and dismantles much of the permit system.",
+        "es": "Ante una crisis de balanza de pagos, el gobierno baja barreras y desmonta buena parte del sistema de permisos."
+      },
+      "connections": [
+        "deng-reforms"
+      ],
+      "place": "delhi"
     },
     {
       "id": "mandela-president",
@@ -9021,6 +9743,51 @@
         "cold-war"
       ],
       "place": "kyiv"
+    },
+    {
+      "id": "india-most-populous",
+      "year": 2023,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India becomes the most populous country",
+        "es": "La India pasa a ser el país más poblado"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "According to United Nations estimates, it overtakes China.",
+        "es": "Según las estimaciones de las Naciones Unidas, supera a China."
+      },
+      "connections": [
+        "india-reforms-1991"
+      ],
+      "place": "delhi"
+    },
+    {
+      "id": "chandrayaan-3",
+      "year": 2023,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India lands on the Moon",
+        "es": "La India llega a la Luna"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Chandrayaan-3 probe lands near the lunar south pole.",
+        "es": "La sonda Chandrayaan-3 se posa cerca del polo sur lunar."
+      },
+      "connections": [
+        "moon-landing",
+        "sputnik"
+      ],
+      "place": "sriharikota"
     }
   ],
   "places": {
@@ -10814,6 +11581,166 @@
       "name": {
         "en": "Kabul",
         "es": "Kabul"
+      }
+    },
+    "punjab": {
+      "lat": 31.55,
+      "lon": 74.34,
+      "name": {
+        "en": "Punjab",
+        "es": "Punyab"
+      }
+    },
+    "varanasi": {
+      "lat": 25.32,
+      "lon": 82.97,
+      "name": {
+        "en": "Varanasi",
+        "es": "Benarés"
+      }
+    },
+    "vaishali": {
+      "lat": 25.99,
+      "lon": 85.13,
+      "name": {
+        "en": "Vaishali",
+        "es": "Vaishali"
+      }
+    },
+    "taxila": {
+      "lat": 33.75,
+      "lon": 72.79,
+      "name": {
+        "en": "Taxila",
+        "es": "Taxila"
+      }
+    },
+    "kurukshetra": {
+      "lat": 29.97,
+      "lon": 76.88,
+      "name": {
+        "en": "Kurukshetra",
+        "es": "Kurukshetra"
+      }
+    },
+    "mathura": {
+      "lat": 27.49,
+      "lon": 77.67,
+      "name": {
+        "en": "Mathura",
+        "es": "Mathura"
+      }
+    },
+    "ajanta": {
+      "lat": 20.55,
+      "lon": 75.7,
+      "name": {
+        "en": "Ajanta",
+        "es": "Ajanta"
+      }
+    },
+    "nalanda": {
+      "lat": 25.14,
+      "lon": 85.44,
+      "name": {
+        "en": "Nalanda",
+        "es": "Nalanda"
+      }
+    },
+    "kannauj": {
+      "lat": 27.05,
+      "lon": 79.92,
+      "name": {
+        "en": "Kannauj",
+        "es": "Kannauj"
+      }
+    },
+    "kerala": {
+      "lat": 10.17,
+      "lon": 76.43,
+      "name": {
+        "en": "Kerala",
+        "es": "Kerala"
+      }
+    },
+    "somnath": {
+      "lat": 20.89,
+      "lon": 70.4,
+      "name": {
+        "en": "Somnath",
+        "es": "Somnath"
+      }
+    },
+    "thanjavur": {
+      "lat": 10.79,
+      "lon": 79.14,
+      "name": {
+        "en": "Thanjavur",
+        "es": "Thanjavur"
+      }
+    },
+    "hampi": {
+      "lat": 15.33,
+      "lon": 76.46,
+      "name": {
+        "en": "Vijayanagara (Hampi)",
+        "es": "Vijayanagara (Hampi)"
+      }
+    },
+    "amritsar": {
+      "lat": 31.62,
+      "lon": 74.88,
+      "name": {
+        "en": "Amritsar",
+        "es": "Amritsar"
+      }
+    },
+    "raigad": {
+      "lat": 18.23,
+      "lon": 73.44,
+      "name": {
+        "en": "Raigad",
+        "es": "Raigad"
+      }
+    },
+    "anandpur": {
+      "lat": 31.24,
+      "lon": 76.5,
+      "name": {
+        "en": "Anandpur Sahib",
+        "es": "Anandpur Sahib"
+      }
+    },
+    "mumbai": {
+      "lat": 19.08,
+      "lon": 72.88,
+      "name": {
+        "en": "Mumbai",
+        "es": "Bombay"
+      }
+    },
+    "dhaka": {
+      "lat": 23.81,
+      "lon": 90.41,
+      "name": {
+        "en": "Dhaka",
+        "es": "Daca"
+      }
+    },
+    "pokhran": {
+      "lat": 26.92,
+      "lon": 71.91,
+      "name": {
+        "en": "Pokhran",
+        "es": "Pokhran"
+      }
+    },
+    "sriharikota": {
+      "lat": 13.72,
+      "lon": 80.23,
+      "name": {
+        "en": "Sriharikota",
+        "es": "Sriharikota"
       }
     }
   }

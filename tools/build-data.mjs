@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join, resolve } from "node:path";
 import { REGIONS, regionsOf } from "./regions.mjs";
+import { TOPICS, topicsOf } from "./categories.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const src = process.argv[2] ? resolve(process.argv[2])
@@ -19,7 +20,7 @@ const ERAS = [
   ["modern", 1500, 1789, "#5b8fd9", "Early modern era", "Edad Moderna"],
   ["contemporary", 1789, 2030, "#d9667a", "Contemporary era", "Edad Contemporánea"]
 ];
-const COLORS = { jud: "#7aa3ea", fil: "#e9808a", per: "#55c7b0", rom: "#d9a54a" };
+const COLORS = { jud: "#7aa3ea", fil: "#e9808a", per: "#55c7b0" };
 const date = (y, lang) => y < 0 ? `${-y} ${lang === "es" ? "a. C." : "BCE"}` : y < 600 ? `${y} ${lang === "es" ? "d. C." : "CE"}` : String(y);
 const firstSentence = s => (s.match(/^.*?[.?!]["”]?(?=\s|$)/) || [s])[0];
 
@@ -33,7 +34,7 @@ for (const lang of ["en", "es"]) {
     return {
       id: e.id, sortKey: e.year, displayDate: date(e.year, lang),
       endSortKey: x.end ?? null, displayEndDate: x.end != null ? date(x.end, lang) : null,
-      isApproximate: !!e.approx, eraId: era[0], categoryIds: [e.playlist], regionIds: regionsOf(e, place),
+      isApproximate: !!e.approx, eraId: era[0], categoryIds: topicsOf(e, x.tags?.en || []), regionIds: regionsOf(e, place, x.tags?.en || []),
       title: t(e.title), location: place ? t(place.name) : "",
       summary: firstSentence(desc), context: desc, keyTakeaway: t(x.takeaway),
       relatedEventIds: [...related],
@@ -54,7 +55,10 @@ for (const lang of ["en", "es"]) {
     },
     eras: ERAS.map(([id, startYear, endYear, color, en, es]) => ({ id, label: lang === "es" ? es : en, startYear, endYear, color })),
     regions: REGIONS.map(([id, en, es]) => ({ id, label: lang === "es" ? es : en })),
-    categories: Object.entries(db.playlists).map(([id, p]) => ({ id, label: t(p), badgeColor: COLORS[id] || "#e0b04f", url: p.url || "" })),
+    categories: [
+      ...Object.entries(db.playlists).filter(([id]) => id !== "rom").map(([id, p]) => ({ id, label: t(p), badgeColor: COLORS[id] || "#e0b04f", url: p.url || "" })),
+      ...TOPICS.map(([id, en, es, badgeColor]) => ({ id, label: lang === "es" ? es : en, badgeColor, url: "" }))
+    ],
     events
   };
   const out = join(root, lang === "en" ? "data.json" : "data.es.json");
