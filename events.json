@@ -68,6 +68,28 @@
       "place": "anyang"
     },
     {
+      "id": "olmecs",
+      "year": -1200,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Olmecs",
+        "es": "Los olmecas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "On the Gulf Coast of Mexico a society raises ceremonial centers and carves colossal stone heads.",
+        "es": "En la costa del golfo de México una sociedad levanta centros ceremoniales y talla colosales cabezas de piedra."
+      },
+      "connections": [
+        "teotihuacan"
+      ],
+      "place": "sanlorenzo"
+    },
+    {
       "id": "philistines",
       "year": -1175,
       "approx": true,
@@ -91,6 +113,28 @@
       "kind": "episode",
       "episode": 1,
       "folder": "produccion/video-01"
+    },
+    {
+      "id": "chavin",
+      "year": -900,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Chavín in the Andes",
+        "es": "Chavín en los Andes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A great sanctuary draws pilgrims and spreads a shared art across much of Peru.",
+        "es": "Un gran santuario atrae peregrinos y difunde un arte común por buena parte del Perú."
+      },
+      "connections": [
+        "inca-empire"
+      ],
+      "place": "chavin"
     },
     {
       "id": "babylonian-exile",
@@ -1155,6 +1199,28 @@
       "place": "pompeii"
     },
     {
+      "id": "teotihuacan",
+      "year": 100,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Teotihuacan, a great city",
+        "es": "Teotihuacan, una gran ciudad"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Around its pyramids of the Sun and the Moon grows one of the largest cities in the world of its time.",
+        "es": "En torno a las pirámides del Sol y de la Luna crece una de las mayores ciudades del mundo de su época."
+      },
+      "connections": [
+        "mexica-tenochtitlan"
+      ],
+      "place": "teotihuacan"
+    },
+    {
       "id": "chinese-paper",
       "year": 105,
       "approx": true,
@@ -1272,6 +1338,28 @@
       "place": "dura",
       "kind": "special",
       "folder": ""
+    },
+    {
+      "id": "maya-classic",
+      "year": 250,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Classic Maya",
+        "es": "Los mayas del período clásico"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "City-states such as Tikal and Calakmul develop writing, astronomy and a calendar of great precision.",
+        "es": "Ciudades-estado como Tikal y Calakmul desarrollan escritura, astronomía y un calendario de gran precisión."
+      },
+      "connections": [
+        "olmecs"
+      ],
+      "place": "tikal"
     },
     {
       "id": "jews-of-babylonia",
@@ -1574,6 +1662,29 @@
         "charlemagne"
       ],
       "place": "reims"
+    },
+    {
+      "id": "tiwanaku",
+      "year": 500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Tiwanaku by Lake Titicaca",
+        "es": "Tiahuanaco junto al lago Titicaca"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A high-altitude city spreads its influence across the southern Andes.",
+        "es": "Una ciudad de altura extiende su influencia por los Andes del sur."
+      },
+      "connections": [
+        "chavin",
+        "inca-empire"
+      ],
+      "place": "tiwanaku"
     },
     {
       "id": "himyar",
@@ -2259,6 +2370,26 @@
       "place": "kaifeng"
     },
     {
+      "id": "cahokia",
+      "year": 1050,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Cahokia on the Mississippi",
+        "es": "Cahokia, junto al Misisipi"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A city of earthen mounds becomes the largest center north of Mexico.",
+        "es": "Una ciudad de montículos de tierra se convierte en el mayor centro al norte de México."
+      },
+      "connections": [],
+      "place": "cahokia"
+    },
+    {
       "id": "great-schism-1054",
       "year": 1054,
       "approx": false,
@@ -2809,6 +2940,28 @@
       "place": "avignon"
     },
     {
+      "id": "mexica-tenochtitlan",
+      "year": 1325,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Mexica found Tenochtitlan",
+        "es": "Los mexicas fundan Tenochtitlan"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "On an island in a lake, the city that will head the Aztec empire is born.",
+        "es": "En una isla de un lago nace la ciudad que encabezará el imperio azteca."
+      },
+      "connections": [
+        "fall-of-tenochtitlan"
+      ],
+      "place": "tenochtitlan"
+    },
+    {
       "id": "hundred-years-war",
       "year": 1337,
       "approx": false,
@@ -2919,6 +3072,28 @@
         "hundred-years-war"
       ],
       "place": "orleans"
+    },
+    {
+      "id": "inca-empire",
+      "year": 1438,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Inca expansion",
+        "es": "La expansión inca"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From Cusco, Pachacuti and his heirs build an empire along the Andes, joined by thousands of kilometres of roads.",
+        "es": "Desde Cuzco, Pachacútec y sus herederos forman un imperio a lo largo de los Andes, unido por miles de kilómetros de caminos."
+      },
+      "connections": [
+        "conquest-of-peru"
+      ],
+      "place": "cusco"
     },
     {
       "id": "hangul",
@@ -3081,6 +3256,29 @@
       "place": "granada"
     },
     {
+      "id": "tordesillas",
+      "year": 1494,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Treaty of Tordesillas",
+        "es": "El Tratado de Tordesillas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Spain and Portugal divide between themselves the lands to be explored with a line in the Atlantic.",
+        "es": "España y Portugal se reparten las tierras por explorar con una línea en el Atlántico."
+      },
+      "connections": [
+        "columbus-1492",
+        "cabral-brazil"
+      ],
+      "place": "tordesillas"
+    },
+    {
       "id": "vasco-da-gama",
       "year": 1498,
       "approx": false,
@@ -3102,6 +3300,28 @@
         "marco-polo"
       ],
       "place": "calicut"
+    },
+    {
+      "id": "cabral-brazil",
+      "year": 1500,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Portuguese reach Brazil",
+        "es": "Los portugueses llegan a Brasil"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Cabral's fleet, bound for India, lands on the coast of South America.",
+        "es": "La flota de Cabral, rumbo a la India, toca la costa de América del Sur."
+      },
+      "connections": [
+        "vasco-da-gama"
+      ],
+      "place": "portoseguro"
     },
     {
       "id": "sistine-chapel",
@@ -3419,6 +3639,28 @@
       "place": "trent"
     },
     {
+      "id": "potosi-silver",
+      "year": 1545,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The silver of Potosí",
+        "es": "La plata de Potosí"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A mountain full of silver is found. Thousands of Indigenous people are forced to work in the mines.",
+        "es": "Se descubre un cerro lleno de plata. Miles de indígenas son obligados a trabajar en las minas."
+      },
+      "connections": [
+        "conquest-of-peru"
+      ],
+      "place": "potosi"
+    },
+    {
       "id": "ottoman-refuge",
       "year": 1553,
       "approx": true,
@@ -3515,6 +3757,28 @@
       "folder": ""
     },
     {
+      "id": "buenos-aires-1580",
+      "year": 1580,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Buenos Aires is founded for good",
+        "es": "Se funda definitivamente Buenos Aires"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Juan de Garay refounds the city, after a first settlement of 1536 had been abandoned.",
+        "es": "Juan de Garay vuelve a fundar la ciudad, después de que se abandonara el primer asentamiento de 1536."
+      },
+      "connections": [
+        "may-revolution"
+      ],
+      "place": "buenosaires"
+    },
+    {
       "id": "spanish-armada",
       "year": 1588,
       "approx": false,
@@ -3603,6 +3867,48 @@
       "place": "jamestown"
     },
     {
+      "id": "quebec-founded",
+      "year": 1608,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The French found Quebec",
+        "es": "Los franceses fundan Quebec"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Champlain establishes the settlement that will be the heart of New France.",
+        "es": "Champlain establece el poblado que será el corazón de Nueva Francia."
+      },
+      "connections": [
+        "jamestown"
+      ],
+      "place": "quebec"
+    },
+    {
+      "id": "jesuit-missions",
+      "year": 1609,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Jesuit missions among the Guaraní",
+        "es": "Las misiones jesuíticas guaraníes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Jesuits organize towns where many Guaraní live, until the order is expelled in 1767.",
+        "es": "Los jesuitas organizan pueblos donde viven muchos guaraníes, hasta que la orden es expulsada en 1767."
+      },
+      "connections": [],
+      "place": "misiones"
+    },
+    {
       "id": "thirty-years-war",
       "year": 1618,
       "approx": false,
@@ -3624,6 +3930,28 @@
         "luther-reformation"
       ],
       "place": "prague"
+    },
+    {
+      "id": "mayflower",
+      "year": 1620,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Mayflower arrives",
+        "es": "Llega el Mayflower"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "English Puritans settle in New England looking to live according to their faith.",
+        "es": "Puritanos ingleses se instalan en Nueva Inglaterra para vivir según su fe."
+      },
+      "connections": [
+        "jamestown"
+      ],
+      "place": "plymouthma"
     },
     {
       "id": "taj-mahal",
@@ -4055,6 +4383,28 @@
       "place": "philadelphia"
     },
     {
+      "id": "tupac-amaru",
+      "year": 1780,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The rebellion of Túpac Amaru II",
+        "es": "La rebelión de Túpac Amaru II"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A great Andean uprising against colonial abuses is crushed and its leader executed.",
+        "es": "Un gran levantamiento andino contra los abusos coloniales es aplastado y su líder ejecutado."
+      },
+      "connections": [
+        "latin-american-independence"
+      ],
+      "place": "cusco"
+    },
+    {
       "id": "kant",
       "year": 1781,
       "approx": false,
@@ -4095,6 +4445,28 @@
         "encyclopedie"
       ],
       "place": "vienna"
+    },
+    {
+      "id": "us-constitution",
+      "year": 1787,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The United States Constitution",
+        "es": "La Constitución de Estados Unidos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Delegates draft a federal system with separation of powers.",
+        "es": "Los delegados redactan un sistema federal con división de poderes."
+      },
+      "connections": [
+        "us-independence-1776"
+      ],
+      "place": "philadelphia"
     },
     {
       "id": "french-revolution",
@@ -4169,6 +4541,29 @@
       "place": "haiti"
     },
     {
+      "id": "louisiana-purchase",
+      "year": 1803,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Louisiana Purchase",
+        "es": "La compra de Luisiana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The United States buys from Napoleon's France a vast territory in the middle of the continent.",
+        "es": "Estados Unidos compra a la Francia de Napoleón un enorme territorio en el centro del continente."
+      },
+      "connections": [
+        "napoleon-emperor",
+        "mexican-american-war"
+      ],
+      "place": "neworleans"
+    },
+    {
       "id": "napoleon-emperor",
       "year": 1804,
       "approx": false,
@@ -4215,6 +4610,29 @@
       "place": "buenosaires"
     },
     {
+      "id": "may-revolution",
+      "year": 1810,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The May Revolution in Buenos Aires",
+        "es": "La Revolución de Mayo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The viceroy is removed and a local junta takes power.",
+        "es": "Cae el virrey y una junta local asume el gobierno."
+      },
+      "connections": [
+        "latin-american-independence",
+        "argentine-independence"
+      ],
+      "place": "buenosaires"
+    },
+    {
       "id": "waterloo",
       "year": 1815,
       "approx": false,
@@ -4235,6 +4653,95 @@
         "napoleon-emperor"
       ],
       "place": "waterloo"
+    },
+    {
+      "id": "argentine-independence",
+      "year": 1816,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Argentina declares independence",
+        "es": "La Argentina declara su independencia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Congress of Tucumán breaks all ties with the Spanish crown on July 9.",
+        "es": "El Congreso de Tucumán rompe el 9 de julio los lazos con la corona española."
+      },
+      "connections": [
+        "san-martin-andes"
+      ],
+      "place": "tucuman"
+    },
+    {
+      "id": "san-martin-andes",
+      "year": 1817,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "San Martín crosses the Andes",
+        "es": "San Martín cruza los Andes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Army of the Andes leaves Mendoza, wins in Chile and later goes on to Peru.",
+        "es": "El Ejército de los Andes parte de Mendoza, vence en Chile y luego sigue hacia el Perú."
+      },
+      "connections": [
+        "latin-american-independence"
+      ],
+      "place": "mendoza"
+    },
+    {
+      "id": "brazil-independence",
+      "year": 1822,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Brazil becomes independent",
+        "es": "La independencia de Brasil"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Prince Pedro, son of the Portuguese king, proclaims independence and is crowned emperor.",
+        "es": "El príncipe Pedro, hijo del rey de Portugal, proclama la independencia y es coronado emperador."
+      },
+      "connections": [
+        "cabral-brazil",
+        "brazil-abolition"
+      ],
+      "place": "rio"
+    },
+    {
+      "id": "monroe-doctrine",
+      "year": 1823,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Monroe Doctrine",
+        "es": "La Doctrina Monroe"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The United States warns European powers against new colonization in the Americas.",
+        "es": "Estados Unidos advierte a las potencias europeas que no vuelvan a colonizar América."
+      },
+      "connections": [
+        "spanish-american-war"
+      ],
+      "place": "washington"
     },
     {
       "id": "opium-war",
@@ -4283,6 +4790,29 @@
       "kind": "episode",
       "episode": 19,
       "folder": ""
+    },
+    {
+      "id": "mexican-american-war",
+      "year": 1846,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Mexican–American War",
+        "es": "La guerra entre México y Estados Unidos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Mexico is defeated and gives up California and much of the present US Southwest.",
+        "es": "México es derrotado y cede California y buena parte del actual suroeste estadounidense."
+      },
+      "connections": [
+        "louisiana-purchase",
+        "us-civil-war"
+      ],
+      "place": "tenochtitlan"
     },
     {
       "id": "communist-manifesto",
@@ -4419,6 +4949,26 @@
       "place": "rome"
     },
     {
+      "id": "paraguayan-war",
+      "year": 1864,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Paraguayan War",
+        "es": "La guerra del Paraguay"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Brazil, Argentina and Uruguay fight Paraguay, which is devastated and loses much of its population.",
+        "es": "Brasil, Argentina y Uruguay combaten contra Paraguay, que queda devastado y pierde gran parte de su población."
+      },
+      "connections": [],
+      "place": "asuncion"
+    },
+    {
       "id": "austria-hungary",
       "year": 1867,
       "approx": false,
@@ -4506,6 +5056,26 @@
       "place": "menlopark"
     },
     {
+      "id": "mass-immigration",
+      "year": 1880,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The great European immigration",
+        "es": "La gran inmigración europea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Millions of Italians, Spaniards and others arrive in Argentina; the United States and Brazil also receive huge numbers.",
+        "es": "Millones de italianos, españoles y personas de otros orígenes llegan a la Argentina; Estados Unidos y Brasil también reciben multitudes."
+      },
+      "connections": [],
+      "place": "buenosaires"
+    },
+    {
       "id": "pale-of-settlement",
       "year": 1881,
       "approx": false,
@@ -4572,6 +5142,28 @@
       "place": "berlin"
     },
     {
+      "id": "brazil-abolition",
+      "year": 1888,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Brazil abolishes slavery",
+        "es": "Brasil abole la esclavitud"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Golden Law frees the remaining enslaved people.",
+        "es": "La Ley Áurea libera a las personas que seguían esclavizadas."
+      },
+      "connections": [
+        "atlantic-slave-trade"
+      ],
+      "place": "rio"
+    },
+    {
       "id": "womens-vote",
       "year": 1893,
       "approx": false,
@@ -4619,6 +5211,28 @@
       "folder": ""
     },
     {
+      "id": "spanish-american-war",
+      "year": 1898,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Spanish–American War",
+        "es": "La guerra entre España y Estados Unidos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Spain loses Cuba, Puerto Rico and the Philippines.",
+        "es": "España pierde Cuba, Puerto Rico y Filipinas."
+      },
+      "connections": [
+        "monroe-doctrine"
+      ],
+      "place": "havana"
+    },
+    {
       "id": "wright-brothers",
       "year": 1903,
       "approx": false,
@@ -4662,6 +5276,26 @@
       "place": "bern"
     },
     {
+      "id": "mexican-revolution",
+      "year": 1910,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Mexican Revolution",
+        "es": "La Revolución mexicana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "An uprising against Porfirio Díaz opens a decade of war, with figures such as Madero, Zapata and Villa.",
+        "es": "El levantamiento contra Porfirio Díaz abre una década de guerra, con figuras como Madero, Zapata y Villa."
+      },
+      "connections": [],
+      "place": "tenochtitlan"
+    },
+    {
       "id": "qing-falls",
       "year": 1912,
       "approx": false,
@@ -4682,6 +5316,28 @@
         "china-1949"
       ],
       "place": "nanjing"
+    },
+    {
+      "id": "saenz-pena-law",
+      "year": 1912,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Argentina's secret and compulsory vote",
+        "es": "La ley Sáenz Peña: voto secreto y obligatorio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The law applies to men; women will vote nationally from 1951.",
+        "es": "La ley alcanza a los varones; las mujeres votarán a nivel nacional desde 1951."
+      },
+      "connections": [
+        "womens-vote"
+      ],
+      "place": "buenosaires"
     },
     {
       "id": "world-war-one",
@@ -4705,6 +5361,26 @@
         "balfour-declaration"
       ],
       "place": "sarajevo"
+    },
+    {
+      "id": "panama-canal",
+      "year": 1914,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Panama Canal opens",
+        "es": "Se inaugura el canal de Panamá"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The United States completes the passage between the Atlantic and the Pacific.",
+        "es": "Estados Unidos completa el paso entre el Atlántico y el Pacífico."
+      },
+      "connections": [],
+      "place": "panama"
     },
     {
       "id": "balfour-declaration",
@@ -4850,6 +5526,28 @@
       "folder": ""
     },
     {
+      "id": "new-deal",
+      "year": 1933,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Roosevelt's New Deal",
+        "es": "El New Deal de Roosevelt"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Facing the Depression, the government launches public works, regulation and social programmes.",
+        "es": "Frente a la Depresión, el gobierno lanza obras públicas, regulaciones y programas sociales."
+      },
+      "connections": [
+        "crash-1929"
+      ],
+      "place": "washington"
+    },
+    {
       "id": "world-war-two",
       "year": 1939,
       "approx": false,
@@ -4970,6 +5668,26 @@
         "world-war-two"
       ],
       "place": "sanfrancisco"
+    },
+    {
+      "id": "peron-1946",
+      "year": 1946,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Perón becomes president",
+        "es": "Perón llega a la presidencia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "With strong support from the unions, Juan Domingo Perón wins the election. Eva Perón gains enormous prominence.",
+        "es": "Con fuerte apoyo sindical, Juan Domingo Perón gana las elecciones. Eva Perón adquiere un enorme protagonismo."
+      },
+      "connections": [],
+      "place": "buenosaires"
     },
     {
       "id": "india-independence",
@@ -5111,6 +5829,28 @@
       "place": "saigon"
     },
     {
+      "id": "cuban-revolution",
+      "year": 1959,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Cuban Revolution",
+        "es": "La Revolución cubana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Fidel Castro's guerrillas enter Havana after Batista flees. The Argentine Che Guevara is one of the leaders.",
+        "es": "La guerrilla de Fidel Castro entra en La Habana tras la huida de Batista. El argentino Che Guevara es uno de sus dirigentes."
+      },
+      "connections": [
+        "cuban-missile-crisis"
+      ],
+      "place": "havana"
+    },
+    {
       "id": "arendt-eichmann",
       "year": 1961,
       "approx": false,
@@ -5153,6 +5893,28 @@
         "hiroshima"
       ],
       "place": "havana"
+    },
+    {
+      "id": "civil-rights-march",
+      "year": 1963,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Martin Luther King and civil rights",
+        "es": "Martin Luther King y los derechos civiles"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "At the March on Washington, King delivers his speech \"I Have a Dream\". Civil rights laws follow in 1964 and 1965.",
+        "es": "En la Marcha sobre Washington, King pronuncia su discurso \"Tengo un sueño\". En 1964 y 1965 llegan las leyes de derechos civiles."
+      },
+      "connections": [
+        "us-civil-war"
+      ],
+      "place": "washington"
     },
     {
       "id": "wars-1967-1973",
@@ -5204,6 +5966,50 @@
       "place": "canaveral"
     },
     {
+      "id": "chile-coup",
+      "year": 1973,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The coup in Chile",
+        "es": "El golpe de Estado en Chile"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The armed forces led by Pinochet overthrow President Allende. A long dictatorship begins.",
+        "es": "Las fuerzas armadas encabezadas por Pinochet derrocan al presidente Allende. Empieza una larga dictadura."
+      },
+      "connections": [
+        "cold-war"
+      ],
+      "place": "santiago"
+    },
+    {
+      "id": "argentine-dictatorship",
+      "year": 1976,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Military dictatorship in Argentina",
+        "es": "La dictadura militar en la Argentina"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A military junta seizes power. State terrorism leaves thousands of people disappeared.",
+        "es": "Una junta militar toma el poder. El terrorismo de Estado deja miles de personas desaparecidas."
+      },
+      "connections": [
+        "argentine-democracy"
+      ],
+      "place": "buenosaires"
+    },
+    {
       "id": "deng-reforms",
       "year": 1978,
       "approx": false,
@@ -5246,6 +6052,48 @@
         "cold-war"
       ],
       "place": "tehran"
+    },
+    {
+      "id": "falklands-war",
+      "year": 1982,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Falklands (Malvinas) War",
+        "es": "La guerra de Malvinas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Argentina's military government occupies the islands and Britain recovers them after a short war. The sovereignty claim remains.",
+        "es": "El gobierno militar argentino ocupa las islas y Gran Bretaña las recupera tras una guerra breve. El reclamo de soberanía sigue vigente."
+      },
+      "connections": [
+        "argentine-dictatorship"
+      ],
+      "place": "malvinas"
+    },
+    {
+      "id": "argentine-democracy",
+      "year": 1983,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Argentina returns to democracy",
+        "es": "La Argentina vuelve a la democracia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Raúl Alfonsín wins the election and takes office on December 10.",
+        "es": "Raúl Alfonsín gana las elecciones y asume el 10 de diciembre."
+      },
+      "connections": [],
+      "place": "buenosaires"
     },
     {
       "id": "berlin-wall-falls",
@@ -5355,6 +6203,28 @@
       },
       "connections": [],
       "place": "newyork"
+    },
+    {
+      "id": "argentina-2001",
+      "year": 2001,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Argentina's 2001 crisis",
+        "es": "La crisis argentina de 2001"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Bank deposits are frozen, protests bring down the government and the country defaults on its debt.",
+        "es": "Se congelan los depósitos bancarios, las protestas derriban al gobierno y el país declara el default."
+      },
+      "connections": [
+        "financial-crisis-2008"
+      ],
+      "place": "buenosaires"
     },
     {
       "id": "financial-crisis-2008",
@@ -6590,6 +7460,182 @@
       "name": {
         "en": "Budapest",
         "es": "Budapest"
+      }
+    },
+    "sanlorenzo": {
+      "lat": 17.75,
+      "lon": -94.76,
+      "name": {
+        "en": "Gulf Coast of Mexico",
+        "es": "Golfo de México"
+      }
+    },
+    "chavin": {
+      "lat": -9.59,
+      "lon": -77.18,
+      "name": {
+        "en": "Chavín de Huántar",
+        "es": "Chavín de Huántar"
+      }
+    },
+    "teotihuacan": {
+      "lat": 19.69,
+      "lon": -98.84,
+      "name": {
+        "en": "Teotihuacan",
+        "es": "Teotihuacan"
+      }
+    },
+    "tikal": {
+      "lat": 17.22,
+      "lon": -89.62,
+      "name": {
+        "en": "Tikal",
+        "es": "Tikal"
+      }
+    },
+    "tiwanaku": {
+      "lat": -16.55,
+      "lon": -68.67,
+      "name": {
+        "en": "Tiwanaku",
+        "es": "Tiahuanaco"
+      }
+    },
+    "cahokia": {
+      "lat": 38.66,
+      "lon": -90.06,
+      "name": {
+        "en": "Cahokia",
+        "es": "Cahokia"
+      }
+    },
+    "cusco": {
+      "lat": -13.53,
+      "lon": -71.97,
+      "name": {
+        "en": "Cusco",
+        "es": "Cuzco"
+      }
+    },
+    "tordesillas": {
+      "lat": 41.5,
+      "lon": -5,
+      "name": {
+        "en": "Tordesillas",
+        "es": "Tordesillas"
+      }
+    },
+    "portoseguro": {
+      "lat": -16.45,
+      "lon": -39.06,
+      "name": {
+        "en": "Porto Seguro",
+        "es": "Porto Seguro"
+      }
+    },
+    "potosi": {
+      "lat": -19.58,
+      "lon": -65.75,
+      "name": {
+        "en": "Potosí",
+        "es": "Potosí"
+      }
+    },
+    "quebec": {
+      "lat": 46.81,
+      "lon": -71.21,
+      "name": {
+        "en": "Quebec",
+        "es": "Quebec"
+      }
+    },
+    "plymouthma": {
+      "lat": 41.96,
+      "lon": -70.67,
+      "name": {
+        "en": "Plymouth (Massachusetts)",
+        "es": "Plymouth (Massachusetts)"
+      }
+    },
+    "misiones": {
+      "lat": -27.28,
+      "lon": -55.58,
+      "name": {
+        "en": "Misiones",
+        "es": "Misiones"
+      }
+    },
+    "neworleans": {
+      "lat": 29.95,
+      "lon": -90.07,
+      "name": {
+        "en": "New Orleans",
+        "es": "Nueva Orleans"
+      }
+    },
+    "tucuman": {
+      "lat": -26.82,
+      "lon": -65.22,
+      "name": {
+        "en": "Tucumán",
+        "es": "Tucumán"
+      }
+    },
+    "mendoza": {
+      "lat": -32.89,
+      "lon": -68.84,
+      "name": {
+        "en": "Mendoza",
+        "es": "Mendoza"
+      }
+    },
+    "washington": {
+      "lat": 38.9,
+      "lon": -77.04,
+      "name": {
+        "en": "Washington",
+        "es": "Washington"
+      }
+    },
+    "rio": {
+      "lat": -22.91,
+      "lon": -43.17,
+      "name": {
+        "en": "Rio de Janeiro",
+        "es": "Río de Janeiro"
+      }
+    },
+    "asuncion": {
+      "lat": -25.26,
+      "lon": -57.58,
+      "name": {
+        "en": "Asunción",
+        "es": "Asunción"
+      }
+    },
+    "panama": {
+      "lat": 9.08,
+      "lon": -79.68,
+      "name": {
+        "en": "Panama",
+        "es": "Panamá"
+      }
+    },
+    "santiago": {
+      "lat": -33.45,
+      "lon": -70.67,
+      "name": {
+        "en": "Santiago de Chile",
+        "es": "Santiago de Chile"
+      }
+    },
+    "malvinas": {
+      "lat": -51.7,
+      "lon": -59,
+      "name": {
+        "en": "Falkland / Malvinas Islands",
+        "es": "Islas Malvinas"
       }
     }
   }

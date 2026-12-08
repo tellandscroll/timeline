@@ -161,6 +161,48 @@
    }
   },
   {
+   "id": "olmecs",
+   "sortKey": -1200,
+   "displayDate": "1200 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los olmecas",
+   "location": "Golfo de México",
+   "summary": "En la costa del golfo de México una sociedad levanta centros ceremoniales y talla colosales cabezas de piedra.",
+   "context": "En la costa del golfo de México una sociedad levanta centros ceremoniales y talla colosales cabezas de piedra.",
+   "keyTakeaway": "En América surgieron sociedades complejas por sí solas, sin contacto con el Viejo Mundo.",
+   "relatedEventIds": [
+    "teotihuacan",
+    "maya-classic"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sanlorenzo",
+    "lat": 17.75,
+    "lon": -94.76
+   }
+  },
+  {
    "id": "philistines",
    "sortKey": -1175,
    "displayDate": "1175 a. C.",
@@ -201,6 +243,49 @@
     "id": "ashkelon",
     "lat": 31.66,
     "lon": 34.57
+   }
+  },
+  {
+   "id": "chavin",
+   "sortKey": -900,
+   "displayDate": "900 a. C.",
+   "endSortKey": -200,
+   "displayEndDate": "200 a. C.",
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Chavín en los Andes",
+   "location": "Chavín de Huántar",
+   "summary": "Un gran santuario atrae peregrinos y difunde un arte común por buena parte del Perú.",
+   "context": "Un gran santuario atrae peregrinos y difunde un arte común por buena parte del Perú.",
+   "keyTakeaway": "Mucho antes de los incas, los Andes ya tenían centros que unían pueblos lejanos.",
+   "relatedEventIds": [
+    "inca-empire",
+    "tiwanaku"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "Andes"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "chavin",
+    "lat": -9.59,
+    "lon": -77.18
    }
   },
   {
@@ -2147,6 +2232,48 @@
    }
   },
   {
+   "id": "teotihuacan",
+   "sortKey": 100,
+   "displayDate": "100 d. C.",
+   "endSortKey": 550,
+   "displayEndDate": "550 d. C.",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Teotihuacan, una gran ciudad",
+   "location": "Teotihuacan",
+   "summary": "En torno a las pirámides del Sol y de la Luna crece una de las mayores ciudades del mundo de su época.",
+   "context": "En torno a las pirámides del Sol y de la Luna crece una de las mayores ciudades del mundo de su época.",
+   "keyTakeaway": "Mientras Roma estaba en su apogeo, otra metrópoli florecía en México.",
+   "relatedEventIds": [
+    "mexica-tenochtitlan",
+    "olmecs"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "teotihuacan",
+    "lat": 19.69,
+    "lon": -98.84
+   }
+  },
+  {
    "id": "chinese-paper",
    "sortKey": 105,
    "displayDate": "105 d. C.",
@@ -2349,6 +2476,48 @@
     "id": "dura",
     "lat": 34.75,
     "lon": 40.73
+   }
+  },
+  {
+   "id": "maya-classic",
+   "sortKey": 250,
+   "displayDate": "250 d. C.",
+   "endSortKey": 900,
+   "displayEndDate": "900",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los mayas del período clásico",
+   "location": "Tikal",
+   "summary": "Ciudades-estado como Tikal y Calakmul desarrollan escritura, astronomía y un calendario de gran precisión.",
+   "context": "Ciudades-estado como Tikal y Calakmul desarrollan escritura, astronomía y un calendario de gran precisión.",
+   "keyTakeaway": "Sus ciudades decayeron, pero los pueblos mayas siguen ahí y hablan sus lenguas.",
+   "relatedEventIds": [
+    "olmecs"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tikal",
+    "lat": 17.22,
+    "lon": -89.62
    }
   },
   {
@@ -2922,6 +3091,49 @@
     "id": "reims",
     "lat": 49.25,
     "lon": 4.03
+   }
+  },
+  {
+   "id": "tiwanaku",
+   "sortKey": 500,
+   "displayDate": "500 d. C.",
+   "endSortKey": 1000,
+   "displayEndDate": "1000",
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Tiahuanaco junto al lago Titicaca",
+   "location": "Tiahuanaco",
+   "summary": "Una ciudad de altura extiende su influencia por los Andes del sur.",
+   "context": "Una ciudad de altura extiende su influencia por los Andes del sur.",
+   "keyTakeaway": "La agricultura en campos elevados permitió sostener mucha población a casi 4.000 metros.",
+   "relatedEventIds": [
+    "chavin",
+    "inca-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "Andes"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tiwanaku",
+    "lat": -16.55,
+    "lon": -68.67
    }
   },
   {
@@ -4196,6 +4408,46 @@
    }
   },
   {
+   "id": "cahokia",
+   "sortKey": 1050,
+   "displayDate": "1050",
+   "endSortKey": 1350,
+   "displayEndDate": "1350",
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Cahokia, junto al Misisipi",
+   "location": "Cahokia",
+   "summary": "Una ciudad de montículos de tierra se convierte en el mayor centro al norte de México.",
+   "context": "Una ciudad de montículos de tierra se convierte en el mayor centro al norte de México.",
+   "keyTakeaway": "América del Norte también tuvo ciudades antes de la llegada de los europeos.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "Estados Unidos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cahokia",
+    "lat": 38.66,
+    "lon": -90.06
+   }
+  },
+  {
    "id": "great-schism-1054",
    "sortKey": 1054,
    "displayDate": "1054",
@@ -5207,6 +5459,48 @@
    }
   },
   {
+   "id": "mexica-tenochtitlan",
+   "sortKey": 1325,
+   "displayDate": "1325",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los mexicas fundan Tenochtitlan",
+   "location": "Tenochtitlan (Ciudad de México)",
+   "summary": "En una isla de un lago nace la ciudad que encabezará el imperio azteca.",
+   "context": "En una isla de un lago nace la ciudad que encabezará el imperio azteca.",
+   "keyTakeaway": "La actual Ciudad de México está construida encima.",
+   "relatedEventIds": [
+    "fall-of-tenochtitlan",
+    "teotihuacan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tenochtitlan",
+    "lat": 19.43,
+    "lon": -99.13
+   }
+  },
+  {
    "id": "hundred-years-war",
    "sortKey": 1337,
    "displayDate": "1337",
@@ -5417,6 +5711,50 @@
     "id": "orleans",
     "lat": 47.9,
     "lon": 1.9
+   }
+  },
+  {
+   "id": "inca-empire",
+   "sortKey": 1438,
+   "displayDate": "1438",
+   "endSortKey": 1533,
+   "displayEndDate": "1533",
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La expansión inca",
+   "location": "Cuzco",
+   "summary": "Desde Cuzco, Pachacútec y sus herederos forman un imperio a lo largo de los Andes, unido por miles de kilómetros de caminos.",
+   "context": "Desde Cuzco, Pachacútec y sus herederos forman un imperio a lo largo de los Andes, unido por miles de kilómetros de caminos.",
+   "keyTakeaway": "Llegó desde el actual Ecuador hasta Chile y la Argentina sin una escritura como la nuestra, con registros en cuerdas anudadas.",
+   "relatedEventIds": [
+    "conquest-of-peru",
+    "chavin",
+    "tiwanaku"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "Andes"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cusco",
+    "lat": -13.53,
+    "lon": -71.97
    }
   },
   {
@@ -5651,6 +5989,7 @@
     "expulsion-1492",
     "marco-polo",
     "fall-of-granada",
+    "tordesillas",
     "vasco-da-gama",
     "atlantic-slave-trade",
     "magellan-elcano",
@@ -5723,6 +6062,48 @@
    }
   },
   {
+   "id": "tordesillas",
+   "sortKey": 1494,
+   "displayDate": "1494",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El Tratado de Tordesillas",
+   "location": "Tordesillas",
+   "summary": "España y Portugal se reparten las tierras por explorar con una línea en el Atlántico.",
+   "context": "España y Portugal se reparten las tierras por explorar con una línea en el Atlántico.",
+   "keyTakeaway": "Ayuda a entender por qué Brasil habla portugués y la mayoría de sus vecinos, español.",
+   "relatedEventIds": [
+    "columbus-1492",
+    "cabral-brazil"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tordesillas",
+    "lat": 41.5,
+    "lon": -5
+   }
+  },
+  {
    "id": "vasco-da-gama",
    "sortKey": 1498,
    "displayDate": "1498",
@@ -5741,7 +6122,8 @@
    "relatedEventIds": [
     "columbus-1492",
     "marco-polo",
-    "zheng-he"
+    "zheng-he",
+    "cabral-brazil"
    ],
    "media": {
     "imageUrl": "",
@@ -5763,6 +6145,49 @@
     "id": "calicut",
     "lat": 11.25,
     "lon": 75.78
+   }
+  },
+  {
+   "id": "cabral-brazil",
+   "sortKey": 1500,
+   "displayDate": "1500",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los portugueses llegan a Brasil",
+   "location": "Porto Seguro",
+   "summary": "La flota de Cabral, rumbo a la India, toca la costa de América del Sur.",
+   "context": "La flota de Cabral, rumbo a la India, toca la costa de América del Sur.",
+   "keyTakeaway": "Empezó la historia de la mayor colonia portuguesa.",
+   "relatedEventIds": [
+    "vasco-da-gama",
+    "tordesillas",
+    "brazil-independence"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Brasil"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "portoseguro",
+    "lat": -16.45,
+    "lon": -39.06
    }
   },
   {
@@ -5952,7 +6377,8 @@
    "relatedEventIds": [
     "columbus-1492",
     "haitian-revolution",
-    "us-civil-war"
+    "us-civil-war",
+    "brazil-abolition"
    ],
    "media": {
     "imageUrl": "",
@@ -6079,7 +6505,8 @@
    "keyTakeaway": "En la conquista pesaron las alianzas y las enfermedades tanto como las armas.",
    "relatedEventIds": [
     "columbus-1492",
-    "conquest-of-peru"
+    "conquest-of-peru",
+    "mexica-tenochtitlan"
    ],
    "media": {
     "imageUrl": "",
@@ -6207,7 +6634,9 @@
    "context": "En Cajamarca una pequeña fuerza española apresa al soberano inca, que es ejecutado al año siguiente.",
    "keyTakeaway": "Los Andes y su plata pasaron a la corona española, aunque la resistencia duró décadas.",
    "relatedEventIds": [
-    "fall-of-tenochtitlan"
+    "fall-of-tenochtitlan",
+    "inca-empire",
+    "potosi-silver"
    ],
    "media": {
     "imageUrl": "",
@@ -6353,6 +6782,48 @@
     "id": "trent",
     "lat": 46.07,
     "lon": 11.12
+   }
+  },
+  {
+   "id": "potosi-silver",
+   "sortKey": 1545,
+   "displayDate": "1545",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La plata de Potosí",
+   "location": "Potosí",
+   "summary": "Se descubre un cerro lleno de plata.",
+   "context": "Se descubre un cerro lleno de plata. Miles de indígenas son obligados a trabajar en las minas.",
+   "keyTakeaway": "La plata americana alimentó la economía europea y llegó hasta China.",
+   "relatedEventIds": [
+    "conquest-of-peru"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "economía",
+    "pueblos originarios"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "potosi",
+    "lat": -19.58,
+    "lon": -65.75
    }
   },
   {
@@ -6523,6 +6994,47 @@
    }
   },
   {
+   "id": "buenos-aires-1580",
+   "sortKey": 1580,
+   "displayDate": "1580",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se funda definitivamente Buenos Aires",
+   "location": "Buenos Aires",
+   "summary": "Juan de Garay vuelve a fundar la ciudad, después de que se abandonara el primer asentamiento de 1536.",
+   "context": "Juan de Garay vuelve a fundar la ciudad, después de que se abandonara el primer asentamiento de 1536.",
+   "keyTakeaway": "Un puerto marginal que crecería con el comercio y el contrabando.",
+   "relatedEventIds": [
+    "may-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
    "id": "spanish-armada",
    "sortKey": 1588,
    "displayDate": "1588",
@@ -6662,7 +7174,9 @@
    "context": "Es la primera colonia inglesa duradera en América del Norte, en tierras de los pueblos powhatan.",
    "keyTakeaway": "Aquí empieza la historia de los futuros Estados Unidos, a costa de sus habitantes originarios.",
    "relatedEventIds": [
-    "us-independence-1776"
+    "us-independence-1776",
+    "quebec-founded",
+    "mayflower"
    ],
    "media": {
     "imageUrl": "",
@@ -6684,6 +7198,88 @@
     "id": "jamestown",
     "lat": 37.21,
     "lon": -76.78
+   }
+  },
+  {
+   "id": "quebec-founded",
+   "sortKey": 1608,
+   "displayDate": "1608",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los franceses fundan Quebec",
+   "location": "Quebec",
+   "summary": "Champlain establece el poblado que será el corazón de Nueva Francia.",
+   "context": "Champlain establece el poblado que será el corazón de Nueva Francia.",
+   "keyTakeaway": "Aquí empieza la identidad francófona de Canadá.",
+   "relatedEventIds": [
+    "jamestown"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Canadá"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "quebec",
+    "lat": 46.81,
+    "lon": -71.21
+   }
+  },
+  {
+   "id": "jesuit-missions",
+   "sortKey": 1609,
+   "displayDate": "1609",
+   "endSortKey": 1767,
+   "displayEndDate": "1767",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Las misiones jesuíticas guaraníes",
+   "location": "Misiones",
+   "summary": "Los jesuitas organizan pueblos donde viven muchos guaraníes, hasta que la orden es expulsada en 1767.",
+   "context": "Los jesuitas organizan pueblos donde viven muchos guaraníes, hasta que la orden es expulsada en 1767.",
+   "keyTakeaway": "Una experiencia singular, cuyas ruinas todavía se visitan en Argentina, Paraguay y Brasil.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "religión",
+    "Argentina"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "misiones",
+    "lat": -27.28,
+    "lon": -55.58
    }
   },
   {
@@ -6726,6 +7322,48 @@
     "id": "prague",
     "lat": 50.08,
     "lon": 14.42
+   }
+  },
+  {
+   "id": "mayflower",
+   "sortKey": 1620,
+   "displayDate": "1620",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Llega el Mayflower",
+   "location": "Plymouth (Massachusetts)",
+   "summary": "Puritanos ingleses se instalan en Nueva Inglaterra para vivir según su fe.",
+   "context": "Puritanos ingleses se instalan en Nueva Inglaterra para vivir según su fe.",
+   "keyTakeaway": "Se volvió un relato fundacional de Estados Unidos.",
+   "relatedEventIds": [
+    "jamestown"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "plymouthma",
+    "lat": 41.96,
+    "lon": -70.67
    }
   },
   {
@@ -7507,6 +8145,7 @@
     "social-contract",
     "jamestown",
     "watt-steam-engine",
+    "us-constitution",
     "latin-american-independence",
     "us-civil-war"
    ],
@@ -7531,6 +8170,48 @@
     "id": "philadelphia",
     "lat": 39.95,
     "lon": -75.17
+   }
+  },
+  {
+   "id": "tupac-amaru",
+   "sortKey": 1780,
+   "displayDate": "1780",
+   "endSortKey": 1781,
+   "displayEndDate": "1781",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La rebelión de Túpac Amaru II",
+   "location": "Cuzco",
+   "summary": "Un gran levantamiento andino contra los abusos coloniales es aplastado y su líder ejecutado.",
+   "context": "Un gran levantamiento andino contra los abusos coloniales es aplastado y su líder ejecutado.",
+   "keyTakeaway": "Mostró la crisis del orden colonial treinta años antes de la independencia.",
+   "relatedEventIds": [
+    "latin-american-independence"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "pueblos originarios",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cusco",
+    "lat": -13.53,
+    "lon": -71.97
    }
   },
   {
@@ -7614,6 +8295,48 @@
     "id": "vienna",
     "lat": 48.21,
     "lon": 16.37
+   }
+  },
+  {
+   "id": "us-constitution",
+   "sortKey": 1787,
+   "displayDate": "1787",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Constitución de Estados Unidos",
+   "location": "Filadelfia",
+   "summary": "Los delegados redactan un sistema federal con división de poderes.",
+   "context": "Los delegados redactan un sistema federal con división de poderes.",
+   "keyTakeaway": "Fue modelo para muchas repúblicas americanas, entre ellas la argentina.",
+   "relatedEventIds": [
+    "us-independence-1776"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "derecho"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "philadelphia",
+    "lat": 39.95,
+    "lon": -75.17
    }
   },
   {
@@ -7746,6 +8469,48 @@
    }
   },
   {
+   "id": "louisiana-purchase",
+   "sortKey": 1803,
+   "displayDate": "1803",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La compra de Luisiana",
+   "location": "Nueva Orleans",
+   "summary": "Estados Unidos compra a la Francia de Napoleón un enorme territorio en el centro del continente.",
+   "context": "Estados Unidos compra a la Francia de Napoleón un enorme territorio en el centro del continente.",
+   "keyTakeaway": "El país duplicó su tamaño y se volcó al oeste, sobre tierras de pueblos originarios.",
+   "relatedEventIds": [
+    "napoleon-emperor",
+    "mexican-american-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "neworleans",
+    "lat": 29.95,
+    "lon": -90.07
+   }
+  },
+  {
    "id": "napoleon-emperor",
    "sortKey": 1804,
    "displayDate": "1804",
@@ -7764,6 +8529,7 @@
    "relatedEventIds": [
     "french-revolution",
     "waterloo",
+    "louisiana-purchase",
     "latin-american-independence"
    ],
    "media": {
@@ -7806,7 +8572,10 @@
    "keyTakeaway": "En unos quince años casi todo el imperio español en América se convirtió en nuevas repúblicas.",
    "relatedEventIds": [
     "napoleon-emperor",
-    "us-independence-1776"
+    "us-independence-1776",
+    "tupac-amaru",
+    "may-revolution",
+    "san-martin-andes"
    ],
    "media": {
     "imageUrl": "",
@@ -7816,6 +8585,50 @@
    "tags": [
     "revolución",
     "independencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
+   "id": "may-revolution",
+   "sortKey": 1810,
+   "displayDate": "1810",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Revolución de Mayo",
+   "location": "Buenos Aires",
+   "summary": "Cae el virrey y una junta local asume el gobierno.",
+   "context": "Cae el virrey y una junta local asume el gobierno.",
+   "keyTakeaway": "Es el primer paso de la independencia argentina.",
+   "relatedEventIds": [
+    "latin-american-independence",
+    "argentine-independence",
+    "buenos-aires-1580"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "revolución"
    ],
    "status": "context",
    "videoTitle": "",
@@ -7869,6 +8682,177 @@
     "id": "waterloo",
     "lat": 50.68,
     "lon": 4.41
+   }
+  },
+  {
+   "id": "argentine-independence",
+   "sortKey": 1816,
+   "displayDate": "1816",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Argentina declara su independencia",
+   "location": "Tucumán",
+   "summary": "El Congreso de Tucumán rompe el 9 de julio los lazos con la corona española.",
+   "context": "El Congreso de Tucumán rompe el 9 de julio los lazos con la corona española.",
+   "keyTakeaway": "La independencia se declaró con la guerra todavía sin definir.",
+   "relatedEventIds": [
+    "san-martin-andes",
+    "may-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "independencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tucuman",
+    "lat": -26.82,
+    "lon": -65.22
+   }
+  },
+  {
+   "id": "san-martin-andes",
+   "sortKey": 1817,
+   "displayDate": "1817",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "San Martín cruza los Andes",
+   "location": "Mendoza",
+   "summary": "El Ejército de los Andes parte de Mendoza, vence en Chile y luego sigue hacia el Perú.",
+   "context": "El Ejército de los Andes parte de Mendoza, vence en Chile y luego sigue hacia el Perú.",
+   "keyTakeaway": "La campaña fue decisiva para la independencia del sur del continente.",
+   "relatedEventIds": [
+    "latin-american-independence",
+    "argentine-independence"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mendoza",
+    "lat": -32.89,
+    "lon": -68.84
+   }
+  },
+  {
+   "id": "brazil-independence",
+   "sortKey": 1822,
+   "displayDate": "1822",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La independencia de Brasil",
+   "location": "Río de Janeiro",
+   "summary": "El príncipe Pedro, hijo del rey de Portugal, proclama la independencia y es coronado emperador.",
+   "context": "El príncipe Pedro, hijo del rey de Portugal, proclama la independencia y es coronado emperador.",
+   "keyTakeaway": "A diferencia de sus vecinos, Brasil siguió como monarquía y se mantuvo unido.",
+   "relatedEventIds": [
+    "cabral-brazil",
+    "brazil-abolition"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Brasil",
+    "independencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rio",
+    "lat": -22.91,
+    "lon": -43.17
+   }
+  },
+  {
+   "id": "monroe-doctrine",
+   "sortKey": 1823,
+   "displayDate": "1823",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Doctrina Monroe",
+   "location": "Washington",
+   "summary": "Estados Unidos advierte a las potencias europeas que no vuelvan a colonizar América.",
+   "context": "Estados Unidos advierte a las potencias europeas que no vuelvan a colonizar América.",
+   "keyTakeaway": "Nació como advertencia a Europa y después sirvió para justificar intervenciones en la región.",
+   "relatedEventIds": [
+    "spanish-american-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "washington",
+    "lat": 38.9,
+    "lon": -77.04
    }
   },
   {
@@ -7951,6 +8935,49 @@
     "id": "damascus",
     "lat": 33.51,
     "lon": 36.29
+   }
+  },
+  {
+   "id": "mexican-american-war",
+   "sortKey": 1846,
+   "displayDate": "1846",
+   "endSortKey": 1848,
+   "displayEndDate": "1848",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La guerra entre México y Estados Unidos",
+   "location": "Tenochtitlan (Ciudad de México)",
+   "summary": "México es derrotado y cede California y buena parte del actual suroeste estadounidense.",
+   "context": "México es derrotado y cede California y buena parte del actual suroeste estadounidense.",
+   "keyTakeaway": "Estados Unidos llegó al Pacífico y se agravó la disputa sobre la esclavitud en las nuevas tierras.",
+   "relatedEventIds": [
+    "louisiana-purchase",
+    "us-civil-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tenochtitlan",
+    "lat": 19.43,
+    "lon": -99.13
    }
   },
   {
@@ -8139,7 +9166,9 @@
    "keyTakeaway": "La Unión sobrevivió y terminó la esclavitud, aunque la igualdad quedó lejos.",
    "relatedEventIds": [
     "us-independence-1776",
-    "atlantic-slave-trade"
+    "atlantic-slave-trade",
+    "mexican-american-war",
+    "civil-rights-march"
    ],
    "media": {
     "imageUrl": "",
@@ -8202,6 +9231,46 @@
     "id": "rome",
     "lat": 41.9,
     "lon": 12.5
+   }
+  },
+  {
+   "id": "paraguayan-war",
+   "sortKey": 1864,
+   "displayDate": "1864",
+   "endSortKey": 1870,
+   "displayEndDate": "1870",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La guerra del Paraguay",
+   "location": "Asunción",
+   "summary": "Brasil, Argentina y Uruguay combaten contra Paraguay, que queda devastado y pierde gran parte de su población.",
+   "context": "Brasil, Argentina y Uruguay combaten contra Paraguay, que queda devastado y pierde gran parte de su población.",
+   "keyTakeaway": "Es la guerra más sangrienta de la historia de América del Sur.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "asuncion",
+    "lat": -25.26,
+    "lon": -57.58
    }
   },
   {
@@ -8373,6 +9442,46 @@
    }
   },
   {
+   "id": "mass-immigration",
+   "sortKey": 1880,
+   "displayDate": "1880",
+   "endSortKey": 1930,
+   "displayEndDate": "1930",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La gran inmigración europea",
+   "location": "Buenos Aires",
+   "summary": "Millones de italianos, españoles y personas de otros orígenes llegan a la Argentina; Estados Unidos y Brasil también reciben multitudes.",
+   "context": "Millones de italianos, españoles y personas de otros orígenes llegan a la Argentina; Estados Unidos y Brasil también reciben multitudes.",
+   "keyTakeaway": "Transformó la población, las ciudades y la cultura de los países que la recibieron.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "migración"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
    "id": "pale-of-settlement",
    "sortKey": 1881,
    "displayDate": "1881",
@@ -8494,6 +9603,49 @@
    }
   },
   {
+   "id": "brazil-abolition",
+   "sortKey": 1888,
+   "displayDate": "1888",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Brasil abole la esclavitud",
+   "location": "Río de Janeiro",
+   "summary": "La Ley Áurea libera a las personas que seguían esclavizadas.",
+   "context": "La Ley Áurea libera a las personas que seguían esclavizadas.",
+   "keyTakeaway": "Fue el último país de América en abolirla.",
+   "relatedEventIds": [
+    "atlantic-slave-trade",
+    "brazil-independence"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Brasil",
+    "esclavitud"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rio",
+    "lat": -22.91,
+    "lon": -43.17
+   }
+  },
+  {
    "id": "womens-vote",
    "sortKey": 1893,
    "displayDate": "1893",
@@ -8509,7 +9661,9 @@
    "summary": "Es el primer país con gobierno propio donde las mujeres votan en elecciones nacionales.",
    "context": "Es el primer país con gobierno propio donde las mujeres votan en elecciones nacionales.",
    "keyTakeaway": "La lucha por el sufragio tardó buena parte del siglo XX en ganarse en otros países.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "saenz-pena-law"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -8570,6 +9724,48 @@
     "id": "paris",
     "lat": 48.86,
     "lon": 2.35
+   }
+  },
+  {
+   "id": "spanish-american-war",
+   "sortKey": 1898,
+   "displayDate": "1898",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La guerra entre España y Estados Unidos",
+   "location": "Cuba",
+   "summary": "España pierde Cuba, Puerto Rico y Filipinas.",
+   "context": "España pierde Cuba, Puerto Rico y Filipinas.",
+   "keyTakeaway": "Terminó un imperio y Estados Unidos apareció como potencia mundial.",
+   "relatedEventIds": [
+    "monroe-doctrine"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "havana",
+    "lat": 23.11,
+    "lon": -82.37
    }
   },
   {
@@ -8656,6 +9852,45 @@
    }
   },
   {
+   "id": "mexican-revolution",
+   "sortKey": 1910,
+   "displayDate": "1910",
+   "endSortKey": 1920,
+   "displayEndDate": "1920",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Revolución mexicana",
+   "location": "Tenochtitlan (Ciudad de México)",
+   "summary": "El levantamiento contra Porfirio Díaz abre una década de guerra, con figuras como Madero, Zapata y Villa.",
+   "context": "El levantamiento contra Porfirio Díaz abre una década de guerra, con figuras como Madero, Zapata y Villa.",
+   "keyTakeaway": "Su Constitución de 1917 fue pionera en derechos sociales.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tenochtitlan",
+    "lat": 19.43,
+    "lon": -99.13
+   }
+  },
+  {
    "id": "qing-falls",
    "sortKey": 1912,
    "displayDate": "1912",
@@ -8695,6 +9930,48 @@
     "id": "nanjing",
     "lat": 32.06,
     "lon": 118.8
+   }
+  },
+  {
+   "id": "saenz-pena-law",
+   "sortKey": 1912,
+   "displayDate": "1912",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La ley Sáenz Peña: voto secreto y obligatorio",
+   "location": "Buenos Aires",
+   "summary": "La ley alcanza a los varones; las mujeres votarán a nivel nacional desde 1951.",
+   "context": "La ley alcanza a los varones; las mujeres votarán a nivel nacional desde 1951.",
+   "keyTakeaway": "Abrió el camino a la política democrática de masas en la Argentina.",
+   "relatedEventIds": [
+    "womens-vote"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "derechos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
    }
   },
   {
@@ -8741,6 +10018,46 @@
     "id": "sarajevo",
     "lat": 43.86,
     "lon": 18.41
+   }
+  },
+  {
+   "id": "panama-canal",
+   "sortKey": 1914,
+   "displayDate": "1914",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se inaugura el canal de Panamá",
+   "location": "Panamá",
+   "summary": "Estados Unidos completa el paso entre el Atlántico y el Pacífico.",
+   "context": "Estados Unidos completa el paso entre el Atlántico y el Pacífico.",
+   "keyTakeaway": "Acortó las rutas del comercio mundial y aumentó el peso estadounidense en la región.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "comercio",
+    "Estados Unidos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "panama",
+    "lat": 9.08,
+    "lon": -79.68
    }
   },
   {
@@ -8892,6 +10209,7 @@
    "keyTakeaway": "El desempleo masivo debilitó a las democracias y abrió la puerta a los extremismos.",
    "relatedEventIds": [
     "world-war-two",
+    "new-deal",
     "financial-crisis-2008"
    ],
    "media": {
@@ -8998,6 +10316,48 @@
     "id": "berlin",
     "lat": 52.52,
     "lon": 13.4
+   }
+  },
+  {
+   "id": "new-deal",
+   "sortKey": 1933,
+   "displayDate": "1933",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El New Deal de Roosevelt",
+   "location": "Washington",
+   "summary": "Frente a la Depresión, el gobierno lanza obras públicas, regulaciones y programas sociales.",
+   "context": "Frente a la Depresión, el gobierno lanza obras públicas, regulaciones y programas sociales.",
+   "keyTakeaway": "Redefinió el papel del Estado en la economía.",
+   "relatedEventIds": [
+    "crash-1929"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "washington",
+    "lat": 38.9,
+    "lon": -77.04
    }
   },
   {
@@ -9220,6 +10580,45 @@
    }
   },
   {
+   "id": "peron-1946",
+   "sortKey": 1946,
+   "displayDate": "1946",
+   "endSortKey": 1955,
+   "displayEndDate": "1955",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Perón llega a la presidencia",
+   "location": "Buenos Aires",
+   "summary": "Con fuerte apoyo sindical, Juan Domingo Perón gana las elecciones.",
+   "context": "Con fuerte apoyo sindical, Juan Domingo Perón gana las elecciones. Eva Perón adquiere un enorme protagonismo.",
+   "keyTakeaway": "El peronismo es desde entonces una fuerza central de la política argentina, con partidarios y opositores apasionados.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
    "id": "india-independence",
    "sortKey": 1947,
    "displayDate": "1947",
@@ -9287,6 +10686,7 @@
     "korean-war",
     "vietnam-war",
     "moon-landing",
+    "chile-coup",
     "iranian-revolution",
     "ussr-dissolves"
    ],
@@ -9483,6 +10883,48 @@
    }
   },
   {
+   "id": "cuban-revolution",
+   "sortKey": 1959,
+   "displayDate": "1959",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Revolución cubana",
+   "location": "Cuba",
+   "summary": "La guerrilla de Fidel Castro entra en La Habana tras la huida de Batista.",
+   "context": "La guerrilla de Fidel Castro entra en La Habana tras la huida de Batista. El argentino Che Guevara es uno de sus dirigentes.",
+   "keyTakeaway": "La Guerra Fría llegó de lleno a América Latina.",
+   "relatedEventIds": [
+    "cuban-missile-crisis"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "revolución",
+    "Guerra Fría"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "havana",
+    "lat": 23.11,
+    "lon": -82.37
+   }
+  },
+  {
    "id": "arendt-eichmann",
    "sortKey": 1961,
    "displayDate": "1961",
@@ -9542,7 +10984,8 @@
    "keyTakeaway": "Fue el momento más peligroso de la Guerra Fría y se resolvió negociando.",
    "relatedEventIds": [
     "hiroshima",
-    "cold-war"
+    "cold-war",
+    "cuban-revolution"
    ],
    "media": {
     "imageUrl": "",
@@ -9564,6 +11007,48 @@
     "id": "havana",
     "lat": 23.11,
     "lon": -82.37
+   }
+  },
+  {
+   "id": "civil-rights-march",
+   "sortKey": 1963,
+   "displayDate": "1963",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Martin Luther King y los derechos civiles",
+   "location": "Washington",
+   "summary": "En la Marcha sobre Washington, King pronuncia su discurso \"Tengo un sueño\".",
+   "context": "En la Marcha sobre Washington, King pronuncia su discurso \"Tengo un sueño\". En 1964 y 1965 llegan las leyes de derechos civiles.",
+   "keyTakeaway": "La lucha no violenta desmanteló la segregación legal.",
+   "relatedEventIds": [
+    "us-civil-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Estados Unidos",
+    "derechos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "washington",
+    "lat": 38.9,
+    "lon": -77.04
    }
   },
   {
@@ -9652,6 +11137,91 @@
    }
   },
   {
+   "id": "chile-coup",
+   "sortKey": 1973,
+   "displayDate": "1973",
+   "endSortKey": 1990,
+   "displayEndDate": "1990",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El golpe de Estado en Chile",
+   "location": "Santiago de Chile",
+   "summary": "Las fuerzas armadas encabezadas por Pinochet derrocan al presidente Allende.",
+   "context": "Las fuerzas armadas encabezadas por Pinochet derrocan al presidente Allende. Empieza una larga dictadura.",
+   "keyTakeaway": "Es uno de los casos más conocidos de los golpes que sacudieron la región durante la Guerra Fría.",
+   "relatedEventIds": [
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "dictadura",
+    "Guerra Fría"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "santiago",
+    "lat": -33.45,
+    "lon": -70.67
+   }
+  },
+  {
+   "id": "argentine-dictatorship",
+   "sortKey": 1976,
+   "displayDate": "1976",
+   "endSortKey": 1983,
+   "displayEndDate": "1983",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La dictadura militar en la Argentina",
+   "location": "Buenos Aires",
+   "summary": "Una junta militar toma el poder.",
+   "context": "Una junta militar toma el poder. El terrorismo de Estado deja miles de personas desaparecidas.",
+   "keyTakeaway": "El Juicio a las Juntas y el \"Nunca más\" marcaron la democracia que vino después.",
+   "relatedEventIds": [
+    "argentine-democracy",
+    "falklands-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "dictadura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
    "id": "deng-reforms",
    "sortKey": 1978,
    "displayDate": "1978",
@@ -9731,6 +11301,90 @@
     "id": "tehran",
     "lat": 35.69,
     "lon": 51.39
+   }
+  },
+  {
+   "id": "falklands-war",
+   "sortKey": 1982,
+   "displayDate": "1982",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La guerra de Malvinas",
+   "location": "Islas Malvinas",
+   "summary": "El gobierno militar argentino ocupa las islas y Gran Bretaña las recupera tras una guerra breve.",
+   "context": "El gobierno militar argentino ocupa las islas y Gran Bretaña las recupera tras una guerra breve. El reclamo de soberanía sigue vigente.",
+   "keyTakeaway": "La derrota aceleró el final de la dictadura.",
+   "relatedEventIds": [
+    "argentine-dictatorship"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "malvinas",
+    "lat": -51.7,
+    "lon": -59
+   }
+  },
+  {
+   "id": "argentine-democracy",
+   "sortKey": 1983,
+   "displayDate": "1983",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Argentina vuelve a la democracia",
+   "location": "Buenos Aires",
+   "summary": "Raúl Alfonsín gana las elecciones y asume el 10 de diciembre.",
+   "context": "Raúl Alfonsín gana las elecciones y asume el 10 de diciembre.",
+   "keyTakeaway": "Empezó el período democrático ininterrumpido más largo de la historia del país.",
+   "relatedEventIds": [
+    "argentine-dictatorship"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "democracia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
    }
   },
   {
@@ -9939,6 +11593,48 @@
    }
   },
   {
+   "id": "argentina-2001",
+   "sortKey": 2001,
+   "displayDate": "2001",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La crisis argentina de 2001",
+   "location": "Buenos Aires",
+   "summary": "Se congelan los depósitos bancarios, las protestas derriban al gobierno y el país declara el default.",
+   "context": "Se congelan los depósitos bancarios, las protestas derriban al gobierno y el país declara el default.",
+   "keyTakeaway": "El derrumbe terminó con la convertibilidad del peso con el dólar.",
+   "relatedEventIds": [
+    "financial-crisis-2008"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "América",
+    "Argentina",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
    "id": "financial-crisis-2008",
    "sortKey": 2008,
    "displayDate": "2008",
@@ -9955,7 +11651,8 @@
    "context": "El estallido de la burbuja hipotecaria y la caída de Lehman Brothers arrastran a la economía mundial.",
    "keyTakeaway": "Los estados salieron a rescatar el sistema, con consecuencias que todavía se discuten.",
    "relatedEventIds": [
-    "crash-1929"
+    "crash-1929",
+    "argentina-2001"
    ],
    "media": {
     "imageUrl": "",
