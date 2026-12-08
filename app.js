@@ -15,7 +15,7 @@ const UI = {
     prev: "Previous event", next: "Next event", of: "of", hint: "Scroll with the mouse wheel or trackpad, drag, or use the ← → keys. Click a card for details.",
     empty: "No events match these filters.", close: "Close", context: "Context", take: "Key takeaway", location: "Location", tags: "Tags", related: "Related events",
     source: "Source", watch: "Watch on YouTube", soon: "Coming soon", published: "Published", scheduled: "Coming soon", idea: "Idea", context_: "Context",
-    episode: "Episode", special: "Special", playlist: "Full playlist", copy: "Copy link", copied: "Link copied", showMap: "Show on map", subscribe: "Subscribe on YouTube",
+    episode: "Episode", special: "Special", playlist: "Full playlist", copy: "Copy link", copied: "Link copied", readMore: "Read more on Britannica", showMap: "Show on map", subscribe: "Subscribe on YouTube",
     folder: "Production folder", lEvents: "Events", lEmpires: "Empires", lMigr: "Migrations", play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     bce: "BCE", ce: "CE", legendHint: "Move the slider back in time to see empires and migrations.", disclaimer: "Empire extents and routes are simplified approximations, not exact borders.",
     mapErr: "The map could not be loaded. Check your connection.", other: "ES" },
@@ -23,7 +23,7 @@ const UI = {
     prev: "Hito anterior", next: "Hito siguiente", of: "de", hint: "Desplazate con la rueda o el trackpad, arrastrando o con las teclas ← →. Tocá una tarjeta para ver el detalle.",
     empty: "No hay hechos con estos filtros.", close: "Cerrar", context: "Contexto", take: "Idea clave", location: "Lugar", tags: "Etiquetas", related: "Hechos relacionados",
     source: "Fuente", watch: "Ver en YouTube", soon: "Próximamente", published: "Publicado", scheduled: "Próximamente", idea: "Idea", context_: "Contexto",
-    episode: "Episodio", special: "Especial", playlist: "Playlist completa", copy: "Copiar link", copied: "Link copiado", showMap: "Ver en el mapa", subscribe: "Suscribirse en YouTube",
+    episode: "Episodio", special: "Especial", playlist: "Playlist completa", copy: "Copiar link", copied: "Link copiado", readMore: "Leer más en Britannica (en inglés)", showMap: "Ver en el mapa", subscribe: "Suscribirse en YouTube",
     folder: "Carpeta de producción", lEvents: "Hechos", lEmpires: "Imperios", lMigr: "Migraciones", play: "▶ Reproducir", pause: "❚❚ Pausar", upTo: "Hasta", allTime: "Todas las épocas",
     bce: "a. C.", ce: "d. C.", legendHint: "Mové el control hacia atrás para ver imperios y migraciones.", disclaimer: "Las extensiones y rutas son aproximaciones simplificadas, no fronteras exactas.",
     mapErr: "No se pudo cargar el mapa. Revisá tu conexión.", other: "EN" }
@@ -367,7 +367,7 @@ function drawPanel() {
 <h3 id="p-title">${esc(e.title)}</h3>
 <div><strong>${esc(when(e))}</strong>${era ? ` · ${esc(era.label)}` : ""}</div>
 ${e.videoTitle && e.st !== "context" ? `<div><em>Video: ${esc(e.videoTitle)}</em></div>` : ""}${figure}${video}
-<div class="actions">${e.link ? `<a class="btn" href="${esc(e.link)}" target="_blank" rel="noopener">▶ ${esc(t.watch)}</a>` : ""}${playlist ? `<a class="btn ghost" href="${esc(playlist)}" target="_blank" rel="noopener">${esc(t.playlist)}</a>` : ""}<button class="btn ghost" type="button" data-copy>${esc(t.copy)}</button></div>
+<div class="actions">${e.link ? `<a class="btn" href="${esc(e.link)}" target="_blank" rel="noopener">▶ ${esc(t.watch)}</a>` : ""}${String(e.readMore || "").startsWith("https://www.britannica.com/") ? `<a class="btn ghost" href="${esc(e.readMore)}" target="_blank" rel="noopener">📖 ${esc(t.readMore)}</a>` : ""}${playlist ? `<a class="btn ghost" href="${esc(playlist)}" target="_blank" rel="noopener">${esc(t.playlist)}</a>` : ""}<button class="btn ghost" type="button" data-copy>${esc(t.copy)}</button></div>
 ${e.context || e.summary ? `<h4>${esc(t.context)}</h4><p>${esc(e.context || e.summary)}</p>` : ""}
 ${e.keyTakeaway ? `<div class="take"><strong>${esc(t.take)}</strong>${esc(e.keyTakeaway)}</div>` : ""}
 ${e.location ? `<h4>${esc(t.location)}</h4><div>📍 ${esc(e.location)}</div>${e.geo ? `<div class="actions"><button class="btn ghost" type="button" data-map="${esc(e.geo.id)}">${esc(t.showMap)}</button></div>` : ""}` : ""}

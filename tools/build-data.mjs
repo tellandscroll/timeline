@@ -11,6 +11,8 @@ const src = process.argv[2] ? resolve(process.argv[2])
   : [join(root, "events.json"), join(root, "..", "web-linea-del-tiempo", "events.json")].find(existsSync);
 const db = JSON.parse(readFileSync(src, "utf8"));
 const extras = JSON.parse(readFileSync(join(root, "extras.json"), "utf8"));
+// Britannica article of each event ("topic/Olmec"); events without a clear match have none
+const links = JSON.parse(readFileSync(join(root, "links.json"), "utf8"));
 
 const ERAS = [
   ["antiquity", -1250, -500, "#c8734f", "Antiquity", "Antigüedad"],
@@ -38,6 +40,7 @@ for (const lang of ["en", "es"]) {
       title: t(e.title), location: place ? t(place.name) : "",
       summary: firstSentence(desc), context: desc, keyTakeaway: t(x.takeaway),
       relatedEventIds: [...related],
+      readMore: links[e.id] ? "https://www.britannica.com/" + links[e.id] : "",
       media: { imageUrl: "", caption: "", source: "" },
       tags: x.tags?.[lang] || [],
       // channel extensions (optional)

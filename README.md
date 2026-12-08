@@ -10,7 +10,7 @@ Editá `events.json` y **después regenerá los datos de la web** (si no, la web
 node tools/build-data.mjs
 ```
 
-No edites `data.json` ni `data.es.json` a mano. La idea clave, las etiquetas y las fechas de fin van en `extras.json`. Los filtros por tema se calculan en `tools/categories.mjs` a partir de las etiquetas en inglés (las playlists `jud`, `fil` y `per` se toman tal cual; `rom` se reparte en temas). La región y el país de cada hecho se calcula sola desde el lugar en el mapa; para corregirla o poner más de una, está la lista `OVERRIDES` en `tools/regions.mjs`. Cada evento de `events.json` tiene:
+No edites `data.json` ni `data.es.json` a mano. La idea clave, las etiquetas y las fechas de fin van en `extras.json`. Los filtros por tema se calculan en `tools/categories.mjs` a partir de las etiquetas en inglés (las playlists `jud`, `fil` y `per` se toman tal cual; `rom` se reparte en temas). La región y el país de cada hecho se calcula sola desde el lugar en el mapa; para corregirla o poner más de una, está la lista `OVERRIDES` en `tools/regions.mjs`. El botón "Leer más" sale de `links.json` (id del hecho → artículo de Britannica, p. ej. `topic/Olmec`); si un hecho no está, no muestra link. Cada evento de `events.json` tiene:
 
 | Campo | Qué es |
 |---|---|

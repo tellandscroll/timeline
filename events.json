@@ -271,29 +271,6 @@
       "place": "napata"
     },
     {
-      "id": "upanishads",
-      "year": -700,
-      "approx": true,
-      "playlist": "rom",
-      "status": "context",
-      "title": {
-        "en": "The Upanishads",
-        "es": "Las Upanishads"
-      },
-      "videoTitle": "",
-      "youtube": "",
-      "publishDate": "",
-      "description": {
-        "en": "Texts in dialogue form ask what the self is and how it relates to the ultimate reality.",
-        "es": "Textos en forma de diálogo se preguntan qué es el yo y cómo se relaciona con la realidad última."
-      },
-      "connections": [
-        "rigveda",
-        "buddha"
-      ],
-      "place": "varanasi"
-    },
-    {
       "id": "babylonian-exile",
       "year": -586,
       "approx": false,
@@ -542,28 +519,6 @@
       "place": "bantuland"
     },
     {
-      "id": "yayoi-rice",
-      "year": -500,
-      "approx": true,
-      "playlist": "rom",
-      "status": "context",
-      "title": {
-        "en": "Rice farming transforms Japan",
-        "es": "El arroz transforma Japón"
-      },
-      "videoTitle": "",
-      "youtube": "",
-      "publishDate": "",
-      "description": {
-        "en": "In the Yayoi period, people arriving from the Asian mainland spread irrigated rice, bronze and iron. When it began is still debated.",
-        "es": "En el período Yayoi, gente llegada del continente difunde el arroz de regadío, el bronce y el hierro. Todavía se discute cuándo empezó."
-      },
-      "connections": [
-        "yamato-court"
-      ],
-      "place": "fukuoka"
-    },
-    {
       "id": "mahavira-jainism",
       "year": -500,
       "approx": true,
@@ -629,6 +584,29 @@
         "warring-states"
       ],
       "place": "qufu"
+    },
+    {
+      "id": "upanishads",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Upanishads",
+        "es": "Las Upanishads"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Texts in dialogue form ask what the self is and how it relates to the ultimate reality.",
+        "es": "Textos en forma de diálogo se preguntan qué es el yo y cómo se relaciona con la realidad última."
+      },
+      "connections": [
+        "rigveda",
+        "buddha"
+      ],
+      "place": "varanasi"
     },
     {
       "id": "warring-states",
@@ -1086,6 +1064,28 @@
         "marcus-aurelius"
       ],
       "place": "athens"
+    },
+    {
+      "id": "yayoi-rice",
+      "year": -300,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Rice farming transforms Japan",
+        "es": "El arroz transforma Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the Yayoi period, people arriving from the Asian mainland spread irrigated rice, bronze and iron. When it began is still debated.",
+        "es": "En el período Yayoi, gente llegada del continente difunde el arroz de regadío, el bronce y el hierro. Todavía se discute cuándo empezó."
+      },
+      "connections": [
+        "yamato-court"
+      ],
+      "place": "fukuoka"
     },
     {
       "id": "meroe",
