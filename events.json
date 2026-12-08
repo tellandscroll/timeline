@@ -3501,6 +3501,97 @@
       "folder": ""
     },
     {
+      "id": "haitian-revolution",
+      "year": 1791,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Haitian Revolution",
+        "es": "La revolución de Haití"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The enslaved people of the French colony rise up. In 1804 Haiti declares independence.",
+        "es": "Los esclavizados de la colonia francesa se levantan. En 1804 Haití declara su independencia."
+      },
+      "connections": [
+        "french-revolution",
+        "atlantic-slave-trade"
+      ],
+      "place": "haiti"
+    },
+    {
+      "id": "napoleon-emperor",
+      "year": 1804,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Napoleon crowns himself emperor",
+        "es": "Napoleón se corona emperador"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The general who rose with the Revolution takes the title of emperor and dominates much of Europe. His Civil Code also dates from 1804.",
+        "es": "El general que creció con la Revolución toma el título de emperador y domina buena parte de Europa. Su Código Civil también es de 1804."
+      },
+      "connections": [
+        "french-revolution",
+        "waterloo"
+      ],
+      "place": "paris"
+    },
+    {
+      "id": "latin-american-independence",
+      "year": 1810,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Spanish America becomes independent",
+        "es": "La independencia de Hispanoamérica"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "With the Spanish crown in crisis because of Napoleon, revolutions break out from Mexico to Buenos Aires. San Martín and Bolívar lead decisive campaigns.",
+        "es": "Con la corona española en crisis por Napoleón, estallan revoluciones desde México hasta Buenos Aires. San Martín y Bolívar conducen campañas decisivas."
+      },
+      "connections": [
+        "napoleon-emperor",
+        "us-independence-1776"
+      ],
+      "place": "buenosaires"
+    },
+    {
+      "id": "waterloo",
+      "year": 1815,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Waterloo and the Congress of Vienna",
+        "es": "Waterloo y el Congreso de Viena"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Napoleon is defeated for good and the victorious powers redraw the map of Europe.",
+        "es": "Napoleón es derrotado definitivamente y las potencias vencedoras rediseñan el mapa de Europa."
+      },
+      "connections": [
+        "napoleon-emperor"
+      ],
+      "place": "waterloo"
+    },
+    {
       "id": "jews-ottoman-arab-world",
       "year": 1840,
       "approx": true,
@@ -3531,7 +3622,7 @@
       "year": 1848,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Marx and Engels publish the Communist Manifesto",
         "es": "Marx y Engels publican el Manifiesto comunista"
@@ -3540,13 +3631,36 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "A natural crossover with the economics channel.",
-        "es": "Un cruce natural con el canal de economía."
+        "en": "In the middle of industrialization, Marx and Engels publish a short and fiery programme.",
+        "es": "En plena industrialización, Marx y Engels publican un programa breve y encendido."
       },
       "connections": [
         "french-revolution"
       ],
       "place": "london"
+    },
+    {
+      "id": "revolutions-1848",
+      "year": 1848,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The revolutions of 1848",
+        "es": "Las revoluciones de 1848"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Paris, Vienna, Berlin and many Italian cities rise up for constitutions, nations and social change.",
+        "es": "París, Viena, Berlín y muchas ciudades italianas se levantan por constituciones, naciones y cambios sociales."
+      },
+      "connections": [
+        "communist-manifesto",
+        "french-revolution"
+      ],
+      "place": "paris"
     },
     {
       "id": "darwin-origin",
@@ -3569,6 +3683,115 @@
         "nietzsche"
       ],
       "place": "london"
+    },
+    {
+      "id": "us-civil-war",
+      "year": 1861,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The American Civil War",
+        "es": "La guerra de Secesión"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The southern states secede and the war leaves hundreds of thousands dead. Slavery is abolished.",
+        "es": "Los estados del sur se separan y la guerra deja cientos de miles de muertos. Se abole la esclavitud."
+      },
+      "connections": [
+        "us-independence-1776",
+        "atlantic-slave-trade"
+      ],
+      "place": "charleston"
+    },
+    {
+      "id": "italy-unification",
+      "year": 1861,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Kingdom of Italy is proclaimed",
+        "es": "Se proclama el Reino de Italia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After wars and uprisings, most of the peninsula is united under one king. Rome joins in 1870.",
+        "es": "Tras guerras y levantamientos, casi toda la península queda unida bajo un rey. Roma se suma en 1870."
+      },
+      "connections": [
+        "germany-unification"
+      ],
+      "place": "rome"
+    },
+    {
+      "id": "meiji-restoration",
+      "year": 1868,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Japan's Meiji Restoration",
+        "es": "La Restauración Meiji en Japón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Power returns to the emperor and the country modernizes its army, industry and schools at great speed.",
+        "es": "El poder vuelve al emperador y el país moderniza a toda velocidad su ejército, su industria y sus escuelas."
+      },
+      "connections": [],
+      "place": "tokyo"
+    },
+    {
+      "id": "germany-unification",
+      "year": 1871,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Germany is unified",
+        "es": "Se unifica Alemania"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After defeating France, the German Empire is proclaimed at Versailles under Prussian leadership.",
+        "es": "Tras vencer a Francia, se proclama en Versalles el Imperio alemán bajo conducción prusiana."
+      },
+      "connections": [
+        "world-war-one"
+      ],
+      "place": "versailles"
+    },
+    {
+      "id": "edison-light-bulb",
+      "year": 1879,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Edison's light bulb",
+        "es": "La lámpara de Edison"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Edison and his team achieve a practical incandescent lamp, building on earlier inventors.",
+        "es": "Edison y su equipo logran una lámpara incandescente práctica, apoyados en inventores anteriores."
+      },
+      "connections": [
+        "watt-steam-engine"
+      ],
+      "place": "menlopark"
     },
     {
       "id": "pale-of-settlement",
@@ -3601,7 +3824,7 @@
       "year": 1882,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Nietzsche: \"God is dead\"",
         "es": "Nietzsche: \"Dios ha muerto\""
@@ -3615,6 +3838,46 @@
       },
       "connections": [],
       "place": "genoa"
+    },
+    {
+      "id": "berlin-conference",
+      "year": 1884,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Berlin Conference and the partition of Africa",
+        "es": "La Conferencia de Berlín y el reparto de África"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "European powers set rules for claiming African territory, with no Africans at the table.",
+        "es": "Las potencias europeas fijan reglas para ocupar territorios africanos, sin ningún africano en la mesa."
+      },
+      "connections": [],
+      "place": "berlin"
+    },
+    {
+      "id": "womens-vote",
+      "year": 1893,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "New Zealand grants women the vote",
+        "es": "Nueva Zelanda aprueba el voto femenino"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "It is the first self-governing country where women can vote in national elections.",
+        "es": "Es el primer país con gobierno propio donde las mujeres votan en elecciones nacionales."
+      },
+      "connections": [],
+      "place": "wellington"
     },
     {
       "id": "dreyfus-zionism",
@@ -3642,6 +3905,49 @@
       "kind": "episode",
       "episode": 18,
       "folder": ""
+    },
+    {
+      "id": "wright-brothers",
+      "year": 1903,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Wright brothers fly",
+        "es": "Vuelan los hermanos Wright"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "They achieve a controlled, powered flight of an aircraft heavier than air.",
+        "es": "Logran un vuelo controlado y con motor de un aparato más pesado que el aire."
+      },
+      "connections": [],
+      "place": "kittyhawk"
+    },
+    {
+      "id": "einstein-1905",
+      "year": 1905,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Einstein's miracle year",
+        "es": "El año milagroso de Einstein"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A patent office clerk publishes papers that include special relativity.",
+        "es": "Un empleado de la oficina de patentes publica trabajos que incluyen la relatividad especial."
+      },
+      "connections": [
+        "newton-principia",
+        "hiroshima"
+      ],
+      "place": "bern"
     },
     {
       "id": "world-war-one",
@@ -3691,6 +3997,30 @@
       "kind": "episode",
       "episode": 20,
       "folder": ""
+    },
+    {
+      "id": "russian-revolution",
+      "year": 1917,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Russian Revolution",
+        "es": "La Revolución rusa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The tsar falls in February and the Bolsheviks take power in October.",
+        "es": "El zar cae en febrero y los bolcheviques toman el poder en octubre."
+      },
+      "connections": [
+        "communist-manifesto",
+        "world-war-one",
+        "cold-war"
+      ],
+      "place": "petersburg"
     },
     {
       "id": "crash-1929",
@@ -3818,6 +4148,51 @@
       "folder": ""
     },
     {
+      "id": "hiroshima",
+      "year": 1945,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The atomic bomb on Hiroshima",
+        "es": "La bomba atómica sobre Hiroshima"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The United States drops the bomb on Hiroshima and, three days later, on Nagasaki. Japan surrenders.",
+        "es": "Estados Unidos lanza la bomba sobre Hiroshima y, tres días después, sobre Nagasaki. Japón se rinde."
+      },
+      "connections": [
+        "world-war-two",
+        "cold-war"
+      ],
+      "place": "hiroshima"
+    },
+    {
+      "id": "united-nations",
+      "year": 1945,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The United Nations is founded",
+        "es": "Nacen las Naciones Unidas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Fifty countries sign the Charter. In 1948 the Universal Declaration of Human Rights follows.",
+        "es": "Cincuenta países firman la Carta. En 1948 llega la Declaración Universal de Derechos Humanos."
+      },
+      "connections": [
+        "world-war-two"
+      ],
+      "place": "sanfrancisco"
+    },
+    {
       "id": "india-independence",
       "year": 1947,
       "approx": false,
@@ -3838,6 +4213,29 @@
         "world-war-two"
       ],
       "place": "delhi"
+    },
+    {
+      "id": "cold-war",
+      "year": 1947,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Cold War",
+        "es": "La Guerra Fría"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The United States and the Soviet Union compete for the world without fighting each other directly, with an arms and space race.",
+        "es": "Estados Unidos y la Unión Soviética disputan el mundo sin enfrentarse directamente, con carrera armamentista y espacial."
+      },
+      "connections": [
+        "berlin-wall-falls",
+        "cuban-missile-crisis"
+      ],
+      "place": "moscow"
     },
     {
       "id": "israel-1948",
@@ -3867,11 +4265,34 @@
       "folder": ""
     },
     {
+      "id": "china-1949",
+      "year": 1949,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The People's Republic of China is proclaimed",
+        "es": "Se proclama la República Popular China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Mao Zedong's communists win the civil war.",
+        "es": "Los comunistas de Mao Zedong ganan la guerra civil."
+      },
+      "connections": [
+        "qin-unifies-china",
+        "cold-war"
+      ],
+      "place": "beijing"
+    },
+    {
       "id": "arendt-eichmann",
       "year": 1961,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Arendt covers the Eichmann trial",
         "es": "Arendt cubre el juicio a Eichmann"
@@ -3880,13 +4301,35 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "The \"banality of evil\". A crossover with the Jewish playlist.",
-        "es": "La \"banalidad del mal\". Es un cruce con la playlist judía."
+        "en": "The philosopher reports from Jerusalem on the trial of one of the organizers of the Holocaust and speaks of the \"banality of evil\".",
+        "es": "La filósofa cubre en Jerusalén el juicio a uno de los organizadores del Holocausto y habla de la \"banalidad del mal\"."
       },
       "connections": [
         "spinoza"
       ],
       "place": "jerusalem"
+    },
+    {
+      "id": "cuban-missile-crisis",
+      "year": 1962,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Cuban Missile Crisis",
+        "es": "La crisis de los misiles en Cuba"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Soviet missiles on the island bring the two superpowers to the edge of nuclear war.",
+        "es": "Misiles soviéticos en la isla ponen a las dos superpotencias al borde de la guerra nuclear."
+      },
+      "connections": [
+        "hiroshima"
+      ],
+      "place": "havana"
     },
     {
       "id": "wars-1967-1973",
@@ -3915,6 +4358,29 @@
       "folder": ""
     },
     {
+      "id": "moon-landing",
+      "year": 1969,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Humans walk on the Moon",
+        "es": "El ser humano pisa la Luna"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Apollo 11 takes off from Florida and Armstrong and Aldrin walk on the lunar surface.",
+        "es": "El Apolo 11 parte de Florida y Armstrong y Aldrin caminan sobre la superficie lunar."
+      },
+      "connections": [
+        "cold-war",
+        "wright-brothers"
+      ],
+      "place": "canaveral"
+    },
+    {
       "id": "berlin-wall-falls",
       "year": 1989,
       "approx": false,
@@ -3935,6 +4401,115 @@
         "world-war-two"
       ],
       "place": "berlin"
+    },
+    {
+      "id": "world-wide-web",
+      "year": 1991,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The World Wide Web opens to the public",
+        "es": "La web se abre al público"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Created by Tim Berners-Lee at CERN, it becomes available outside the laboratory.",
+        "es": "Creada por Tim Berners-Lee en el CERN, empieza a estar disponible fuera del laboratorio."
+      },
+      "connections": [
+        "gutenberg-press"
+      ],
+      "place": "geneva"
+    },
+    {
+      "id": "ussr-dissolves",
+      "year": 1991,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Soviet Union dissolves",
+        "es": "Se disuelve la Unión Soviética"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The republics become independent states and the flag over the Kremlin is lowered.",
+        "es": "Las repúblicas pasan a ser estados independientes y se arría la bandera del Kremlin."
+      },
+      "connections": [
+        "russian-revolution",
+        "cold-war"
+      ],
+      "place": "moscow"
+    },
+    {
+      "id": "mandela-president",
+      "year": 1994,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Mandela becomes president of South Africa",
+        "es": "Mandela asume la presidencia de Sudáfrica"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After 27 years in prison he wins the first election in which the whole population can vote. Apartheid ends.",
+        "es": "Tras 27 años preso gana la primera elección en la que vota toda la población. Termina el apartheid."
+      },
+      "connections": [
+        "berlin-conference"
+      ],
+      "place": "pretoria"
+    },
+    {
+      "id": "september-11",
+      "year": 2001,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The September 11 attacks",
+        "es": "Los atentados del 11 de septiembre"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Al-Qaeda hijacks planes and attacks New York and Washington, killing nearly three thousand people.",
+        "es": "Al Qaeda secuestra aviones y ataca Nueva York y Washington, con cerca de tres mil muertos."
+      },
+      "connections": [],
+      "place": "newyork"
+    },
+    {
+      "id": "financial-crisis-2008",
+      "year": 2008,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The 2008 financial crisis",
+        "es": "La crisis financiera de 2008"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The bursting of the mortgage bubble and the fall of Lehman Brothers drag down the world economy.",
+        "es": "El estallido de la burbuja hipotecaria y la caída de Lehman Brothers arrastran a la economía mundial."
+      },
+      "connections": [
+        "crash-1929"
+      ],
+      "place": "newyork"
     },
     {
       "id": "philosophy-today",
@@ -3981,6 +4556,28 @@
       "kind": "episode",
       "episode": 26,
       "folder": ""
+    },
+    {
+      "id": "covid-pandemic",
+      "year": 2020,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The COVID-19 pandemic",
+        "es": "La pandemia de COVID-19"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A new coronavirus, first detected in China at the end of 2019, spreads across the planet and kills millions.",
+        "es": "Un coronavirus nuevo, detectado en China a fines de 2019, se extiende por todo el planeta y mata a millones de personas."
+      },
+      "connections": [
+        "black-death"
+      ],
+      "place": "wuhan"
     }
   ],
   "places": {
@@ -4806,6 +5403,150 @@
       "name": {
         "en": "Glasgow",
         "es": "Glasgow"
+      }
+    },
+    "haiti": {
+      "lat": 18.54,
+      "lon": -72.34,
+      "name": {
+        "en": "Haiti",
+        "es": "Haití"
+      }
+    },
+    "buenosaires": {
+      "lat": -34.61,
+      "lon": -58.37,
+      "name": {
+        "en": "Buenos Aires",
+        "es": "Buenos Aires"
+      }
+    },
+    "waterloo": {
+      "lat": 50.68,
+      "lon": 4.41,
+      "name": {
+        "en": "Waterloo",
+        "es": "Waterloo"
+      }
+    },
+    "charleston": {
+      "lat": 32.75,
+      "lon": -79.87,
+      "name": {
+        "en": "Charleston",
+        "es": "Charleston"
+      }
+    },
+    "versailles": {
+      "lat": 48.8,
+      "lon": 2.12,
+      "name": {
+        "en": "Versailles",
+        "es": "Versalles"
+      }
+    },
+    "tokyo": {
+      "lat": 35.68,
+      "lon": 139.69,
+      "name": {
+        "en": "Tokyo",
+        "es": "Tokio"
+      }
+    },
+    "menlopark": {
+      "lat": 40.56,
+      "lon": -74.34,
+      "name": {
+        "en": "Menlo Park",
+        "es": "Menlo Park"
+      }
+    },
+    "wellington": {
+      "lat": -41.29,
+      "lon": 174.78,
+      "name": {
+        "en": "New Zealand",
+        "es": "Nueva Zelanda"
+      }
+    },
+    "kittyhawk": {
+      "lat": 36.02,
+      "lon": -75.67,
+      "name": {
+        "en": "Kitty Hawk",
+        "es": "Kitty Hawk"
+      }
+    },
+    "bern": {
+      "lat": 46.95,
+      "lon": 7.45,
+      "name": {
+        "en": "Bern",
+        "es": "Berna"
+      }
+    },
+    "hiroshima": {
+      "lat": 34.39,
+      "lon": 132.46,
+      "name": {
+        "en": "Hiroshima",
+        "es": "Hiroshima"
+      }
+    },
+    "sanfrancisco": {
+      "lat": 37.77,
+      "lon": -122.42,
+      "name": {
+        "en": "San Francisco",
+        "es": "San Francisco"
+      }
+    },
+    "beijing": {
+      "lat": 39.9,
+      "lon": 116.4,
+      "name": {
+        "en": "Beijing",
+        "es": "Pekín"
+      }
+    },
+    "havana": {
+      "lat": 23.11,
+      "lon": -82.37,
+      "name": {
+        "en": "Cuba",
+        "es": "Cuba"
+      }
+    },
+    "canaveral": {
+      "lat": 28.39,
+      "lon": -80.6,
+      "name": {
+        "en": "Cape Canaveral",
+        "es": "Cabo Cañaveral"
+      }
+    },
+    "moscow": {
+      "lat": 55.75,
+      "lon": 37.62,
+      "name": {
+        "en": "Moscow",
+        "es": "Moscú"
+      }
+    },
+    "pretoria": {
+      "lat": -25.75,
+      "lon": 28.19,
+      "name": {
+        "en": "Pretoria",
+        "es": "Pretoria"
+      }
+    },
+    "wuhan": {
+      "lat": 30.59,
+      "lon": 114.31,
+      "name": {
+        "en": "Wuhan",
+        "es": "Wuhan"
       }
     }
   }

@@ -1350,7 +1350,8 @@
    "context": "Qin Shi Huang se convierte en el primer emperador e impone una escritura, una moneda y unas medidas comunes.",
    "keyTakeaway": "Mientras Roma peleaba por el Mediterráneo, otro imperio tomaba forma en la otra punta de Asia.",
    "relatedEventIds": [
-    "confucius"
+    "confucius",
+    "china-1949"
    ],
    "media": {
     "imageUrl": "",
@@ -4669,7 +4670,8 @@
    "relatedEventIds": [
     "poland-lithuania",
     "marco-polo",
-    "hundred-years-war"
+    "hundred-years-war",
+    "covid-pandemic"
    ],
    "media": {
     "imageUrl": "",
@@ -4753,7 +4755,8 @@
    "keyTakeaway": "Los libros se volvieron más baratos y rápidos de copiar, y las ideas salieron de monasterios y cortes.",
    "relatedEventIds": [
     "luther-reformation",
-    "sistine-chapel"
+    "sistine-chapel",
+    "world-wide-web"
    ],
    "media": {
     "imageUrl": "",
@@ -5180,7 +5183,9 @@
    "context": "Empiezan los barcos que llevan africanos esclavizados directamente a América. En más de tres siglos, unos doce millones de personas son embarcadas a la fuerza.",
    "keyTakeaway": "Buena parte de la riqueza del mundo atlántico se construyó sobre este crimen.",
    "relatedEventIds": [
-    "columbus-1492"
+    "columbus-1492",
+    "haitian-revolution",
+    "us-civil-war"
    ],
    "media": {
     "imageUrl": "",
@@ -6013,7 +6018,8 @@
     "descartes",
     "kant",
     "copernicus",
-    "galileo-trial"
+    "galileo-trial",
+    "einstein-1905"
    ],
    "media": {
     "imageUrl": "",
@@ -6223,7 +6229,8 @@
    "context": "James Watt patenta un condensador separado que hace la máquina mucho más eficiente.",
    "keyTakeaway": "Fue uno de los motores de la Revolución Industrial, que cambió la forma de trabajar y producir.",
    "relatedEventIds": [
-    "us-independence-1776"
+    "us-independence-1776",
+    "edison-light-bulb"
    ],
    "media": {
     "imageUrl": "",
@@ -6306,7 +6313,9 @@
     "french-revolution",
     "social-contract",
     "jamestown",
-    "watt-steam-engine"
+    "watt-steam-engine",
+    "latin-american-independence",
+    "us-civil-war"
    ],
    "media": {
     "imageUrl": "",
@@ -6393,7 +6402,10 @@
     "encyclopedie",
     "us-independence-1776",
     "emancipation-1791",
-    "communist-manifesto"
+    "haitian-revolution",
+    "napoleon-emperor",
+    "communist-manifesto",
+    "revolutions-1848"
    ],
    "media": {
     "imageUrl": "",
@@ -6457,6 +6469,174 @@
    }
   },
   {
+   "id": "haitian-revolution",
+   "sortKey": 1791,
+   "displayDate": "1791",
+   "endSortKey": 1804,
+   "displayEndDate": "1804",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La revolución de Haití",
+   "location": "Haití",
+   "summary": "Los esclavizados de la colonia francesa se levantan.",
+   "context": "Los esclavizados de la colonia francesa se levantan. En 1804 Haití declara su independencia.",
+   "keyTakeaway": "Fue la revuelta de esclavizados que triunfó y fundó un estado.",
+   "relatedEventIds": [
+    "french-revolution",
+    "atlantic-slave-trade"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "revolución",
+    "esclavitud"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "haiti",
+    "lat": 18.54,
+    "lon": -72.34
+   }
+  },
+  {
+   "id": "napoleon-emperor",
+   "sortKey": 1804,
+   "displayDate": "1804",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Napoleón se corona emperador",
+   "location": "París",
+   "summary": "El general que creció con la Revolución toma el título de emperador y domina buena parte de Europa.",
+   "context": "El general que creció con la Revolución toma el título de emperador y domina buena parte de Europa. Su Código Civil también es de 1804.",
+   "keyTakeaway": "Sus guerras expandieron las ideas de la Revolución y también la resistencia contra Francia.",
+   "relatedEventIds": [
+    "french-revolution",
+    "waterloo",
+    "latin-american-independence"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "poder",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
+   }
+  },
+  {
+   "id": "latin-american-independence",
+   "sortKey": 1810,
+   "displayDate": "1810",
+   "endSortKey": 1825,
+   "displayEndDate": "1825",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La independencia de Hispanoamérica",
+   "location": "Buenos Aires",
+   "summary": "Con la corona española en crisis por Napoleón, estallan revoluciones desde México hasta Buenos Aires.",
+   "context": "Con la corona española en crisis por Napoleón, estallan revoluciones desde México hasta Buenos Aires. San Martín y Bolívar conducen campañas decisivas.",
+   "keyTakeaway": "En unos quince años casi todo el imperio español en América se convirtió en nuevas repúblicas.",
+   "relatedEventIds": [
+    "napoleon-emperor",
+    "us-independence-1776"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "revolución",
+    "independencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "buenosaires",
+    "lat": -34.61,
+    "lon": -58.37
+   }
+  },
+  {
+   "id": "waterloo",
+   "sortKey": 1815,
+   "displayDate": "1815",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Waterloo y el Congreso de Viena",
+   "location": "Waterloo",
+   "summary": "Napoleón es derrotado definitivamente y las potencias vencedoras rediseñan el mapa de Europa.",
+   "context": "Napoleón es derrotado definitivamente y las potencias vencedoras rediseñan el mapa de Europa.",
+   "keyTakeaway": "El equilibrio acordado en Viena evitó durante décadas una guerra europea general.",
+   "relatedEventIds": [
+    "napoleon-emperor"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "guerra",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "waterloo",
+    "lat": 50.68,
+    "lon": 4.41
+   }
+  },
+  {
    "id": "jews-ottoman-arab-world",
    "sortKey": 1840,
    "displayDate": "1840",
@@ -6508,19 +6688,24 @@
    ],
    "title": "Marx y Engels publican el Manifiesto comunista",
    "location": "Londres",
-   "summary": "Un cruce natural con el canal de economía.",
-   "context": "Un cruce natural con el canal de economía.",
-   "keyTakeaway": "",
+   "summary": "En plena industrialización, Marx y Engels publican un programa breve y encendido.",
+   "context": "En plena industrialización, Marx y Engels publican un programa breve y encendido.",
+   "keyTakeaway": "Leyó la historia como una lucha de clases y llamó a los trabajadores a organizarse.",
    "relatedEventIds": [
-    "french-revolution"
+    "french-revolution",
+    "revolutions-1848",
+    "russian-revolution"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "filosofía",
+    "economía"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -6531,6 +6716,48 @@
     "id": "london",
     "lat": 51.51,
     "lon": -0.13
+   }
+  },
+  {
+   "id": "revolutions-1848",
+   "sortKey": 1848,
+   "displayDate": "1848",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Las revoluciones de 1848",
+   "location": "París",
+   "summary": "París, Viena, Berlín y muchas ciudades italianas se levantan por constituciones, naciones y cambios sociales.",
+   "context": "París, Viena, Berlín y muchas ciudades italianas se levantan por constituciones, naciones y cambios sociales.",
+   "keyTakeaway": "La mayoría fue derrotada, pero sus reclamos marcaron la agenda de las décadas siguientes.",
+   "relatedEventIds": [
+    "communist-manifesto",
+    "french-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "revolución",
+    "derechos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
    }
   },
   {
@@ -6572,6 +6799,211 @@
     "id": "london",
     "lat": 51.51,
     "lon": -0.13
+   }
+  },
+  {
+   "id": "us-civil-war",
+   "sortKey": 1861,
+   "displayDate": "1861",
+   "endSortKey": 1865,
+   "displayEndDate": "1865",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La guerra de Secesión",
+   "location": "Charleston",
+   "summary": "Los estados del sur se separan y la guerra deja cientos de miles de muertos.",
+   "context": "Los estados del sur se separan y la guerra deja cientos de miles de muertos. Se abole la esclavitud.",
+   "keyTakeaway": "La Unión sobrevivió y terminó la esclavitud, aunque la igualdad quedó lejos.",
+   "relatedEventIds": [
+    "us-independence-1776",
+    "atlantic-slave-trade"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "guerra",
+    "esclavitud"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "charleston",
+    "lat": 32.75,
+    "lon": -79.87
+   }
+  },
+  {
+   "id": "italy-unification",
+   "sortKey": 1861,
+   "displayDate": "1861",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se proclama el Reino de Italia",
+   "location": "Roma",
+   "summary": "Tras guerras y levantamientos, casi toda la península queda unida bajo un rey.",
+   "context": "Tras guerras y levantamientos, casi toda la península queda unida bajo un rey. Roma se suma en 1870.",
+   "keyTakeaway": "La idea de nación redibujó Europa.",
+   "relatedEventIds": [
+    "germany-unification"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "nación",
+    "Italia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "meiji-restoration",
+   "sortKey": 1868,
+   "displayDate": "1868",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Restauración Meiji en Japón",
+   "location": "Tokio",
+   "summary": "El poder vuelve al emperador y el país moderniza a toda velocidad su ejército, su industria y sus escuelas.",
+   "context": "El poder vuelve al emperador y el país moderniza a toda velocidad su ejército, su industria y sus escuelas.",
+   "keyTakeaway": "Un país no occidental se industrializó y pasó a ser potencia.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Japón",
+    "industria"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
+   }
+  },
+  {
+   "id": "germany-unification",
+   "sortKey": 1871,
+   "displayDate": "1871",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se unifica Alemania",
+   "location": "Versalles",
+   "summary": "Tras vencer a Francia, se proclama en Versalles el Imperio alemán bajo conducción prusiana.",
+   "context": "Tras vencer a Francia, se proclama en Versalles el Imperio alemán bajo conducción prusiana.",
+   "keyTakeaway": "Una nueva potencia en el centro de Europa alteró el equilibrio de 1815.",
+   "relatedEventIds": [
+    "world-war-one",
+    "italy-unification"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "nación",
+    "Alemania"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "versailles",
+    "lat": 48.8,
+    "lon": 2.12
+   }
+  },
+  {
+   "id": "edison-light-bulb",
+   "sortKey": 1879,
+   "displayDate": "1879",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La lámpara de Edison",
+   "location": "Menlo Park",
+   "summary": "Edison y su equipo logran una lámpara incandescente práctica, apoyados en inventores anteriores.",
+   "context": "Edison y su equipo logran una lámpara incandescente práctica, apoyados en inventores anteriores.",
+   "keyTakeaway": "La electricidad empezó a cambiar el funcionamiento de ciudades, fábricas y hogares.",
+   "relatedEventIds": [
+    "watt-steam-engine"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "tecnología",
+    "electricidad"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "menlopark",
+    "lat": 40.56,
+    "lon": -74.34
    }
   },
   {
@@ -6628,7 +7060,7 @@
    "location": "Génova",
    "summary": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
    "context": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
-   "keyTakeaway": "",
+   "keyTakeaway": "La pregunta era qué valores quedaban en pie sin la vieja certeza.",
    "relatedEventIds": [
     "darwin-origin"
    ],
@@ -6637,8 +7069,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "filosofía",
+    "valores"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -6649,6 +7084,86 @@
     "id": "genoa",
     "lat": 44.41,
     "lon": 8.93
+   }
+  },
+  {
+   "id": "berlin-conference",
+   "sortKey": 1884,
+   "displayDate": "1884",
+   "endSortKey": 1885,
+   "displayEndDate": "1885",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Conferencia de Berlín y el reparto de África",
+   "location": "Berlín",
+   "summary": "Las potencias europeas fijan reglas para ocupar territorios africanos, sin ningún africano en la mesa.",
+   "context": "Las potencias europeas fijan reglas para ocupar territorios africanos, sin ningún africano en la mesa.",
+   "keyTakeaway": "Muchas fronteras trazadas en el reparto colonial siguen vigentes.",
+   "relatedEventIds": [
+    "mandela-president"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "colonialismo",
+    "África"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "berlin",
+    "lat": 52.52,
+    "lon": 13.4
+   }
+  },
+  {
+   "id": "womens-vote",
+   "sortKey": 1893,
+   "displayDate": "1893",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Nueva Zelanda aprueba el voto femenino",
+   "location": "Nueva Zelanda",
+   "summary": "Es el primer país con gobierno propio donde las mujeres votan en elecciones nacionales.",
+   "context": "Es el primer país con gobierno propio donde las mujeres votan en elecciones nacionales.",
+   "keyTakeaway": "La lucha por el sufragio tardó buena parte del siglo XX en ganarse en otros países.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "derechos",
+    "mujeres"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "wellington",
+    "lat": -41.29,
+    "lon": 174.78
    }
   },
   {
@@ -6692,6 +7207,89 @@
    }
   },
   {
+   "id": "wright-brothers",
+   "sortKey": 1903,
+   "displayDate": "1903",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Vuelan los hermanos Wright",
+   "location": "Kitty Hawk",
+   "summary": "Logran un vuelo controlado y con motor de un aparato más pesado que el aire.",
+   "context": "Logran un vuelo controlado y con motor de un aparato más pesado que el aire.",
+   "keyTakeaway": "En menos de setenta años la humanidad pasó de este vuelo a la Luna.",
+   "relatedEventIds": [
+    "moon-landing"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "tecnología",
+    "aviación"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kittyhawk",
+    "lat": 36.02,
+    "lon": -75.67
+   }
+  },
+  {
+   "id": "einstein-1905",
+   "sortKey": 1905,
+   "displayDate": "1905",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "El año milagroso de Einstein",
+   "location": "Berna",
+   "summary": "Un empleado de la oficina de patentes publica trabajos que incluyen la relatividad especial.",
+   "context": "Un empleado de la oficina de patentes publica trabajos que incluyen la relatividad especial.",
+   "keyTakeaway": "El espacio y el tiempo dejaron de ser el escenario fijo que había imaginado Newton.",
+   "relatedEventIds": [
+    "newton-principia",
+    "hiroshima"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "ciencia",
+    "física"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "bern",
+    "lat": 46.95,
+    "lon": 7.45
+   }
+  },
+  {
    "id": "world-war-one",
    "sortKey": 1914,
    "displayDate": "1914",
@@ -6709,7 +7307,9 @@
    "keyTakeaway": "Las fronteras y los rencores que dejó prepararon muchos conflictos posteriores.",
    "relatedEventIds": [
     "world-war-two",
-    "balfour-declaration"
+    "balfour-declaration",
+    "germany-unification",
+    "russian-revolution"
    ],
    "media": {
     "imageUrl": "",
@@ -6775,6 +7375,50 @@
    }
   },
   {
+   "id": "russian-revolution",
+   "sortKey": 1917,
+   "displayDate": "1917",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Revolución rusa",
+   "location": "San Petersburgo",
+   "summary": "El zar cae en febrero y los bolcheviques toman el poder en octubre.",
+   "context": "El zar cae en febrero y los bolcheviques toman el poder en octubre.",
+   "keyTakeaway": "El primer estado que reivindicó las ideas de Marx dividió la política de todo el siglo.",
+   "relatedEventIds": [
+    "communist-manifesto",
+    "world-war-one",
+    "cold-war",
+    "ussr-dissolves"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "revolución",
+    "comunismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
+   }
+  },
+  {
    "id": "crash-1929",
    "sortKey": 1929,
    "displayDate": "1929",
@@ -6791,7 +7435,8 @@
    "context": "Se derrumba la bolsa de Nueva York y la Gran Depresión se extiende por el mundo.",
    "keyTakeaway": "El desempleo masivo debilitó a las democracias y abrió la puerta a los extremismos.",
    "relatedEventIds": [
-    "world-war-two"
+    "world-war-two",
+    "financial-crisis-2008"
    ],
    "media": {
     "imageUrl": "",
@@ -6877,6 +7522,8 @@
     "israel-1948",
     "world-war-one",
     "crash-1929",
+    "hiroshima",
+    "united-nations",
     "india-independence",
     "berlin-wall-falls"
    ],
@@ -6985,6 +7632,91 @@
    }
   },
   {
+   "id": "hiroshima",
+   "sortKey": 1945,
+   "displayDate": "1945",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La bomba atómica sobre Hiroshima",
+   "location": "Hiroshima",
+   "summary": "Estados Unidos lanza la bomba sobre Hiroshima y, tres días después, sobre Nagasaki.",
+   "context": "Estados Unidos lanza la bomba sobre Hiroshima y, tres días después, sobre Nagasaki. Japón se rinde.",
+   "keyTakeaway": "Por primera vez la humanidad tuvo los medios para destruirse.",
+   "relatedEventIds": [
+    "world-war-two",
+    "cold-war",
+    "einstein-1905",
+    "cuban-missile-crisis"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "guerra",
+    "nuclear"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hiroshima",
+    "lat": 34.39,
+    "lon": 132.46
+   }
+  },
+  {
+   "id": "united-nations",
+   "sortKey": 1945,
+   "displayDate": "1945",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Nacen las Naciones Unidas",
+   "location": "San Francisco",
+   "summary": "Cincuenta países firman la Carta.",
+   "context": "Cincuenta países firman la Carta. En 1948 llega la Declaración Universal de Derechos Humanos.",
+   "keyTakeaway": "Después de la guerra se intentó fijar reglas comunes entre estados y para las personas.",
+   "relatedEventIds": [
+    "world-war-two"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "derechos",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sanfrancisco",
+    "lat": 37.77,
+    "lon": -122.42
+   }
+  },
+  {
    "id": "india-independence",
    "sortKey": 1947,
    "displayDate": "1947",
@@ -7023,6 +7755,52 @@
     "id": "delhi",
     "lat": 28.61,
     "lon": 77.21
+   }
+  },
+  {
+   "id": "cold-war",
+   "sortKey": 1947,
+   "displayDate": "1947",
+   "endSortKey": 1991,
+   "displayEndDate": "1991",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Guerra Fría",
+   "location": "Moscú",
+   "summary": "Estados Unidos y la Unión Soviética disputan el mundo sin enfrentarse directamente, con carrera armamentista y espacial.",
+   "context": "Estados Unidos y la Unión Soviética disputan el mundo sin enfrentarse directamente, con carrera armamentista y espacial.",
+   "keyTakeaway": "Buena parte de lo que pasó en esas décadas se entiende por esta rivalidad.",
+   "relatedEventIds": [
+    "berlin-wall-falls",
+    "cuban-missile-crisis",
+    "russian-revolution",
+    "hiroshima",
+    "china-1949",
+    "moon-landing",
+    "ussr-dissolves"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Guerra Fría"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
    }
   },
   {
@@ -7067,6 +7845,48 @@
    }
   },
   {
+   "id": "china-1949",
+   "sortKey": 1949,
+   "displayDate": "1949",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se proclama la República Popular China",
+   "location": "Pekín",
+   "summary": "Los comunistas de Mao Zedong ganan la guerra civil.",
+   "context": "Los comunistas de Mao Zedong ganan la guerra civil.",
+   "keyTakeaway": "El país más poblado del mundo cambió de sistema y, décadas después, la economía global.",
+   "relatedEventIds": [
+    "qin-unifies-china",
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "comunismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
    "id": "arendt-eichmann",
    "sortKey": 1961,
    "displayDate": "1961",
@@ -7079,9 +7899,9 @@
    ],
    "title": "Arendt cubre el juicio a Eichmann",
    "location": "Jerusalén",
-   "summary": "La \"banalidad del mal\".",
-   "context": "La \"banalidad del mal\". Es un cruce con la playlist judía.",
-   "keyTakeaway": "",
+   "summary": "La filósofa cubre en Jerusalén el juicio a uno de los organizadores del Holocausto y habla de la \"banalidad del mal\".",
+   "context": "La filósofa cubre en Jerusalén el juicio a uno de los organizadores del Holocausto y habla de la \"banalidad del mal\".",
+   "keyTakeaway": "Grandes crímenes pueden cometerlos personas que dejan de pensar en lo que hacen.",
    "relatedEventIds": [
     "spinoza",
     "holocaust-1942"
@@ -7091,8 +7911,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "filosofía",
+    "Holocausto"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -7103,6 +7926,48 @@
     "id": "jerusalem",
     "lat": 31.78,
     "lon": 35.22
+   }
+  },
+  {
+   "id": "cuban-missile-crisis",
+   "sortKey": 1962,
+   "displayDate": "1962",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La crisis de los misiles en Cuba",
+   "location": "Cuba",
+   "summary": "Misiles soviéticos en la isla ponen a las dos superpotencias al borde de la guerra nuclear.",
+   "context": "Misiles soviéticos en la isla ponen a las dos superpotencias al borde de la guerra nuclear.",
+   "keyTakeaway": "Fue el momento más peligroso de la Guerra Fría y se resolvió negociando.",
+   "relatedEventIds": [
+    "hiroshima",
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Guerra Fría",
+    "nuclear"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "havana",
+    "lat": 23.11,
+    "lon": -82.37
    }
   },
   {
@@ -7145,6 +8010,48 @@
    }
   },
   {
+   "id": "moon-landing",
+   "sortKey": 1969,
+   "displayDate": "1969",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El ser humano pisa la Luna",
+   "location": "Cabo Cañaveral",
+   "summary": "El Apolo 11 parte de Florida y Armstrong y Aldrin caminan sobre la superficie lunar.",
+   "context": "El Apolo 11 parte de Florida y Armstrong y Aldrin caminan sobre la superficie lunar.",
+   "keyTakeaway": "La carrera espacial, hija de la Guerra Fría, dejó un hito para toda la humanidad.",
+   "relatedEventIds": [
+    "cold-war",
+    "wright-brothers"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "ciencia",
+    "Guerra Fría"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "canaveral",
+    "lat": 28.39,
+    "lon": -80.6
+   }
+  },
+  {
    "id": "berlin-wall-falls",
    "sortKey": 1989,
    "displayDate": "1989",
@@ -7161,7 +8068,8 @@
    "context": "Los alemanes del Este cruzan el muro que dividía la ciudad desde 1961. Dos años después se disuelve la Unión Soviética.",
    "keyTakeaway": "Es el símbolo del final de la Guerra Fría.",
    "relatedEventIds": [
-    "world-war-two"
+    "world-war-two",
+    "cold-war"
    ],
    "media": {
     "imageUrl": "",
@@ -7183,6 +8091,210 @@
     "id": "berlin",
     "lat": 52.52,
     "lon": 13.4
+   }
+  },
+  {
+   "id": "world-wide-web",
+   "sortKey": 1991,
+   "displayDate": "1991",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La web se abre al público",
+   "location": "Ginebra",
+   "summary": "Creada por Tim Berners-Lee en el CERN, empieza a estar disponible fuera del laboratorio.",
+   "context": "Creada por Tim Berners-Lee en el CERN, empieza a estar disponible fuera del laboratorio.",
+   "keyTakeaway": "Como la imprenta, cambió quién puede publicar y a qué velocidad viajan las ideas.",
+   "relatedEventIds": [
+    "gutenberg-press"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "tecnología",
+    "internet"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "geneva",
+    "lat": 46.2,
+    "lon": 6.14
+   }
+  },
+  {
+   "id": "ussr-dissolves",
+   "sortKey": 1991,
+   "displayDate": "1991",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se disuelve la Unión Soviética",
+   "location": "Moscú",
+   "summary": "Las repúblicas pasan a ser estados independientes y se arría la bandera del Kremlin.",
+   "context": "Las repúblicas pasan a ser estados independientes y se arría la bandera del Kremlin.",
+   "keyTakeaway": "La Guerra Fría terminó con una sola superpotencia en pie.",
+   "relatedEventIds": [
+    "russian-revolution",
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Guerra Fría",
+    "poder"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
+   "id": "mandela-president",
+   "sortKey": 1994,
+   "displayDate": "1994",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Mandela asume la presidencia de Sudáfrica",
+   "location": "Pretoria",
+   "summary": "Tras 27 años preso gana la primera elección en la que vota toda la población.",
+   "context": "Tras 27 años preso gana la primera elección en la que vota toda la población. Termina el apartheid.",
+   "keyTakeaway": "Una transición negociada reemplazó un sistema de segregación racial por ley.",
+   "relatedEventIds": [
+    "berlin-conference"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "derechos",
+    "África"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pretoria",
+    "lat": -25.75,
+    "lon": 28.19
+   }
+  },
+  {
+   "id": "september-11",
+   "sortKey": 2001,
+   "displayDate": "2001",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los atentados del 11 de septiembre",
+   "location": "Nueva York",
+   "summary": "Al Qaeda secuestra aviones y ataca Nueva York y Washington, con cerca de tres mil muertos.",
+   "context": "Al Qaeda secuestra aviones y ataca Nueva York y Washington, con cerca de tres mil muertos.",
+   "keyTakeaway": "Le siguieron las guerras de Afganistán e Irak y una nueva era de controles de seguridad.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "terrorismo",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "newyork",
+    "lat": 40.71,
+    "lon": -74.01
+   }
+  },
+  {
+   "id": "financial-crisis-2008",
+   "sortKey": 2008,
+   "displayDate": "2008",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La crisis financiera de 2008",
+   "location": "Nueva York",
+   "summary": "El estallido de la burbuja hipotecaria y la caída de Lehman Brothers arrastran a la economía mundial.",
+   "context": "El estallido de la burbuja hipotecaria y la caída de Lehman Brothers arrastran a la economía mundial.",
+   "keyTakeaway": "Los estados salieron a rescatar el sistema, con consecuencias que todavía se discuten.",
+   "relatedEventIds": [
+    "crash-1929"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "economía",
+    "crisis"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "newyork",
+    "lat": 40.71,
+    "lon": -74.01
    }
   },
   {
@@ -7258,6 +8370,47 @@
     "id": "telaviv",
     "lat": 32.08,
     "lon": 34.78
+   }
+  },
+  {
+   "id": "covid-pandemic",
+   "sortKey": 2020,
+   "displayDate": "2020",
+   "endSortKey": 2023,
+   "displayEndDate": "2023",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La pandemia de COVID-19",
+   "location": "Wuhan",
+   "summary": "Un coronavirus nuevo, detectado en China a fines de 2019, se extiende por todo el planeta y mata a millones de personas.",
+   "context": "Un coronavirus nuevo, detectado en China a fines de 2019, se extiende por todo el planeta y mata a millones de personas.",
+   "keyTakeaway": "Las vacunas se desarrollaron en tiempo récord y el mundo comprobó cuán conectado está.",
+   "relatedEventIds": [
+    "black-death"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "pandemia",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "wuhan",
+    "lat": 30.59,
+    "lon": 114.31
    }
   }
  ]
