@@ -2374,6 +2374,718 @@
     17,
     2
    ]
+  ],
+  "muscovy": [
+   [
+    55,
+    34
+   ],
+   [
+    56.5,
+    32
+   ],
+   [
+    58.5,
+    35
+   ],
+   [
+    59,
+    40
+   ],
+   [
+    59,
+    47
+   ],
+   [
+    57,
+    45
+   ],
+   [
+    55,
+    43
+   ],
+   [
+    53.5,
+    38
+   ]
+  ],
+  "novgorodLands": [
+   [
+    56.5,
+    32
+   ],
+   [
+    57.5,
+    28
+   ],
+   [
+    59.5,
+    28
+   ],
+   [
+    60.5,
+    28
+   ],
+   [
+    66,
+    30
+   ],
+   [
+    69.5,
+    30
+   ],
+   [
+    66.5,
+    40
+   ],
+   [
+    69,
+    55
+   ],
+   [
+    68,
+    60
+   ],
+   [
+    62,
+    60
+   ],
+   [
+    59,
+    47
+   ],
+   [
+    59,
+    40
+   ],
+   [
+    58.5,
+    35
+   ]
+  ],
+  "volga": [
+   [
+    55,
+    43
+   ],
+   [
+    57,
+    45
+   ],
+   [
+    59,
+    47
+   ],
+   [
+    62,
+    60
+   ],
+   [
+    54,
+    60
+   ],
+   [
+    51,
+    50
+   ],
+   [
+    47,
+    49
+   ],
+   [
+    46,
+    47
+   ],
+   [
+    50,
+    45
+   ],
+   [
+    49.5,
+    38
+   ],
+   [
+    51,
+    36
+   ],
+   [
+    52,
+    32
+   ],
+   [
+    53.5,
+    38
+   ]
+  ],
+  "siberiaWest": [
+   [
+    68,
+    60
+   ],
+   [
+    72,
+    70
+   ],
+   [
+    73,
+    85
+   ],
+   [
+    55,
+    85
+   ],
+   [
+    50.5,
+    87
+   ],
+   [
+    54,
+    78
+   ],
+   [
+    55,
+    70
+   ],
+   [
+    54,
+    60
+   ],
+   [
+    62,
+    60
+   ]
+  ],
+  "siberiaEast": [
+   [
+    73,
+    85
+   ],
+   [
+    76,
+    105
+   ],
+   [
+    72,
+    140
+   ],
+   [
+    70,
+    160
+   ],
+   [
+    66,
+    180
+   ],
+   [
+    62,
+    165
+   ],
+   [
+    59,
+    155
+   ],
+   [
+    59,
+    143
+   ],
+   [
+    55,
+    135
+   ],
+   [
+    55,
+    122
+   ],
+   [
+    53,
+    120
+   ],
+   [
+    50,
+    107
+   ],
+   [
+    52,
+    98
+   ],
+   [
+    50.5,
+    87
+   ],
+   [
+    55,
+    85
+   ]
+  ],
+  "amur": [
+   [
+    55,
+    122
+   ],
+   [
+    55,
+    135
+   ],
+   [
+    53,
+    141
+   ],
+   [
+    43,
+    134
+   ],
+   [
+    43,
+    131
+   ],
+   [
+    48,
+    134
+   ],
+   [
+    50,
+    127
+   ],
+   [
+    53,
+    122
+   ]
+  ],
+  "leftBankUkraine": [
+   [
+    52,
+    32
+   ],
+   [
+    51,
+    36
+   ],
+   [
+    49.5,
+    38
+   ],
+   [
+    47.5,
+    35
+   ],
+   [
+    48.5,
+    33
+   ],
+   [
+    50.5,
+    30.5
+   ]
+  ],
+  "balticProvinces": [
+   [
+    59.5,
+    28
+   ],
+   [
+    59.5,
+    23.5
+   ],
+   [
+    57,
+    21.5
+   ],
+   [
+    56.3,
+    21
+   ],
+   [
+    56,
+    26
+   ],
+   [
+    57.5,
+    28
+   ]
+  ],
+  "belarusEast": [
+   [
+    56,
+    26
+   ],
+   [
+    57.5,
+    28
+   ],
+   [
+    56.5,
+    32
+   ],
+   [
+    55,
+    34
+   ],
+   [
+    53.5,
+    38
+   ],
+   [
+    52,
+    32
+   ],
+   [
+    50.5,
+    30.5
+   ],
+   [
+    48.5,
+    33
+   ],
+   [
+    48,
+    29
+   ],
+   [
+    51.5,
+    27.5
+   ],
+   [
+    53.5,
+    27.5
+   ]
+  ],
+  "westernLands": [
+   [
+    56.3,
+    21
+   ],
+   [
+    56,
+    26
+   ],
+   [
+    53.5,
+    27.5
+   ],
+   [
+    51.5,
+    27.5
+   ],
+   [
+    48,
+    29
+   ],
+   [
+    48,
+    26.5
+   ],
+   [
+    50.5,
+    24
+   ],
+   [
+    54,
+    23
+   ],
+   [
+    55,
+    21
+   ]
+  ],
+  "newRussia": [
+   [
+    49.5,
+    38
+   ],
+   [
+    47,
+    39
+   ],
+   [
+    46,
+    37
+   ],
+   [
+    44.4,
+    34
+   ],
+   [
+    46,
+    31
+   ],
+   [
+    46,
+    29.5
+   ],
+   [
+    48,
+    29
+   ],
+   [
+    48.5,
+    33
+   ],
+   [
+    47.5,
+    35
+   ]
+  ],
+  "northCaucasus": [
+   [
+    49.5,
+    38
+   ],
+   [
+    51,
+    46
+   ],
+   [
+    51,
+    50
+   ],
+   [
+    47,
+    49
+   ],
+   [
+    44,
+    47
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    44,
+    39
+   ],
+   [
+    47,
+    39
+   ]
+  ],
+  "transcaucasia": [
+   [
+    44,
+    39
+   ],
+   [
+    43,
+    44
+   ],
+   [
+    44,
+    47
+   ],
+   [
+    41.5,
+    49
+   ],
+   [
+    39,
+    48.5
+   ],
+   [
+    39,
+    45
+   ],
+   [
+    41,
+    43.5
+   ],
+   [
+    41.5,
+    41.5
+   ]
+  ],
+  "finland": [
+   [
+    60,
+    22
+   ],
+   [
+    63,
+    21
+   ],
+   [
+    66,
+    24
+   ],
+   [
+    69,
+    21
+   ],
+   [
+    70,
+    29
+   ],
+   [
+    66,
+    30
+   ],
+   [
+    60.5,
+    28
+   ]
+  ],
+  "congressPoland": [
+   [
+    54,
+    23
+   ],
+   [
+    50.5,
+    24
+   ],
+   [
+    50,
+    19.5
+   ],
+   [
+    52.5,
+    17.5
+   ],
+   [
+    53.5,
+    20
+   ]
+  ],
+  "alaska": [
+   [
+    71,
+    -156
+   ],
+   [
+    70,
+    -141
+   ],
+   [
+    60,
+    -141
+   ],
+   [
+    54.7,
+    -130
+   ],
+   [
+    58,
+    -137
+   ],
+   [
+    60,
+    -148
+   ],
+   [
+    55,
+    -163
+   ],
+   [
+    60,
+    -166
+   ],
+   [
+    66,
+    -167
+   ]
+  ],
+  "kazakhstan": [
+   [
+    47,
+    49
+   ],
+   [
+    51,
+    50
+   ],
+   [
+    54,
+    60
+   ],
+   [
+    55,
+    70
+   ],
+   [
+    54,
+    78
+   ],
+   [
+    50.5,
+    87
+   ],
+   [
+    47,
+    85
+   ],
+   [
+    42.5,
+    80
+   ],
+   [
+    42,
+    72
+   ],
+   [
+    41,
+    68
+   ],
+   [
+    44,
+    69
+   ],
+   [
+    46,
+    64
+   ],
+   [
+    43.5,
+    60
+   ],
+   [
+    45,
+    58
+   ],
+   [
+    41.8,
+    53
+   ],
+   [
+    46,
+    52
+   ]
+  ],
+  "turkestanHighlands": [
+   [
+    42,
+    72
+   ],
+   [
+    42.5,
+    80
+   ],
+   [
+    39.5,
+    74
+   ],
+   [
+    37.2,
+    73
+   ],
+   [
+    37.2,
+    67.8
+   ],
+   [
+    39,
+    70.5
+   ],
+   [
+    40.9,
+    71.8
+   ],
+   [
+    44,
+    69
+   ],
+   [
+    41,
+    68
+   ]
   ]
  },
  "empires": [
@@ -3876,6 +4588,251 @@
       "air"
      ],
      "until": 1591
+    }
+   ]
+  },
+  {
+   "id": "russia",
+   "color": "#b9c8ff",
+   "name": {
+    "en": "Muscovy and the Russian Empire",
+    "es": "Moscovia e Imperio ruso"
+   },
+   "stages": [
+    {
+     "year": 1462,
+     "label": {
+      "en": "Ivan III's Moscow",
+      "es": "La Moscú de Iván III"
+     },
+     "shapes": [
+      "muscovy"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1478,
+     "label": {
+      "en": "Novgorod and the north",
+      "es": "Nóvgorod y el norte"
+     },
+     "shapes": [
+      "novgorodLands"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1552,
+     "label": {
+      "en": "Kazan and the Volga",
+      "es": "Kazán y el Volga"
+     },
+     "shapes": [
+      "volga"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1582,
+     "label": {
+      "en": "Western Siberia",
+      "es": "Siberia occidental"
+     },
+     "shapes": [
+      "siberiaWest"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1639,
+     "label": {
+      "en": "All the way to the Pacific",
+      "es": "Hasta el Pacífico"
+     },
+     "shapes": [
+      "siberiaEast"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1667,
+     "label": {
+      "en": "Eastern Ukraine and Kyiv",
+      "es": "El este de Ucrania y Kiev"
+     },
+     "shapes": [
+      "leftBankUkraine"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1721,
+     "label": {
+      "en": "The Baltic coast",
+      "es": "La costa del Báltico"
+     },
+     "shapes": [
+      "balticProvinces"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1772,
+     "label": {
+      "en": "Partitions of Poland",
+      "es": "Repartos de Polonia"
+     },
+     "shapes": [
+      "belarusEast"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1783,
+     "label": {
+      "en": "Crimea and the Black Sea",
+      "es": "Crimea y el mar Negro"
+     },
+     "shapes": [
+      "newRussia",
+      "northCaucasus"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1795,
+     "label": {
+      "en": "Lithuania and the western lands",
+      "es": "Lituania y las tierras del oeste"
+     },
+     "shapes": [
+      "westernLands"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1799,
+     "label": {
+      "en": "Russian America (Alaska)",
+      "es": "La América rusa (Alaska)"
+     },
+     "shapes": [
+      "alaska"
+     ],
+     "until": 1867
+    },
+    {
+     "year": 1801,
+     "label": {
+      "en": "The Caucasus",
+      "es": "El Cáucaso"
+     },
+     "shapes": [
+      "transcaucasia"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1809,
+     "label": {
+      "en": "Finland",
+      "es": "Finlandia"
+     },
+     "shapes": [
+      "finland"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1815,
+     "label": {
+      "en": "Central Poland",
+      "es": "El centro de Polonia"
+     },
+     "shapes": [
+      "congressPoland"
+     ],
+     "until": 1915
+    },
+    {
+     "year": 1848,
+     "label": {
+      "en": "The Kazakh steppe",
+      "es": "La estepa kazaja"
+     },
+     "shapes": [
+      "kazakhstan"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1860,
+     "label": {
+      "en": "The Amur and Vladivostok",
+      "es": "El Amur y Vladivostok"
+     },
+     "shapes": [
+      "amur"
+     ],
+     "until": 1917
+    },
+    {
+     "year": 1868,
+     "label": {
+      "en": "Turkestan: Central Asia",
+      "es": "Turquestán: Asia Central"
+     },
+     "shapes": [
+      "centralAsia",
+      "turkestanHighlands"
+     ],
+     "until": 1917
+    }
+   ]
+  },
+  {
+   "id": "ussr",
+   "color": "#ff4d4d",
+   "name": {
+    "en": "Soviet Union",
+    "es": "Unión Soviética"
+   },
+   "stages": [
+    {
+     "year": 1922,
+     "label": {
+      "en": "The USSR is formed",
+      "es": "Se forma la URSS"
+     },
+     "shapes": [
+      "muscovy",
+      "novgorodLands",
+      "volga",
+      "siberiaWest",
+      "siberiaEast",
+      "amur",
+      "leftBankUkraine",
+      "belarusEast",
+      "newRussia",
+      "northCaucasus",
+      "transcaucasia",
+      "kazakhstan",
+      "centralAsia",
+      "turkestanHighlands"
+     ],
+     "until": 1991
+    },
+    {
+     "year": 1940,
+     "label": {
+      "en": "The Baltics and the western lands",
+      "es": "Los países bálticos y las tierras del oeste"
+     },
+     "shapes": [
+      "balticProvinces",
+      "westernLands"
+     ],
+     "until": 1991
     }
    ]
   }
