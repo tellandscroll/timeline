@@ -217,7 +217,7 @@
    "location": "Mileto",
    "summary": "Según Heródoto, Tales predijo el eclipse que frenó una batalla entre lidios y medos.",
    "context": "Según Heródoto, Tales predijo el eclipse que frenó una batalla entre lidios y medos. Arranca la filosofía.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Buscar explicaciones naturales, y no solo mitos, es donde empieza la filosofía griega.",
    "relatedEventIds": [
     "pythagoras"
    ],
@@ -226,8 +226,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Tales",
+    "ciencia"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -238,6 +241,47 @@
     "id": "miletus",
     "lat": 37.53,
     "lon": 27.28
+   }
+  },
+  {
+   "id": "confucius",
+   "sortKey": -551,
+   "displayDate": "551 a. C.",
+   "endSortKey": -479,
+   "displayEndDate": "479 a. C.",
+   "isApproximate": false,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La vida de Confucio",
+   "location": "Qufu",
+   "summary": "En una China dividida, Confucio enseña que el orden depende de la virtud, los ritos y los deberes mutuos.",
+   "context": "En una China dividida, Confucio enseña que el orden depende de la virtud, los ritos y los deberes mutuos.",
+   "keyTakeaway": "Sus ideas marcaron el gobierno y la familia en Asia oriental durante más de dos mil años.",
+   "relatedEventIds": [
+    "qin-unifies-china"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "ética"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "qufu",
+    "lat": 35.6,
+    "lon": 116.99
    }
   },
   {
@@ -341,7 +385,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "cyrus-the-great",
-    "persepolis-burns"
+    "persepolis-burns",
+    "alexander-invades-persia"
    ],
    "media": {
     "imageUrl": "",
@@ -404,6 +449,48 @@
    }
   },
   {
+   "id": "athenian-democracy",
+   "sortKey": -508,
+   "displayDate": "508 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Atenas inventa la democracia",
+   "location": "Atenas",
+   "summary": "Las reformas de Clístenes dan a los ciudadanos varones voz directa en la asamblea.",
+   "context": "Las reformas de Clístenes dan a los ciudadanos varones voz directa en la asamblea. Quedan afuera las mujeres, los esclavos y los extranjeros.",
+   "keyTakeaway": "La filosofía creció en una ciudad donde discutir en público era una forma de tener poder.",
+   "relatedEventIds": [
+    "peloponnesian-war",
+    "socrates"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Atenas",
+    "democracia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
+   }
+  },
+  {
    "id": "heraclitus-parmenides",
    "sortKey": -500,
    "displayDate": "500 a. C.",
@@ -437,6 +524,88 @@
     "id": "ephesus",
     "lat": 37.94,
     "lon": 27.34
+   }
+  },
+  {
+   "id": "buddha",
+   "sortKey": -500,
+   "displayDate": "500 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Buda empieza a enseñar",
+   "location": "Sarnath",
+   "summary": "En el norte de la India, Siddhartha Gautama enseña un camino para salir del sufrimiento.",
+   "context": "En el norte de la India, Siddhartha Gautama enseña un camino para salir del sufrimiento. Los historiadores discuten las fechas exactas de su vida.",
+   "keyTakeaway": "Por esos mismos siglos, Grecia, India y China se preguntaban cómo debe vivir una persona.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "budismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sarnath",
+    "lat": 25.38,
+    "lon": 83.02
+   }
+  },
+  {
+   "id": "peloponnesian-war",
+   "sortKey": -431,
+   "displayDate": "431 a. C.",
+   "endSortKey": -404,
+   "displayEndDate": "404 a. C.",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Atenas y Esparta van a la guerra",
+   "location": "Atenas",
+   "summary": "La guerra del Peloponeso dura casi treinta años.",
+   "context": "La guerra del Peloponeso dura casi treinta años. Atenas sufre una peste, pierde y su democracia queda sacudida. Sócrates combate en ella como soldado.",
+   "keyTakeaway": "A Sócrates lo juzgó una ciudad derrotada y temerosa, pocos años después de la guerra.",
+   "relatedEventIds": [
+    "socrates",
+    "athenian-democracy"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Atenas",
+    "Esparta",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
    }
   },
   {
@@ -528,17 +697,22 @@
    "location": "Atenas",
    "summary": "Acusado de corromper a la juventud y de no creer en los dioses de la ciudad, bebe la cicuta.",
    "context": "Acusado de corromper a la juventud y de no creer en los dioses de la ciudad, bebe la cicuta.",
-   "keyTakeaway": "",
+   "keyTakeaway": "No dejó nada escrito: lo conocemos sobre todo por su discípulo Platón.",
    "relatedEventIds": [
-    "plato-academy"
+    "plato-academy",
+    "athenian-democracy",
+    "peloponnesian-war"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Sócrates",
+    "Atenas"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -566,10 +740,11 @@
    "location": "Atenas",
    "summary": "La caverna, el mundo de las ideas y el mito de la Atlántida.",
    "context": "La caverna, el mundo de las ideas y el mito de la Atlántida.",
-   "keyTakeaway": "",
+   "keyTakeaway": "La línea va de Sócrates a Platón, y de Platón a Aristóteles.",
    "relatedEventIds": [
     "socrates",
     "aristotle-alexander",
+    "aristotle-lyceum",
     "augustine"
    ],
    "media": {
@@ -577,8 +752,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Platón",
+    "Atenas"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -606,12 +784,14 @@
    "location": "Pela, Macedonia",
    "summary": "Filipo II lo contrata para educar a su hijo.",
    "context": "Filipo II lo contrata para educar a su hijo. ¿Qué le enseñó al hombre que conquistó el mundo?",
-   "keyTakeaway": "",
+   "keyTakeaway": "El mayor pensador de su época educó al futuro conquistador; cuánto lo marcó todavía se discute.",
    "relatedEventIds": [
     "plato-academy",
     "persepolis-burns",
     "diogenes-alexander",
     "aquinas",
+    "aristotle-lyceum",
+    "alexander-invades-persia",
     "seneca",
     "averroes"
    ],
@@ -620,8 +800,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Aristóteles",
+    "Alejandro"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -649,7 +832,7 @@
    "location": "Corinto",
    "summary": "\"Apártate, que me tapas el sol.\"",
    "context": "\"Apártate, que me tapas el sol.\" El cínico que no le pidió nada al hombre más poderoso del mundo.",
-   "keyTakeaway": "",
+   "keyTakeaway": "La anécdota, contada por autores posteriores, opone el poder de la conquista a la libertad de no necesitar nada.",
    "relatedEventIds": [
     "persepolis-burns",
     "aristotle-alexander"
@@ -659,8 +842,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Diógenes",
+    "Alejandro",
+    "cínicos"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -671,6 +858,182 @@
     "id": "corinth",
     "lat": 37.91,
     "lon": 22.88
+   }
+  },
+  {
+   "id": "aristotle-lyceum",
+   "sortKey": -335,
+   "displayDate": "335 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Aristóteles funda el Liceo",
+   "location": "Atenas",
+   "summary": "De vuelta en Atenas, Aristóteles abre su propia escuela, donde se estudian lógica, biología, ética y política mientras su antiguo alumno conquista Asia.",
+   "context": "De vuelta en Atenas, Aristóteles abre su propia escuela, donde se estudian lógica, biología, ética y política mientras su antiguo alumno conquista Asia.",
+   "keyTakeaway": "Platón miraba a las ideas; su discípulo Aristóteles insistió en observar el mundo y clasificarlo.",
+   "relatedEventIds": [
+    "aristotle-alexander",
+    "plato-academy",
+    "aristotle-dies"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Aristóteles",
+    "Atenas",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
+   }
+  },
+  {
+   "id": "alexander-invades-persia",
+   "sortKey": -334,
+   "displayDate": "334 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Alejandro cruza a Asia",
+   "location": "Río Gránico",
+   "summary": "Con unos 22 años, el antiguo alumno de Aristóteles lleva al ejército macedonio contra el Imperio persa y vence en el río Gránico.",
+   "context": "Con unos 22 años, el antiguo alumno de Aristóteles lleva al ejército macedonio contra el Imperio persa y vence en el río Gránico.",
+   "keyTakeaway": "Un pequeño reino del borde de Grecia salió a enfrentar al imperio más grande de su tiempo.",
+   "relatedEventIds": [
+    "aristotle-alexander",
+    "alexander-gaugamela",
+    "persepolis",
+    "alexandria-founded"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Alejandro",
+    "Persia",
+    "conquista"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "granicus",
+    "lat": 40.32,
+    "lon": 27.28
+   }
+  },
+  {
+   "id": "alexandria-founded",
+   "sortKey": -331,
+   "displayDate": "331 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Alejandro funda Alejandría",
+   "location": "Alejandría",
+   "summary": "Tras tomar Egipto, Alejandro funda una ciudad portuaria que será el gran centro del saber griego, con su Biblioteca y una gran comunidad judía.",
+   "context": "Tras tomar Egipto, Alejandro funda una ciudad portuaria que será el gran centro del saber griego, con su Biblioteca y una gran comunidad judía.",
+   "keyTakeaway": "Las ideas griegas, egipcias y judías se cruzaron durante siglos en una misma ciudad.",
+   "relatedEventIds": [
+    "alexander-invades-persia",
+    "septuagint",
+    "hypatia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Alejandro",
+    "Egipto",
+    "saber"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "alexandria",
+    "lat": 31.2,
+    "lon": 29.92
+   }
+  },
+  {
+   "id": "alexander-gaugamela",
+   "sortKey": -331,
+   "displayDate": "331 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Gaugamela: Alejandro vence a Darío III",
+   "location": "Gaugamela",
+   "summary": "La batalla decisiva abre el camino a Babilonia, Susa y Persépolis.",
+   "context": "La batalla decisiva abre el camino a Babilonia, Susa y Persépolis.",
+   "keyTakeaway": "Con esta victoria el Imperio persa que había fundado Ciro quedó prácticamente terminado.",
+   "relatedEventIds": [
+    "persepolis-burns",
+    "alexander-invades-persia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Alejandro",
+    "Persia",
+    "batalla"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "gaugamela",
+    "lat": 36.36,
+    "lon": 43.25
    }
   },
   {
@@ -692,7 +1055,8 @@
    "relatedEventIds": [
     "aristotle-alexander",
     "persepolis",
-    "diogenes-alexander"
+    "diogenes-alexander",
+    "alexander-gaugamela"
    ],
    "media": {
     "imageUrl": "",
@@ -714,6 +1078,221 @@
    }
   },
   {
+   "id": "alexander-india",
+   "sortKey": -326,
+   "displayDate": "326 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Alejandro llega a la India",
+   "location": "Río Hidaspes",
+   "summary": "Vence al rey Poro en el río Hidaspes.",
+   "context": "Vence al rey Poro en el río Hidaspes. Poco después su ejército, agotado, se niega a seguir hacia el este.",
+   "keyTakeaway": "La conquista se detuvo donde sus soldados dijeron basta.",
+   "relatedEventIds": [
+    "alexander-dies"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Alejandro",
+    "India"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hydaspes",
+    "lat": 32.9,
+    "lon": 73.7
+   }
+  },
+  {
+   "id": "alexander-dies",
+   "sortKey": -323,
+   "displayDate": "323 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Alejandro muere en Babilonia",
+   "location": "Babilonia (Irak)",
+   "summary": "Muere a los 32 años sin un heredero claro, tras poco más de una década de campañas.",
+   "context": "Muere a los 32 años sin un heredero claro, tras poco más de una década de campañas.",
+   "keyTakeaway": "El imperio no lo sobrevivió, pero la lengua y la cultura griegas quedaron desde Egipto hasta Asia Central.",
+   "relatedEventIds": [
+    "alexander-successors",
+    "aristotle-dies",
+    "alexander-india"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Alejandro",
+    "Babilonia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "babylon",
+    "lat": 32.54,
+    "lon": 44.42
+   }
+  },
+  {
+   "id": "alexander-successors",
+   "sortKey": -323,
+   "displayDate": "323 a. C.",
+   "endSortKey": -281,
+   "displayEndDate": "281 a. C.",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los generales de Alejandro se reparten el imperio",
+   "location": "Babilonia (Irak)",
+   "summary": "Décadas de guerra dejan reinos helenísticos como el de los Ptolomeos en Egipto y el de los Seléucidas en Asia.",
+   "context": "Décadas de guerra dejan reinos helenísticos como el de los Ptolomeos en Egipto y el de los Seléucidas en Asia.",
+   "keyTakeaway": "Judea quedó entre esos dos reinos, y eso explica mucho de lo que vino después.",
+   "relatedEventIds": [
+    "septuagint",
+    "alexander-dies",
+    "epicurus-stoics"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "helenismo",
+    "Ptolomeos",
+    "Seléucidas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "babylon",
+    "lat": 32.54,
+    "lon": 44.42
+   }
+  },
+  {
+   "id": "aristotle-dies",
+   "sortKey": -322,
+   "displayDate": "322 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Aristóteles deja Atenas y muere",
+   "location": "Atenas",
+   "summary": "Tras la muerte de Alejandro, el rechazo a los macedonios se vuelve contra Aristóteles.",
+   "context": "Tras la muerte de Alejandro, el rechazo a los macedonios se vuelve contra Aristóteles. Se va de la ciudad y muere al año siguiente en Calcis.",
+   "keyTakeaway": "El vínculo con Macedonia, que le había dado apoyo, se volvió un peligro cuando faltó Alejandro.",
+   "relatedEventIds": [
+    "alexander-dies",
+    "aquinas",
+    "aristotle-lyceum"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Aristóteles",
+    "Atenas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
+   }
+  },
+  {
+   "id": "epicurus-stoics",
+   "sortKey": -300,
+   "displayDate": "300 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Epicúreos y estoicos",
+   "location": "Atenas",
+   "summary": "En una Atenas que ya no es potencia, Epicuro enseña en su Jardín y Zenón funda el estoicismo.",
+   "context": "En una Atenas que ya no es potencia, Epicuro enseña en su Jardín y Zenón funda el estoicismo.",
+   "keyTakeaway": "Cuando la ciudad-estado perdió peso, la filosofía se preguntó cómo vivir bien en un mundo enorme e incierto.",
+   "relatedEventIds": [
+    "alexander-successors",
+    "seneca",
+    "marcus-aurelius"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "estoicismo",
+    "Epicuro",
+    "ética"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
+   }
+  },
+  {
    "id": "septuagint",
    "sortKey": -250,
    "displayDate": "250 a. C.",
@@ -730,7 +1309,9 @@
    "context": "La Septuaginta y la gran comunidad judía de Alejandría, la ciudad del Faro y la Biblioteca.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "hypatia"
+    "hypatia",
+    "alexandria-founded",
+    "alexander-successors"
    ],
    "media": {
     "imageUrl": "",
@@ -767,7 +1348,9 @@
    "summary": "Qin Shi Huang se convierte en el primer emperador e impone una escritura, una moneda y unas medidas comunes.",
    "context": "Qin Shi Huang se convierte en el primer emperador e impone una escritura, una moneda y unas medidas comunes.",
    "keyTakeaway": "Mientras Roma peleaba por el Mediterráneo, otro imperio tomaba forma en la otra punta de Asia.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "confucius"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -970,7 +1553,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "aristotle-alexander",
-    "marcus-aurelius"
+    "marcus-aurelius",
+    "epicurus-stoics"
    ],
    "media": {
     "imageUrl": "",
@@ -1219,6 +1803,7 @@
    "relatedEventIds": [
     "seneca",
     "pax-romana",
+    "epicurus-stoics",
     "bar-kokhba"
    ],
    "media": {
@@ -1422,7 +2007,8 @@
    "context": "Matemática y filósofa, muerta a manos de una turba cristiana.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "septuagint"
+    "septuagint",
+    "alexandria-founded"
    ],
    "media": {
     "imageUrl": "",
@@ -1501,7 +2087,8 @@
    "keyTakeaway": "Es el comienzo convencional de la Edad Media, aunque Roma no terminó en un solo día.",
    "relatedEventIds": [
     "augustine",
-    "hagia-sophia"
+    "hagia-sophia",
+    "charlemagne"
    ],
    "media": {
     "imageUrl": "",
@@ -1759,6 +2346,48 @@
    }
   },
   {
+   "id": "charlemagne",
+   "sortKey": 800,
+   "displayDate": "800",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Carlomagno es coronado emperador",
+   "location": "Roma",
+   "summary": "En Navidad, el papa León III corona emperador en Roma al rey de los francos.",
+   "context": "En Navidad, el papa León III corona emperador en Roma al rey de los francos.",
+   "keyTakeaway": "Europa occidental volvió a tener emperador y quedó sellada la alianza entre corona e Iglesia.",
+   "relatedEventIds": [
+    "fall-of-western-rome"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "francos",
+    "imperio",
+    "Iglesia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
    "id": "cordoba-caliphate",
    "sortKey": 929,
    "displayDate": "929",
@@ -1962,6 +2591,45 @@
    }
   },
   {
+   "id": "magna-carta",
+   "sortKey": 1215,
+   "displayDate": "1215",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Carta Magna",
+   "location": "Runnymede",
+   "summary": "Los barones ingleses obligan al rey Juan a aceptar límites a su poder.",
+   "context": "Los barones ingleses obligan al rey Juan a aceptar límites a su poder.",
+   "keyTakeaway": "Dejó asentado que el rey también está sujeto a la ley, una idea que después llegó mucho más allá de los barones.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Inglaterra",
+    "derecho"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "runnymede",
+    "lat": 51.44,
+    "lon": -0.57
+   }
+  },
+  {
    "id": "mongols-sack-baghdad",
    "sortKey": 1258,
    "displayDate": "1258",
@@ -2020,7 +2688,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "aristotle-alexander",
-    "averroes"
+    "averroes",
+    "aristotle-dies"
    ],
    "media": {
     "imageUrl": "",
@@ -2379,7 +3048,8 @@
    "context": "Martín Lutero publica sus 95 tesis contra la venta de indulgencias. La imprenta las difunde y el cristianismo occidental se divide.",
    "keyTakeaway": "La ruptura llevó a más de un siglo de guerras religiosas y cambió el mapa de Europa.",
    "relatedEventIds": [
-    "gutenberg-press"
+    "gutenberg-press",
+    "peace-of-westphalia"
    ],
    "media": {
     "imageUrl": "",
@@ -2503,7 +3173,8 @@
    "context": "El Discurso del método inaugura la filosofía moderna.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "spinoza"
+    "spinoza",
+    "newton-principia"
    ],
    "media": {
     "imageUrl": "",
@@ -2565,6 +3236,48 @@
    }
   },
   {
+   "id": "peace-of-westphalia",
+   "sortKey": 1648,
+   "displayDate": "1648",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Paz de Westfalia",
+   "location": "Münster",
+   "summary": "Los tratados terminan la guerra de los Treinta Años, que había devastado Europa central.",
+   "context": "Los tratados terminan la guerra de los Treinta Años, que había devastado Europa central.",
+   "keyTakeaway": "Suele verse como un punto de partida del sistema moderno de estados soberanos.",
+   "relatedEventIds": [
+    "luther-reformation"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "diplomacia",
+    "guerra",
+    "estados"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "munster",
+    "lat": 51.96,
+    "lon": 7.63
+   }
+  },
+  {
    "id": "spinoza",
    "sortKey": 1656,
    "displayDate": "1656",
@@ -2606,6 +3319,49 @@
    }
   },
   {
+   "id": "newton-principia",
+   "sortKey": 1687,
+   "displayDate": "1687",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Newton publica los Principia",
+   "location": "Londres",
+   "summary": "Con tres leyes del movimiento y la gravitación universal, Newton explica el cielo y la Tierra con las mismas matemáticas.",
+   "context": "Con tres leyes del movimiento y la gravitación universal, Newton explica el cielo y la Tierra con las mismas matemáticas.",
+   "keyTakeaway": "Si la naturaleza sigue leyes que la razón puede descubrir, ¿por qué no la sociedad? La Ilustración tomó la pregunta.",
+   "relatedEventIds": [
+    "descartes",
+    "kant"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "ciencia",
+    "física",
+    "razón"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
    "id": "social-contract",
    "sortKey": 1762,
    "displayDate": "1762",
@@ -2623,6 +3379,7 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "french-revolution",
+    "us-independence-1776",
     "emancipation-1791"
    ],
    "media": {
@@ -2684,6 +3441,49 @@
    }
   },
   {
+   "id": "us-independence-1776",
+   "sortKey": 1776,
+   "displayDate": "1776",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Independencia de EE. UU. y La riqueza de las naciones",
+   "location": "Filadelfia",
+   "summary": "Las trece colonias declaran la independencia y, el mismo año, Adam Smith publica su libro sobre los mercados y la división del trabajo.",
+   "context": "Las trece colonias declaran la independencia y, el mismo año, Adam Smith publica su libro sobre los mercados y la división del trabajo.",
+   "keyTakeaway": "Un mismo año dejó un nuevo orden político y un texto fundador de la economía moderna.",
+   "relatedEventIds": [
+    "french-revolution",
+    "social-contract"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "independencia",
+    "liberalismo",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "philadelphia",
+    "lat": 39.95,
+    "lon": -75.17
+   }
+  },
+  {
    "id": "kant",
    "sortKey": 1781,
    "displayDate": "1781",
@@ -2699,7 +3499,9 @@
    "summary": "¿Qué podemos conocer?",
    "context": "¿Qué podemos conocer? Kant cambia la pregunta de la filosofía. Después llegará Hegel.",
    "keyTakeaway": "",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "newton-principia"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -2737,6 +3539,7 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "social-contract",
+    "us-independence-1776",
     "emancipation-1791",
     "communist-manifesto"
    ],
@@ -2879,6 +3682,47 @@
    }
   },
   {
+   "id": "darwin-origin",
+   "sortKey": 1859,
+   "displayDate": "1859",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Darwin publica El origen de las especies",
+   "location": "Londres",
+   "summary": "Darwin sostiene que las especies cambian con el tiempo por selección natural.",
+   "context": "Darwin sostiene que las especies cambian con el tiempo por selección natural.",
+   "keyTakeaway": "Hubo que volver a pensar el lugar del ser humano en la naturaleza.",
+   "relatedEventIds": [
+    "nietzsche"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "ciencia",
+    "evolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
    "id": "pale-of-settlement",
    "sortKey": 1881,
    "displayDate": "1881",
@@ -2933,7 +3777,9 @@
    "summary": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
    "context": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
    "keyTakeaway": "",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "darwin-origin"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -2994,6 +3840,49 @@
    }
   },
   {
+   "id": "world-war-one",
+   "sortKey": 1914,
+   "displayDate": "1914",
+   "endSortKey": 1918,
+   "displayEndDate": "1918",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Primera Guerra Mundial",
+   "location": "Sarajevo",
+   "summary": "El atentado de Sarajevo desata una guerra de alianzas.",
+   "context": "El atentado de Sarajevo desata una guerra de alianzas. Al terminar, los imperios alemán, austrohúngaro, ruso y otomano desaparecieron o se derrumban.",
+   "keyTakeaway": "Las fronteras y los rencores que dejó prepararon muchos conflictos posteriores.",
+   "relatedEventIds": [
+    "world-war-two",
+    "balfour-declaration"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "guerra",
+    "imperios",
+    "siglo XX"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sarajevo",
+    "lat": 43.86,
+    "lon": 18.41
+   }
+  },
+  {
    "id": "balfour-declaration",
    "sortKey": 1917,
    "displayDate": "1917",
@@ -3011,7 +3900,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "dreyfus-zionism",
-    "israel-1948"
+    "israel-1948",
+    "world-war-one"
    ],
    "media": {
     "imageUrl": "",
@@ -3030,6 +3920,47 @@
     "id": "london",
     "lat": 51.51,
     "lon": -0.13
+   }
+  },
+  {
+   "id": "crash-1929",
+   "sortKey": 1929,
+   "displayDate": "1929",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La crisis de 1929",
+   "location": "Nueva York",
+   "summary": "Se derrumba la bolsa de Nueva York y la Gran Depresión se extiende por el mundo.",
+   "context": "Se derrumba la bolsa de Nueva York y la Gran Depresión se extiende por el mundo.",
+   "keyTakeaway": "El desempleo masivo debilitó a las democracias y abrió la puerta a los extremismos.",
+   "relatedEventIds": [
+    "world-war-two"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "economía",
+    "crisis"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "newyork",
+    "lat": 40.71,
+    "lon": -74.01
    }
   },
   {
@@ -3091,7 +4022,11 @@
    "relatedEventIds": [
     "holocaust-1933",
     "holocaust-1942",
-    "israel-1948"
+    "israel-1948",
+    "world-war-one",
+    "crash-1929",
+    "india-independence",
+    "berlin-wall-falls"
    ],
    "media": {
     "imageUrl": "",
@@ -3195,6 +4130,47 @@
     "id": "auschwitz",
     "lat": 50.03,
     "lon": 19.18
+   }
+  },
+  {
+   "id": "india-independence",
+   "sortKey": 1947,
+   "displayDate": "1947",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La India se independiza",
+   "location": "Delhi",
+   "summary": "Termina el dominio británico y el territorio se divide en India y Pakistán, con violencia y desplazamientos masivos.",
+   "context": "Termina el dominio británico y el territorio se divide en India y Pakistán, con violencia y desplazamientos masivos.",
+   "keyTakeaway": "Marcó el comienzo de una ola de descolonización en Asia y África.",
+   "relatedEventIds": [
+    "world-war-two"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "descolonización",
+    "India"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
    }
   },
   {
@@ -3314,6 +4290,47 @@
     "id": "jerusalem",
     "lat": 31.78,
     "lon": 35.22
+   }
+  },
+  {
+   "id": "berlin-wall-falls",
+   "sortKey": 1989,
+   "displayDate": "1989",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Cae el Muro de Berlín",
+   "location": "Berlín",
+   "summary": "Los alemanes del Este cruzan el muro que dividía la ciudad desde 1961.",
+   "context": "Los alemanes del Este cruzan el muro que dividía la ciudad desde 1961. Dos años después se disuelve la Unión Soviética.",
+   "keyTakeaway": "Es el símbolo del final de la Guerra Fría.",
+   "relatedEventIds": [
+    "world-war-two"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Guerra Fría",
+    "Alemania"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "berlin",
+    "lat": 52.52,
+    "lon": 13.4
    }
   },
   {

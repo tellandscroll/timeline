@@ -100,7 +100,7 @@
       "year": -585,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Thales and the eclipse",
         "es": "Tales y el eclipse"
@@ -116,6 +116,28 @@
         "pythagoras"
       ],
       "place": "miletus"
+    },
+    {
+      "id": "confucius",
+      "year": -551,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The life of Confucius",
+        "es": "La vida de Confucio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In a divided China, Confucius teaches that order depends on virtue, ritual and mutual duties.",
+        "es": "En una China dividida, Confucio enseña que el orden depende de la virtud, los ritos y los deberes mutuos."
+      },
+      "connections": [
+        "qin-unifies-china"
+      ],
+      "place": "qufu"
     },
     {
       "id": "cyrus-the-great",
@@ -212,6 +234,29 @@
       "place": "rome"
     },
     {
+      "id": "athenian-democracy",
+      "year": -508,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Athens invents democracy",
+        "es": "Atenas inventa la democracia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The reforms of Cleisthenes give male citizens a direct voice in the assembly. Women, slaves and foreigners are left out.",
+        "es": "Las reformas de Clístenes dan a los ciudadanos varones voz directa en la asamblea. Quedan afuera las mujeres, los esclavos y los extranjeros."
+      },
+      "connections": [
+        "peloponnesian-war",
+        "socrates"
+      ],
+      "place": "athens"
+    },
+    {
       "id": "heraclitus-parmenides",
       "year": -500,
       "approx": true,
@@ -230,6 +275,48 @@
       },
       "connections": [],
       "place": "ephesus"
+    },
+    {
+      "id": "buddha",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Buddha begins to teach",
+        "es": "Buda empieza a enseñar"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In northern India, Siddhartha Gautama teaches a way out of suffering. Historians debate the exact dates of his life.",
+        "es": "En el norte de la India, Siddhartha Gautama enseña un camino para salir del sufrimiento. Los historiadores discuten las fechas exactas de su vida."
+      },
+      "connections": [],
+      "place": "sarnath"
+    },
+    {
+      "id": "peloponnesian-war",
+      "year": -431,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Athens and Sparta go to war",
+        "es": "Atenas y Esparta van a la guerra"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Peloponnesian War lasts almost thirty years. Athens suffers a plague, loses, and its democracy is shaken. Socrates fights in it as a soldier.",
+        "es": "La guerra del Peloponeso dura casi treinta años. Atenas sufre una peste, pierde y su democracia queda sacudida. Sócrates combate en ella como soldado."
+      },
+      "connections": [
+        "socrates"
+      ],
+      "place": "athens"
     },
     {
       "id": "democritus",
@@ -280,7 +367,7 @@
       "year": -399,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Athens sentences Socrates to death",
         "es": "Atenas condena a muerte a Sócrates"
@@ -302,7 +389,7 @@
       "year": -387,
       "approx": true,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Plato founds the Academy",
         "es": "Platón funda la Academia"
@@ -325,7 +412,7 @@
       "year": -343,
       "approx": true,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Aristotle, teacher of Alexander the Great",
         "es": "Aristóteles, maestro de Alejandro Magno"
@@ -350,7 +437,7 @@
       "year": -336,
       "approx": true,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Diogenes meets Alexander",
         "es": "Diógenes frente a Alejandro"
@@ -367,6 +454,101 @@
         "aristotle-alexander"
       ],
       "place": "corinth"
+    },
+    {
+      "id": "aristotle-lyceum",
+      "year": -335,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Aristotle founds the Lyceum",
+        "es": "Aristóteles funda el Liceo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Back in Athens, Aristotle opens his own school, where logic, biology, ethics and politics are studied while his former pupil conquers Asia.",
+        "es": "De vuelta en Atenas, Aristóteles abre su propia escuela, donde se estudian lógica, biología, ética y política mientras su antiguo alumno conquista Asia."
+      },
+      "connections": [
+        "aristotle-alexander",
+        "plato-academy",
+        "aristotle-dies"
+      ],
+      "place": "athens"
+    },
+    {
+      "id": "alexander-invades-persia",
+      "year": -334,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander crosses into Asia",
+        "es": "Alejandro cruza a Asia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "At about 22, Aristotle's former pupil leads the Macedonian army against the Persian Empire and wins at the Granicus River.",
+        "es": "Con unos 22 años, el antiguo alumno de Aristóteles lleva al ejército macedonio contra el Imperio persa y vence en el río Gránico."
+      },
+      "connections": [
+        "aristotle-alexander",
+        "alexander-gaugamela",
+        "persepolis"
+      ],
+      "place": "granicus"
+    },
+    {
+      "id": "alexandria-founded",
+      "year": -331,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander founds Alexandria",
+        "es": "Alejandro funda Alejandría"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After taking Egypt, Alexander founds a port city that will become the great center of Greek learning, with its Library and a large Jewish community.",
+        "es": "Tras tomar Egipto, Alejandro funda una ciudad portuaria que será el gran centro del saber griego, con su Biblioteca y una gran comunidad judía."
+      },
+      "connections": [
+        "alexander-invades-persia",
+        "septuagint",
+        "hypatia"
+      ],
+      "place": "alexandria"
+    },
+    {
+      "id": "alexander-gaugamela",
+      "year": -331,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gaugamela: Alexander defeats Darius III",
+        "es": "Gaugamela: Alejandro vence a Darío III"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The decisive battle opens the way to Babylon, Susa and Persepolis.",
+        "es": "La batalla decisiva abre el camino a Babilonia, Susa y Persépolis."
+      },
+      "connections": [
+        "persepolis-burns",
+        "alexander-invades-persia"
+      ],
+      "place": "gaugamela"
     },
     {
       "id": "persepolis-burns",
@@ -390,6 +572,120 @@
         "persepolis"
       ],
       "place": "persepolis"
+    },
+    {
+      "id": "alexander-india",
+      "year": -326,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander reaches India",
+        "es": "Alejandro llega a la India"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He defeats King Porus at the Hydaspes River. Soon afterwards his exhausted army refuses to go further east.",
+        "es": "Vence al rey Poro en el río Hidaspes. Poco después su ejército, agotado, se niega a seguir hacia el este."
+      },
+      "connections": [
+        "alexander-dies"
+      ],
+      "place": "hydaspes"
+    },
+    {
+      "id": "alexander-dies",
+      "year": -323,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander dies in Babylon",
+        "es": "Alejandro muere en Babilonia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He dies at 32 without a clear heir, after little more than a decade of campaigns.",
+        "es": "Muere a los 32 años sin un heredero claro, tras poco más de una década de campañas."
+      },
+      "connections": [
+        "alexander-successors",
+        "aristotle-dies"
+      ],
+      "place": "babylon"
+    },
+    {
+      "id": "alexander-successors",
+      "year": -323,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander's generals split the empire",
+        "es": "Los generales de Alejandro se reparten el imperio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Decades of war leave Hellenistic kingdoms such as that of the Ptolemies in Egypt and that of the Seleucids in Asia.",
+        "es": "Décadas de guerra dejan reinos helenísticos como el de los Ptolomeos en Egipto y el de los Seléucidas en Asia."
+      },
+      "connections": [
+        "septuagint"
+      ],
+      "place": "babylon"
+    },
+    {
+      "id": "aristotle-dies",
+      "year": -322,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Aristotle leaves Athens and dies",
+        "es": "Aristóteles deja Atenas y muere"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After Alexander's death, anti-Macedonian anger turns against Aristotle. He leaves the city and dies the following year in Chalcis.",
+        "es": "Tras la muerte de Alejandro, el rechazo a los macedonios se vuelve contra Aristóteles. Se va de la ciudad y muere al año siguiente en Calcis."
+      },
+      "connections": [
+        "alexander-dies",
+        "aquinas"
+      ],
+      "place": "athens"
+    },
+    {
+      "id": "epicurus-stoics",
+      "year": -300,
+      "approx": true,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Epicureans and Stoics",
+        "es": "Epicúreos y estoicos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In an Athens that is no longer a great power, Epicurus teaches in his Garden and Zeno founds Stoicism.",
+        "es": "En una Atenas que ya no es potencia, Epicuro enseña en su Jardín y Zenón funda el estoicismo."
+      },
+      "connections": [
+        "alexander-successors",
+        "seneca",
+        "marcus-aurelius"
+      ],
+      "place": "athens"
     },
     {
       "id": "septuagint",
@@ -1007,6 +1303,28 @@
       "place": "baghdad"
     },
     {
+      "id": "charlemagne",
+      "year": 800,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Charlemagne is crowned emperor",
+        "es": "Carlomagno es coronado emperador"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "On Christmas Day, Pope Leo III crowns the king of the Franks emperor in Rome.",
+        "es": "En Navidad, el papa León III corona emperador en Roma al rey de los francos."
+      },
+      "connections": [
+        "fall-of-western-rome"
+      ],
+      "place": "rome"
+    },
+    {
       "id": "cordoba-caliphate",
       "year": 929,
       "approx": false,
@@ -1134,6 +1452,26 @@
       "kind": "episode",
       "episode": 8,
       "folder": "produccion/video-08"
+    },
+    {
+      "id": "magna-carta",
+      "year": 1215,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Magna Carta",
+        "es": "La Carta Magna"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "English barons force King John to accept limits on his power.",
+        "es": "Los barones ingleses obligan al rey Juan a aceptar límites a su poder."
+      },
+      "connections": [],
+      "place": "runnymede"
     },
     {
       "id": "mongols-sack-baghdad",
@@ -1490,6 +1828,28 @@
       "folder": ""
     },
     {
+      "id": "peace-of-westphalia",
+      "year": 1648,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Peace of Westphalia",
+        "es": "La Paz de Westfalia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The treaties end the Thirty Years' War, which had devastated central Europe.",
+        "es": "Los tratados terminan la guerra de los Treinta Años, que había devastado Europa central."
+      },
+      "connections": [
+        "luther-reformation"
+      ],
+      "place": "munster"
+    },
+    {
       "id": "spinoza",
       "year": 1656,
       "approx": false,
@@ -1511,6 +1871,29 @@
         "descartes"
       ],
       "place": "amsterdam"
+    },
+    {
+      "id": "newton-principia",
+      "year": 1687,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Newton publishes the Principia",
+        "es": "Newton publica los Principia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "With three laws of motion and universal gravitation, Newton explains the sky and the Earth with the same mathematics.",
+        "es": "Con tres leyes del movimiento y la gravitación universal, Newton explica el cielo y la Tierra con las mismas matemáticas."
+      },
+      "connections": [
+        "descartes",
+        "kant"
+      ],
+      "place": "london"
     },
     {
       "id": "social-contract",
@@ -1559,6 +1942,29 @@
       "kind": "episode",
       "episode": 15,
       "folder": ""
+    },
+    {
+      "id": "us-independence-1776",
+      "year": 1776,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "American independence and The Wealth of Nations",
+        "es": "Independencia de EE. UU. y La riqueza de las naciones"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The thirteen colonies declare independence and, the same year, Adam Smith publishes his book on markets and the division of labour.",
+        "es": "Las trece colonias declaran la independencia y, el mismo año, Adam Smith publica su libro sobre los mercados y la división del trabajo."
+      },
+      "connections": [
+        "french-revolution",
+        "social-contract"
+      ],
+      "place": "philadelphia"
     },
     {
       "id": "kant",
@@ -1678,6 +2084,28 @@
       "place": "london"
     },
     {
+      "id": "darwin-origin",
+      "year": 1859,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Darwin publishes On the Origin of Species",
+        "es": "Darwin publica El origen de las especies"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Darwin argues that species change over time through natural selection.",
+        "es": "Darwin sostiene que las especies cambian con el tiempo por selección natural."
+      },
+      "connections": [
+        "nietzsche"
+      ],
+      "place": "london"
+    },
+    {
       "id": "pale-of-settlement",
       "year": 1881,
       "approx": false,
@@ -1751,6 +2179,29 @@
       "folder": ""
     },
     {
+      "id": "world-war-one",
+      "year": 1914,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The First World War",
+        "es": "La Primera Guerra Mundial"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The assassination in Sarajevo sets off a war of alliances. When it ends, the German, Austro-Hungarian, Russian and Ottoman empires are gone or falling.",
+        "es": "El atentado de Sarajevo desata una guerra de alianzas. Al terminar, los imperios alemán, austrohúngaro, ruso y otomano desaparecieron o se derrumban."
+      },
+      "connections": [
+        "world-war-two",
+        "balfour-declaration"
+      ],
+      "place": "sarajevo"
+    },
+    {
       "id": "balfour-declaration",
       "year": 1917,
       "approx": false,
@@ -1775,6 +2226,28 @@
       "kind": "episode",
       "episode": 20,
       "folder": ""
+    },
+    {
+      "id": "crash-1929",
+      "year": 1929,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The 1929 crash",
+        "es": "La crisis de 1929"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The New York stock market collapses and the Great Depression spreads around the world.",
+        "es": "Se derrumba la bolsa de Nueva York y la Gran Depresión se extiende por el mundo."
+      },
+      "connections": [
+        "world-war-two"
+      ],
+      "place": "newyork"
     },
     {
       "id": "holocaust-1933",
@@ -1880,6 +2353,28 @@
       "folder": ""
     },
     {
+      "id": "india-independence",
+      "year": 1947,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "India becomes independent",
+        "es": "La India se independiza"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "British rule ends and the territory is divided into India and Pakistan, with massive violence and displacement.",
+        "es": "Termina el dominio británico y el territorio se divide en India y Pakistán, con violencia y desplazamientos masivos."
+      },
+      "connections": [
+        "world-war-two"
+      ],
+      "place": "delhi"
+    },
+    {
       "id": "israel-1948",
       "year": 1948,
       "approx": false,
@@ -1953,6 +2448,28 @@
       "kind": "episode",
       "episode": 25,
       "folder": ""
+    },
+    {
+      "id": "berlin-wall-falls",
+      "year": 1989,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Berlin Wall falls",
+        "es": "Cae el Muro de Berlín"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "East Germans cross the wall that had divided the city since 1961. Two years later the Soviet Union dissolves.",
+        "es": "Los alemanes del Este cruzan el muro que dividía la ciudad desde 1961. Dos años después se disuelve la Unión Soviética."
+      },
+      "connections": [
+        "world-war-two"
+      ],
+      "place": "berlin"
     },
     {
       "id": "philosophy-today",
@@ -2440,6 +2957,94 @@
       "name": {
         "en": "Warsaw",
         "es": "Varsovia"
+      }
+    },
+    "granicus": {
+      "lat": 40.32,
+      "lon": 27.28,
+      "name": {
+        "en": "Granicus River",
+        "es": "Río Gránico"
+      }
+    },
+    "gaugamela": {
+      "lat": 36.36,
+      "lon": 43.25,
+      "name": {
+        "en": "Gaugamela",
+        "es": "Gaugamela"
+      }
+    },
+    "hydaspes": {
+      "lat": 32.9,
+      "lon": 73.7,
+      "name": {
+        "en": "Hydaspes River",
+        "es": "Río Hidaspes"
+      }
+    },
+    "qufu": {
+      "lat": 35.6,
+      "lon": 116.99,
+      "name": {
+        "en": "Qufu",
+        "es": "Qufu"
+      }
+    },
+    "sarnath": {
+      "lat": 25.38,
+      "lon": 83.02,
+      "name": {
+        "en": "Sarnath",
+        "es": "Sarnath"
+      }
+    },
+    "runnymede": {
+      "lat": 51.44,
+      "lon": -0.57,
+      "name": {
+        "en": "Runnymede",
+        "es": "Runnymede"
+      }
+    },
+    "munster": {
+      "lat": 51.96,
+      "lon": 7.63,
+      "name": {
+        "en": "Münster",
+        "es": "Münster"
+      }
+    },
+    "philadelphia": {
+      "lat": 39.95,
+      "lon": -75.17,
+      "name": {
+        "en": "Philadelphia",
+        "es": "Filadelfia"
+      }
+    },
+    "sarajevo": {
+      "lat": 43.86,
+      "lon": 18.41,
+      "name": {
+        "en": "Sarajevo",
+        "es": "Sarajevo"
+      }
+    },
+    "newyork": {
+      "lat": 40.71,
+      "lon": -74.01,
+      "name": {
+        "en": "New York",
+        "es": "Nueva York"
+      }
+    },
+    "delhi": {
+      "lat": 28.61,
+      "lon": 77.21,
+      "name": {
+        "en": "Delhi",
+        "es": "Delhi"
       }
     }
   }
