@@ -879,7 +879,8 @@
    "relatedEventIds": [
     "aristotle-alexander",
     "plato-academy",
-    "aristotle-dies"
+    "aristotle-dies",
+    "house-of-wisdom"
    ],
    "media": {
     "imageUrl": "",
@@ -2068,7 +2069,8 @@
    "context": "The second great Persian empire, Rome's rival for four centuries.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "jews-of-babylonia"
+    "jews-of-babylonia",
+    "arab-conquests"
    ],
    "media": {
     "imageUrl": "",
@@ -2693,6 +2695,89 @@
    }
   },
   {
+   "id": "muhammad-birth",
+   "sortKey": 570,
+   "displayDate": "570 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Muhammad is born in Mecca",
+   "location": "Mecca",
+   "summary": "Mecca is a trading town with a sanctuary, the Kaaba, in an Arabia of tribes, caravans and many cults, between the Byzantine and Persian empires.",
+   "context": "Mecca is a trading town with a sanctuary, the Kaaba, in an Arabia of tribes, caravans and many cults, between the Byzantine and Persian empires.",
+   "keyTakeaway": "Islam appeared on the edge of two great empires that were wearing each other out.",
+   "relatedEventIds": [
+    "first-revelation"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Arabia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mecca",
+    "lat": 21.42,
+    "lon": 39.83
+   }
+  },
+  {
+   "id": "first-revelation",
+   "sortKey": 610,
+   "displayDate": "610",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Muhammad begins to preach",
+   "location": "Mecca",
+   "summary": "According to Islamic tradition, he receives the first revelation of the Quran.",
+   "context": "According to Islamic tradition, he receives the first revelation of the Quran. His message of one God meets resistance from the leaders of Mecca.",
+   "keyTakeaway": "A new monotheism was born, presenting itself as heir to the line of Abraham.",
+   "relatedEventIds": [
+    "hijra",
+    "muhammad-birth"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Quran"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mecca",
+    "lat": 21.42,
+    "lon": 39.83
+   }
+  },
+  {
    "id": "hijra",
    "sortKey": 622,
    "displayDate": "622",
@@ -2705,20 +2790,25 @@
    ],
    "title": "The Hijra: Muhammad leaves Mecca",
    "location": "Mecca",
-   "summary": "The Islamic calendar begins.",
-   "context": "The Islamic calendar begins. A video on Mecca before Islam opens the Arab playlist.",
-   "keyTakeaway": "",
+   "summary": "Muhammad and his followers leave Mecca for Medina.",
+   "context": "Muhammad and his followers leave Mecca for Medina. The Islamic calendar starts counting from this migration.",
+   "keyTakeaway": "The community that moved to Medina became both a religion and a state.",
    "relatedEventIds": [
     "himyar",
-    "umayyads"
+    "umayyads",
+    "first-revelation",
+    "muhammad-dies"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Islam",
+    "Medina"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -2729,6 +2819,135 @@
     "id": "mecca",
     "lat": 21.42,
     "lon": 39.83
+   }
+  },
+  {
+   "id": "muhammad-dies",
+   "sortKey": 632,
+   "displayDate": "632",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Muhammad dies and the caliphs succeed him",
+   "location": "Medina",
+   "summary": "By then most of Arabia has joined the new community.",
+   "context": "By then most of Arabia has joined the new community. Abu Bakr is chosen to lead it, while others hold that the place belonged to Ali.",
+   "keyTakeaway": "The question of who should lead is the root of the division between Sunnis and Shiites.",
+   "relatedEventIds": [
+    "hijra",
+    "arab-conquests",
+    "karbala"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "caliphate"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "medina",
+    "lat": 24.47,
+    "lon": 39.61
+   }
+  },
+  {
+   "id": "arab-conquests",
+   "sortKey": 636,
+   "displayDate": "636",
+   "endSortKey": 651,
+   "displayEndDate": "651",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Arabs defeat Byzantium and Persia",
+   "location": "Yarmuk River",
+   "summary": "Victory at the Yarmuk opens Syria.",
+   "context": "Victory at the Yarmuk opens Syria. In a few years Egypt and the whole Sasanian Empire also fall.",
+   "keyTakeaway": "In one generation the map from the Mediterranean to Central Asia changed.",
+   "relatedEventIds": [
+    "jerusalem-to-umar",
+    "sasanians",
+    "muhammad-dies"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "conquest"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "yarmuk",
+    "lat": 32.8,
+    "lon": 35.95
+   }
+  },
+  {
+   "id": "jerusalem-to-umar",
+   "sortKey": 637,
+   "displayDate": "637",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Jerusalem surrenders to the caliph Umar",
+   "location": "Jerusalem",
+   "summary": "The city passes from Byzantine to Muslim rule.",
+   "context": "The city passes from Byzantine to Muslim rule. Christians keep their churches in exchange for tribute, and Jews are allowed to live there again.",
+   "keyTakeaway": "Jerusalem became a holy city for three religions under one government.",
+   "relatedEventIds": [
+    "dome-of-the-rock",
+    "arab-conquests",
+    "crusaders-take-jerusalem"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Jerusalem"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
    }
   },
   {
@@ -2746,18 +2965,25 @@
    "location": "Damascus",
    "summary": "The first great hereditary caliphate, stretching from the Indus to the Iberian Peninsula.",
    "context": "The first great hereditary caliphate, stretching from the Indus to the Iberian Peninsula.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Arabic became the language of government over a huge territory.",
    "relatedEventIds": [
     "hijra",
-    "cordoba-caliphate"
+    "cordoba-caliphate",
+    "karbala",
+    "dome-of-the-rock",
+    "conquest-of-iberia",
+    "abbasid-revolution"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Islam",
+    "caliphate"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -2768,6 +2994,176 @@
     "id": "damascus",
     "lat": 33.51,
     "lon": 36.29
+   }
+  },
+  {
+   "id": "karbala",
+   "sortKey": 680,
+   "displayDate": "680",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Battle of Karbala",
+   "location": "Karbala",
+   "summary": "Husayn, grandson of Muhammad and son of Ali, is killed by Umayyad troops.",
+   "context": "Husayn, grandson of Muhammad and son of Ali, is killed by Umayyad troops.",
+   "keyTakeaway": "His death is the central memory of Shiite Islam, commemorated every year.",
+   "relatedEventIds": [
+    "umayyads",
+    "muhammad-dies"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Shiites"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "karbala",
+    "lat": 32.62,
+    "lon": 44.03
+   }
+  },
+  {
+   "id": "dome-of-the-rock",
+   "sortKey": 691,
+   "displayDate": "691",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Dome of the Rock is completed",
+   "location": "Jerusalem",
+   "summary": "The Umayyad caliph Abd al-Malik raises it on the Temple Mount.",
+   "context": "The Umayyad caliph Abd al-Malik raises it on the Temple Mount.",
+   "keyTakeaway": "The new empire set its mark on the most disputed hill in the city.",
+   "relatedEventIds": [
+    "umayyads",
+    "jerusalem-to-umar"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "architecture"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "conquest-of-iberia",
+   "sortKey": 711,
+   "displayDate": "711",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Muslim armies cross into Iberia",
+   "location": "Gibraltar",
+   "summary": "Tariq's forces, many of them Berbers, defeat the Visigothic kingdom.",
+   "context": "Tariq's forces, many of them Berbers, defeat the Visigothic kingdom. Al-Andalus begins.",
+   "keyTakeaway": "It opened almost eight centuries of Muslim presence in Spain.",
+   "relatedEventIds": [
+    "umayyads",
+    "battle-of-poitiers",
+    "cordoba-caliphate",
+    "fall-of-granada"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "al-Andalus"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "gibraltar",
+    "lat": 36.14,
+    "lon": -5.35
+   }
+  },
+  {
+   "id": "battle-of-poitiers",
+   "sortKey": 732,
+   "displayDate": "732",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Battle of Poitiers (Tours)",
+   "location": "Poitiers",
+   "summary": "The Frankish leader Charles Martel stops a Muslim expedition into Gaul.",
+   "context": "The Frankish leader Charles Martel stops a Muslim expedition into Gaul.",
+   "keyTakeaway": "It raised the prestige of the family of Charlemagne; historians debate how decisive it really was.",
+   "relatedEventIds": [
+    "charlemagne",
+    "conquest-of-iberia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Franks"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "poitiers",
+    "lat": 46.58,
+    "lon": 0.34
    }
   },
   {
@@ -2809,6 +3205,49 @@
    }
   },
   {
+   "id": "abbasid-revolution",
+   "sortKey": 750,
+   "displayDate": "750",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Abbasids overthrow the Umayyads",
+   "location": "Damascus",
+   "summary": "A new dynasty takes the caliphate.",
+   "context": "A new dynasty takes the caliphate. An Umayyad survivor escapes to Spain and founds an independent emirate in Córdoba.",
+   "keyTakeaway": "The center of power moved east, toward Iraq and Persia, and political unity began to break.",
+   "relatedEventIds": [
+    "umayyads",
+    "baghdad",
+    "cordoba-caliphate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Abbasids"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "damascus",
+    "lat": 33.51,
+    "lon": 36.29
+   }
+  },
+  {
    "id": "baghdad",
    "sortKey": 762,
    "displayDate": "762",
@@ -2823,10 +3262,12 @@
    "location": "Baghdad",
    "summary": "The round city of the Abbasids and, later, the House of Wisdom.",
    "context": "The round city of the Abbasids and, later, the House of Wisdom.",
-   "keyTakeaway": "",
+   "keyTakeaway": "The new capital became one of the largest and richest cities in the world.",
    "relatedEventIds": [
     "khazars",
     "averroes",
+    "abbasid-revolution",
+    "house-of-wisdom",
     "mongols-sack-baghdad"
    ],
    "media": {
@@ -2834,8 +3275,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Islam",
+    "Abbasids"
+   ],
+   "status": "context",
    "videoTitle": "What It Was Like to Live in Baghdad",
    "youtube": "",
    "publishDate": "",
@@ -2865,7 +3309,8 @@
    "context": "On Christmas Day, Pope Leo III crowns the king of the Franks emperor in Rome.",
    "keyTakeaway": "Western Europe had an emperor again, and the alliance of crown and Church was sealed.",
    "relatedEventIds": [
-    "fall-of-western-rome"
+    "fall-of-western-rome",
+    "battle-of-poitiers"
    ],
    "media": {
     "imageUrl": "",
@@ -2891,6 +3336,91 @@
    }
   },
   {
+   "id": "al-khwarizmi",
+   "sortKey": 820,
+   "displayDate": "820",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Al-Khwarizmi writes his book on algebra",
+   "location": "Baghdad",
+   "summary": "The Persian scholar sets out general methods for solving equations.",
+   "context": "The Persian scholar sets out general methods for solving equations. His name gave us the word algorithm.",
+   "keyTakeaway": "Algebra, algorithm and the spread of Indian numerals come from this world.",
+   "relatedEventIds": [
+    "house-of-wisdom"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "mathematics"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "baghdad",
+    "lat": 33.31,
+    "lon": 44.36
+   }
+  },
+  {
+   "id": "house-of-wisdom",
+   "sortKey": 830,
+   "displayDate": "830",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Baghdad translates Greek knowledge",
+   "location": "Baghdad",
+   "summary": "Under caliphs such as al-Mamun, works of Aristotle, Galen, Euclid and others are translated into Arabic and discussed.",
+   "context": "Under caliphs such as al-Mamun, works of Aristotle, Galen, Euclid and others are translated into Arabic and discussed.",
+   "keyTakeaway": "Much Greek learning survived and grew in Arabic before returning to Europe.",
+   "relatedEventIds": [
+    "baghdad",
+    "aristotle-lyceum",
+    "avicenna",
+    "al-khwarizmi"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "knowledge"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "baghdad",
+    "lat": 33.31,
+    "lon": 44.36
+   }
+  },
+  {
    "id": "cordoba-caliphate",
    "sortKey": 929,
    "displayDate": "929",
@@ -2903,13 +3433,15 @@
    ],
    "title": "The Caliphate of Córdoba is proclaimed",
    "location": "Córdoba",
-   "summary": "The largest city in western Europe, where Muslims, Jews and Christians lived side by side.",
-   "context": "The largest city in western Europe, where Muslims, Jews and Christians lived side by side.",
-   "keyTakeaway": "",
+   "summary": "Córdoba becomes one of the largest cities in western Europe, where Muslims, Jews and Christians live side by side, though not as equals.",
+   "context": "Córdoba becomes one of the largest cities in western Europe, where Muslims, Jews and Christians live side by side, though not as equals.",
+   "keyTakeaway": "Spain had its own caliph, rival to Baghdad and a center of learning.",
    "relatedEventIds": [
     "maimonides",
     "averroes",
     "umayyads",
+    "conquest-of-iberia",
+    "abbasid-revolution",
     "jews-of-muslim-spain"
    ],
    "media": {
@@ -2917,8 +3449,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Islam",
+    "al-Andalus"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -2969,6 +3504,48 @@
     "id": "cordoba",
     "lat": 37.89,
     "lon": -4.78
+   }
+  },
+  {
+   "id": "avicenna",
+   "sortKey": 1025,
+   "displayDate": "1025",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Avicenna completes his Canon of Medicine",
+   "location": "Isfahan",
+   "summary": "The Persian physician and philosopher gathers the medical knowledge of his time in a work studied in Europe for centuries.",
+   "context": "The Persian physician and philosopher gathers the medical knowledge of his time in a work studied in Europe for centuries.",
+   "keyTakeaway": "He joined Aristotle's philosophy with Islamic thought and with medical practice.",
+   "relatedEventIds": [
+    "averroes",
+    "house-of-wisdom"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "medicine"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "isfahan",
+    "lat": 32.65,
+    "lon": 51.67
    }
   },
   {
@@ -3032,7 +3609,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "jews-of-muslim-spain",
-    "expulsions-england-1290"
+    "expulsions-england-1290",
+    "crusaders-take-jerusalem"
    ],
    "media": {
     "imageUrl": "",
@@ -3054,6 +3632,49 @@
    }
   },
   {
+   "id": "crusaders-take-jerusalem",
+   "sortKey": 1099,
+   "displayDate": "1099",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The First Crusade takes Jerusalem",
+   "location": "Jerusalem",
+   "summary": "Crusaders conquer the city and massacre many of its Muslim and Jewish inhabitants.",
+   "context": "Crusaders conquer the city and massacre many of its Muslim and Jewish inhabitants.",
+   "keyTakeaway": "It opened two centuries of crusader states and wars in the eastern Mediterranean.",
+   "relatedEventIds": [
+    "jerusalem-to-umar",
+    "rashi-crusades-1096",
+    "saladin-jerusalem"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Crusades"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
    "id": "averroes",
    "sortKey": 1126,
    "displayDate": "1126",
@@ -3068,21 +3689,25 @@
    "location": "Córdoba",
    "summary": "He writes commentaries on Aristotle, and through them Europe rediscovers him.",
    "context": "He writes commentaries on Aristotle, and through them Europe rediscovers him.",
-   "keyTakeaway": "",
+   "keyTakeaway": "A Muslim from Córdoba became Europe's great guide to Aristotle.",
    "relatedEventIds": [
     "maimonides",
     "aristotle-alexander",
     "aquinas",
     "cordoba-caliphate",
-    "baghdad"
+    "baghdad",
+    "avicenna"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Islam",
+    "Aristotle"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -3115,7 +3740,8 @@
     "jews-of-muslim-spain",
     "averroes",
     "cordoba-caliphate",
-    "expulsion-1492"
+    "expulsion-1492",
+    "saladin-jerusalem"
    ],
    "media": {
     "imageUrl": "",
@@ -3134,6 +3760,48 @@
     "id": "cordoba",
     "lat": 37.89,
     "lon": -4.78
+   }
+  },
+  {
+   "id": "saladin-jerusalem",
+   "sortKey": 1187,
+   "displayDate": "1187",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Saladin recovers Jerusalem",
+   "location": "Jerusalem",
+   "summary": "After winning at Hattin, Saladin takes back the city and allows most of its defenders to leave for ransom.",
+   "context": "After winning at Hattin, Saladin takes back the city and allows most of its defenders to leave for ransom.",
+   "keyTakeaway": "His conduct, contrasted with 1099, made him famous even in Europe.",
+   "relatedEventIds": [
+    "maimonides",
+    "crusaders-take-jerusalem"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "Crusades"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
    }
   },
   {
@@ -3440,7 +4108,8 @@
     "spinoza",
     "ottoman-refuge",
     "expulsions-england-1290",
-    "columbus-1492"
+    "columbus-1492",
+    "fall-of-granada"
    ],
    "media": {
     "imageUrl": "",
@@ -3478,7 +4147,8 @@
    "context": "Sailing for the Spanish monarchs, Columbus lands in the Bahamas, in a continent already home to millions of people.",
    "keyTakeaway": "The same year Spain expelled its Jews, it opened a route that would connect, and conquer, two worlds.",
    "relatedEventIds": [
-    "expulsion-1492"
+    "expulsion-1492",
+    "fall-of-granada"
    ],
    "media": {
     "imageUrl": "",
@@ -3501,6 +4171,49 @@
     "id": "bahamas",
     "lat": 24.05,
     "lon": -74.5
+   }
+  },
+  {
+   "id": "fall-of-granada",
+   "sortKey": 1492,
+   "displayDate": "1492",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Granada falls: the end of al-Andalus",
+   "location": "Granada",
+   "summary": "The last Muslim kingdom in Spain surrenders to Ferdinand and Isabella in January.",
+   "context": "The last Muslim kingdom in Spain surrenders to Ferdinand and Isabella in January.",
+   "keyTakeaway": "In one year Granada fell, the Jews were expelled and Columbus reached America.",
+   "relatedEventIds": [
+    "conquest-of-iberia",
+    "expulsion-1492",
+    "columbus-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Islam",
+    "al-Andalus"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "granada",
+    "lat": 37.18,
+    "lon": -3.6
    }
   },
   {

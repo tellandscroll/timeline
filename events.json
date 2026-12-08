@@ -1463,11 +1463,55 @@
       "place": "constantinople"
     },
     {
+      "id": "muhammad-birth",
+      "year": 570,
+      "approx": true,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Muhammad is born in Mecca",
+        "es": "Nace Mahoma en La Meca"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Mecca is a trading town with a sanctuary, the Kaaba, in an Arabia of tribes, caravans and many cults, between the Byzantine and Persian empires.",
+        "es": "La Meca es una ciudad comercial con un santuario, la Kaaba, en una Arabia de tribus, caravanas y muchos cultos, entre los imperios bizantino y persa."
+      },
+      "connections": [
+        "first-revelation"
+      ],
+      "place": "mecca"
+    },
+    {
+      "id": "first-revelation",
+      "year": 610,
+      "approx": true,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Muhammad begins to preach",
+        "es": "Mahoma empieza a predicar"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "According to Islamic tradition, he receives the first revelation of the Quran. His message of one God meets resistance from the leaders of Mecca.",
+        "es": "Según la tradición islámica, recibe la primera revelación del Corán. Su mensaje de un Dios único choca con los dirigentes de La Meca."
+      },
+      "connections": [
+        "hijra"
+      ],
+      "place": "mecca"
+    },
+    {
       "id": "hijra",
       "year": 622,
       "approx": false,
       "playlist": "per",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Hijra: Muhammad leaves Mecca",
         "es": "La Hégira: Mahoma deja La Meca"
@@ -1476,8 +1520,8 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "The Islamic calendar begins. A video on Mecca before Islam opens the Arab playlist.",
-        "es": "Empieza el calendario islámico. Un video sobre La Meca antes del islam abre la playlist árabe."
+        "en": "Muhammad and his followers leave Mecca for Medina. The Islamic calendar starts counting from this migration.",
+        "es": "Mahoma y sus seguidores dejan La Meca y se instalan en Medina. El calendario islámico cuenta desde esta migración."
       },
       "connections": [
         "himyar",
@@ -1486,11 +1530,80 @@
       "place": "mecca"
     },
     {
+      "id": "muhammad-dies",
+      "year": 632,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Muhammad dies and the caliphs succeed him",
+        "es": "Muere Mahoma y lo suceden los califas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "By then most of Arabia has joined the new community. Abu Bakr is chosen to lead it, while others hold that the place belonged to Ali.",
+        "es": "Para entonces gran parte de Arabia se sumó a la nueva comunidad. Abu Bakr es elegido para conducirla, mientras otros sostienen que el lugar le correspondía a Alí."
+      },
+      "connections": [
+        "hijra",
+        "arab-conquests",
+        "karbala"
+      ],
+      "place": "medina"
+    },
+    {
+      "id": "arab-conquests",
+      "year": 636,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Arabs defeat Byzantium and Persia",
+        "es": "Los árabes derrotan a Bizancio y a Persia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Victory at the Yarmuk opens Syria. In a few years Egypt and the whole Sasanian Empire also fall.",
+        "es": "La victoria en el Yarmuk abre Siria. En pocos años caen también Egipto y todo el Imperio sasánida."
+      },
+      "connections": [
+        "jerusalem-to-umar",
+        "sasanians"
+      ],
+      "place": "yarmuk"
+    },
+    {
+      "id": "jerusalem-to-umar",
+      "year": 637,
+      "approx": true,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Jerusalem surrenders to the caliph Umar",
+        "es": "Jerusalén se entrega al califa Omar"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The city passes from Byzantine to Muslim rule. Christians keep their churches in exchange for tribute, and Jews are allowed to live there again.",
+        "es": "La ciudad pasa del dominio bizantino al musulmán. Los cristianos conservan sus iglesias a cambio de un tributo y se vuelve a permitir que vivan judíos."
+      },
+      "connections": [
+        "dome-of-the-rock"
+      ],
+      "place": "jerusalem"
+    },
+    {
       "id": "umayyads",
       "year": 661,
       "approx": false,
       "playlist": "per",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Umayyads rule from Damascus",
         "es": "Los omeyas gobiernan desde Damasco"
@@ -1507,6 +1620,96 @@
         "cordoba-caliphate"
       ],
       "place": "damascus"
+    },
+    {
+      "id": "karbala",
+      "year": 680,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Battle of Karbala",
+        "es": "La batalla de Kerbala"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Husayn, grandson of Muhammad and son of Ali, is killed by Umayyad troops.",
+        "es": "Husein, nieto de Mahoma e hijo de Alí, muere a manos de tropas omeyas."
+      },
+      "connections": [
+        "umayyads"
+      ],
+      "place": "karbala"
+    },
+    {
+      "id": "dome-of-the-rock",
+      "year": 691,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Dome of the Rock is completed",
+        "es": "Se termina la Cúpula de la Roca"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Umayyad caliph Abd al-Malik raises it on the Temple Mount.",
+        "es": "El califa omeya Abd al-Malik la levanta sobre el Monte del Templo."
+      },
+      "connections": [
+        "umayyads"
+      ],
+      "place": "jerusalem"
+    },
+    {
+      "id": "conquest-of-iberia",
+      "year": 711,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Muslim armies cross into Iberia",
+        "es": "Los ejércitos musulmanes cruzan a la península ibérica"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Tariq's forces, many of them Berbers, defeat the Visigothic kingdom. Al-Andalus begins.",
+        "es": "Las fuerzas de Tariq, en buena parte bereberes, derrotan al reino visigodo. Empieza Al-Ándalus."
+      },
+      "connections": [
+        "umayyads",
+        "battle-of-poitiers",
+        "cordoba-caliphate"
+      ],
+      "place": "gibraltar"
+    },
+    {
+      "id": "battle-of-poitiers",
+      "year": 732,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Battle of Poitiers (Tours)",
+        "es": "La batalla de Poitiers"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Frankish leader Charles Martel stops a Muslim expedition into Gaul.",
+        "es": "El jefe franco Carlos Martel frena una expedición musulmana en la Galia."
+      },
+      "connections": [
+        "charlemagne"
+      ],
+      "place": "poitiers"
     },
     {
       "id": "khazars",
@@ -1533,11 +1736,35 @@
       "folder": ""
     },
     {
+      "id": "abbasid-revolution",
+      "year": 750,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Abbasids overthrow the Umayyads",
+        "es": "Los abasíes derrocan a los omeyas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A new dynasty takes the caliphate. An Umayyad survivor escapes to Spain and founds an independent emirate in Córdoba.",
+        "es": "Una nueva dinastía toma el califato. Un omeya sobreviviente escapa a España y funda en Córdoba un emirato independiente."
+      },
+      "connections": [
+        "umayyads",
+        "baghdad",
+        "cordoba-caliphate"
+      ],
+      "place": "damascus"
+    },
+    {
       "id": "baghdad",
       "year": 762,
       "approx": false,
       "playlist": "per",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Baghdad is founded",
         "es": "Fundación de Bagdad"
@@ -1578,11 +1805,57 @@
       "place": "rome"
     },
     {
+      "id": "al-khwarizmi",
+      "year": 820,
+      "approx": true,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Al-Khwarizmi writes his book on algebra",
+        "es": "Al-Juarismi escribe su libro de álgebra"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Persian scholar sets out general methods for solving equations. His name gave us the word algorithm.",
+        "es": "El sabio persa expone métodos generales para resolver ecuaciones. De su nombre viene la palabra algoritmo."
+      },
+      "connections": [
+        "house-of-wisdom"
+      ],
+      "place": "baghdad"
+    },
+    {
+      "id": "house-of-wisdom",
+      "year": 830,
+      "approx": true,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Baghdad translates Greek knowledge",
+        "es": "Bagdad traduce el saber griego"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Under caliphs such as al-Mamun, works of Aristotle, Galen, Euclid and others are translated into Arabic and discussed.",
+        "es": "Bajo califas como Al-Mamún se traducen al árabe y se discuten obras de Aristóteles, Galeno, Euclides y otros."
+      },
+      "connections": [
+        "baghdad",
+        "aristotle-lyceum",
+        "avicenna"
+      ],
+      "place": "baghdad"
+    },
+    {
       "id": "cordoba-caliphate",
       "year": 929,
       "approx": false,
       "playlist": "per",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Caliphate of Córdoba is proclaimed",
         "es": "Nace el Califato de Córdoba"
@@ -1591,8 +1864,8 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "The largest city in western Europe, where Muslims, Jews and Christians lived side by side.",
-        "es": "La ciudad más grande de Europa occidental, con convivencia de musulmanes, judíos y cristianos."
+        "en": "Córdoba becomes one of the largest cities in western Europe, where Muslims, Jews and Christians live side by side, though not as equals.",
+        "es": "Córdoba llega a ser una de las ciudades más grandes de Europa occidental, donde conviven musulmanes, judíos y cristianos, aunque no como iguales."
       },
       "connections": [
         "maimonides",
@@ -1626,6 +1899,28 @@
       "kind": "episode",
       "episode": 7,
       "folder": "produccion/video-07"
+    },
+    {
+      "id": "avicenna",
+      "year": 1025,
+      "approx": true,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Avicenna completes his Canon of Medicine",
+        "es": "Avicena completa su Canon de medicina"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Persian physician and philosopher gathers the medical knowledge of his time in a work studied in Europe for centuries.",
+        "es": "El médico y filósofo persa reúne el saber médico de su época en una obra que se estudió en Europa durante siglos."
+      },
+      "connections": [
+        "averroes"
+      ],
+      "place": "isfahan"
     },
     {
       "id": "great-schism-1054",
@@ -1677,11 +1972,35 @@
       "folder": "produccion/rashi-crusades-1096"
     },
     {
+      "id": "crusaders-take-jerusalem",
+      "year": 1099,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The First Crusade takes Jerusalem",
+        "es": "La Primera Cruzada toma Jerusalén"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Crusaders conquer the city and massacre many of its Muslim and Jewish inhabitants.",
+        "es": "Los cruzados conquistan la ciudad y masacran a muchos de sus habitantes musulmanes y judíos."
+      },
+      "connections": [
+        "jerusalem-to-umar",
+        "rashi-crusades-1096",
+        "saladin-jerusalem"
+      ],
+      "place": "jerusalem"
+    },
+    {
       "id": "averroes",
       "year": 1126,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Averroes is born in Córdoba",
         "es": "Nace Averroes en Córdoba"
@@ -1728,6 +2047,28 @@
       "kind": "episode",
       "episode": 8,
       "folder": "produccion/video-08"
+    },
+    {
+      "id": "saladin-jerusalem",
+      "year": 1187,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Saladin recovers Jerusalem",
+        "es": "Saladino recupera Jerusalén"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After winning at Hattin, Saladin takes back the city and allows most of its defenders to leave for ransom.",
+        "es": "Tras vencer en Hattin, Saladino recupera la ciudad y permite que la mayoría de sus defensores salga pagando rescate."
+      },
+      "connections": [
+        "maimonides"
+      ],
+      "place": "jerusalem"
     },
     {
       "id": "magna-carta",
@@ -1935,6 +2276,30 @@
         "expulsion-1492"
       ],
       "place": "bahamas"
+    },
+    {
+      "id": "fall-of-granada",
+      "year": 1492,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "Granada falls: the end of al-Andalus",
+        "es": "Cae Granada: termina Al-Ándalus"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The last Muslim kingdom in Spain surrenders to Ferdinand and Isabella in January.",
+        "es": "El último reino musulmán de España se rinde ante los Reyes Católicos en enero."
+      },
+      "connections": [
+        "conquest-of-iberia",
+        "expulsion-1492",
+        "columbus-1492"
+      ],
+      "place": "granada"
     },
     {
       "id": "machiavelli",
@@ -3353,6 +3718,54 @@
       "name": {
         "en": "Nicaea",
         "es": "Nicea"
+      }
+    },
+    "medina": {
+      "lat": 24.47,
+      "lon": 39.61,
+      "name": {
+        "en": "Medina",
+        "es": "Medina"
+      }
+    },
+    "yarmuk": {
+      "lat": 32.8,
+      "lon": 35.95,
+      "name": {
+        "en": "Yarmuk River",
+        "es": "Río Yarmuk"
+      }
+    },
+    "karbala": {
+      "lat": 32.62,
+      "lon": 44.03,
+      "name": {
+        "en": "Karbala",
+        "es": "Kerbala"
+      }
+    },
+    "gibraltar": {
+      "lat": 36.14,
+      "lon": -5.35,
+      "name": {
+        "en": "Gibraltar",
+        "es": "Gibraltar"
+      }
+    },
+    "poitiers": {
+      "lat": 46.58,
+      "lon": 0.34,
+      "name": {
+        "en": "Poitiers",
+        "es": "Poitiers"
+      }
+    },
+    "isfahan": {
+      "lat": 32.65,
+      "lon": 51.67,
+      "name": {
+        "en": "Isfahan",
+        "es": "Isfahán"
       }
     }
   }
