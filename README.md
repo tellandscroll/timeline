@@ -1,10 +1,16 @@
 # Interactive timeline for the channel
 
-Static site (no build, no dependencies): `index.html`, `style.css`, `app.js` and the data in **`events.json`**.
+Static site: `index.html`, `style.css`, `app.js`, `map.js`. The master list is **`events.json`**; the page reads `data.json` / `data.es.json`, generated from it.
 
 ## Cómo agregar o actualizar un video
 
-Editá solo `events.json`. Cada evento tiene:
+Editá `events.json` y **después regenerá los datos de la web** (si no, la web sigue mostrando lo anterior):
+
+```powershell
+node tools/build-data.mjs
+```
+
+No edites `data.json` ni `data.es.json` a mano. La idea clave, las etiquetas y las fechas de fin van en `extras.json`. Cada evento de `events.json` tiene:
 
 | Campo | Qué es |
 |---|---|
@@ -23,7 +29,7 @@ Editá solo `events.json`. Cada evento tiene:
 | `folder` | Carpeta de producción dentro de `canal-youtube-3` (las nuevas: `produccion/<id>`). Se muestra solo con `?admin` |
 | `connections` | Lista de `id` relacionados. Los links van en ambos sentidos |
 
-- Hay un botón **List / Map**. El mapa (Leaflet + OpenStreetMap, se carga solo al abrirlo) agrupa los hechos por lugar; también se abre con `?view=map`.
+- La línea de tiempo es horizontal (en celulares angostos, lista vertical). Hay pestañas **Timeline / World map**. El mapa (Leaflet + OpenStreetMap, se carga solo al abrirlo) agrupa los hechos por lugar; también se abre con `?view=map`.
 - `idea` **no se ve** en la web pública. Para verlas, agregá `?admin` a la URL: `.../index.html?admin`.
   Ojo: es un modo para planificar, no una clave. `events.json` es público y cualquiera que lo abra puede leer las ideas.
 - Idioma: botón EN/ES arriba a la derecha. También `?lang=es`.
@@ -71,7 +77,7 @@ y abrí http://localhost:8850/ (con ?admin para ver las ideas).
 
 ### Para actualizar después
 
-Editás `events.json`, guardás, y en PowerShell desde esta carpeta:
+Editás `events.json`, guardás, corrés `node tools/build-data.mjs`, y en PowerShell desde esta carpeta:
 
 ```powershell
 git add -A

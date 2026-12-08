@@ -1,0 +1,17 @@
+{
+ "philistines": { "takeaway": { "en": "Archaeology and ancient DNA let the Philistines be heard beyond what their enemies wrote about them.", "es": "La arqueología y el ADN antiguo permiten escuchar a los filisteos más allá de lo que escribieron sus enemigos." }, "tags": { "en": ["archaeology", "DNA", "Canaan"], "es": ["arqueología", "ADN", "Canaán"] } },
+ "cyrus-the-great": { "takeaway": { "en": "A Persian policy toward conquered peoples became, in Jewish memory, an act of liberation.", "es": "Una política persa hacia los pueblos conquistados quedó en la memoria judía como una liberación." }, "tags": { "en": ["Persia", "exile", "return"], "es": ["Persia", "exilio", "regreso"] } },
+ "rome-destroys-jerusalem": { "takeaway": { "en": "Without the Temple, Jewish life had to find a new center in study and community.", "es": "Sin el Templo, la vida judía tuvo que encontrar un nuevo centro en el estudio y la comunidad." }, "tags": { "en": ["Rome", "Temple", "revolt"], "es": ["Roma", "Templo", "rebelión"] } },
+ "bar-kokhba": { "end": 136, "takeaway": { "en": "The defeat ended the last great attempt at independence in antiquity.", "es": "La derrota cerró el último gran intento de independencia de la Antigüedad." }, "tags": { "en": ["Rome", "revolt", "Hadrian"], "es": ["Roma", "rebelión", "Adriano"] } },
+ "yohanan-ben-zakai": { "takeaway": { "en": "Study and law could keep a people together without a capital or a Temple.", "es": "El estudio y la ley podían mantener unido a un pueblo sin capital ni Templo." }, "tags": { "en": ["Talmud", "Yavne"], "es": ["Talmud", "Yavne"] } },
+ "jews-of-babylonia": { "takeaway": { "en": "For centuries the center of Jewish learning was in Mesopotamia, not in Judea.", "es": "Durante siglos el centro del saber judío estuvo en Mesopotamia, no en Judea." }, "tags": { "en": ["Talmud", "diaspora"], "es": ["Talmud", "diáspora"] } },
+ "pax-romana": { "end": 180 },
+ "umayyads": { "end": 750 },
+ "cordoba-caliphate": { "end": 1031 },
+ "jews-ottoman-arab-world": { "end": 1914 },
+ "pale-of-settlement": { "end": 1914 },
+ "holocaust-1933": { "end": 1941 },
+ "holocaust-1942": { "end": 1945 },
+ "exodus-arab-countries": { "end": 1972 },
+ "wars-1967-1973": { "end": 1973 }
+}

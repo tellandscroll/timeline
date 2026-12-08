@@ -4,57 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>History, side by side — Interactive Timeline</title>
-<meta name="description" content="Every story on the channel on one interactive timeline: see what was happening around the world at the same time, and how the stories connect.">
-<meta property="og:title" content="History, side by side — Interactive Timeline">
-<meta property="og:description" content="See what was happening around the world at the same time, and how the stories connect.">
-<meta property="og:type" content="website">
+<meta name="description" content="An interactive horizontal timeline: see what was happening around the world at the same time.">
 <meta name="theme-color" content="#16130f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
-<header class="wrap">
-  <div class="top">
-    <h1 id="h1"></h1>
-    <button class="langbtn" id="lang" type="button"></button>
+<header class="hero">
+  <div class="hero-text">
+    <h1 id="title"></h1>
+    <p id="subtitle"></p>
   </div>
-  <p class="lead" id="lead"></p>
-  <p class="adminbar" id="adminbar" hidden></p>
-  <div class="stats" id="stats"></div>
-  <nav class="tabs" id="view" aria-label="View"></nav>
+  <div class="hero-side">
+    <button class="pill" id="lang" type="button" hidden></button>
+    <nav class="tabs" id="tabs" aria-label="View"></nav>
+  </div>
 </header>
 
-<div class="wrap mapbox">
-  <div class="fig" id="map" role="img"><svg id="mapsvg"></svg></div>
-  <p class="maphint" id="maphint"></p>
+<div class="notice" id="notice" role="alert" hidden></div>
+
+<div class="toolbar" id="toolbar">
+  <input id="q" type="search" autocomplete="off" spellcheck="false">
+  <select id="era"></select>
+  <select id="jump"></select>
+  <div class="seg" id="status"></div>
+  <div class="chips" id="cats"></div>
 </div>
 
-<div class="controls"><div class="wrap">
-  <div class="searchrow"><input id="q" type="search" autocomplete="off" spellcheck="false"><output id="qcount" for="q"></output></div>
-  <div class="chips" id="tracks"></div>
-  <div class="seg" id="status"></div>
-</div></div>
+<main>
+  <section id="view-timeline">
+    <div class="section-head">
+      <h2 id="h-timeline"></h2>
+      <div class="nav">
+        <output id="counter" aria-live="polite"></output>
+        <button class="round" id="prev" type="button">←</button>
+        <button class="round" id="next" type="button">→</button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="scroller" id="scroller" tabindex="0">
+      <div class="track" id="track"></div>
+    </div>
+    <div class="mini"><svg id="mini" role="img"></svg></div>
+    <p class="hint" id="hint"></p>
+  </section>
 
-<section class="wrap" id="mapwrap" hidden>
-  <div class="chips layers" id="layers"></div>
-  <div class="tbar"><button class="btn ghost" id="tprev" type="button">◀</button><button class="btn ghost" id="tplay" type="button"></button><button class="btn ghost" id="tnext" type="button">▶</button><input type="range" id="tslider" min="0" max="1000" value="1000" step="1"><output id="tlabel" for="tslider"></output></div>
-  <div id="wmap" role="region"></div>
-  <div class="legend" id="legend" aria-live="polite"></div>
-  <p class="maphint" id="wmaphint"></p>
-  <p class="maphint" id="disclaimer"></p>
-</section>
+  <section id="view-map" hidden>
+    <div class="section-head"><h2 id="h-map"></h2><div class="chips" id="layers"></div></div>
+    <div class="tbar">
+      <button class="round" id="tprev" type="button">◀</button>
+      <button class="pill" id="tplay" type="button"></button>
+      <button class="round" id="tnext" type="button">▶</button>
+      <input type="range" id="tslider" min="0" max="1000" value="1000">
+      <output id="tlabel"></output>
+    </div>
+    <div id="wmap" role="region"></div>
+    <div class="legend" id="legend" aria-live="polite"></div>
+    <p class="hint" id="disclaimer"></p>
+  </section>
+</main>
 
-<main class="wrap" id="list" aria-live="polite"></main>
+<footer id="foot"></footer>
 
 <div class="back" id="back"></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
-  <button class="close" id="close" type="button">×</button>
-  <div id="sheetBody"></div>
-</div>
+<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="p-title">
+  <button class="round close" id="close" type="button">×</button>
+  <div id="panelBody"></div>
+</aside>
 
-<footer class="wrap foot" id="foot"></footer>
-
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
+<script src="map.js?v=7"></script>
 </body>
 </html>

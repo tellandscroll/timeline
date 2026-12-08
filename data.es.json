@@ -1,0 +1,2882 @@
+{
+ "meta": {
+  "title": "La historia, en paralelo",
+  "subtitle": "Recorré 3.000 años y mirá qué pasaba al mismo tiempo en el mundo",
+  "defaultSort": "asc",
+  "lang": "es",
+  "channelUrl": "https://www.youtube.com/@TellAndScroll"
+ },
+ "eras": [
+  {
+   "id": "antiquity",
+   "label": "Antigüedad",
+   "startYear": -1250,
+   "endYear": -500,
+   "color": "#c8734f"
+  },
+  {
+   "id": "classical",
+   "label": "Mundo clásico",
+   "startYear": -500,
+   "endYear": 0,
+   "color": "#c9a23f"
+  },
+  {
+   "id": "roman",
+   "label": "Imperio romano",
+   "startYear": 0,
+   "endYear": 500,
+   "color": "#9d7be0"
+  },
+  {
+   "id": "medieval",
+   "label": "Edad Media",
+   "startYear": 500,
+   "endYear": 1500,
+   "color": "#4fae8f"
+  },
+  {
+   "id": "modern",
+   "label": "Edad Moderna",
+   "startYear": 1500,
+   "endYear": 1789,
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "contemporary",
+   "label": "Edad Contemporánea",
+   "startYear": 1789,
+   "endYear": 2030,
+   "color": "#d9667a"
+  }
+ ],
+ "categories": [
+  {
+   "id": "jud",
+   "label": "Pueblo judío",
+   "badgeColor": "#7aa3ea",
+   "url": "https://www.youtube.com/playlist?list=PLQ4ZhWIgc-Us"
+  },
+  {
+   "id": "fil",
+   "label": "Filosofía",
+   "badgeColor": "#e9808a",
+   "url": ""
+  },
+  {
+   "id": "per",
+   "label": "Persas y árabes",
+   "badgeColor": "#55c7b0",
+   "url": ""
+  },
+  {
+   "id": "rom",
+   "label": "Grecia, Roma y el mundo",
+   "badgeColor": "#d9a54a",
+   "url": ""
+  }
+ ],
+ "events": [
+  {
+   "id": "philistines",
+   "sortKey": -1175,
+   "displayDate": "1175 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los filisteos llegan a Canaán",
+   "location": "Ascalón",
+   "summary": "Los \"pueblos del mar\" se asientan en la costa sur de Canaán.",
+   "context": "Los \"pueblos del mar\" se asientan en la costa sur de Canaán. El ADN de sus tumbas apunta a un origen en el Egeo.",
+   "keyTakeaway": "La arqueología y el ADN antiguo permiten escuchar a los filisteos más allá de lo que escribieron sus enemigos.",
+   "relatedEventIds": [
+    "babylonian-exile"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "arqueología",
+    "ADN",
+    "Canaán"
+   ],
+   "status": "published",
+   "videoTitle": "Who Were the Philistines? What Ancient DNA Finally Revealed",
+   "youtube": "https://www.youtube.com/watch?v=fzpefza4Vmw",
+   "publishDate": "2026-11-21",
+   "kind": "episode",
+   "episode": 1,
+   "folder": "produccion/video-01",
+   "geo": {
+    "id": "ashkelon",
+    "lat": 31.66,
+    "lon": 34.57
+   }
+  },
+  {
+   "id": "babylonian-exile",
+   "sortKey": -586,
+   "displayDate": "586 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Destrucción del Primer Templo y exilio a Babilonia",
+   "location": "Jerusalén",
+   "summary": "Nabucodonosor II toma Jerusalén y deporta a la élite judía.",
+   "context": "Nabucodonosor II toma Jerusalén y deporta a la élite judía. Así empieza la diáspora babilónica.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "cyrus-the-great",
+    "jews-of-babylonia",
+    "philistines"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "thales-eclipse",
+   "sortKey": -585,
+   "displayDate": "585 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Tales y el eclipse",
+   "location": "Mileto",
+   "summary": "Según Heródoto, Tales predijo el eclipse que frenó una batalla entre lidios y medos.",
+   "context": "Según Heródoto, Tales predijo el eclipse que frenó una batalla entre lidios y medos. Arranca la filosofía.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "pythagoras"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "miletus",
+    "lat": 37.53,
+    "lon": 27.28
+   }
+  },
+  {
+   "id": "cyrus-the-great",
+   "sortKey": -539,
+   "displayDate": "539 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Ciro el Grande conquista Babilonia y permite el regreso",
+   "location": "Babilonia (Irak)",
+   "summary": "El rey persa deja volver a los exiliados y reconstruir el Templo.",
+   "context": "El rey persa deja volver a los exiliados y reconstruir el Templo. La Biblia lo llama \"ungido\" (mashíaj).",
+   "keyTakeaway": "Una política persa hacia los pueblos conquistados quedó en la memoria judía como una liberación.",
+   "relatedEventIds": [
+    "babylonian-exile",
+    "persepolis",
+    "jews-of-babylonia",
+    "elephantine"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Persia",
+    "exilio",
+    "regreso"
+   ],
+   "status": "published",
+   "videoTitle": "Cyrus the Great and the Jews: Liberator or Propagandist?",
+   "youtube": "https://www.youtube.com/watch?v=takkYn9SpNs",
+   "publishDate": "2026-11-24",
+   "kind": "episode",
+   "episode": 2,
+   "folder": "produccion/video-02",
+   "geo": {
+    "id": "babylon",
+    "lat": 32.54,
+    "lon": 44.42
+   }
+  },
+  {
+   "id": "pythagoras",
+   "sortKey": -530,
+   "displayDate": "530 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Pitágoras y su secta",
+   "location": "Crotona",
+   "summary": "Números, música, reencarnación y reglas raras, como no comer habas.",
+   "context": "Números, música, reencarnación y reglas raras, como no comer habas.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "thales-eclipse"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "croton",
+    "lat": 39.08,
+    "lon": 17.13
+   }
+  },
+  {
+   "id": "persepolis",
+   "sortKey": -518,
+   "displayDate": "518 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Darío funda Persépolis",
+   "location": "Persépolis",
+   "summary": "La capital ceremonial del Imperio aqueménida y su Camino Real, con postas de correo.",
+   "context": "La capital ceremonial del Imperio aqueménida y su Camino Real, con postas de correo.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "cyrus-the-great",
+    "persepolis-burns"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "persepolis",
+    "lat": 29.93,
+    "lon": 52.89
+   }
+  },
+  {
+   "id": "heraclitus-parmenides",
+   "sortKey": -500,
+   "displayDate": "500 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Heráclito y Parménides",
+   "location": "Éfeso",
+   "summary": "¿Todo cambia o nada cambia?",
+   "context": "¿Todo cambia o nada cambia? El primer gran debate de la filosofía.",
+   "keyTakeaway": "",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ephesus",
+    "lat": 37.94,
+    "lon": 27.34
+   }
+  },
+  {
+   "id": "democritus",
+   "sortKey": -420,
+   "displayDate": "420 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Demócrito inventa los átomos",
+   "location": "Abdera",
+   "summary": "2.400 años antes de la física moderna, imagina el mundo hecho de partículas indivisibles.",
+   "context": "2.400 años antes de la física moderna, imagina el mundo hecho de partículas indivisibles.",
+   "keyTakeaway": "",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "abdera",
+    "lat": 40.95,
+    "lon": 24.97
+   }
+  },
+  {
+   "id": "elephantine",
+   "sortKey": -410,
+   "displayDate": "410 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Destruyen el templo judío de Elefantina",
+   "location": "Elefantina, Egipto",
+   "summary": "Una colonia militar judía al servicio de Persia tenía su propio templo en una isla del Nilo.",
+   "context": "Una colonia militar judía al servicio de Persia tenía su propio templo en una isla del Nilo. Los papiros cuentan su historia.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "cyrus-the-great"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "A Jewish Temple in Egypt?",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "elephantine",
+    "lat": 24.09,
+    "lon": 32.89
+   }
+  },
+  {
+   "id": "socrates",
+   "sortKey": -399,
+   "displayDate": "399 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Atenas condena a muerte a Sócrates",
+   "location": "Atenas",
+   "summary": "Acusado de corromper a la juventud y de no creer en los dioses de la ciudad, bebe la cicuta.",
+   "context": "Acusado de corromper a la juventud y de no creer en los dioses de la ciudad, bebe la cicuta.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "plato-academy"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
+   }
+  },
+  {
+   "id": "plato-academy",
+   "sortKey": -387,
+   "displayDate": "387 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Platón funda la Academia",
+   "location": "Atenas",
+   "summary": "La caverna, el mundo de las ideas y el mito de la Atlántida.",
+   "context": "La caverna, el mundo de las ideas y el mito de la Atlántida.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "socrates",
+    "aristotle-alexander",
+    "augustine"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "athens",
+    "lat": 37.98,
+    "lon": 23.73
+   }
+  },
+  {
+   "id": "aristotle-alexander",
+   "sortKey": -343,
+   "displayDate": "343 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Aristóteles, maestro de Alejandro Magno",
+   "location": "Pela, Macedonia",
+   "summary": "Filipo II lo contrata para educar a su hijo.",
+   "context": "Filipo II lo contrata para educar a su hijo. ¿Qué le enseñó al hombre que conquistó el mundo?",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "plato-academy",
+    "persepolis-burns",
+    "diogenes-alexander",
+    "aquinas",
+    "seneca",
+    "averroes"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pella",
+    "lat": 40.76,
+    "lon": 22.52
+   }
+  },
+  {
+   "id": "diogenes-alexander",
+   "sortKey": -336,
+   "displayDate": "336 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Diógenes frente a Alejandro",
+   "location": "Corinto",
+   "summary": "\"Apártate, que me tapas el sol.\"",
+   "context": "\"Apártate, que me tapas el sol.\" El cínico que no le pidió nada al hombre más poderoso del mundo.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "persepolis-burns",
+    "aristotle-alexander"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "corinth",
+    "lat": 37.91,
+    "lon": 22.88
+   }
+  },
+  {
+   "id": "persepolis-burns",
+   "sortKey": -330,
+   "displayDate": "330 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Alejandro Magno incendia Persépolis",
+   "location": "Persépolis",
+   "summary": "Cae el Imperio persa aqueménida y empieza el mundo helenístico.",
+   "context": "Cae el Imperio persa aqueménida y empieza el mundo helenístico.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "aristotle-alexander",
+    "persepolis",
+    "diogenes-alexander"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "persepolis",
+    "lat": 29.93,
+    "lon": 52.89
+   }
+  },
+  {
+   "id": "septuagint",
+   "sortKey": -250,
+   "displayDate": "250 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La Biblia se traduce al griego en Alejandría",
+   "location": "Alejandría",
+   "summary": "La Septuaginta y la gran comunidad judía de Alejandría, la ciudad del Faro y la Biblioteca.",
+   "context": "La Septuaginta y la gran comunidad judía de Alejandría, la ciudad del Faro y la Biblioteca.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "hypatia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Bible Translated in Alexandria",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "alexandria",
+    "lat": 31.2,
+    "lon": 29.92
+   }
+  },
+  {
+   "id": "pax-romana",
+   "sortKey": -27,
+   "displayDate": "27 a. C.",
+   "endSortKey": 180,
+   "displayEndDate": "180 d. C.",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Augusto y el comienzo de la Pax Romana",
+   "location": "Roma",
+   "summary": "Dos siglos de esplendor romano: el Coliseo, los acueductos y la vida cotidiana.",
+   "context": "Dos siglos de esplendor romano: el Coliseo, los acueductos y la vida cotidiana.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "marcus-aurelius",
+    "rome-destroys-jerusalem",
+    "pompeii"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "What It Was Like to Live in Rome",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "herods-temple",
+   "sortKey": -20,
+   "displayDate": "20 a. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Herodes reconstruye el Templo",
+   "location": "Jerusalén",
+   "summary": "Una de las mayores obras del mundo antiguo, en la plataforma que hoy ocupa el Monte del Templo.",
+   "context": "Una de las mayores obras del mundo antiguo, en la plataforma que hoy ocupa el Monte del Templo.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "jerusalem-30",
+    "masada"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "jerusalem-30",
+   "sortKey": 30,
+   "displayDate": "30 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Jerusalén en el año 30",
+   "location": "Jerusalén",
+   "summary": "Episodio inmersivo: la peregrinación de Pascua, el Templo, los mercados y los romanos en la ciudad.",
+   "context": "Episodio inmersivo: la peregrinación de Pascua, el Templo, los mercados y los romanos en la ciudad.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "herods-temple",
+    "rome-destroys-jerusalem"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "What It Was Like to Live in Jerusalem",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "seneca",
+   "sortKey": 49,
+   "displayDate": "49 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Séneca, tutor de Nerón",
+   "location": "Roma",
+   "summary": "El estoico que educó al emperador más temido.",
+   "context": "El estoico que educó al emperador más temido. Es un espejo de Aristóteles y Alejandro.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "aristotle-alexander",
+    "marcus-aurelius"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "rome-destroys-jerusalem",
+   "sortKey": 70,
+   "displayDate": "70 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Roma destruye Jerusalén y el Segundo Templo",
+   "location": "Jerusalén",
+   "summary": "Tito arrasa la ciudad tras la Gran Revuelta.",
+   "context": "Tito arrasa la ciudad tras la Gran Revuelta. El botín del Templo ayuda a pagar el Coliseo.",
+   "keyTakeaway": "Sin el Templo, la vida judía tuvo que encontrar un nuevo centro en el estudio y la comunidad.",
+   "relatedEventIds": [
+    "yohanan-ben-zakai",
+    "masada",
+    "bar-kokhba",
+    "pax-romana",
+    "jerusalem-30"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Roma",
+    "Templo",
+    "rebelión"
+   ],
+   "status": "published",
+   "videoTitle": "Why Rome Destroyed Jerusalem",
+   "youtube": "https://www.youtube.com/watch?v=MI5hvCfgBwM",
+   "publishDate": "2026-11-30",
+   "kind": "episode",
+   "episode": 3,
+   "folder": "produccion/video-03",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "yohanan-ben-zakai",
+   "sortKey": 70,
+   "displayDate": "70 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Yojanán ben Zakai sale de la Jerusalén sitiada y funda Yavne",
+   "location": "Yavne",
+   "summary": "Según el Talmud, escapó del sitio escondido en un ataúd y pidió a los romanos permiso para fundar una academia en Yavne.",
+   "context": "Según el Talmud, escapó del sitio escondido en un ataúd y pidió a los romanos permiso para fundar una academia en Yavne. El judaísmo sobrevive sin Templo.",
+   "keyTakeaway": "El estudio y la ley podían mantener unido a un pueblo sin capital ni Templo.",
+   "relatedEventIds": [
+    "rome-destroys-jerusalem",
+    "jews-of-babylonia",
+    "dura-europos"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Talmud",
+    "Yavne"
+   ],
+   "status": "scheduled",
+   "videoTitle": "A People Without a Land: How Judaism Survived Rome",
+   "youtube": "",
+   "publishDate": "2026-12-10",
+   "kind": "episode",
+   "episode": 5,
+   "folder": "produccion/video-05",
+   "geo": {
+    "id": "yavne",
+    "lat": 31.87,
+    "lon": 34.74
+   }
+  },
+  {
+   "id": "masada",
+   "sortKey": 73,
+   "displayDate": "73 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La caída de Masada",
+   "location": "Masada",
+   "summary": "El último bastión rebelde, en la fortaleza de Herodes sobre el Mar Muerto.",
+   "context": "El último bastión rebelde, en la fortaleza de Herodes sobre el Mar Muerto.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "rome-destroys-jerusalem",
+    "herods-temple"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Masada: The Last Stand",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "masada",
+    "lat": 31.31,
+    "lon": 35.35
+   }
+  },
+  {
+   "id": "pompeii",
+   "sortKey": 79,
+   "displayDate": "79 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Pompeya, el día antes",
+   "location": "Pompeya",
+   "summary": "La erupción del Vesubio congela una ciudad romana entera.",
+   "context": "La erupción del Vesubio congela una ciudad romana entera. Ideal para recreaciones.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "pax-romana"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pompeii",
+    "lat": 40.75,
+    "lon": 14.49
+   }
+  },
+  {
+   "id": "bar-kokhba",
+   "sortKey": 132,
+   "displayDate": "132 d. C.",
+   "endSortKey": 136,
+   "displayEndDate": "136 d. C.",
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La rebelión de Bar Kojba (132–136)",
+   "location": "Betar",
+   "summary": "El \"hijo de la estrella\" desafía a Adriano.",
+   "context": "El \"hijo de la estrella\" desafía a Adriano. Tras la derrota, Judea pasa a llamarse Siria Palestina.",
+   "keyTakeaway": "La derrota cerró el último gran intento de independencia de la Antigüedad.",
+   "relatedEventIds": [
+    "rome-destroys-jerusalem",
+    "marcus-aurelius"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Roma",
+    "rebelión",
+    "Adriano"
+   ],
+   "status": "published",
+   "videoTitle": "Bar Kokhba: The Last Jewish Revolt Against Rome",
+   "youtube": "https://www.youtube.com/watch?v=CujV4qdTe0E",
+   "publishDate": "2026-12-04",
+   "kind": "episode",
+   "episode": 4,
+   "folder": "produccion/video-04",
+   "geo": {
+    "id": "betar",
+    "lat": 31.72,
+    "lon": 35.12
+   }
+  },
+  {
+   "id": "marcus-aurelius",
+   "sortKey": 161,
+   "displayDate": "161 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Marco Aurelio, el emperador filósofo",
+   "location": "Roma",
+   "summary": "Escribe sus Meditaciones en campaña militar.",
+   "context": "Escribe sus Meditaciones en campaña militar. Con él termina la Pax Romana.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "seneca",
+    "pax-romana",
+    "bar-kokhba"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "sasanians",
+   "sortKey": 224,
+   "displayDate": "224 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Nacen los sasánidas; Ctesifonte capital",
+   "location": "Ctesifonte",
+   "summary": "El segundo gran imperio persa, rival de Roma durante cuatro siglos.",
+   "context": "El segundo gran imperio persa, rival de Roma durante cuatro siglos.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "jews-of-babylonia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ctesiphon",
+    "lat": 33.09,
+    "lon": 44.58
+   }
+  },
+  {
+   "id": "dura-europos",
+   "sortKey": 244,
+   "displayDate": "244 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La sinagoga pintada de Dura-Europos",
+   "location": "Dura-Europos",
+   "summary": "Murales con escenas bíblicas, conservados bajo la arena.",
+   "context": "Murales con escenas bíblicas, conservados bajo la arena. Es perfecta para recrear con IA.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "jews-of-babylonia",
+    "yohanan-ben-zakai"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Synagogue Covered in Paintings",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "dura",
+    "lat": 34.75,
+    "lon": 40.73
+   }
+  },
+  {
+   "id": "jews-of-babylonia",
+   "sortKey": 300,
+   "displayDate": "300 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los judíos de Babilonia: 1.000 años",
+   "location": "Babilonia (Irak)",
+   "summary": "Del exilio a las academias de Sura y Pumbedita, donde nace el Talmud de Babilonia.",
+   "context": "Del exilio a las academias de Sura y Pumbedita, donde nace el Talmud de Babilonia.",
+   "keyTakeaway": "Durante siglos el centro del saber judío estuvo en Mesopotamia, no en Judea.",
+   "relatedEventIds": [
+    "babylonian-exile",
+    "cyrus-the-great",
+    "sasanians",
+    "yohanan-ben-zakai",
+    "dura-europos",
+    "exodus-arab-countries"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Talmud",
+    "diáspora"
+   ],
+   "status": "scheduled",
+   "videoTitle": "The Jews of Babylonia: 1,000 Years at the Center of Jewish Life",
+   "youtube": "",
+   "publishDate": "2026-12-14",
+   "kind": "episode",
+   "episode": 6,
+   "folder": "produccion/video-06",
+   "geo": {
+    "id": "babylon",
+    "lat": 32.54,
+    "lon": 44.42
+   }
+  },
+  {
+   "id": "hypatia",
+   "sortKey": 415,
+   "displayDate": "415 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Asesinan a Hipatia en Alejandría",
+   "location": "Alejandría",
+   "summary": "Matemática y filósofa, muerta a manos de una turba cristiana.",
+   "context": "Matemática y filósofa, muerta a manos de una turba cristiana.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "septuagint"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "alexandria",
+    "lat": 31.2,
+    "lon": 29.92
+   }
+  },
+  {
+   "id": "augustine",
+   "sortKey": 426,
+   "displayDate": "426 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "San Agustín termina La ciudad de Dios",
+   "location": "Hipona (Annaba)",
+   "summary": "Escrita tras el saqueo de Roma del 410.",
+   "context": "Escrita tras el saqueo de Roma del 410. Une a Platón con el cristianismo.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "plato-academy"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hippo",
+    "lat": 36.9,
+    "lon": 7.76
+   }
+  },
+  {
+   "id": "himyar",
+   "sortKey": 523,
+   "displayDate": "523 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El reino judío de Himyar (Yemen)",
+   "location": "Zafar, Himyar (Yemen)",
+   "summary": "El rey Dhu Nuwas, convertido al judaísmo, enfrenta a Etiopía y a Bizancio.",
+   "context": "El rey Dhu Nuwas, convertido al judaísmo, enfrenta a Etiopía y a Bizancio. Es el puente hacia la playlist árabe.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "hijra"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Jewish Kingdom of Yemen?",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "zafar",
+    "lat": 14.2,
+    "lon": 44.39
+   }
+  },
+  {
+   "id": "hagia-sophia",
+   "sortKey": 537,
+   "displayDate": "537 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Justiniano inaugura Santa Sofía",
+   "location": "Constantinopla (Estambul)",
+   "summary": "La Constantinopla de Justiniano: el Hipódromo, las carreras de carros y la cúpula más grande del mundo.",
+   "context": "La Constantinopla de Justiniano: el Hipódromo, las carreras de carros y la cúpula más grande del mundo.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "fall-of-constantinople"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "What It Was Like to Live in Constantinople",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "constantinople",
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
+   "id": "hijra",
+   "sortKey": 622,
+   "displayDate": "622",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "La Hégira: Mahoma deja La Meca",
+   "location": "La Meca",
+   "summary": "Empieza el calendario islámico.",
+   "context": "Empieza el calendario islámico. Un video sobre La Meca antes del islam abre la playlist árabe.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "himyar",
+    "umayyads"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mecca",
+    "lat": 21.42,
+    "lon": 39.83
+   }
+  },
+  {
+   "id": "umayyads",
+   "sortKey": 661,
+   "displayDate": "661",
+   "endSortKey": 750,
+   "displayEndDate": "750",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Los omeyas gobiernan desde Damasco",
+   "location": "Damasco",
+   "summary": "El primer gran califato hereditario, del Indo a la península ibérica.",
+   "context": "El primer gran califato hereditario, del Indo a la península ibérica.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "hijra",
+    "cordoba-caliphate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "damascus",
+    "lat": 33.51,
+    "lon": 36.29
+   }
+  },
+  {
+   "id": "khazars",
+   "sortKey": 740,
+   "displayDate": "740",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los jázaros adoptan el judaísmo",
+   "location": "Itil (capital jázara)",
+   "summary": "Un imperio turco de las estepas cuya élite se convierte al judaísmo.",
+   "context": "Un imperio turco de las estepas cuya élite se convierte al judaísmo. Las fechas siguen en debate.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "baghdad"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "A Jewish Empire on the Steppe?",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "itil",
+    "lat": 46.35,
+    "lon": 48.05
+   }
+  },
+  {
+   "id": "baghdad",
+   "sortKey": 762,
+   "displayDate": "762",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Fundación de Bagdad",
+   "location": "Bagdad",
+   "summary": "La ciudad circular de los abasíes y, después, la Casa de la Sabiduría.",
+   "context": "La ciudad circular de los abasíes y, después, la Casa de la Sabiduría.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "khazars",
+    "averroes"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "What It Was Like to Live in Baghdad",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "baghdad",
+    "lat": 33.31,
+    "lon": 44.36
+   }
+  },
+  {
+   "id": "cordoba-caliphate",
+   "sortKey": 929,
+   "displayDate": "929",
+   "endSortKey": 1031,
+   "displayEndDate": "1031",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "Nace el Califato de Córdoba",
+   "location": "Córdoba",
+   "summary": "La ciudad más grande de Europa occidental, con convivencia de musulmanes, judíos y cristianos.",
+   "context": "La ciudad más grande de Europa occidental, con convivencia de musulmanes, judíos y cristianos.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "maimonides",
+    "averroes",
+    "umayyads",
+    "jews-of-muslim-spain"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cordoba",
+    "lat": 37.89,
+    "lon": -4.78
+   }
+  },
+  {
+   "id": "jews-of-muslim-spain",
+   "sortKey": 950,
+   "displayDate": "950",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los judíos de la España musulmana: ¿edad de oro?",
+   "location": "Córdoba",
+   "summary": "Córdoba, Hasdai ibn Shaprut y Samuel ha-Nagid: cuánto de la edad de oro sefardí es historia y cuánto mito.",
+   "context": "Córdoba, Hasdai ibn Shaprut y Samuel ha-Nagid: cuánto de la edad de oro sefardí es historia y cuánto mito.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "cordoba-caliphate",
+    "maimonides",
+    "rashi-crusades-1096"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "scheduled",
+   "videoTitle": "The Jews of Muslim Spain: Was It Really a Golden Age?",
+   "youtube": "",
+   "publishDate": "2026-12-17",
+   "kind": "episode",
+   "episode": 7,
+   "folder": "produccion/video-07",
+   "geo": {
+    "id": "cordoba",
+    "lat": 37.89,
+    "lon": -4.78
+   }
+  },
+  {
+   "id": "rashi-crusades-1096",
+   "sortKey": 1096,
+   "displayDate": "1096",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La Cruzada de 1096 golpea a los judíos del Rin",
+   "location": "Maguncia",
+   "summary": "Bandas cruzadas atacan a las comunidades judías de Espira, Worms y Maguncia.",
+   "context": "Bandas cruzadas atacan a las comunidades judías de Espira, Worms y Maguncia. Rashi, el gran comentarista de Troyes, vivió esa misma época.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "jews-of-muslim-spain",
+    "expulsions-england-1290"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "1096: How the First Crusade Began with the Murder of Jews",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 9,
+   "folder": "produccion/rashi-crusades-1096",
+   "geo": {
+    "id": "mainz",
+    "lat": 49.99,
+    "lon": 8.27
+   }
+  },
+  {
+   "id": "averroes",
+   "sortKey": 1126,
+   "displayDate": "1126",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Nace Averroes en Córdoba",
+   "location": "Córdoba",
+   "summary": "Comenta a Aristóteles y, a través de él, Europa lo redescubre.",
+   "context": "Comenta a Aristóteles y, a través de él, Europa lo redescubre.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "maimonides",
+    "aristotle-alexander",
+    "aquinas",
+    "cordoba-caliphate",
+    "baghdad"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cordoba",
+    "lat": 37.89,
+    "lon": -4.78
+   }
+  },
+  {
+   "id": "maimonides",
+   "sortKey": 1138,
+   "displayDate": "1138",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Nace Maimónides en Córdoba",
+   "location": "Córdoba",
+   "summary": "Médico, rabino y filósofo.",
+   "context": "Médico, rabino y filósofo. Es la cumbre de la Edad de Oro sefardí. Sirve de cruce con la playlist de filosofía.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "jews-of-muslim-spain",
+    "averroes",
+    "cordoba-caliphate",
+    "expulsion-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Maimonides: The Refugee Who Became the Greatest Jewish Thinker",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 8,
+   "folder": "produccion/video-08",
+   "geo": {
+    "id": "cordoba",
+    "lat": 37.89,
+    "lon": -4.78
+   }
+  },
+  {
+   "id": "aquinas",
+   "sortKey": 1265,
+   "displayDate": "1265",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Tomás de Aquino empieza la Suma teológica",
+   "location": "Roma",
+   "summary": "Une a Aristóteles con la fe cristiana.",
+   "context": "Une a Aristóteles con la fe cristiana.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "aristotle-alexander",
+    "averroes"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "expulsions-england-1290",
+   "sortKey": 1290,
+   "displayDate": "1290",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Inglaterra expulsa a sus judíos",
+   "location": "Londres",
+   "summary": "Eduardo I expulsa a los judíos de Inglaterra en 1290.",
+   "context": "Eduardo I expulsa a los judíos de Inglaterra en 1290. Francia lo imita, la acusación de crimen ritual se extiende y la peste negra trae nuevas matanzas.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "rashi-crusades-1096",
+    "expulsion-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Expelled: England 1290, France, the Blood Libel and the Black Death",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 10,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
+   "id": "fall-of-constantinople",
+   "sortKey": 1453,
+   "displayDate": "1453",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Cae Constantinopla",
+   "location": "Constantinopla (Estambul)",
+   "summary": "Los otomanos toman la ciudad y termina el Imperio bizantino.",
+   "context": "Los otomanos toman la ciudad y termina el Imperio bizantino.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "hagia-sophia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "constantinople",
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
+   "id": "expulsion-1492",
+   "sortKey": 1492,
+   "displayDate": "1492",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Expulsión de los judíos de España",
+   "location": "Granada",
+   "summary": "Los Reyes Católicos expulsan a los judíos.",
+   "context": "Los Reyes Católicos expulsan a los judíos. El episodio inmersivo muestra Toledo justo antes.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "maimonides",
+    "venice-ghetto",
+    "spinoza",
+    "ottoman-refuge",
+    "expulsions-england-1290"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "1492: The Expulsion from Spain and the Sephardic Diaspora",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 11,
+   "folder": "",
+   "geo": {
+    "id": "granada",
+    "lat": 37.18,
+    "lon": -3.6
+   }
+  },
+  {
+   "id": "machiavelli",
+   "sortKey": 1513,
+   "displayDate": "1513",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Maquiavelo escribe El príncipe",
+   "location": "Florencia",
+   "summary": "El poder tal como es, no como debería ser.",
+   "context": "El poder tal como es, no como debería ser.",
+   "keyTakeaway": "",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "florence",
+    "lat": 43.77,
+    "lon": 11.26
+   }
+  },
+  {
+   "id": "venice-ghetto",
+   "sortKey": 1516,
+   "displayDate": "1516",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Venecia crea el primer gueto",
+   "location": "Venecia",
+   "summary": "La palabra nace del barrio de la fundición (getto) donde se encerró a los judíos venecianos.",
+   "context": "La palabra nace del barrio de la fundición (getto) donde se encerró a los judíos venecianos.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "expulsion-1492",
+    "holocaust-1933"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Why Is It Called a \"Ghetto\"?",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "special",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "venice",
+    "lat": 45.44,
+    "lon": 12.32
+   }
+  },
+  {
+   "id": "ottoman-refuge",
+   "sortKey": 1553,
+   "displayDate": "1553",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "modern",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El refugio otomano: Salónica, Safed y Doña Gracia",
+   "location": "Salónica",
+   "summary": "El Imperio otomano recibe a muchos exiliados sefardíes.",
+   "context": "El Imperio otomano recibe a muchos exiliados sefardíes. Salónica se vuelve una ciudad judía, Safed un centro de la cábala y Doña Gracia Mendes una poderosa mecenas.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "expulsion-1492",
+    "sabbatai-zevi-1648",
+    "poland-lithuania",
+    "jews-ottoman-arab-world"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Ottoman Refuge: Salonica, Safed and Doña Gracia",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 12,
+   "folder": "",
+   "geo": {
+    "id": "salonica",
+    "lat": 40.64,
+    "lon": 22.94
+   }
+  },
+  {
+   "id": "poland-lithuania",
+   "sortKey": 1580,
+   "displayDate": "1580",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "modern",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Polonia-Lituania: la mayor comunidad judía del mundo",
+   "location": "Cracovia",
+   "summary": "Acogidos por los reyes polacos desde la Edad Media, los judíos de Polonia-Lituania arman su propio autogobierno, el Consejo de las Cuatro Tierras.",
+   "context": "Acogidos por los reyes polacos desde la Edad Media, los judíos de Polonia-Lituania arman su propio autogobierno, el Consejo de las Cuatro Tierras.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "ottoman-refuge",
+    "sabbatai-zevi-1648",
+    "hasidim-vilna-gaon"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Poland-Lithuania: The Largest Jewish Community in the World",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 13,
+   "folder": "",
+   "geo": {
+    "id": "krakow",
+    "lat": 50.06,
+    "lon": 19.94
+   }
+  },
+  {
+   "id": "descartes",
+   "sortKey": 1637,
+   "displayDate": "1637",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Descartes: \"Pienso, luego existo\"",
+   "location": "Leiden",
+   "summary": "El Discurso del método inaugura la filosofía moderna.",
+   "context": "El Discurso del método inaugura la filosofía moderna.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "spinoza"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "leiden",
+    "lat": 52.16,
+    "lon": 4.49
+   }
+  },
+  {
+   "id": "sabbatai-zevi-1648",
+   "sortKey": 1648,
+   "displayDate": "1648",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "1648 y el falso mesías Sabbatai Zevi",
+   "location": "Esmirna (Izmir)",
+   "summary": "El alzamiento de Jmelnitski devasta a las comunidades judías de Ucrania.",
+   "context": "El alzamiento de Jmelnitski devasta a las comunidades judías de Ucrania. Años después, Sabbatai Zevi se proclama mesías y en 1666 se convierte al islam.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "poland-lithuania",
+    "ottoman-refuge",
+    "spinoza"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "1648 and the False Messiah Sabbatai Zevi",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 14,
+   "folder": "",
+   "geo": {
+    "id": "smyrna",
+    "lat": 38.42,
+    "lon": 27.14
+   }
+  },
+  {
+   "id": "spinoza",
+   "sortKey": 1656,
+   "displayDate": "1656",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Spinoza, excomulgado en Ámsterdam",
+   "location": "Ámsterdam",
+   "summary": "La comunidad judía sefardí, descendiente de los expulsados de 1492, expulsa a su pensador más radical.",
+   "context": "La comunidad judía sefardí, descendiente de los expulsados de 1492, expulsa a su pensador más radical. Es un cruce con la playlist judía.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "expulsion-1492",
+    "descartes",
+    "sabbatai-zevi-1648",
+    "arendt-eichmann"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "amsterdam",
+    "lat": 52.37,
+    "lon": 4.9
+   }
+  },
+  {
+   "id": "social-contract",
+   "sortKey": 1762,
+   "displayDate": "1762",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Hobbes, Locke y Rousseau: el contrato social",
+   "location": "Ginebra",
+   "summary": "Del Leviatán (1651) al Contrato social (1762): las ideas detrás de las revoluciones.",
+   "context": "Del Leviatán (1651) al Contrato social (1762): las ideas detrás de las revoluciones.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "french-revolution",
+    "emancipation-1791"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "geneva",
+    "lat": 46.2,
+    "lon": 6.14
+   }
+  },
+  {
+   "id": "hasidim-vilna-gaon",
+   "sortKey": 1772,
+   "displayDate": "1772",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los jasidim y sus opositores",
+   "location": "Vilna",
+   "summary": "El Baal Shem Tov inspira un movimiento nuevo de piedad alegre.",
+   "context": "El Baal Shem Tov inspira un movimiento nuevo de piedad alegre. El Gaón de Vilna, gran erudito de Lituania, encabeza la oposición y en 1772 Vilna prohíbe a los jasidim.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "poland-lithuania",
+    "emancipation-1791"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Hasidim and Their Opponents: The Baal Shem Tov and the Vilna Gaon",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 15,
+   "folder": "",
+   "geo": {
+    "id": "vilnius",
+    "lat": 54.69,
+    "lon": 25.28
+   }
+  },
+  {
+   "id": "kant",
+   "sortKey": 1781,
+   "displayDate": "1781",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Kant publica la Crítica de la razón pura",
+   "location": "Königsberg",
+   "summary": "¿Qué podemos conocer?",
+   "context": "¿Qué podemos conocer? Kant cambia la pregunta de la filosofía. Después llegará Hegel.",
+   "keyTakeaway": "",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "konigsberg",
+    "lat": 54.71,
+    "lon": 20.51
+   }
+  },
+  {
+   "id": "french-revolution",
+   "sortKey": 1789,
+   "displayDate": "1789",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Revolución francesa",
+   "location": "París",
+   "summary": "Las ideas ilustradas pasan del papel a la calle.",
+   "context": "Las ideas ilustradas pasan del papel a la calle.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "social-contract",
+    "emancipation-1791",
+    "communist-manifesto"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
+   }
+  },
+  {
+   "id": "emancipation-1791",
+   "sortKey": 1791,
+   "displayDate": "1791",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Emancipación: Francia da igualdad de derechos a los judíos",
+   "location": "París",
+   "summary": "En 1791 la Francia revolucionaria hace a los judíos ciudadanos plenos.",
+   "context": "En 1791 la Francia revolucionaria hace a los judíos ciudadanos plenos. Moses Mendelssohn y luego el Sanedrín de Napoleón definen qué significa ser judío y ciudadano a la vez.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "french-revolution",
+    "hasidim-vilna-gaon",
+    "social-contract",
+    "pale-of-settlement",
+    "dreyfus-zionism"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Emancipation: Mendelssohn, Napoleon and Equal Rights",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 16,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
+   }
+  },
+  {
+   "id": "jews-ottoman-arab-world",
+   "sortKey": 1840,
+   "displayDate": "1840",
+   "endSortKey": 1914,
+   "displayEndDate": "1914",
+   "isApproximate": true,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los judíos en el mundo otomano y árabe, 1800–1914",
+   "location": "Damasco",
+   "summary": "De Bagdad a El Cairo y Damasco, las viejas comunidades se modernizan.",
+   "context": "De Bagdad a El Cairo y Damasco, las viejas comunidades se modernizan. El caso de Damasco, en 1840, muestra tanto los peligros como la nueva atención internacional.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "ottoman-refuge",
+    "exodus-arab-countries"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "Jews in the Ottoman and Arab World, 1800–1914",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 19,
+   "folder": "",
+   "geo": {
+    "id": "damascus",
+    "lat": 33.51,
+    "lon": 36.29
+   }
+  },
+  {
+   "id": "communist-manifesto",
+   "sortKey": 1848,
+   "displayDate": "1848",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Marx y Engels publican el Manifiesto comunista",
+   "location": "Londres",
+   "summary": "Un cruce natural con el canal de economía.",
+   "context": "Un cruce natural con el canal de economía.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "french-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
+   "id": "pale-of-settlement",
+   "sortKey": 1881,
+   "displayDate": "1881",
+   "endSortKey": 1914,
+   "displayEndDate": "1914",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "Los pogromos en el Imperio ruso inician la gran migración",
+   "location": "Odesa",
+   "summary": "Desde 1881, los pogromos y las leyes en la Zona de Asentamiento empujan a millones de judíos a irse, la mayoría a América.",
+   "context": "Desde 1881, los pogromos y las leyes en la Zona de Asentamiento empujan a millones de judíos a irse, la mayoría a América.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "emancipation-1791",
+    "dreyfus-zionism"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Pale of Settlement, Pogroms and the Great Migration to America",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 17,
+   "folder": "",
+   "geo": {
+    "id": "odesa",
+    "lat": 46.48,
+    "lon": 30.73
+   }
+  },
+  {
+   "id": "nietzsche",
+   "sortKey": 1882,
+   "displayDate": "1882",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Nietzsche: \"Dios ha muerto\"",
+   "location": "Génova",
+   "summary": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
+   "context": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
+   "keyTakeaway": "",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "genoa",
+    "lat": 44.41,
+    "lon": 8.93
+   }
+  },
+  {
+   "id": "dreyfus-zionism",
+   "sortKey": 1894,
+   "displayDate": "1894",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El caso Dreyfus",
+   "location": "París",
+   "summary": "Un oficial judío es condenado injustamente en Francia.",
+   "context": "Un oficial judío es condenado injustamente en Francia. El caso sacude la fe en la emancipación y empuja a Theodor Herzl hacia el sionismo político, con el Primer Congreso Sionista en 1897.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "emancipation-1791",
+    "pale-of-settlement",
+    "balfour-declaration"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Dreyfus Affair and the Birth of Zionism",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 18,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
+   }
+  },
+  {
+   "id": "balfour-declaration",
+   "sortKey": 1917,
+   "displayDate": "1917",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La Declaración Balfour",
+   "location": "Londres",
+   "summary": "Gran Bretaña promete apoyo a un \"hogar nacional para el pueblo judío\" en Palestina, mientras hace otras promesas a líderes árabes.",
+   "context": "Gran Bretaña promete apoyo a un \"hogar nacional para el pueblo judío\" en Palestina, mientras hace otras promesas a líderes árabes. Después llega el Mandato.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "dreyfus-zionism",
+    "israel-1948"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Balfour Declaration and the British Mandate",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 20,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
+   "id": "holocaust-1933",
+   "sortKey": 1933,
+   "displayDate": "1933",
+   "endSortKey": 1941,
+   "displayEndDate": "1941",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El Holocausto, parte 1: de 1933 a los guetos",
+   "location": "Berlín",
+   "summary": "Desde el ascenso nazi hasta la Noche de los Cristales Rotos, la invasión de Polonia y los guetos: cómo la persecución se volvió un sistema.",
+   "context": "Desde el ascenso nazi hasta la Noche de los Cristales Rotos, la invasión de Polonia y los guetos: cómo la persecución se volvió un sistema.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "holocaust-1942",
+    "venice-ghetto"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Holocaust, Part 1",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 21,
+   "folder": "",
+   "geo": {
+    "id": "berlin",
+    "lat": 52.52,
+    "lon": 13.4
+   }
+  },
+  {
+   "id": "exodus-arab-countries",
+   "sortKey": 1941,
+   "displayDate": "1941",
+   "endSortKey": 1972,
+   "displayEndDate": "1972",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El Farhud en Bagdad y el éxodo de los países árabes",
+   "location": "Bagdad",
+   "summary": "El Farhud de 1941 en Bagdad abre un capítulo que termina con la salida de la mayoría de los judíos de Irak y de otros países árabes entre los años 40 y 70.",
+   "context": "El Farhud de 1941 en Bagdad abre un capítulo que termina con la salida de la mayoría de los judíos de Irak y de otros países árabes entre los años 40 y 70.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "jews-of-babylonia",
+    "jews-ottoman-arab-world",
+    "israel-1948"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Forgotten Exodus: Jews Leaving Arab Countries",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 24,
+   "folder": "",
+   "geo": {
+    "id": "baghdad",
+    "lat": 33.31,
+    "lon": 44.36
+   }
+  },
+  {
+   "id": "holocaust-1942",
+   "sortKey": 1942,
+   "displayDate": "1942",
+   "endSortKey": 1945,
+   "displayEndDate": "1945",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El Holocausto, parte 2: la Solución Final",
+   "location": "Auschwitz",
+   "summary": "De la Conferencia de Wannsee a los campos de exterminio y el final de la guerra.",
+   "context": "De la Conferencia de Wannsee a los campos de exterminio y el final de la guerra. Contado con documentos y testimonios, sin imágenes gráficas.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "holocaust-1933",
+    "arendt-eichmann",
+    "jewish-world-today"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Holocaust, Part 2",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 22,
+   "folder": "",
+   "geo": {
+    "id": "auschwitz",
+    "lat": 50.03,
+    "lon": 19.18
+   }
+  },
+  {
+   "id": "israel-1948",
+   "sortKey": 1948,
+   "displayDate": "1948",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "1948: nace Israel y empieza la primera guerra árabe-israelí",
+   "location": "Tel Aviv",
+   "summary": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra.",
+   "context": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra. Los israelíes recuerdan la independencia; los palestinos, la Nakba. El episodio cuenta las dos narrativas con fuentes de ambos lados.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "balfour-declaration",
+    "exodus-arab-countries",
+    "wars-1967-1973"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "1948: The Founding of Israel and the First Arab-Israeli War",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 23,
+   "folder": "",
+   "geo": {
+    "id": "telaviv",
+    "lat": 32.08,
+    "lon": 34.78
+   }
+  },
+  {
+   "id": "arendt-eichmann",
+   "sortKey": 1961,
+   "displayDate": "1961",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Arendt cubre el juicio a Eichmann",
+   "location": "Jerusalén",
+   "summary": "La \"banalidad del mal\".",
+   "context": "La \"banalidad del mal\". Es un cruce con la playlist judía.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "spinoza",
+    "holocaust-1942"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "wars-1967-1973",
+   "sortKey": 1967,
+   "displayDate": "1967",
+   "endSortKey": 1973,
+   "displayEndDate": "1973",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "La Guerra de los Seis Días (1967) y la de Yom Kipur (1973)",
+   "location": "Jerusalén",
+   "summary": "Dos guerras que redibujan el mapa de Medio Oriente y cambian cómo se ven israelíes, palestinos y estados árabes.",
+   "context": "Dos guerras que redibujan el mapa de Medio Oriente y cambian cómo se ven israelíes, palestinos y estados árabes.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "israel-1948",
+    "jewish-world-today"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "1967 and 1973",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 25,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "philosophy-today",
+   "sortKey": 2010,
+   "displayDate": "2010",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Filosofía hoy: Byung-Chul Han, Singer y la IA",
+   "location": "Berlín",
+   "summary": "La sociedad del cansancio (2010) y las preguntas que abre la inteligencia artificial.",
+   "context": "La sociedad del cansancio (2010) y las preguntas que abre la inteligencia artificial. Es un gancho natural para un canal hecho con IA.",
+   "keyTakeaway": "",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "berlin",
+    "lat": 52.52,
+    "lon": 13.4
+   }
+  },
+  {
+   "id": "jewish-world-today",
+   "sortKey": 2020,
+   "displayDate": "2020",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "jud"
+   ],
+   "title": "El mundo judío hoy",
+   "location": "Tel Aviv",
+   "summary": "Israel, Estados Unidos, Europa y América Latina: dónde viven hoy las comunidades judías y qué las une.",
+   "context": "Israel, Estados Unidos, Europa y América Latina: dónde viven hoy las comunidades judías y qué las une.",
+   "keyTakeaway": "",
+   "relatedEventIds": [
+    "wars-1967-1973",
+    "holocaust-1942"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [],
+   "status": "idea",
+   "videoTitle": "The Jewish World Today",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "episode",
+   "episode": 26,
+   "folder": "",
+   "geo": {
+    "id": "telaviv",
+    "lat": 32.08,
+    "lon": 34.78
+   }
+  }
+ ]
+}
