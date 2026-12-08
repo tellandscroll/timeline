@@ -4996,7 +4996,8 @@
    "context": "Hombres llegados de Escandinavia saquean un monasterio de la costa inglesa.",
    "keyTakeaway": "Es la fecha con que suele empezar la era vikinga: saqueadores, pero también comerciantes y colonos.",
    "relatedEventIds": [
-    "charlemagne"
+    "charlemagne",
+    "rurik-novgorod"
    ],
    "media": {
     "imageUrl": "",
@@ -5298,6 +5299,52 @@
    }
   },
   {
+   "id": "rurik-novgorod",
+   "sortKey": 862,
+   "displayDate": "862",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Rúrik y los orígenes de la Rus",
+   "location": "Nóvgorod",
+   "summary": "Según la crónica, el jefe varego Rúrik pasa a gobernar en Nóvgorod.",
+   "context": "Según la crónica, el jefe varego Rúrik pasa a gobernar en Nóvgorod. Sus sucesores trasladan el centro a Kiev.",
+   "keyTakeaway": "Rusia, Ucrania y Bielorrusia remontan su historia a aquella Rus.",
+   "relatedEventIds": [
+    "vikings-lindisfarne",
+    "baptism-of-rus",
+    "moscow-first-mention"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "novgorod",
+    "lat": 58.52,
+    "lon": 31.27
+   }
+  },
+  {
    "id": "cordoba-caliphate",
    "sortKey": 929,
    "displayDate": "929",
@@ -5501,7 +5548,9 @@
    "context": "El príncipe Vladimiro se bautiza en el rito bizantino e impone la fe a su pueblo.",
    "keyTakeaway": "Europa oriental quedó ligada a Constantinopla y no a Roma.",
    "relatedEventIds": [
-    "constantinople-founded"
+    "constantinople-founded",
+    "rurik-novgorod",
+    "yaroslav-the-wise"
    ],
    "media": {
     "imageUrl": "",
@@ -5567,6 +5616,51 @@
     "id": "kyoto",
     "lat": 35.01,
     "lon": 135.77
+   }
+  },
+  {
+   "id": "yaroslav-the-wise",
+   "sortKey": 1019,
+   "displayDate": "1019",
+   "endSortKey": 1054,
+   "displayEndDate": "1054",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Yaroslav el Sabio",
+   "location": "Kiev",
+   "summary": "Con él Kiev llega a su apogeo: la catedral de Santa Sofía, un primer código de leyes y matrimonios con las cortes europeas.",
+   "context": "Con él Kiev llega a su apogeo: la catedral de Santa Sofía, un primer código de leyes y matrimonios con las cortes europeas.",
+   "keyTakeaway": "A su muerte, la Rus se fue dividiendo en principados rivales.",
+   "relatedEventIds": [
+    "baptism-of-rus"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "política",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyiv",
+    "lat": 50.45,
+    "lon": 30.52
    }
   },
   {
@@ -6253,6 +6347,50 @@
    }
   },
   {
+   "id": "moscow-first-mention",
+   "sortKey": 1147,
+   "displayDate": "1147",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Moscú aparece en las crónicas",
+   "location": "Moscú",
+   "summary": "El príncipe Yuri Dolgoruki invita a un aliado a reunirse en un pequeño poblado llamado Moscú.",
+   "context": "El príncipe Yuri Dolgoruki invita a un aliado a reunirse en un pequeño poblado llamado Moscú.",
+   "keyTakeaway": "Aquel lugar modesto terminaría gobernando un imperio inmenso.",
+   "relatedEventIds": [
+    "rurik-novgorod"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "angkor-wat",
    "sortKey": 1150,
    "displayDate": "1150",
@@ -6497,7 +6635,8 @@
    "keyTakeaway": "La destrucción fue enorme, y también el intercambio que después permitió a través de Asia.",
    "relatedEventIds": [
     "mongols-sack-baghdad",
-    "yuan-dynasty"
+    "yuan-dynasty",
+    "mongols-conquer-rus"
    ],
    "media": {
     "imageUrl": "",
@@ -6654,6 +6793,97 @@
     "id": "niani",
     "lat": 11.38,
     "lon": -8.38
+   }
+  },
+  {
+   "id": "mongols-conquer-rus",
+   "sortKey": 1237,
+   "displayDate": "1237",
+   "endSortKey": 1240,
+   "displayEndDate": "1240",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Los mongoles conquistan la Rus",
+   "location": "Kiev",
+   "summary": "Los ejércitos de Batu Kan arrasan ciudad tras ciudad, y Kiev cae en 1240.",
+   "context": "Los ejércitos de Batu Kan arrasan ciudad tras ciudad, y Kiev cae en 1240. Los príncipes pagan tributo a la Horda de Oro.",
+   "keyTakeaway": "Más de dos siglos de dominación marcaron un camino distinto al de Europa occidental.",
+   "relatedEventIds": [
+    "genghis-khan",
+    "kulikovo",
+    "end-of-tatar-yoke",
+    "battle-on-the-ice"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyiv",
+    "lat": 50.45,
+    "lon": 30.52
+   }
+  },
+  {
+   "id": "battle-on-the-ice",
+   "sortKey": 1242,
+   "displayDate": "1242",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Alejandro Nevski y la batalla del hielo",
+   "location": "Lago Peipus",
+   "summary": "Sobre el lago Peipus helado, el ejército de Nóvgorod derrota a los caballeros cruzados de la Orden Teutónica.",
+   "context": "Sobre el lago Peipus helado, el ejército de Nóvgorod derrota a los caballeros cruzados de la Orden Teutónica.",
+   "keyTakeaway": "Nevski se volvió un símbolo nacional, usado una y otra vez por los gobiernos posteriores.",
+   "relatedEventIds": [
+    "mongols-conquer-rus"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "peipus",
+    "lat": 58.68,
+    "lon": 27.48
    }
   },
   {
@@ -7482,6 +7712,51 @@
    }
   },
   {
+   "id": "kulikovo",
+   "sortKey": 1380,
+   "displayDate": "1380",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La batalla de Kulikovo",
+   "location": "Kulikovo",
+   "summary": "Dmitri Donskói, príncipe de Moscú, derrota a un ejército de la Horda.",
+   "context": "Dmitri Donskói, príncipe de Moscú, derrota a un ejército de la Horda.",
+   "keyTakeaway": "El tributo siguió durante décadas, pero Moscú quedó como cabeza de los rusos.",
+   "relatedEventIds": [
+    "mongols-conquer-rus",
+    "end-of-tatar-yoke"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kulikovo",
+    "lat": 53.65,
+    "lon": 38.66
+   }
+  },
+  {
    "id": "zheng-he",
    "sortKey": 1405,
    "displayDate": "1405",
@@ -7735,6 +8010,7 @@
     "hagia-sophia",
     "constantinople-founded",
     "fourth-crusade",
+    "third-rome",
     "siege-of-vienna-1529"
    ],
    "media": {
@@ -7891,6 +8167,52 @@
     "id": "ghent",
     "lat": 51.05,
     "lon": 3.72
+   }
+  },
+  {
+   "id": "end-of-tatar-yoke",
+   "sortKey": 1480,
+   "displayDate": "1480",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Moscú se libera de la Horda",
+   "location": "Río Ugra",
+   "summary": "Los ejércitos se miden a orillas del río Ugra y el kan se retira.",
+   "context": "Los ejércitos se miden a orillas del río Ugra y el kan se retira. Iván III deja de pagar tributo.",
+   "keyTakeaway": "Iván III fue reuniendo las tierras rusas bajo Moscú.",
+   "relatedEventIds": [
+    "kulikovo",
+    "third-rome",
+    "mongols-conquer-rus"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ugra",
+    "lat": 54.52,
+    "lon": 36.2
    }
   },
   {
@@ -8272,6 +8594,54 @@
     "id": "rome",
     "lat": 41.9,
     "lon": 12.5
+   }
+  },
+  {
+   "id": "third-rome",
+   "sortKey": 1510,
+   "displayDate": "1510",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Moscú, la Tercera Roma",
+   "location": "Moscú",
+   "summary": "Tras la caída de Constantinopla, el monje Filoféi escribe que ahora Moscú es el bastión de la verdadera cristiandad.",
+   "context": "Tras la caída de Constantinopla, el monje Filoféi escribe que ahora Moscú es el bastión de la verdadera cristiandad.",
+   "keyTakeaway": "La idea dio una misión religiosa al poder de los zares.",
+   "relatedEventIds": [
+    "fall-of-constantinople",
+    "ivan-the-terrible",
+    "end-of-tatar-yoke",
+    "russian-church-schism"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "religión",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
    }
   },
   {
@@ -8963,6 +9333,53 @@
    }
   },
   {
+   "id": "ivan-the-terrible",
+   "sortKey": 1547,
+   "displayDate": "1547",
+   "endSortKey": 1584,
+   "displayEndDate": "1584",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Iván el Terrible, primer zar",
+   "location": "Moscú",
+   "summary": "Iván IV se corona zar.",
+   "context": "Iván IV se corona zar. Su reinado trae reformas y conquistas, y después un régimen de terror contra la nobleza.",
+   "keyTakeaway": "La palabra zar viene de César.",
+   "relatedEventIds": [
+    "third-rome",
+    "conquest-of-kazan",
+    "time-of-troubles"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "zares",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "xavier-japan",
    "sortKey": 1549,
    "displayDate": "1549",
@@ -9006,6 +9423,52 @@
     "id": "kagoshima",
     "lat": 31.6,
     "lon": 130.56
+   }
+  },
+  {
+   "id": "conquest-of-kazan",
+   "sortKey": 1552,
+   "displayDate": "1552",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Rusia toma Kazán",
+   "location": "Kazán",
+   "summary": "Iván IV conquista el kanato tártaro, y luego Astracán.",
+   "context": "Iván IV conquista el kanato tártaro, y luego Astracán. Queda abierto el Volga.",
+   "keyTakeaway": "Rusia pasó a ser un Estado de muchos pueblos y religiones.",
+   "relatedEventIds": [
+    "ivan-the-terrible",
+    "conquest-of-siberia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kazan",
+    "lat": 55.8,
+    "lon": 49.11
    }
   },
   {
@@ -9234,6 +9697,53 @@
    }
   },
   {
+   "id": "conquest-of-siberia",
+   "sortKey": 1582,
+   "displayDate": "1582",
+   "endSortKey": 1639,
+   "displayEndDate": "1639",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "europe"
+   ],
+   "title": "Comienza la conquista de Siberia",
+   "location": "Siberia occidental",
+   "summary": "El cosaco Yermak derrota al kanato de Sibir.",
+   "context": "El cosaco Yermak derrota al kanato de Sibir. En pocas décadas los rusos llegan al Pacífico.",
+   "keyTakeaway": "El comercio de pieles impulsó una de las mayores expansiones territoriales de la historia.",
+   "relatedEventIds": [
+    "conquest-of-kazan",
+    "trans-siberian"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "exploración",
+    "colonialismo"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tobolsk",
+    "lat": 58.2,
+    "lon": 68.25
+   }
+  },
+  {
    "id": "spanish-armada",
    "sortKey": 1588,
    "displayDate": "1588",
@@ -9411,6 +9921,52 @@
     "id": "seoul",
     "lat": 37.57,
     "lon": 126.98
+   }
+  },
+  {
+   "id": "time-of-troubles",
+   "sortKey": 1598,
+   "displayDate": "1598",
+   "endSortKey": 1613,
+   "displayEndDate": "1613",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "El Período Tumultuoso",
+   "location": "Moscú",
+   "summary": "Se extingue la vieja dinastía y vienen hambrunas, impostores, guerra civil y ocupación polaca.",
+   "context": "Se extingue la vieja dinastía y vienen hambrunas, impostores, guerra civil y ocupación polaca.",
+   "keyTakeaway": "El caos dejó un profundo temor al poder central débil.",
+   "relatedEventIds": [
+    "ivan-the-terrible",
+    "romanov-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
    }
   },
   {
@@ -9682,6 +10238,51 @@
     "id": "misiones",
     "lat": -27.28,
     "lon": -55.58
+   }
+  },
+  {
+   "id": "romanov-dynasty",
+   "sortKey": 1613,
+   "displayDate": "1613",
+   "endSortKey": 1917,
+   "displayEndDate": "1917",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Los Romanov llegan al trono",
+   "location": "Moscú",
+   "summary": "Una asamblea elige zar al joven Miguel Románov.",
+   "context": "Una asamblea elige zar al joven Miguel Románov.",
+   "keyTakeaway": "La dinastía gobernó tres siglos, hasta 1917.",
+   "relatedEventIds": [
+    "time-of-troubles",
+    "russian-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
    }
   },
   {
@@ -10181,6 +10782,50 @@
    }
   },
   {
+   "id": "russian-church-schism",
+   "sortKey": 1654,
+   "displayDate": "1654",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "El cisma de los viejos creyentes",
+   "location": "Moscú",
+   "summary": "El patriarca Nikon reforma los ritos.",
+   "context": "El patriarca Nikon reforma los ritos. Muchos rechazan los cambios y son perseguidos durante generaciones.",
+   "keyTakeaway": "Todavía hoy hay comunidades de viejos creyentes, también fuera de Rusia.",
+   "relatedEventIds": [
+    "third-rome"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "spinoza",
    "sortKey": 1656,
    "displayDate": "1656",
@@ -10297,6 +10942,7 @@
     "kant",
     "copernicus",
     "galileo-trial",
+    "periodic-table",
     "einstein-1905"
    ],
    "media": {
@@ -10476,7 +11122,10 @@
    "summary": "El zar levanta una ciudad nueva sobre el Báltico como ventana a Europa y luego traslada allí la capital.",
    "context": "El zar levanta una ciudad nueva sobre el Báltico como ventana a Europa y luego traslada allí la capital.",
    "keyTakeaway": "Rusia entró en el juego de las grandes potencias europeas.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "battle-of-poltava",
+    "catherine-the-great"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -10497,6 +11146,51 @@
     "id": "petersburg",
     "lat": 59.94,
     "lon": 30.31
+   }
+  },
+  {
+   "id": "battle-of-poltava",
+   "sortKey": 1709,
+   "displayDate": "1709",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Poltava: Rusia derrota a Suecia",
+   "location": "Poltava",
+   "summary": "Pedro el Grande aplasta al ejército de Carlos XII en la Gran Guerra del Norte.",
+   "context": "Pedro el Grande aplasta al ejército de Carlos XII en la Gran Guerra del Norte.",
+   "keyTakeaway": "Rusia reemplazó a Suecia como gran potencia del Báltico.",
+   "relatedEventIds": [
+    "saint-petersburg"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "poltava",
+    "lat": 49.59,
+    "lon": 34.55
    }
   },
   {
@@ -10683,6 +11377,54 @@
    }
   },
   {
+   "id": "catherine-the-great",
+   "sortKey": 1762,
+   "displayDate": "1762",
+   "endSortKey": 1796,
+   "displayEndDate": "1796",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Catalina la Grande",
+   "location": "San Petersburgo",
+   "summary": "Una princesa nacida en Alemania toma el trono tras un golpe.",
+   "context": "Una princesa nacida en Alemania toma el trono tras un golpe. Se escribe con Voltaire, agranda el imperio y fortalece a la nobleza.",
+   "keyTakeaway": "Ideas ilustradas en la corte, mientras la servidumbre se endurecía en el campo.",
+   "relatedEventIds": [
+    "saint-petersburg",
+    "partitions-of-poland",
+    "pugachev-rebellion",
+    "russia-annexes-crimea"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "zares",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
+   }
+  },
+  {
    "id": "watt-steam-engine",
    "sortKey": 1769,
    "displayDate": "1769",
@@ -10767,6 +11509,96 @@
     "id": "vilnius",
     "lat": 54.69,
     "lon": 25.28
+   }
+  },
+  {
+   "id": "partitions-of-poland",
+   "sortKey": 1772,
+   "displayDate": "1772",
+   "endSortKey": 1795,
+   "displayEndDate": "1795",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Los repartos de Polonia",
+   "location": "Varsovia",
+   "summary": "Rusia, Prusia y Austria se reparten Polonia-Lituania en tres etapas, hasta borrarla del mapa en 1795.",
+   "context": "Rusia, Prusia y Austria se reparten Polonia-Lituania en tres etapas, hasta borrarla del mapa en 1795.",
+   "keyTakeaway": "Rusia sumó además una gran población judía, a la que confinó en la Zona de Residencia.",
+   "relatedEventIds": [
+    "catherine-the-great"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "política",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "warsaw",
+    "lat": 52.23,
+    "lon": 21.01
+   }
+  },
+  {
+   "id": "pugachev-rebellion",
+   "sortKey": 1773,
+   "displayDate": "1773",
+   "endSortKey": 1775,
+   "displayEndDate": "1775",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La rebelión de Pugachov",
+   "location": "Oremburgo",
+   "summary": "Un cosaco que dice ser el zar muerto encabeza un enorme levantamiento de campesinos y pueblos del Volga y los Urales.",
+   "context": "Un cosaco que dice ser el zar muerto encabeza un enorme levantamiento de campesinos y pueblos del Volga y los Urales.",
+   "keyTakeaway": "Fue aplastado, y la nobleza cerró filas alrededor del trono.",
+   "relatedEventIds": [
+    "catherine-the-great",
+    "emancipation-of-serfs"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "orenburg",
+    "lat": 51.77,
+    "lon": 55.1
    }
   },
   {
@@ -10952,6 +11784,53 @@
     "id": "vienna",
     "lat": 48.21,
     "lon": 16.37
+   }
+  },
+  {
+   "id": "russia-annexes-crimea",
+   "sortKey": 1783,
+   "displayDate": "1783",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Rusia anexa Crimea",
+   "location": "Sebastopol",
+   "summary": "Catalina incorpora el kanato tártaro y funda la base naval de Sebastopol.",
+   "context": "Catalina incorpora el kanato tártaro y funda la base naval de Sebastopol.",
+   "keyTakeaway": "El mar Negro pasó a ser una prioridad de la política rusa.",
+   "relatedEventIds": [
+    "catherine-the-great",
+    "crimean-war",
+    "russia-takes-crimea-2014"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "zares",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sevastopol",
+    "lat": 44.62,
+    "lon": 33.53
    }
   },
   {
@@ -11205,7 +12084,8 @@
     "french-revolution",
     "waterloo",
     "louisiana-purchase",
-    "latin-american-independence"
+    "latin-american-independence",
+    "napoleon-invades-russia"
    ],
    "media": {
     "imageUrl": "",
@@ -11325,6 +12205,53 @@
    }
   },
   {
+   "id": "napoleon-invades-russia",
+   "sortKey": 1812,
+   "displayDate": "1812",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Napoleón invade Rusia",
+   "location": "Moscú",
+   "summary": "La Grande Armée llega a una Moscú en llamas y debe retirarse en invierno.",
+   "context": "La Grande Armée llega a una Moscú en llamas y debe retirarse en invierno. Vuelve solo una pequeña parte.",
+   "keyTakeaway": "Fue el principio del fin de Napoleón.",
+   "relatedEventIds": [
+    "napoleon-emperor",
+    "waterloo",
+    "war-and-peace",
+    "decembrist-revolt"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "waterloo",
    "sortKey": 1815,
    "displayDate": "1815",
@@ -11344,7 +12271,8 @@
    "context": "Napoleón es derrotado definitivamente y las potencias vencedoras rediseñan el mapa de Europa.",
    "keyTakeaway": "El equilibrio acordado en Viena evitó durante décadas una guerra europea general.",
    "relatedEventIds": [
-    "napoleon-emperor"
+    "napoleon-emperor",
+    "napoleon-invades-russia"
    ],
    "media": {
     "imageUrl": "",
@@ -11593,6 +12521,51 @@
     "id": "washington",
     "lat": 38.9,
     "lon": -77.04
+   }
+  },
+  {
+   "id": "decembrist-revolt",
+   "sortKey": 1825,
+   "displayDate": "1825",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La revuelta de los decembristas",
+   "location": "San Petersburgo",
+   "summary": "Oficiales que habían conocido Europa reclaman una constitución.",
+   "context": "Oficiales que habían conocido Europa reclaman una constitución. Son reprimidos, ahorcados o enviados a Siberia.",
+   "keyTakeaway": "Fue el primer desafío moderno a la autocracia.",
+   "relatedEventIds": [
+    "napoleon-invades-russia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "revolución",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
    }
   },
   {
@@ -11913,6 +12886,52 @@
    }
   },
   {
+   "id": "crimean-war",
+   "sortKey": 1853,
+   "displayDate": "1853",
+   "endSortKey": 1856,
+   "displayEndDate": "1856",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La guerra de Crimea",
+   "location": "Sebastopol",
+   "summary": "Rusia combate contra el Imperio otomano, Francia y Gran Bretaña, y pierde tras el largo sitio de Sebastopol.",
+   "context": "Rusia combate contra el Imperio otomano, Francia y Gran Bretaña, y pierde tras el largo sitio de Sebastopol.",
+   "keyTakeaway": "La derrota dejó a la vista el atraso ruso y empujó las reformas.",
+   "relatedEventIds": [
+    "russia-annexes-crimea",
+    "emancipation-of-serfs",
+    "alaska-sale"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sevastopol",
+    "lat": 44.62,
+    "lon": 33.53
+   }
+  },
+  {
    "id": "indian-rebellion-1857",
    "sortKey": 1857,
    "displayDate": "1857",
@@ -12093,6 +13112,53 @@
    }
   },
   {
+   "id": "emancipation-of-serfs",
+   "sortKey": 1861,
+   "displayDate": "1861",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Rusia libera a los siervos",
+   "location": "San Petersburgo",
+   "summary": "Alejandro II suprime la servidumbre de más de veinte millones de campesinos, que deben pagar la tierra durante décadas.",
+   "context": "Alejandro II suprime la servidumbre de más de veinte millones de campesinos, que deben pagar la tierra durante décadas.",
+   "keyTakeaway": "La libertad sin tierra suficiente dejó un malestar que estalló más tarde.",
+   "relatedEventIds": [
+    "crimean-war",
+    "alexander-ii-assassinated",
+    "pugachev-rebellion"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "derechos humanos",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
+   }
+  },
+  {
    "id": "paraguayan-war",
    "sortKey": 1864,
    "displayDate": "1864",
@@ -12178,6 +13244,52 @@
     "id": "budapest",
     "lat": 47.5,
     "lon": 19.04
+   }
+  },
+  {
+   "id": "alaska-sale",
+   "sortKey": 1867,
+   "displayDate": "1867",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "americas",
+    "europe"
+   ],
+   "title": "Rusia vende Alaska",
+   "location": "Sitka, Alaska",
+   "summary": "Estados Unidos compra el territorio por 7,2 millones de dólares.",
+   "context": "Estados Unidos compra el territorio por 7,2 millones de dólares.",
+   "keyTakeaway": "Criticada en su momento, la compra resultó extraordinariamente rentable.",
+   "relatedEventIds": [
+    "crimean-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "economía",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sitka",
+    "lat": 57.05,
+    "lon": -135.33
    }
   },
   {
@@ -12272,6 +13384,95 @@
     "id": "suez",
     "lat": 30.59,
     "lon": 32.27
+   }
+  },
+  {
+   "id": "war-and-peace",
+   "sortKey": 1869,
+   "displayDate": "1869",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Tolstói completa Guerra y paz",
+   "location": "Moscú",
+   "summary": "La novela sigue a varias familias durante las guerras napoleónicas.",
+   "context": "La novela sigue a varias familias durante las guerras napoleónicas.",
+   "keyTakeaway": "Se pregunta si la historia la hacen los grandes hombres o infinidad de voluntades pequeñas.",
+   "relatedEventIds": [
+    "napoleon-invades-russia",
+    "brothers-karamazov"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "cultura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
+   "id": "periodic-table",
+   "sortKey": 1869,
+   "displayDate": "1869",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La tabla periódica de Mendeléiev",
+   "location": "San Petersburgo",
+   "summary": "El químico ordena los elementos y deja huecos para otros aún no descubiertos, cuyas propiedades anticipa.",
+   "context": "El químico ordena los elementos y deja huecos para otros aún no descubiertos, cuyas propiedades anticipa.",
+   "keyTakeaway": "Cuando aparecieron, la tabla demostró su fuerza.",
+   "relatedEventIds": [
+    "newton-principia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
    }
   },
   {
@@ -12408,6 +13609,52 @@
    }
   },
   {
+   "id": "brothers-karamazov",
+   "sortKey": 1880,
+   "displayDate": "1880",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Los hermanos Karamázov, de Dostoievski",
+   "location": "San Petersburgo",
+   "summary": "Un parricidio sirve para discutir la fe, la culpa, la libertad y el problema del mal.",
+   "context": "Un parricidio sirve para discutir la fe, la culpa, la libertad y el problema del mal.",
+   "keyTakeaway": "Es una obra literaria que también es filosofía.",
+   "relatedEventIds": [
+    "war-and-peace",
+    "nietzsche"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "cultura",
+    "religión"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
+   }
+  },
+  {
    "id": "pale-of-settlement",
    "sortKey": 1881,
    "displayDate": "1881",
@@ -12428,7 +13675,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "emancipation-1791",
-    "dreyfus-zionism"
+    "dreyfus-zionism",
+    "alexander-ii-assassinated"
    ],
    "media": {
     "imageUrl": "",
@@ -12447,6 +13695,52 @@
     "id": "odesa",
     "lat": 46.48,
     "lon": 30.73
+   }
+  },
+  {
+   "id": "alexander-ii-assassinated",
+   "sortKey": 1881,
+   "displayDate": "1881",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Asesinan a Alejandro II",
+   "location": "San Petersburgo",
+   "summary": "Un grupo revolucionario mata con una bomba al zar reformista.",
+   "context": "Un grupo revolucionario mata con una bomba al zar reformista. Su sucesor responde con represión y estallan pogromos contra los judíos.",
+   "keyTakeaway": "El camino de las reformas quedó cerrado por años.",
+   "relatedEventIds": [
+    "emancipation-of-serfs",
+    "pale-of-settlement"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "zares",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
    }
   },
   {
@@ -12469,7 +13763,8 @@
    "context": "La frase de La gaya ciencia, casi siempre citada fuera de contexto.",
    "keyTakeaway": "La pregunta era qué valores quedaban en pie sin la vieja certeza.",
    "relatedEventIds": [
-    "darwin-origin"
+    "darwin-origin",
+    "brothers-karamazov"
    ],
    "media": {
     "imageUrl": "",
@@ -12584,6 +13879,52 @@
     "id": "rio",
     "lat": -22.91,
     "lon": -43.17
+   }
+  },
+  {
+   "id": "trans-siberian",
+   "sortKey": 1891,
+   "displayDate": "1891",
+   "endSortKey": 1916,
+   "displayEndDate": "1916",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "asia"
+   ],
+   "title": "El ferrocarril Transiberiano",
+   "location": "Vladivostok",
+   "summary": "Comienzan las obras de la línea que une Moscú con el Pacífico, de más de nueve mil kilómetros.",
+   "context": "Comienzan las obras de la línea que une Moscú con el Pacífico, de más de nueve mil kilómetros.",
+   "keyTakeaway": "Abrió Siberia al poblamiento y agudizó la rivalidad con Japón.",
+   "relatedEventIds": [
+    "conquest-of-siberia",
+    "russo-japanese-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vladivostok",
+    "lat": 43.12,
+    "lon": 131.89
    }
   },
   {
@@ -12922,7 +14263,9 @@
    "relatedEventIds": [
     "first-sino-japanese-war",
     "japan-annexes-korea",
-    "russian-revolution"
+    "russian-revolution",
+    "trans-siberian",
+    "revolution-1905"
    ],
    "media": {
     "imageUrl": "",
@@ -12989,6 +14332,52 @@
     "id": "bern",
     "lat": 46.95,
     "lon": 7.45
+   }
+  },
+  {
+   "id": "revolution-1905",
+   "sortKey": 1905,
+   "displayDate": "1905",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "El Domingo Sangriento y la revolución de 1905",
+   "location": "San Petersburgo",
+   "summary": "Las tropas disparan contra una marcha pacífica hacia el palacio.",
+   "context": "Las tropas disparan contra una marcha pacífica hacia el palacio. Huelgas y motines obligan al zar a aceptar un parlamento, la Duma.",
+   "keyTakeaway": "Fue el ensayo de 1917.",
+   "relatedEventIds": [
+    "russo-japanese-war",
+    "russian-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "revolución",
+    "zares"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
    }
   },
   {
@@ -13333,7 +14722,10 @@
     "communist-manifesto",
     "world-war-one",
     "cold-war",
+    "romanov-dynasty",
     "russo-japanese-war",
+    "revolution-1905",
+    "russian-civil-war",
     "ussr-dissolves"
    ],
    "media": {
@@ -13405,6 +14797,100 @@
    }
   },
   {
+   "id": "russian-civil-war",
+   "sortKey": 1918,
+   "displayDate": "1918",
+   "endSortKey": 1922,
+   "displayEndDate": "1922",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La guerra civil rusa",
+   "location": "Moscú",
+   "summary": "El Ejército Rojo combate contra los blancos, intervenciones extranjeras y rebeliones campesinas.",
+   "context": "El Ejército Rojo combate contra los blancos, intervenciones extranjeras y rebeliones campesinas. Mueren millones, muchos por hambre y enfermedades.",
+   "keyTakeaway": "Los bolcheviques vencieron y armaron en plena guerra un Estado de partido único.",
+   "relatedEventIds": [
+    "russian-revolution",
+    "ussr-founded"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra",
+    "revolución"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
+   "id": "ussr-founded",
+   "sortKey": 1922,
+   "displayDate": "1922",
+   "endSortKey": 1991,
+   "displayEndDate": "1991",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Nace la Unión Soviética",
+   "location": "Moscú",
+   "summary": "Rusia, Ucrania, Bielorrusia y Transcaucasia forman la Unión de Repúblicas Socialistas Soviéticas.",
+   "context": "Rusia, Ucrania, Bielorrusia y Transcaucasia forman la Unión de Repúblicas Socialistas Soviéticas.",
+   "keyTakeaway": "Lenin murió en 1924 y Stalin se impuso en la lucha por sucederlo.",
+   "relatedEventIds": [
+    "russian-civil-war",
+    "five-year-plans",
+    "ussr-dissolves",
+    "great-purge"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "kanto-earthquake",
    "sortKey": 1923,
    "displayDate": "1923",
@@ -13447,6 +14933,53 @@
    }
   },
   {
+   "id": "five-year-plans",
+   "sortKey": 1928,
+   "displayDate": "1928",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Planes quinquenales y colectivización",
+   "location": "Moscú",
+   "summary": "Stalin impone la industrialización forzada y quita la tierra a los campesinos, con deportaciones masivas.",
+   "context": "Stalin impone la industrialización forzada y quita la tierra a los campesinos, con deportaciones masivas.",
+   "keyTakeaway": "La industria creció a un costo humano enorme.",
+   "relatedEventIds": [
+    "ussr-founded",
+    "soviet-famine",
+    "crash-1929"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "crash-1929",
    "sortKey": 1929,
    "displayDate": "1929",
@@ -13468,6 +15001,7 @@
    "keyTakeaway": "El desempleo masivo debilitó a las democracias y abrió la puerta a los extremismos.",
    "relatedEventIds": [
     "world-war-two",
+    "five-year-plans",
     "new-deal",
     "financial-crisis-2008"
    ],
@@ -13580,6 +15114,51 @@
     "id": "shenyang",
     "lat": 41.81,
     "lon": 123.43
+   }
+  },
+  {
+   "id": "soviet-famine",
+   "sortKey": 1932,
+   "displayDate": "1932",
+   "endSortKey": 1933,
+   "displayEndDate": "1933",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La gran hambruna y el Holodomor",
+   "location": "Kiev",
+   "summary": "Las requisas de grano causan millones de muertes, sobre todo en Ucrania y Kazajistán.",
+   "context": "Las requisas de grano causan millones de muertes, sobre todo en Ucrania y Kazajistán. Ucrania y muchos países lo consideran un genocidio; los historiadores debaten esa definición.",
+   "keyTakeaway": "El gobierno negó la hambruna mientras ocurría.",
+   "relatedEventIds": [
+    "five-year-plans"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyiv",
+    "lat": 50.45,
+    "lon": 30.52
    }
   },
   {
@@ -13721,6 +15300,52 @@
    }
   },
   {
+   "id": "great-purge",
+   "sortKey": 1936,
+   "displayDate": "1936",
+   "endSortKey": 1938,
+   "displayEndDate": "1938",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La Gran Purga",
+   "location": "Moscú",
+   "summary": "Juicios fraguados, ejecuciones y campos de trabajo alcanzan a dirigentes, militares y gente común.",
+   "context": "Juicios fraguados, ejecuciones y campos de trabajo alcanzan a dirigentes, militares y gente común. Cientos de miles son fusilados.",
+   "keyTakeaway": "El terror se convirtió en método de gobierno.",
+   "relatedEventIds": [
+    "ussr-founded",
+    "khrushchev-secret-speech"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "derechos humanos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "japan-war-with-china",
    "sortKey": 1937,
    "displayDate": "1937",
@@ -13794,7 +15419,9 @@
     "world-war-one",
     "crash-1929",
     "italy-invades-ethiopia",
+    "molotov-ribbentrop",
     "pearl-harbor",
+    "stalingrad",
     "hiroshima",
     "united-nations",
     "india-independence",
@@ -13821,6 +15448,52 @@
     "id": "warsaw",
     "lat": 52.23,
     "lon": 21.01
+   }
+  },
+  {
+   "id": "molotov-ribbentrop",
+   "sortKey": 1939,
+   "displayDate": "1939",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "El pacto entre Hitler y Stalin",
+   "location": "Moscú",
+   "summary": "Alemania y la URSS acuerdan no atacarse y, en cláusulas secretas, se reparten Europa oriental.",
+   "context": "Alemania y la URSS acuerdan no atacarse y, en cláusulas secretas, se reparten Europa oriental.",
+   "keyTakeaway": "Una semana después Hitler invadió Polonia.",
+   "relatedEventIds": [
+    "world-war-two",
+    "operation-barbarossa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "diplomacia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
    }
   },
   {
@@ -13915,6 +15588,52 @@
    }
   },
   {
+   "id": "operation-barbarossa",
+   "sortKey": 1941,
+   "displayDate": "1941",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Alemania invade la Unión Soviética",
+   "location": "Moscú",
+   "summary": "La mayor invasión de la historia llega a las puertas de Moscú y sitia Leningrado.",
+   "context": "La mayor invasión de la historia llega a las puertas de Moscú y sitia Leningrado.",
+   "keyTakeaway": "La Unión Soviética sufrió unos 27 millones de muertos en la guerra.",
+   "relatedEventIds": [
+    "molotov-ribbentrop",
+    "stalingrad"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "holocaust-1942",
    "sortKey": 1942,
    "displayDate": "1942",
@@ -13959,6 +15678,52 @@
     "id": "auschwitz",
     "lat": 50.03,
     "lon": 19.18
+   }
+  },
+  {
+   "id": "stalingrad",
+   "sortKey": 1942,
+   "displayDate": "1942",
+   "endSortKey": 1943,
+   "displayEndDate": "1943",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La batalla de Stalingrado",
+   "location": "Stalingrado (Volgogrado)",
+   "summary": "Tras meses de combates casa por casa, el Sexto Ejército alemán queda cercado y se rinde.",
+   "context": "Tras meses de combates casa por casa, el Sexto Ejército alemán queda cercado y se rinde.",
+   "keyTakeaway": "Fue el punto de inflexión de la guerra en Europa.",
+   "relatedEventIds": [
+    "operation-barbarossa",
+    "world-war-two"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "volgograd",
+    "lat": 48.71,
+    "lon": 44.51
    }
   },
   {
@@ -14173,10 +15938,13 @@
     "korean-war",
     "vietnam-war",
     "suez-crisis",
+    "sputnik",
     "moon-landing",
     "chile-coup",
     "iranian-revolution",
-    "ussr-dissolves"
+    "soviet-afghan-war",
+    "ussr-dissolves",
+    "russia-invades-ukraine"
    ],
    "media": {
     "imageUrl": "",
@@ -14568,6 +16336,52 @@
    }
   },
   {
+   "id": "khrushchev-secret-speech",
+   "sortKey": 1956,
+   "displayDate": "1956",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Jrushchov denuncia a Stalin",
+   "location": "Moscú",
+   "summary": "En una sesión cerrada del congreso del partido expone los crímenes y el culto a la personalidad.",
+   "context": "En una sesión cerrada del congreso del partido expone los crímenes y el culto a la personalidad.",
+   "keyTakeaway": "Empezó un deshielo, pero ese mismo año los tanques aplastaron la revolución húngara.",
+   "relatedEventIds": [
+    "great-purge",
+    "prague-spring"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "ghana-independence",
    "sortKey": 1957,
    "displayDate": "1957",
@@ -14610,6 +16424,54 @@
     "id": "accra",
     "lat": 5.6,
     "lon": -0.19
+   }
+  },
+  {
+   "id": "sputnik",
+   "sortKey": 1957,
+   "displayDate": "1957",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "asia"
+   ],
+   "title": "Sputnik, el primer satélite",
+   "location": "Baikonur",
+   "summary": "La Unión Soviética pone en órbita un satélite artificial.",
+   "context": "La Unión Soviética pone en órbita un satélite artificial.",
+   "keyTakeaway": "La sorpresa desató la carrera espacial.",
+   "relatedEventIds": [
+    "gagarin",
+    "cold-war",
+    "moon-landing"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "baikonur",
+    "lat": 45.92,
+    "lon": 63.34
    }
   },
   {
@@ -14748,6 +16610,53 @@
     "id": "jerusalem",
     "lat": 31.78,
     "lon": 35.22
+   }
+  },
+  {
+   "id": "gagarin",
+   "sortKey": 1961,
+   "displayDate": "1961",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "asia"
+   ],
+   "title": "Gagarin, el primer ser humano en el espacio",
+   "location": "Baikonur",
+   "summary": "Yuri Gagarin da una vuelta a la Tierra a bordo de la Vostok 1.",
+   "context": "Yuri Gagarin da una vuelta a la Tierra a bordo de la Vostok 1.",
+   "keyTakeaway": "Ocho años después Estados Unidos llegó a la Luna.",
+   "relatedEventIds": [
+    "sputnik",
+    "moon-landing"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "ciencia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "baikonur",
+    "lat": 45.92,
+    "lon": 63.34
    }
   },
   {
@@ -14934,6 +16843,52 @@
    }
   },
   {
+   "id": "prague-spring",
+   "sortKey": 1968,
+   "displayDate": "1968",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Los tanques soviéticos aplastan la Primavera de Praga",
+   "location": "Praga",
+   "summary": "Tropas del Pacto de Varsovia invaden Checoslovaquia para frenar sus reformas.",
+   "context": "Tropas del Pacto de Varsovia invaden Checoslovaquia para frenar sus reformas.",
+   "keyTakeaway": "Mostró los límites del cambio dentro del bloque soviético.",
+   "relatedEventIds": [
+    "khrushchev-secret-speech",
+    "berlin-wall-falls"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "prague",
+    "lat": 50.08,
+    "lon": 14.42
+   }
+  },
+  {
    "id": "moon-landing",
    "sortKey": 1969,
    "displayDate": "1969",
@@ -14954,7 +16909,9 @@
    "keyTakeaway": "La carrera espacial, hija de la Guerra Fría, dejó un hito para toda la humanidad.",
    "relatedEventIds": [
     "cold-war",
-    "wright-brothers"
+    "wright-brothers",
+    "sputnik",
+    "gagarin"
    ],
    "media": {
     "imageUrl": "",
@@ -15089,7 +17046,8 @@
    "context": "Con Deng Xiaoping se admiten el mercado y la inversión extranjera, empezando por zonas económicas especiales como Shenzhen.",
    "keyTakeaway": "Cientos de millones de personas salieron de la pobreza y China pasó a ser una economía de primer orden.",
    "relatedEventIds": [
-    "china-1949"
+    "china-1949",
+    "perestroika"
    ],
    "media": {
     "imageUrl": "",
@@ -15156,6 +17114,54 @@
     "id": "tehran",
     "lat": 35.69,
     "lon": 51.39
+   }
+  },
+  {
+   "id": "soviet-afghan-war",
+   "sortKey": 1979,
+   "displayDate": "1979",
+   "endSortKey": 1989,
+   "displayEndDate": "1989",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "europe"
+   ],
+   "title": "La guerra soviética en Afganistán",
+   "location": "Kabul",
+   "summary": "La URSS interviene y queda empantanada nueve años contra guerrillas apoyadas por Estados Unidos y otros países.",
+   "context": "La URSS interviene y queda empantanada nueve años contra guerrillas apoyadas por Estados Unidos y otros países.",
+   "keyTakeaway": "Desgastó al régimen y dejó un país en guerra por décadas.",
+   "relatedEventIds": [
+    "cold-war",
+    "ussr-dissolves",
+    "september-11"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kabul",
+    "lat": 34.53,
+    "lon": 69.17
    }
   },
   {
@@ -15250,6 +17256,100 @@
    }
   },
   {
+   "id": "perestroika",
+   "sortKey": 1985,
+   "displayDate": "1985",
+   "endSortKey": 1991,
+   "displayEndDate": "1991",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Gorbachov: perestroika y glásnost",
+   "location": "Moscú",
+   "summary": "El nuevo líder intenta reestructurar la economía y abrir el debate público.",
+   "context": "El nuevo líder intenta reestructurar la economía y abrir el debate público.",
+   "keyTakeaway": "Las reformas liberaron fuerzas que el sistema ya no pudo controlar.",
+   "relatedEventIds": [
+    "berlin-wall-falls",
+    "ussr-dissolves",
+    "deng-reforms",
+    "chernobyl"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "política",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
+   "id": "chernobyl",
+   "sortKey": 1986,
+   "displayDate": "1986",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "El desastre de Chernóbil",
+   "location": "Chernóbil",
+   "summary": "Un reactor explota en la Ucrania soviética y esparce radiación sobre gran parte de Europa.",
+   "context": "Un reactor explota en la Ucrania soviética y esparce radiación sobre gran parte de Europa. El gobierno tarda en informarlo.",
+   "keyTakeaway": "El ocultamiento dañó la confianza en el sistema.",
+   "relatedEventIds": [
+    "perestroika"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "Unión Soviética",
+    "catástrofe"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "chernobyl",
+    "lat": 51.39,
+    "lon": 30.1
+   }
+  },
+  {
    "id": "berlin-wall-falls",
    "sortKey": 1989,
    "displayDate": "1989",
@@ -15270,7 +17370,9 @@
    "keyTakeaway": "Es el símbolo del final de la Guerra Fría.",
    "relatedEventIds": [
     "world-war-two",
-    "cold-war"
+    "cold-war",
+    "prague-spring",
+    "perestroika"
    ],
    "media": {
     "imageUrl": "",
@@ -15359,7 +17461,11 @@
    "keyTakeaway": "La Guerra Fría terminó con una sola superpotencia en pie.",
    "relatedEventIds": [
     "russian-revolution",
-    "cold-war"
+    "cold-war",
+    "ussr-founded",
+    "soviet-afghan-war",
+    "perestroika",
+    "russian-default-1998"
    ],
    "media": {
     "imageUrl": "",
@@ -15518,6 +17624,96 @@
    }
   },
   {
+   "id": "russian-default-1998",
+   "sortKey": 1998,
+   "displayDate": "1998",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "La crisis financiera rusa",
+   "location": "Moscú",
+   "summary": "El rublo se derrumba y el gobierno incumple su deuda, tras años de privatizaciones caóticas.",
+   "context": "El rublo se derrumba y el gobierno incumple su deuda, tras años de privatizaciones caóticas.",
+   "keyTakeaway": "El golpe se contagió a otros mercados emergentes.",
+   "relatedEventIds": [
+    "ussr-dissolves",
+    "putin-comes-to-power"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "economía"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
+   "id": "putin-comes-to-power",
+   "sortKey": 2000,
+   "displayDate": "2000",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Putin llega a la presidencia",
+   "location": "Moscú",
+   "summary": "Vladímir Putin, presidente interino desde el último día de 1999, gana las elecciones.",
+   "context": "Vladímir Putin, presidente interino desde el último día de 1999, gana las elecciones. El poder se centraliza y la economía crece con el petróleo.",
+   "keyTakeaway": "Desde entonces domina la política rusa.",
+   "relatedEventIds": [
+    "russian-default-1998",
+    "russia-takes-crimea-2014"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "moscow",
+    "lat": 55.75,
+    "lon": 37.62
+   }
+  },
+  {
    "id": "september-11",
    "sortKey": 2001,
    "displayDate": "2001",
@@ -15536,7 +17732,9 @@
    "summary": "Al Qaeda secuestra aviones y ataca Nueva York y Washington, con cerca de tres mil muertos.",
    "context": "Al Qaeda secuestra aviones y ataca Nueva York y Washington, con cerca de tres mil muertos.",
    "keyTakeaway": "Le siguieron las guerras de Afganistán e Irak y una nueva era de controles de seguridad.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "soviet-afghan-war"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -15824,6 +18022,53 @@
    }
   },
   {
+   "id": "russia-takes-crimea-2014",
+   "sortKey": 2014,
+   "displayDate": "2014",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Rusia anexa la Crimea ucraniana",
+   "location": "Sebastopol",
+   "summary": "Fuerzas rusas ocupan la península y comienza una guerra en el este de Ucrania.",
+   "context": "Fuerzas rusas ocupan la península y comienza una guerra en el este de Ucrania. La mayoría de los países no reconoce la anexión.",
+   "keyTakeaway": "Rompió el entendimiento sobre las fronteras en Europa posterior a la Guerra Fría.",
+   "relatedEventIds": [
+    "russia-annexes-crimea",
+    "russia-invades-ukraine",
+    "putin-comes-to-power"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra",
+    "política"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "sevastopol",
+    "lat": 44.62,
+    "lon": 33.53
+   }
+  },
+  {
    "id": "jewish-world-today",
    "sortKey": 2020,
    "displayDate": "2020",
@@ -15911,6 +18156,51 @@
     "id": "wuhan",
     "lat": 30.59,
     "lon": 114.31
+   }
+  },
+  {
+   "id": "russia-invades-ukraine",
+   "sortKey": 2022,
+   "displayDate": "2022",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "europe"
+   ],
+   "title": "Rusia invade Ucrania",
+   "location": "Kiev",
+   "summary": "Rusia lanza una invasión a gran escala.",
+   "context": "Rusia lanza una invasión a gran escala. Es la mayor guerra en Europa desde 1945.",
+   "keyTakeaway": "Sacudió los precios de la energía y los alimentos y reordenó las alianzas.",
+   "relatedEventIds": [
+    "russia-takes-crimea-2014",
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rusia",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyiv",
+    "lat": 50.45,
+    "lon": 30.52
    }
   }
  ]

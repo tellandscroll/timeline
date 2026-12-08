@@ -2637,6 +2637,29 @@
       "place": "verdun"
     },
     {
+      "id": "rurik-novgorod",
+      "year": 862,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Rurik and the origins of the Rus",
+        "es": "Rúrik y los orígenes de la Rus"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "According to the chronicle, the Varangian chief Rurik comes to rule in Novgorod. His successors move the center to Kyiv.",
+        "es": "Según la crónica, el jefe varego Rúrik pasa a gobernar en Nóvgorod. Sus sucesores trasladan el centro a Kiev."
+      },
+      "connections": [
+        "vikings-lindisfarne",
+        "baptism-of-rus"
+      ],
+      "place": "novgorod"
+    },
+    {
       "id": "cordoba-caliphate",
       "year": 929,
       "approx": false,
@@ -2773,6 +2796,28 @@
         "heian-kyo"
       ],
       "place": "kyoto"
+    },
+    {
+      "id": "yaroslav-the-wise",
+      "year": 1019,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Yaroslav the Wise",
+        "es": "Yaroslav el Sabio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Under his rule Kyiv reaches its height: the cathedral of Saint Sophia, a first law code and marriages with the courts of Europe.",
+        "es": "Con él Kiev llega a su apogeo: la catedral de Santa Sofía, un primer código de leyes y matrimonios con las cortes europeas."
+      },
+      "connections": [
+        "baptism-of-rus"
+      ],
+      "place": "kyiv"
     },
     {
       "id": "avicenna",
@@ -3122,6 +3167,28 @@
       "place": "saintdenis"
     },
     {
+      "id": "moscow-first-mention",
+      "year": 1147,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Moscow appears in the chronicles",
+        "es": "Moscú aparece en las crónicas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Prince Yuri Dolgorukiy invites an ally to meet him in a small settlement called Moscow.",
+        "es": "El príncipe Yuri Dolgoruki invita a un aliado a reunirse en un pequeño poblado llamado Moscú."
+      },
+      "connections": [
+        "rurik-novgorod"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "angkor-wat",
       "year": 1150,
       "approx": true,
@@ -3318,6 +3385,52 @@
         "mansa-musa"
       ],
       "place": "niani"
+    },
+    {
+      "id": "mongols-conquer-rus",
+      "year": 1237,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Mongols conquer the Rus",
+        "es": "Los mongoles conquistan la Rus"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Batu Khan's armies destroy city after city, and Kyiv falls in 1240. The princes pay tribute to the Golden Horde.",
+        "es": "Los ejércitos de Batu Kan arrasan ciudad tras ciudad, y Kiev cae en 1240. Los príncipes pagan tributo a la Horda de Oro."
+      },
+      "connections": [
+        "genghis-khan",
+        "kulikovo",
+        "end-of-tatar-yoke"
+      ],
+      "place": "kyiv"
+    },
+    {
+      "id": "battle-on-the-ice",
+      "year": 1242,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander Nevsky and the Battle on the Ice",
+        "es": "Alejandro Nevski y la batalla del hielo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "On frozen Lake Peipus, the army of Novgorod defeats the crusading knights of the Teutonic Order.",
+        "es": "Sobre el lago Peipus helado, el ejército de Nóvgorod derrota a los caballeros cruzados de la Orden Teutónica."
+      },
+      "connections": [
+        "mongols-conquer-rus"
+      ],
+      "place": "peipus"
     },
     {
       "id": "mongols-sack-baghdad",
@@ -3728,6 +3841,29 @@
       "place": "tunis"
     },
     {
+      "id": "kulikovo",
+      "year": 1380,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Battle of Kulikovo",
+        "es": "La batalla de Kulikovo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Dmitry Donskoy, prince of Moscow, defeats an army of the Horde.",
+        "es": "Dmitri Donskói, príncipe de Moscú, derrota a un ejército de la Horda."
+      },
+      "connections": [
+        "mongols-conquer-rus",
+        "end-of-tatar-yoke"
+      ],
+      "place": "kulikovo"
+    },
+    {
       "id": "zheng-he",
       "year": 1405,
       "approx": false,
@@ -3926,6 +4062,29 @@
       "place": "ghent"
     },
     {
+      "id": "end-of-tatar-yoke",
+      "year": 1480,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Moscow breaks free from the Horde",
+        "es": "Moscú se libera de la Horda"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The armies face each other across the Ugra River and the khan withdraws. Ivan III no longer pays tribute.",
+        "es": "Los ejércitos se miden a orillas del río Ugra y el kan se retira. Iván III deja de pagar tributo."
+      },
+      "connections": [
+        "kulikovo",
+        "third-rome"
+      ],
+      "place": "ugra"
+    },
+    {
       "id": "kongo-baptism",
       "year": 1491,
       "approx": false,
@@ -4112,6 +4271,29 @@
         "luther-reformation"
       ],
       "place": "rome"
+    },
+    {
+      "id": "third-rome",
+      "year": 1510,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Moscow, the Third Rome",
+        "es": "Moscú, la Tercera Roma"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the fall of Constantinople, the monk Filofei writes that Moscow is now the bastion of true Christianity.",
+        "es": "Tras la caída de Constantinopla, el monje Filoféi escribe que ahora Moscú es el bastión de la verdadera cristiandad."
+      },
+      "connections": [
+        "fall-of-constantinople",
+        "ivan-the-terrible"
+      ],
+      "place": "moscow"
     },
     {
       "id": "machiavelli",
@@ -4451,6 +4633,30 @@
       "place": "potosi"
     },
     {
+      "id": "ivan-the-terrible",
+      "year": 1547,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Ivan the Terrible, first tsar",
+        "es": "Iván el Terrible, primer zar"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Ivan IV is crowned tsar. His reign brings reforms and conquests, and later a reign of terror against the nobility.",
+        "es": "Iván IV se corona zar. Su reinado trae reformas y conquistas, y después un régimen de terror contra la nobleza."
+      },
+      "connections": [
+        "third-rome",
+        "conquest-of-kazan",
+        "time-of-troubles"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "xavier-japan",
       "year": 1549,
       "approx": false,
@@ -4472,6 +4678,29 @@
         "sakoku"
       ],
       "place": "kagoshima"
+    },
+    {
+      "id": "conquest-of-kazan",
+      "year": 1552,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia takes Kazan",
+        "es": "Rusia toma Kazán"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Ivan IV conquers the Tatar khanate, and Astrakhan follows. The Volga is opened up.",
+        "es": "Iván IV conquista el kanato tártaro, y luego Astracán. Queda abierto el Volga."
+      },
+      "connections": [
+        "ivan-the-terrible",
+        "conquest-of-siberia"
+      ],
+      "place": "kazan"
     },
     {
       "id": "ottoman-refuge",
@@ -4592,6 +4821,28 @@
       "place": "buenosaires"
     },
     {
+      "id": "conquest-of-siberia",
+      "year": 1582,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The conquest of Siberia begins",
+        "es": "Comienza la conquista de Siberia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Cossack Yermak defeats the khanate of Sibir. In a few decades the Russians reach the Pacific.",
+        "es": "El cosaco Yermak derrota al kanato de Sibir. En pocas décadas los rusos llegan al Pacífico."
+      },
+      "connections": [
+        "conquest-of-kazan"
+      ],
+      "place": "tobolsk"
+    },
+    {
       "id": "spanish-armada",
       "year": 1588,
       "approx": false,
@@ -4681,6 +4932,29 @@
         "hangul"
       ],
       "place": "seoul"
+    },
+    {
+      "id": "time-of-troubles",
+      "year": 1598,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Time of Troubles",
+        "es": "El Período Tumultuoso"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The old dynasty dies out and famine, impostors, civil war and Polish occupation follow.",
+        "es": "Se extingue la vieja dinastía y vienen hambrunas, impostores, guerra civil y ocupación polaca."
+      },
+      "connections": [
+        "ivan-the-terrible",
+        "romanov-dynasty"
+      ],
+      "place": "moscow"
     },
     {
       "id": "battle-of-sekigahara",
@@ -4812,6 +5086,29 @@
       },
       "connections": [],
       "place": "misiones"
+    },
+    {
+      "id": "romanov-dynasty",
+      "year": 1613,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Romanovs come to the throne",
+        "es": "Los Romanov llegan al trono"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "An assembly chooses the young Michael Romanov as tsar.",
+        "es": "Una asamblea elige zar al joven Miguel Románov."
+      },
+      "connections": [
+        "time-of-troubles",
+        "russian-revolution"
+      ],
+      "place": "moscow"
     },
     {
       "id": "thirty-years-war",
@@ -5064,6 +5361,28 @@
       "place": "capetown"
     },
     {
+      "id": "russian-church-schism",
+      "year": 1654,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The schism of the Old Believers",
+        "es": "El cisma de los viejos creyentes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Patriarch Nikon reforms the rites. Many refuse the changes and are persecuted for generations.",
+        "es": "El patriarca Nikon reforma los ritos. Muchos rechazan los cambios y son perseguidos durante generaciones."
+      },
+      "connections": [
+        "third-rome"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "spinoza",
       "year": 1656,
       "approx": false,
@@ -5219,6 +5538,28 @@
       "place": "petersburg"
     },
     {
+      "id": "battle-of-poltava",
+      "year": 1709,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Poltava: Russia defeats Sweden",
+        "es": "Poltava: Rusia derrota a Suecia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Peter the Great crushes the army of Charles XII in the Great Northern War.",
+        "es": "Pedro el Grande aplasta al ejército de Carlos XII en la Gran Guerra del Norte."
+      },
+      "connections": [
+        "saint-petersburg"
+      ],
+      "place": "poltava"
+    },
+    {
       "id": "maria-theresa",
       "year": 1740,
       "approx": false,
@@ -5308,6 +5649,30 @@
       "place": "geneva"
     },
     {
+      "id": "catherine-the-great",
+      "year": 1762,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Catherine the Great",
+        "es": "Catalina la Grande"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A German-born princess takes the throne after a coup. She corresponds with Voltaire, expands the empire and strengthens the nobility.",
+        "es": "Una princesa nacida en Alemania toma el trono tras un golpe. Se escribe con Voltaire, agranda el imperio y fortalece a la nobleza."
+      },
+      "connections": [
+        "saint-petersburg",
+        "partitions-of-poland",
+        "pugachev-rebellion"
+      ],
+      "place": "petersburg"
+    },
+    {
       "id": "watt-steam-engine",
       "year": 1769,
       "approx": false,
@@ -5354,6 +5719,51 @@
       "kind": "episode",
       "episode": 15,
       "folder": ""
+    },
+    {
+      "id": "partitions-of-poland",
+      "year": 1772,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The partitions of Poland",
+        "es": "Los repartos de Polonia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Russia, Prussia and Austria divide up Poland-Lithuania in three stages, until it disappears from the map in 1795.",
+        "es": "Rusia, Prusia y Austria se reparten Polonia-Lituania en tres etapas, hasta borrarla del mapa en 1795."
+      },
+      "connections": [
+        "catherine-the-great"
+      ],
+      "place": "warsaw"
+    },
+    {
+      "id": "pugachev-rebellion",
+      "year": 1773,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Pugachev's rebellion",
+        "es": "La rebelión de Pugachov"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Cossack claiming to be the dead tsar leads a vast uprising of peasants and peoples of the Volga and the Urals.",
+        "es": "Un cosaco que dice ser el zar muerto encabeza un enorme levantamiento de campesinos y pueblos del Volga y los Urales."
+      },
+      "connections": [
+        "catherine-the-great",
+        "emancipation-of-serfs"
+      ],
+      "place": "orenburg"
     },
     {
       "id": "us-independence-1776",
@@ -5441,6 +5851,29 @@
         "encyclopedie"
       ],
       "place": "vienna"
+    },
+    {
+      "id": "russia-annexes-crimea",
+      "year": 1783,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia annexes Crimea",
+        "es": "Rusia anexa Crimea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Catherine incorporates the Tatar khanate and founds the naval base of Sevastopol.",
+        "es": "Catalina incorpora el kanato tártaro y funda la base naval de Sebastopol."
+      },
+      "connections": [
+        "catherine-the-great",
+        "crimean-war"
+      ],
+      "place": "sevastopol"
     },
     {
       "id": "us-constitution",
@@ -5629,6 +6062,30 @@
       "place": "buenosaires"
     },
     {
+      "id": "napoleon-invades-russia",
+      "year": 1812,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Napoleon invades Russia",
+        "es": "Napoleón invade Rusia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Grande Armée reaches a Moscow in flames and must retreat in winter. Only a small part returns.",
+        "es": "La Grande Armée llega a una Moscú en llamas y debe retirarse en invierno. Vuelve solo una pequeña parte."
+      },
+      "connections": [
+        "napoleon-emperor",
+        "waterloo",
+        "war-and-peace"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "waterloo",
       "year": 1815,
       "approx": false,
@@ -5760,6 +6217,28 @@
         "spanish-american-war"
       ],
       "place": "washington"
+    },
+    {
+      "id": "decembrist-revolt",
+      "year": 1825,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Decembrist revolt",
+        "es": "La revuelta de los decembristas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Officers who had seen Europe demand a constitution. They are crushed, hanged or sent to Siberia.",
+        "es": "Oficiales que habían conocido Europa reclaman una constitución. Son reprimidos, ahorcados o enviados a Siberia."
+      },
+      "connections": [
+        "napoleon-invades-russia"
+      ],
+      "place": "petersburg"
     },
     {
       "id": "great-wave",
@@ -5923,6 +6402,29 @@
       "place": "uraga"
     },
     {
+      "id": "crimean-war",
+      "year": 1853,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Crimean War",
+        "es": "La guerra de Crimea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Russia fights the Ottoman Empire, France and Britain, and loses after the long siege of Sevastopol.",
+        "es": "Rusia combate contra el Imperio otomano, Francia y Gran Bretaña, y pierde tras el largo sitio de Sebastopol."
+      },
+      "connections": [
+        "russia-annexes-crimea",
+        "emancipation-of-serfs"
+      ],
+      "place": "sevastopol"
+    },
+    {
       "id": "indian-rebellion-1857",
       "year": 1857,
       "approx": false,
@@ -6012,6 +6514,29 @@
       "place": "rome"
     },
     {
+      "id": "emancipation-of-serfs",
+      "year": 1861,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia frees the serfs",
+        "es": "Rusia libera a los siervos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Alexander II abolishes serfdom for more than twenty million peasants, who must pay for the land for decades.",
+        "es": "Alejandro II suprime la servidumbre de más de veinte millones de campesinos, que deben pagar la tierra durante décadas."
+      },
+      "connections": [
+        "crimean-war",
+        "alexander-ii-assassinated"
+      ],
+      "place": "petersburg"
+    },
+    {
       "id": "paraguayan-war",
       "year": 1864,
       "approx": false,
@@ -6055,6 +6580,28 @@
       "place": "budapest"
     },
     {
+      "id": "alaska-sale",
+      "year": 1867,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia sells Alaska",
+        "es": "Rusia vende Alaska"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The United States buys the territory for 7.2 million dollars.",
+        "es": "Estados Unidos compra el territorio por 7,2 millones de dólares."
+      },
+      "connections": [
+        "crimean-war"
+      ],
+      "place": "sitka"
+    },
+    {
       "id": "meiji-restoration",
       "year": 1868,
       "approx": false,
@@ -6096,6 +6643,51 @@
         "suez-crisis"
       ],
       "place": "suez"
+    },
+    {
+      "id": "war-and-peace",
+      "year": 1869,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Tolstoy completes War and Peace",
+        "es": "Tolstói completa Guerra y paz"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The novel follows several families during the Napoleonic wars.",
+        "es": "La novela sigue a varias familias durante las guerras napoleónicas."
+      },
+      "connections": [
+        "napoleon-invades-russia",
+        "brothers-karamazov"
+      ],
+      "place": "moscow"
+    },
+    {
+      "id": "periodic-table",
+      "year": 1869,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Mendeleev's periodic table",
+        "es": "La tabla periódica de Mendeléiev"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The chemist orders the elements and leaves gaps for others not yet discovered, predicting their properties.",
+        "es": "El químico ordena los elementos y deja huecos para otros aún no descubiertos, cuyas propiedades anticipa."
+      },
+      "connections": [
+        "newton-principia"
+      ],
+      "place": "petersburg"
     },
     {
       "id": "germany-unification",
@@ -6162,6 +6754,29 @@
       "place": "buenosaires"
     },
     {
+      "id": "brothers-karamazov",
+      "year": 1880,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Dostoevsky's The Brothers Karamazov",
+        "es": "Los hermanos Karamázov, de Dostoievski"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A parricide serves to discuss faith, guilt, freedom and the problem of evil.",
+        "es": "Un parricidio sirve para discutir la fe, la culpa, la libertad y el problema del mal."
+      },
+      "connections": [
+        "war-and-peace",
+        "nietzsche"
+      ],
+      "place": "petersburg"
+    },
+    {
       "id": "pale-of-settlement",
       "year": 1881,
       "approx": false,
@@ -6186,6 +6801,29 @@
       "kind": "episode",
       "episode": 17,
       "folder": ""
+    },
+    {
+      "id": "alexander-ii-assassinated",
+      "year": 1881,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Alexander II is assassinated",
+        "es": "Asesinan a Alejandro II"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A revolutionary group kills the reforming tsar with a bomb. His successor responds with repression, and pogroms against Jews break out.",
+        "es": "Un grupo revolucionario mata con una bomba al zar reformista. Su sucesor responde con represión y estallan pogromos contra los judíos."
+      },
+      "connections": [
+        "emancipation-of-serfs",
+        "pale-of-settlement"
+      ],
+      "place": "petersburg"
     },
     {
       "id": "nietzsche",
@@ -6248,6 +6886,29 @@
         "atlantic-slave-trade"
       ],
       "place": "rio"
+    },
+    {
+      "id": "trans-siberian",
+      "year": 1891,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Trans-Siberian Railway",
+        "es": "El ferrocarril Transiberiano"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Construction begins on the line that joins Moscow with the Pacific, more than nine thousand kilometres long.",
+        "es": "Comienzan las obras de la línea que une Moscú con el Pacífico, de más de nueve mil kilómetros."
+      },
+      "connections": [
+        "conquest-of-siberia",
+        "russo-japanese-war"
+      ],
+      "place": "vladivostok"
     },
     {
       "id": "womens-vote",
@@ -6455,6 +7116,29 @@
       "place": "bern"
     },
     {
+      "id": "revolution-1905",
+      "year": 1905,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Bloody Sunday and the 1905 revolution",
+        "es": "El Domingo Sangriento y la revolución de 1905"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Troops fire on a peaceful march to the palace. Strikes and mutinies force the tsar to accept a parliament, the Duma.",
+        "es": "Las tropas disparan contra una marcha pacífica hacia el palacio. Huelgas y motines obligan al zar a aceptar un parlamento, la Duma."
+      },
+      "connections": [
+        "russo-japanese-war",
+        "russian-revolution"
+      ],
+      "place": "petersburg"
+    },
+    {
       "id": "mexican-revolution",
       "year": 1910,
       "approx": false,
@@ -6657,6 +7341,53 @@
       "place": "vienna"
     },
     {
+      "id": "russian-civil-war",
+      "year": 1918,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Russian Civil War",
+        "es": "La guerra civil rusa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Red Army fights the Whites, foreign interventions and peasant uprisings. Millions die, many from hunger and disease.",
+        "es": "El Ejército Rojo combate contra los blancos, intervenciones extranjeras y rebeliones campesinas. Mueren millones, muchos por hambre y enfermedades."
+      },
+      "connections": [
+        "russian-revolution",
+        "ussr-founded"
+      ],
+      "place": "moscow"
+    },
+    {
+      "id": "ussr-founded",
+      "year": 1922,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Soviet Union is born",
+        "es": "Nace la Unión Soviética"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Russia, Ukraine, Belarus and Transcaucasia form the Union of Soviet Socialist Republics.",
+        "es": "Rusia, Ucrania, Bielorrusia y Transcaucasia forman la Unión de Repúblicas Socialistas Soviéticas."
+      },
+      "connections": [
+        "russian-civil-war",
+        "five-year-plans",
+        "ussr-dissolves"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "kanto-earthquake",
       "year": 1923,
       "approx": false,
@@ -6675,6 +7406,30 @@
       },
       "connections": [],
       "place": "tokyo"
+    },
+    {
+      "id": "five-year-plans",
+      "year": 1928,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Five-year plans and collectivization",
+        "es": "Planes quinquenales y colectivización"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Stalin imposes forced industrialization and takes the land from the peasants, with mass deportations.",
+        "es": "Stalin impone la industrialización forzada y quita la tierra a los campesinos, con deportaciones masivas."
+      },
+      "connections": [
+        "ussr-founded",
+        "soviet-famine",
+        "crash-1929"
+      ],
+      "place": "moscow"
     },
     {
       "id": "crash-1929",
@@ -6741,6 +7496,28 @@
         "japan-war-with-china"
       ],
       "place": "shenyang"
+    },
+    {
+      "id": "soviet-famine",
+      "year": 1932,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The great famine and the Holodomor",
+        "es": "La gran hambruna y el Holodomor"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Grain requisitions cause millions of deaths, above all in Ukraine and Kazakhstan. Ukraine and many countries consider it a genocide; historians debate that definition.",
+        "es": "Las requisas de grano causan millones de muertes, sobre todo en Ucrania y Kazajistán. Ucrania y muchos países lo consideran un genocidio; los historiadores debaten esa definición."
+      },
+      "connections": [
+        "five-year-plans"
+      ],
+      "place": "kyiv"
     },
     {
       "id": "holocaust-1933",
@@ -6814,6 +7591,28 @@
       "place": "addis"
     },
     {
+      "id": "great-purge",
+      "year": 1936,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Great Purge",
+        "es": "La Gran Purga"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Show trials, executions and labour camps strike party leaders, officers and ordinary people. Hundreds of thousands are shot.",
+        "es": "Juicios fraguados, ejecuciones y campos de trabajo alcanzan a dirigentes, militares y gente común. Cientos de miles son fusilados."
+      },
+      "connections": [
+        "ussr-founded"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "japan-war-with-china",
       "year": 1937,
       "approx": false,
@@ -6860,6 +7659,29 @@
         "israel-1948"
       ],
       "place": "warsaw"
+    },
+    {
+      "id": "molotov-ribbentrop",
+      "year": 1939,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Nazi-Soviet pact",
+        "es": "El pacto entre Hitler y Stalin"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Germany and the USSR agree not to attack each other and, in secret clauses, divide up eastern Europe.",
+        "es": "Alemania y la URSS acuerdan no atacarse y, en cláusulas secretas, se reparten Europa oriental."
+      },
+      "connections": [
+        "world-war-two",
+        "operation-barbarossa"
+      ],
+      "place": "moscow"
     },
     {
       "id": "exodus-arab-countries",
@@ -6913,6 +7735,29 @@
       "place": "pearlharbor"
     },
     {
+      "id": "operation-barbarossa",
+      "year": 1941,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Germany invades the Soviet Union",
+        "es": "Alemania invade la Unión Soviética"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The largest invasion in history reaches the gates of Moscow and besieges Leningrad.",
+        "es": "La mayor invasión de la historia llega a las puertas de Moscú y sitia Leningrado."
+      },
+      "connections": [
+        "molotov-ribbentrop",
+        "stalingrad"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "holocaust-1942",
       "year": 1942,
       "approx": false,
@@ -6937,6 +7782,29 @@
       "kind": "episode",
       "episode": 22,
       "folder": ""
+    },
+    {
+      "id": "stalingrad",
+      "year": 1942,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Battle of Stalingrad",
+        "es": "La batalla de Stalingrado"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After months of house-to-house fighting, the German Sixth Army is encircled and surrenders.",
+        "es": "Tras meses de combates casa por casa, el Sexto Ejército alemán queda cercado y se rinde."
+      },
+      "connections": [
+        "operation-barbarossa",
+        "world-war-two"
+      ],
+      "place": "volgograd"
     },
     {
       "id": "hiroshima",
@@ -7235,6 +8103,28 @@
       "place": "suez"
     },
     {
+      "id": "khrushchev-secret-speech",
+      "year": 1956,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Khrushchev denounces Stalin",
+        "es": "Jrushchov denuncia a Stalin"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In a closed session of the party congress he exposes the crimes and the cult of personality.",
+        "es": "En una sesión cerrada del congreso del partido expone los crímenes y el culto a la personalidad."
+      },
+      "connections": [
+        "great-purge"
+      ],
+      "place": "moscow"
+    },
+    {
       "id": "ghana-independence",
       "year": 1957,
       "approx": false,
@@ -7255,6 +8145,30 @@
         "year-of-africa"
       ],
       "place": "accra"
+    },
+    {
+      "id": "sputnik",
+      "year": 1957,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Sputnik, the first satellite",
+        "es": "Sputnik, el primer satélite"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Soviet Union places an artificial satellite in orbit.",
+        "es": "La Unión Soviética pone en órbita un satélite artificial."
+      },
+      "connections": [
+        "gagarin",
+        "cold-war",
+        "moon-landing"
+      ],
+      "place": "baikonur"
     },
     {
       "id": "cuban-revolution",
@@ -7322,6 +8236,29 @@
         "spinoza"
       ],
       "place": "jerusalem"
+    },
+    {
+      "id": "gagarin",
+      "year": 1961,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gagarin, the first human in space",
+        "es": "Gagarin, el primer ser humano en el espacio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Yuri Gagarin circles the Earth aboard Vostok 1.",
+        "es": "Yuri Gagarin da una vuelta a la Tierra a bordo de la Vostok 1."
+      },
+      "connections": [
+        "sputnik",
+        "moon-landing"
+      ],
+      "place": "baikonur"
     },
     {
       "id": "cuban-missile-crisis",
@@ -7414,6 +8351,29 @@
       "kind": "episode",
       "episode": 25,
       "folder": ""
+    },
+    {
+      "id": "prague-spring",
+      "year": 1968,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Soviet tanks end the Prague Spring",
+        "es": "Los tanques soviéticos aplastan la Primavera de Praga"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Troops of the Warsaw Pact invade Czechoslovakia to stop its reforms.",
+        "es": "Tropas del Pacto de Varsovia invaden Checoslovaquia para frenar sus reformas."
+      },
+      "connections": [
+        "khrushchev-secret-speech",
+        "berlin-wall-falls"
+      ],
+      "place": "prague"
     },
     {
       "id": "moon-landing",
@@ -7527,6 +8487,30 @@
       "place": "tehran"
     },
     {
+      "id": "soviet-afghan-war",
+      "year": 1979,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Soviet war in Afghanistan",
+        "es": "La guerra soviética en Afganistán"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The USSR intervenes and becomes bogged down for nine years against guerrillas backed by the United States and other countries.",
+        "es": "La URSS interviene y queda empantanada nueve años contra guerrillas apoyadas por Estados Unidos y otros países."
+      },
+      "connections": [
+        "cold-war",
+        "ussr-dissolves",
+        "september-11"
+      ],
+      "place": "kabul"
+    },
+    {
       "id": "falklands-war",
       "year": 1982,
       "approx": false,
@@ -7567,6 +8551,52 @@
       },
       "connections": [],
       "place": "buenosaires"
+    },
+    {
+      "id": "perestroika",
+      "year": 1985,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gorbachev: perestroika and glasnost",
+        "es": "Gorbachov: perestroika y glásnost"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The new leader tries to restructure the economy and open public debate.",
+        "es": "El nuevo líder intenta reestructurar la economía y abrir el debate público."
+      },
+      "connections": [
+        "berlin-wall-falls",
+        "ussr-dissolves",
+        "deng-reforms"
+      ],
+      "place": "moscow"
+    },
+    {
+      "id": "chernobyl",
+      "year": 1986,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Chernobyl disaster",
+        "es": "El desastre de Chernóbil"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A reactor explodes in Soviet Ukraine and spreads radiation over much of Europe. The government is slow to report it.",
+        "es": "Un reactor explota en la Ucrania soviética y esparce radiación sobre gran parte de Europa. El gobierno tarda en informarlo."
+      },
+      "connections": [
+        "perestroika"
+      ],
+      "place": "chernobyl"
     },
     {
       "id": "berlin-wall-falls",
@@ -7701,6 +8731,52 @@
         "united-nations"
       ],
       "place": "kigali"
+    },
+    {
+      "id": "russian-default-1998",
+      "year": 1998,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia's financial crisis",
+        "es": "La crisis financiera rusa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The rouble collapses and the government defaults on its debt, after years of chaotic privatizations.",
+        "es": "El rublo se derrumba y el gobierno incumple su deuda, tras años de privatizaciones caóticas."
+      },
+      "connections": [
+        "ussr-dissolves",
+        "putin-comes-to-power"
+      ],
+      "place": "moscow"
+    },
+    {
+      "id": "putin-comes-to-power",
+      "year": 2000,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Putin becomes president",
+        "es": "Putin llega a la presidencia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Vladimir Putin, acting president since the last day of 1999, wins the election. Power is centralized and the economy grows with oil.",
+        "es": "Vladímir Putin, presidente interino desde el último día de 1999, gana las elecciones. El poder se centraliza y la economía crece con el petróleo."
+      },
+      "connections": [
+        "russian-default-1998",
+        "russia-takes-crimea-2014"
+      ],
+      "place": "moscow"
     },
     {
       "id": "september-11",
@@ -7853,6 +8929,29 @@
       "place": "fukushima"
     },
     {
+      "id": "russia-takes-crimea-2014",
+      "year": 2014,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia annexes Crimea from Ukraine",
+        "es": "Rusia anexa la Crimea ucraniana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Russian forces occupy the peninsula and a war begins in eastern Ukraine. Most countries do not recognize the annexation.",
+        "es": "Fuerzas rusas ocupan la península y comienza una guerra en el este de Ucrania. La mayoría de los países no reconoce la anexión."
+      },
+      "connections": [
+        "russia-annexes-crimea",
+        "russia-invades-ukraine"
+      ],
+      "place": "sevastopol"
+    },
+    {
       "id": "jewish-world-today",
       "year": 2020,
       "approx": true,
@@ -7899,6 +8998,29 @@
         "black-death"
       ],
       "place": "wuhan"
+    },
+    {
+      "id": "russia-invades-ukraine",
+      "year": 2022,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Russia invades Ukraine",
+        "es": "Rusia invade Ucrania"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Russia launches a full-scale invasion. It is the largest war in Europe since 1945.",
+        "es": "Rusia lanza una invasión a gran escala. Es la mayor guerra en Europa desde 1945."
+      },
+      "connections": [
+        "russia-takes-crimea-2014",
+        "cold-war"
+      ],
+      "place": "kyiv"
     }
   ],
   "places": {
@@ -9572,6 +10694,126 @@
       "name": {
         "en": "Fukushima",
         "es": "Fukushima"
+      }
+    },
+    "novgorod": {
+      "lat": 58.52,
+      "lon": 31.27,
+      "name": {
+        "en": "Novgorod",
+        "es": "Nóvgorod"
+      }
+    },
+    "peipus": {
+      "lat": 58.68,
+      "lon": 27.48,
+      "name": {
+        "en": "Lake Peipus",
+        "es": "Lago Peipus"
+      }
+    },
+    "kulikovo": {
+      "lat": 53.65,
+      "lon": 38.66,
+      "name": {
+        "en": "Kulikovo",
+        "es": "Kulikovo"
+      }
+    },
+    "ugra": {
+      "lat": 54.52,
+      "lon": 36.2,
+      "name": {
+        "en": "Ugra River",
+        "es": "Río Ugra"
+      }
+    },
+    "kazan": {
+      "lat": 55.8,
+      "lon": 49.11,
+      "name": {
+        "en": "Kazan",
+        "es": "Kazán"
+      }
+    },
+    "tobolsk": {
+      "lat": 58.2,
+      "lon": 68.25,
+      "name": {
+        "en": "Western Siberia",
+        "es": "Siberia occidental"
+      }
+    },
+    "poltava": {
+      "lat": 49.59,
+      "lon": 34.55,
+      "name": {
+        "en": "Poltava",
+        "es": "Poltava"
+      }
+    },
+    "orenburg": {
+      "lat": 51.77,
+      "lon": 55.1,
+      "name": {
+        "en": "Orenburg",
+        "es": "Oremburgo"
+      }
+    },
+    "sevastopol": {
+      "lat": 44.62,
+      "lon": 33.53,
+      "name": {
+        "en": "Sevastopol",
+        "es": "Sebastopol"
+      }
+    },
+    "sitka": {
+      "lat": 57.05,
+      "lon": -135.33,
+      "name": {
+        "en": "Sitka, Alaska",
+        "es": "Sitka, Alaska"
+      }
+    },
+    "vladivostok": {
+      "lat": 43.12,
+      "lon": 131.89,
+      "name": {
+        "en": "Vladivostok",
+        "es": "Vladivostok"
+      }
+    },
+    "volgograd": {
+      "lat": 48.71,
+      "lon": 44.51,
+      "name": {
+        "en": "Stalingrad (Volgograd)",
+        "es": "Stalingrado (Volgogrado)"
+      }
+    },
+    "baikonur": {
+      "lat": 45.92,
+      "lon": 63.34,
+      "name": {
+        "en": "Baikonur",
+        "es": "Baikonur"
+      }
+    },
+    "chernobyl": {
+      "lat": 51.39,
+      "lon": 30.1,
+      "name": {
+        "en": "Chernobyl",
+        "es": "Chernóbil"
+      }
+    },
+    "kabul": {
+      "lat": 34.53,
+      "lon": 69.17,
+      "name": {
+        "en": "Kabul",
+        "es": "Kabul"
       }
     }
   }

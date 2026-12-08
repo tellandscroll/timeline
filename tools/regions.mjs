@@ -37,7 +37,9 @@ const OVERRIDES = {
   "punic-wars": [AF, EU], "cleopatra": [AF, EU], "hijra-to-abyssinia": [AF, ME], "cairo-founded": [AF, ME],
   "almoravids": [AF, EU], "ibn-battuta": [AF, ME, AS], "suez-canal": [AF, ME], "suez-crisis": [AF, ME],
   "italy-invades-ethiopia": [AF, EU], "arab-spring": [AF, ME],
-  "portuguese-reach-japan": [AS, EU], "perry-expedition": [AS, AM], "russo-japanese-war": [AS, EU], "pearl-harbor": [AS, AM]
+  "portuguese-reach-japan": [AS, EU], "perry-expedition": [AS, AM], "russo-japanese-war": [AS, EU], "pearl-harbor": [AS, AM],
+  "conquest-of-siberia": [AS, EU], "alaska-sale": [AM, EU], "trans-siberian": [EU, AS], "sputnik": [EU, AS], "gagarin": [EU, AS],
+  "soviet-afghan-war": [AS, EU]
 };
 
 export function regionsOf(event, place) {
