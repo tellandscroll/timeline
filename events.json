@@ -758,7 +758,7 @@
       "year": -27,
       "approx": false,
       "playlist": "rom",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Augustus and the start of the Pax Romana",
         "es": "Augusto y el comienzo de la Pax Romana"
@@ -802,6 +802,29 @@
       "folder": ""
     },
     {
+      "id": "jesus-birth",
+      "year": -4,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Jesus is born in Roman-ruled Judea",
+        "es": "Nace Jesús en la Judea dominada por Roma"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Gospels place his birth in the reign of Herod, a king backed by Rome who died in 4 BCE, so it was probably a few years before year 1.",
+        "es": "Los Evangelios sitúan su nacimiento bajo el reinado de Herodes, un rey apoyado por Roma que murió en el 4 a. C.; por eso habría sido unos años antes del año 1."
+      },
+      "connections": [
+        "pax-romana",
+        "crucifixion-of-jesus"
+      ],
+      "place": "bethlehem"
+    },
+    {
       "id": "jerusalem-30",
       "year": 30,
       "approx": true,
@@ -827,6 +850,51 @@
       "folder": ""
     },
     {
+      "id": "crucifixion-of-jesus",
+      "year": 30,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Jesus is crucified under Pontius Pilate",
+        "es": "Jesús es crucificado bajo Poncio Pilato"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Roman governor of Judea sentences him to crucifixion, a Roman punishment. His followers proclaim that he has risen.",
+        "es": "El gobernador romano de Judea lo condena a la crucifixión, un castigo romano. Sus seguidores proclaman que resucitó."
+      },
+      "connections": [
+        "paul-journeys",
+        "rome-destroys-jerusalem"
+      ],
+      "place": "jerusalem"
+    },
+    {
+      "id": "paul-journeys",
+      "year": 46,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Paul takes the message to the non-Jewish world",
+        "es": "Pablo lleva el mensaje al mundo no judío"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Paul travels through Asia Minor and Greece founding communities and writing letters. According to tradition he was executed in Rome.",
+        "es": "Pablo recorre Asia Menor y Grecia fundando comunidades y escribiendo cartas. Según la tradición, fue ejecutado en Roma."
+      },
+      "connections": [
+        "nero-persecution"
+      ],
+      "place": "antioch"
+    },
+    {
       "id": "seneca",
       "year": 49,
       "approx": false,
@@ -846,6 +914,28 @@
       "connections": [
         "aristotle-alexander",
         "marcus-aurelius"
+      ],
+      "place": "rome"
+    },
+    {
+      "id": "nero-persecution",
+      "year": 64,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Rome burns and Nero blames the Christians",
+        "es": "Roma se incendia y Nerón culpa a los cristianos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After a great fire, Nero has Christians arrested and killed. The historian Tacitus tells the story.",
+        "es": "Después de un gran incendio, Nerón hace arrestar y matar cristianos. Lo cuenta el historiador Tácito."
+      },
+      "connections": [
+        "crucifixion-of-jesus"
       ],
       "place": "rome"
     },
@@ -902,6 +992,29 @@
       "kind": "episode",
       "episode": 5,
       "folder": "produccion/video-05"
+    },
+    {
+      "id": "gospels-written",
+      "year": 70,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Gospels are written",
+        "es": "Se escriben los Evangelios"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the decades after the fall of Jerusalem, in Greek, the accounts of the life of Jesus take shape. Where each was written is debated.",
+        "es": "En las décadas posteriores a la caída de Jerusalén toman forma, en griego, los relatos de la vida de Jesús. Se discute dónde se escribió cada uno."
+      },
+      "connections": [
+        "paul-journeys",
+        "rome-destroys-jerusalem"
+      ],
+      "place": "antioch"
     },
     {
       "id": "masada",
@@ -1075,6 +1188,53 @@
       "folder": "produccion/video-06"
     },
     {
+      "id": "great-persecution",
+      "year": 303,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Diocletian's Great Persecution",
+        "es": "La Gran Persecución de Diocleciano"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The emperor orders churches destroyed, scriptures burned and Christians forced to sacrifice to the Roman gods.",
+        "es": "El emperador ordena destruir iglesias, quemar escrituras y obligar a los cristianos a sacrificar a los dioses romanos."
+      },
+      "connections": [
+        "nero-persecution",
+        "milvian-bridge",
+        "edict-of-milan"
+      ],
+      "place": "nicomedia"
+    },
+    {
+      "id": "milvian-bridge",
+      "year": 312,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Constantine wins at the Milvian Bridge",
+        "es": "Constantino vence en el Puente Milvio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Constantine defeats his rival Maxentius at the gates of Rome. Christian authors say he fought under a sign from their God.",
+        "es": "Constantino derrota a su rival Majencio a las puertas de Roma. Los autores cristianos cuentan que combatió bajo una señal de su Dios."
+      },
+      "connections": [
+        "edict-of-milan",
+        "council-of-nicaea"
+      ],
+      "place": "rome"
+    },
+    {
       "id": "edict-of-milan",
       "year": 313,
       "approx": false,
@@ -1095,6 +1255,99 @@
         "augustine"
       ],
       "place": "milan"
+    },
+    {
+      "id": "council-of-nicaea",
+      "year": 325,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Council of Nicaea",
+        "es": "El Concilio de Nicea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Constantine summons the bishops to settle a dispute about the nature of Christ. They reject the teaching of Arius and agree on a creed.",
+        "es": "Constantino convoca a los obispos para resolver una disputa sobre la naturaleza de Cristo. Rechazan la doctrina de Arrio y acuerdan un credo."
+      },
+      "connections": [
+        "edict-of-milan",
+        "theodosius-christianity"
+      ],
+      "place": "nicaea"
+    },
+    {
+      "id": "constantinople-founded",
+      "year": 330,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Constantine inaugurates Constantinople",
+        "es": "Constantino inaugura Constantinopla"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The old city of Byzantium becomes a new imperial capital, with great churches.",
+        "es": "La antigua Bizancio se convierte en una nueva capital imperial, con grandes iglesias."
+      },
+      "connections": [
+        "milvian-bridge",
+        "fall-of-western-rome",
+        "fall-of-constantinople"
+      ],
+      "place": "constantinople"
+    },
+    {
+      "id": "theodosius-christianity",
+      "year": 380,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Christianity becomes the religion of the empire",
+        "es": "El cristianismo se vuelve la religión del imperio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "With the Edict of Thessalonica, Theodosius declares the Nicene faith official. Pagan cults and other Christian groups lose ground.",
+        "es": "Con el Edicto de Tesalónica, Teodosio declara oficial la fe de Nicea. Los cultos paganos y otros grupos cristianos pierden terreno."
+      },
+      "connections": [
+        "edict-of-milan",
+        "augustine"
+      ],
+      "place": "salonica"
+    },
+    {
+      "id": "sack-of-rome-410",
+      "year": 410,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Visigoths sack Rome",
+        "es": "Los visigodos saquean Roma"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Alaric's army takes the city for the first time in about eight centuries. Some pagans blame the abandonment of the old gods.",
+        "es": "El ejército de Alarico toma la ciudad por primera vez en unos ocho siglos. Algunos paganos culpan al abandono de los antiguos dioses."
+      },
+      "connections": [
+        "augustine",
+        "fall-of-western-rome"
+      ],
+      "place": "rome"
     },
     {
       "id": "hypatia",
@@ -1123,7 +1376,7 @@
       "year": 426,
       "approx": true,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Augustine finishes The City of God",
         "es": "San Agustín termina La ciudad de Dios"
@@ -1373,6 +1626,29 @@
       "kind": "episode",
       "episode": 7,
       "folder": "produccion/video-07"
+    },
+    {
+      "id": "great-schism-1054",
+      "year": 1054,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Rome and Constantinople split: the East–West Schism",
+        "es": "Roma y Constantinopla se separan: el Cisma de Oriente"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Envoys of the pope and the patriarch of Constantinople excommunicate each other, after centuries of growing differences.",
+        "es": "Los enviados del papa y el patriarca de Constantinopla se excomulgan mutuamente, tras siglos de diferencias crecientes."
+      },
+      "connections": [
+        "council-of-nicaea",
+        "constantinople-founded"
+      ],
+      "place": "constantinople"
     },
     {
       "id": "rashi-crusades-1096",
@@ -3045,6 +3321,38 @@
       "name": {
         "en": "Delhi",
         "es": "Delhi"
+      }
+    },
+    "bethlehem": {
+      "lat": 31.7,
+      "lon": 35.2,
+      "name": {
+        "en": "Bethlehem",
+        "es": "Belén"
+      }
+    },
+    "antioch": {
+      "lat": 36.2,
+      "lon": 36.16,
+      "name": {
+        "en": "Antioch",
+        "es": "Antioquía"
+      }
+    },
+    "nicomedia": {
+      "lat": 40.77,
+      "lon": 29.92,
+      "name": {
+        "en": "Nicomedia",
+        "es": "Nicomedia"
+      }
+    },
+    "nicaea": {
+      "lat": 40.43,
+      "lon": 29.72,
+      "name": {
+        "en": "Nicaea",
+        "es": "Nicea"
       }
     }
   }

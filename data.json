@@ -1431,11 +1431,12 @@
    "location": "Rome",
    "summary": "Two centuries of Roman splendor: the Colosseum, the aqueducts and daily life.",
    "context": "Two centuries of Roman splendor: the Colosseum, the aqueducts and daily life.",
-   "keyTakeaway": "",
+   "keyTakeaway": "The same order that allowed people and ideas to travel safely was imposed by force.",
    "relatedEventIds": [
     "marcus-aurelius",
     "rome-destroys-jerusalem",
     "caesar-assassination",
+    "jesus-birth",
     "pompeii"
    ],
    "media": {
@@ -1443,8 +1444,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Rome",
+    "Augustus",
+    "empire"
+   ],
+   "status": "context",
    "videoTitle": "What It Was Like to Live in Rome",
    "youtube": "",
    "publishDate": "",
@@ -1497,6 +1502,49 @@
    }
   },
   {
+   "id": "jesus-birth",
+   "sortKey": -4,
+   "displayDate": "4 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Jesus is born in Roman-ruled Judea",
+   "location": "Bethlehem",
+   "summary": "The Gospels place his birth in the reign of Herod, a king backed by Rome who died in 4 BCE, so it was probably a few years before year 1.",
+   "context": "The Gospels place his birth in the reign of Herod, a king backed by Rome who died in 4 BCE, so it was probably a few years before year 1.",
+   "keyTakeaway": "Christianity was born inside the Roman Empire, as a movement among Jews.",
+   "relatedEventIds": [
+    "pax-romana",
+    "crucifixion-of-jesus"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Judea"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "bethlehem",
+    "lat": 31.7,
+    "lon": 35.2
+   }
+  },
+  {
    "id": "jerusalem-30",
    "sortKey": 30,
    "displayDate": "30 CE",
@@ -1533,6 +1581,95 @@
     "id": "jerusalem",
     "lat": 31.78,
     "lon": 35.22
+   }
+  },
+  {
+   "id": "crucifixion-of-jesus",
+   "sortKey": 30,
+   "displayDate": "30 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Jesus is crucified under Pontius Pilate",
+   "location": "Jerusalem",
+   "summary": "The Roman governor of Judea sentences him to crucifixion, a Roman punishment.",
+   "context": "The Roman governor of Judea sentences him to crucifixion, a Roman punishment. His followers proclaim that he has risen.",
+   "keyTakeaway": "The execution that should have ended the movement became the center of its faith.",
+   "relatedEventIds": [
+    "paul-journeys",
+    "rome-destroys-jerusalem",
+    "jesus-birth",
+    "nero-persecution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Jerusalem"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jerusalem",
+    "lat": 31.78,
+    "lon": 35.22
+   }
+  },
+  {
+   "id": "paul-journeys",
+   "sortKey": 46,
+   "displayDate": "46 CE",
+   "endSortKey": 60,
+   "displayEndDate": "60 CE",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Paul takes the message to the non-Jewish world",
+   "location": "Antioch",
+   "summary": "Paul travels through Asia Minor and Greece founding communities and writing letters.",
+   "context": "Paul travels through Asia Minor and Greece founding communities and writing letters. According to tradition he was executed in Rome.",
+   "keyTakeaway": "Roman roads, peace and a common Greek language helped the new faith travel.",
+   "relatedEventIds": [
+    "nero-persecution",
+    "crucifixion-of-jesus",
+    "gospels-written"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Paul"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "antioch",
+    "lat": 36.2,
+    "lon": 36.16
    }
   },
   {
@@ -1576,6 +1713,50 @@
    }
   },
   {
+   "id": "nero-persecution",
+   "sortKey": 64,
+   "displayDate": "64 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Rome burns and Nero blames the Christians",
+   "location": "Rome",
+   "summary": "After a great fire, Nero has Christians arrested and killed.",
+   "context": "After a great fire, Nero has Christians arrested and killed. The historian Tacitus tells the story.",
+   "keyTakeaway": "It is the first known persecution by the Roman state, still local and not empire-wide.",
+   "relatedEventIds": [
+    "crucifixion-of-jesus",
+    "paul-journeys",
+    "great-persecution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "persecution"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
    "id": "rome-destroys-jerusalem",
    "sortKey": 70,
    "displayDate": "70 CE",
@@ -1596,7 +1777,9 @@
     "masada",
     "bar-kokhba",
     "pax-romana",
-    "jerusalem-30"
+    "jerusalem-30",
+    "crucifixion-of-jesus",
+    "gospels-written"
    ],
    "media": {
     "imageUrl": "",
@@ -1662,6 +1845,49 @@
     "id": "yavne",
     "lat": 31.87,
     "lon": 34.74
+   }
+  },
+  {
+   "id": "gospels-written",
+   "sortKey": 70,
+   "displayDate": "70 CE",
+   "endSortKey": 100,
+   "displayEndDate": "100 CE",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Gospels are written",
+   "location": "Antioch",
+   "summary": "In the decades after the fall of Jerusalem, in Greek, the accounts of the life of Jesus take shape.",
+   "context": "In the decades after the fall of Jerusalem, in Greek, the accounts of the life of Jesus take shape. Where each was written is debated.",
+   "keyTakeaway": "The memory of a first generation became text just as Judaism and Christianity were drifting apart.",
+   "relatedEventIds": [
+    "paul-journeys",
+    "rome-destroys-jerusalem"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Gospels"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "antioch",
+    "lat": 36.2,
+    "lon": 36.16
    }
   },
   {
@@ -1949,6 +2175,95 @@
    }
   },
   {
+   "id": "great-persecution",
+   "sortKey": 303,
+   "displayDate": "303 CE",
+   "endSortKey": 313,
+   "displayEndDate": "313 CE",
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Diocletian's Great Persecution",
+   "location": "Nicomedia",
+   "summary": "The emperor orders churches destroyed, scriptures burned and Christians forced to sacrifice to the Roman gods.",
+   "context": "The emperor orders churches destroyed, scriptures burned and Christians forced to sacrifice to the Roman gods.",
+   "keyTakeaway": "The harshest persecution came only ten years before toleration.",
+   "relatedEventIds": [
+    "nero-persecution",
+    "milvian-bridge",
+    "edict-of-milan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "persecution"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nicomedia",
+    "lat": 40.77,
+    "lon": 29.92
+   }
+  },
+  {
+   "id": "milvian-bridge",
+   "sortKey": 312,
+   "displayDate": "312 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Constantine wins at the Milvian Bridge",
+   "location": "Rome",
+   "summary": "Constantine defeats his rival Maxentius at the gates of Rome.",
+   "context": "Constantine defeats his rival Maxentius at the gates of Rome. Christian authors say he fought under a sign from their God.",
+   "keyTakeaway": "From this victory on, an emperor openly favored the Christians.",
+   "relatedEventIds": [
+    "edict-of-milan",
+    "council-of-nicaea",
+    "great-persecution",
+    "constantinople-founded"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Constantine"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
    "id": "edict-of-milan",
    "sortKey": 313,
    "displayDate": "313 CE",
@@ -1965,7 +2280,11 @@
    "context": "The emperors Constantine and Licinius agree to tolerate all religions, ending the persecution of Christians.",
    "keyTakeaway": "Christianity went from persecuted to protected, and by 380 it was the official religion of the empire.",
    "relatedEventIds": [
-    "augustine"
+    "augustine",
+    "great-persecution",
+    "milvian-bridge",
+    "council-of-nicaea",
+    "theodosius-christianity"
    ],
    "media": {
     "imageUrl": "",
@@ -1988,6 +2307,183 @@
     "id": "milan",
     "lat": 45.46,
     "lon": 9.19
+   }
+  },
+  {
+   "id": "council-of-nicaea",
+   "sortKey": 325,
+   "displayDate": "325 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Council of Nicaea",
+   "location": "Nicaea",
+   "summary": "Constantine summons the bishops to settle a dispute about the nature of Christ.",
+   "context": "Constantine summons the bishops to settle a dispute about the nature of Christ. They reject the teaching of Arius and agree on a creed.",
+   "keyTakeaway": "The emperor now had a say in what the Church considered true belief.",
+   "relatedEventIds": [
+    "edict-of-milan",
+    "theodosius-christianity",
+    "milvian-bridge",
+    "great-schism-1054"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "council"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nicaea",
+    "lat": 40.43,
+    "lon": 29.72
+   }
+  },
+  {
+   "id": "constantinople-founded",
+   "sortKey": 330,
+   "displayDate": "330 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Constantine inaugurates Constantinople",
+   "location": "Constantinople (Istanbul)",
+   "summary": "The old city of Byzantium becomes a new imperial capital, with great churches.",
+   "context": "The old city of Byzantium becomes a new imperial capital, with great churches.",
+   "keyTakeaway": "The center of power moved east, where the empire would last more than a thousand years longer.",
+   "relatedEventIds": [
+    "milvian-bridge",
+    "fall-of-western-rome",
+    "fall-of-constantinople",
+    "great-schism-1054"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Constantinople"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "constantinople",
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
+   "id": "theodosius-christianity",
+   "sortKey": 380,
+   "displayDate": "380 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Christianity becomes the religion of the empire",
+   "location": "Salonica",
+   "summary": "With the Edict of Thessalonica, Theodosius declares the Nicene faith official.",
+   "context": "With the Edict of Thessalonica, Theodosius declares the Nicene faith official. Pagan cults and other Christian groups lose ground.",
+   "keyTakeaway": "In less than seventy years Christians went from persecuted to those who set the norm.",
+   "relatedEventIds": [
+    "edict-of-milan",
+    "augustine",
+    "council-of-nicaea"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Theodosius"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "salonica",
+    "lat": 40.64,
+    "lon": 22.94
+   }
+  },
+  {
+   "id": "sack-of-rome-410",
+   "sortKey": 410,
+   "displayDate": "410 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Visigoths sack Rome",
+   "location": "Rome",
+   "summary": "Alaric's army takes the city for the first time in about eight centuries.",
+   "context": "Alaric's army takes the city for the first time in about eight centuries. Some pagans blame the abandonment of the old gods.",
+   "keyTakeaway": "Augustine answered with The City of God: no earthly city is eternal.",
+   "relatedEventIds": [
+    "augustine",
+    "fall-of-western-rome"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "Visigoths"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
    }
   },
   {
@@ -2044,10 +2540,12 @@
    "location": "Hippo (Annaba)",
    "summary": "Written after the sack of Rome in 410.",
    "context": "Written after the sack of Rome in 410. It joins Plato to Christianity.",
-   "keyTakeaway": "",
+   "keyTakeaway": "It joined Greek philosophy and Christian faith, and shaped Western thought for centuries.",
    "relatedEventIds": [
     "plato-academy",
     "edict-of-milan",
+    "theodosius-christianity",
+    "sack-of-rome-410",
     "fall-of-western-rome"
    ],
    "media": {
@@ -2055,8 +2553,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Augustine",
+    "Christianity"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -2088,6 +2589,8 @@
    "relatedEventIds": [
     "augustine",
     "hagia-sophia",
+    "constantinople-founded",
+    "sack-of-rome-410",
     "charlemagne"
    ],
    "media": {
@@ -2466,6 +2969,49 @@
     "id": "cordoba",
     "lat": 37.89,
     "lon": -4.78
+   }
+  },
+  {
+   "id": "great-schism-1054",
+   "sortKey": 1054,
+   "displayDate": "1054",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Rome and Constantinople split: the East–West Schism",
+   "location": "Constantinople (Istanbul)",
+   "summary": "Envoys of the pope and the patriarch of Constantinople excommunicate each other, after centuries of growing differences.",
+   "context": "Envoys of the pope and the patriarch of Constantinople excommunicate each other, after centuries of growing differences.",
+   "keyTakeaway": "It is the conventional date for the division between the Catholic and Orthodox churches.",
+   "relatedEventIds": [
+    "council-of-nicaea",
+    "constantinople-founded"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "schism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "constantinople",
+    "lat": 41.01,
+    "lon": 28.98
    }
   },
   {
@@ -2850,7 +3396,8 @@
    "context": "The Ottomans take the city and the Byzantine Empire ends.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "hagia-sophia"
+    "hagia-sophia",
+    "constantinople-founded"
    ],
    "media": {
     "imageUrl": "",
