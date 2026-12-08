@@ -2376,6 +2376,7 @@
     "milvian-bridge",
     "fall-of-western-rome",
     "fall-of-constantinople",
+    "baptism-of-rus",
     "great-schism-1054"
    ],
    "media": {
@@ -2420,7 +2421,8 @@
    "relatedEventIds": [
     "edict-of-milan",
     "augustine",
-    "council-of-nicaea"
+    "council-of-nicaea",
+    "benedict-monte-cassino"
    ],
    "media": {
     "imageUrl": "",
@@ -2593,6 +2595,7 @@
     "hagia-sophia",
     "constantinople-founded",
     "sack-of-rome-410",
+    "clovis-baptism",
     "charlemagne"
    ],
    "media": {
@@ -2615,6 +2618,48 @@
     "id": "ravenna",
     "lat": 44.42,
     "lon": 12.2
+   }
+  },
+  {
+   "id": "clovis-baptism",
+   "sortKey": 496,
+   "displayDate": "496 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Se bautiza Clodoveo, rey de los francos",
+   "location": "Reims",
+   "summary": "El rey que une buena parte de la Galia adopta el cristianismo católico.",
+   "context": "El rey que une buena parte de la Galia adopta el cristianismo católico. El año exacto se discute.",
+   "keyTakeaway": "La alianza entre los francos y la Iglesia de Roma fue un pilar de la Europa medieval.",
+   "relatedEventIds": [
+    "fall-of-western-rome",
+    "charlemagne"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "francos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "reims",
+    "lat": 49.25,
+    "lon": 4.03
    }
   },
   {
@@ -2656,6 +2701,89 @@
    }
   },
   {
+   "id": "benedict-monte-cassino",
+   "sortKey": 529,
+   "displayDate": "529 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Benito funda Montecasino",
+   "location": "Montecasino",
+   "summary": "Su regla organiza la vida de los monjes en torno a la oración y el trabajo.",
+   "context": "Su regla organiza la vida de los monjes en torno a la oración y el trabajo.",
+   "keyTakeaway": "Los monasterios fueron durante siglos centros de cultivo, enseñanza y copia de libros.",
+   "relatedEventIds": [
+    "theodosius-christianity"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "monasterios"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "montecassino",
+    "lat": 41.49,
+    "lon": 13.81
+   }
+  },
+  {
+   "id": "justinian-code",
+   "sortKey": 534,
+   "displayDate": "534 d. C.",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El código de Justiniano",
+   "location": "Constantinopla (Estambul)",
+   "summary": "El emperador manda reunir y ordenar siglos de derecho romano.",
+   "context": "El emperador manda reunir y ordenar siglos de derecho romano.",
+   "keyTakeaway": "Muchos sistemas jurídicos modernos todavía descienden de esta recopilación.",
+   "relatedEventIds": [
+    "hagia-sophia",
+    "university-of-bologna"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "derecho"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "constantinople",
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
    "id": "hagia-sophia",
    "sortKey": 537,
    "displayDate": "537 d. C.",
@@ -2670,18 +2798,22 @@
    "location": "Constantinopla (Estambul)",
    "summary": "La Constantinopla de Justiniano: el Hipódromo, las carreras de carros y la cúpula más grande del mundo.",
    "context": "La Constantinopla de Justiniano: el Hipódromo, las carreras de carros y la cúpula más grande del mundo.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Mientras Occidente se partía en reinos, el imperio de Oriente vivía un momento de esplendor.",
    "relatedEventIds": [
     "fall-of-constantinople",
-    "fall-of-western-rome"
+    "fall-of-western-rome",
+    "justinian-code"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Edad Media",
+    "Bizancio"
+   ],
+   "status": "context",
    "videoTitle": "What It Was Like to Live in Constantinople",
    "youtube": "",
    "publishDate": "",
@@ -3293,6 +3425,47 @@
    }
   },
   {
+   "id": "vikings-lindisfarne",
+   "sortKey": 793,
+   "displayDate": "793",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los vikingos atacan Lindisfarne",
+   "location": "Lindisfarne",
+   "summary": "Hombres llegados de Escandinavia saquean un monasterio de la costa inglesa.",
+   "context": "Hombres llegados de Escandinavia saquean un monasterio de la costa inglesa.",
+   "keyTakeaway": "Es la fecha con que suele empezar la era vikinga: saqueadores, pero también comerciantes y colonos.",
+   "relatedEventIds": [
+    "charlemagne"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "vikingos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "lindisfarne",
+    "lat": 55.67,
+    "lon": -1.8
+   }
+  },
+  {
    "id": "charlemagne",
    "sortKey": 800,
    "displayDate": "800",
@@ -3310,7 +3483,11 @@
    "keyTakeaway": "Europa occidental volvió a tener emperador y quedó sellada la alianza entre corona e Iglesia.",
    "relatedEventIds": [
     "fall-of-western-rome",
-    "battle-of-poitiers"
+    "clovis-baptism",
+    "battle-of-poitiers",
+    "vikings-lindisfarne",
+    "treaty-of-verdun",
+    "otto-emperor"
    ],
    "media": {
     "imageUrl": "",
@@ -3421,6 +3598,47 @@
    }
   },
   {
+   "id": "treaty-of-verdun",
+   "sortKey": 843,
+   "displayDate": "843",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El Tratado de Verdún divide el imperio de Carlomagno",
+   "location": "Verdún",
+   "summary": "Tres nietos se reparten el territorio.",
+   "context": "Tres nietos se reparten el territorio.",
+   "keyTakeaway": "Las partes occidental y oriental anticipan lo que serían Francia y Alemania.",
+   "relatedEventIds": [
+    "charlemagne"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "francos"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "verdun",
+    "lat": 49.16,
+    "lon": 5.38
+   }
+  },
+  {
    "id": "cordoba-caliphate",
    "sortKey": 929,
    "displayDate": "929",
@@ -3507,6 +3725,89 @@
    }
   },
   {
+   "id": "otto-emperor",
+   "sortKey": 962,
+   "displayDate": "962",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Otón I es coronado emperador",
+   "location": "Roma",
+   "summary": "El rey alemán recibe del papa la corona imperial.",
+   "context": "El rey alemán recibe del papa la corona imperial.",
+   "keyTakeaway": "Comienza la línea de lo que se llamaría Sacro Imperio Romano Germánico, que duró hasta 1806.",
+   "relatedEventIds": [
+    "charlemagne",
+    "canossa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "imperio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
+   "id": "baptism-of-rus",
+   "sortKey": 988,
+   "displayDate": "988",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Rus de Kiev adopta el cristianismo",
+   "location": "Kiev",
+   "summary": "El príncipe Vladimiro se bautiza en el rito bizantino e impone la fe a su pueblo.",
+   "context": "El príncipe Vladimiro se bautiza en el rito bizantino e impone la fe a su pueblo.",
+   "keyTakeaway": "Europa oriental quedó ligada a Constantinopla y no a Roma.",
+   "relatedEventIds": [
+    "constantinople-founded"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "Bizancio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kyiv",
+    "lat": 50.45,
+    "lon": 30.52
+   }
+  },
+  {
    "id": "avicenna",
    "sortKey": 1025,
    "displayDate": "1025",
@@ -3566,7 +3867,9 @@
    "keyTakeaway": "Es la fecha convencional de la división entre las iglesias católica y ortodoxa.",
    "relatedEventIds": [
     "council-of-nicaea",
-    "constantinople-founded"
+    "constantinople-founded",
+    "canossa",
+    "fourth-crusade"
    ],
    "media": {
     "imageUrl": "",
@@ -3592,6 +3895,174 @@
    }
   },
   {
+   "id": "norman-conquest",
+   "sortKey": 1066,
+   "displayDate": "1066",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los normandos conquistan Inglaterra",
+   "location": "Hastings",
+   "summary": "Guillermo de Normandía vence en Hastings y se queda con el trono inglés.",
+   "context": "Guillermo de Normandía vence en Hastings y se queda con el trono inglés.",
+   "keyTakeaway": "Cambiaron por siglos la clase dirigente, el idioma y el vínculo con Francia.",
+   "relatedEventIds": [
+    "magna-carta"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "Inglaterra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "hastings",
+    "lat": 50.91,
+    "lon": 0.49
+   }
+  },
+  {
+   "id": "canossa",
+   "sortKey": 1077,
+   "displayDate": "1077",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Canossa: el emperador ante el papa",
+   "location": "Canossa",
+   "summary": "Enrique IV va a pedirle al papa Gregorio VII que le levante la excomunión, en la disputa sobre quién nombra a los obispos.",
+   "context": "Enrique IV va a pedirle al papa Gregorio VII que le levante la excomunión, en la disputa sobre quién nombra a los obispos.",
+   "keyTakeaway": "La pelea entre corona y papado atravesó toda la Edad Media.",
+   "relatedEventIds": [
+    "otto-emperor",
+    "great-schism-1054",
+    "avignon-papacy"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "papado"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "canossa",
+    "lat": 44.58,
+    "lon": 10.45
+   }
+  },
+  {
+   "id": "university-of-bologna",
+   "sortKey": 1088,
+   "displayDate": "1088",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Las primeras universidades: Bolonia",
+   "location": "Bolonia",
+   "summary": "Estudiantes y maestros de derecho se organizan en Bolonia; 1088 es la fecha tradicional.",
+   "context": "Estudiantes y maestros de derecho se organizan en Bolonia; 1088 es la fecha tradicional.",
+   "keyTakeaway": "La universidad, con sus títulos y facultades, es un invento medieval.",
+   "relatedEventIds": [
+    "justinian-code",
+    "aquinas"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "universidad"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "bologna",
+    "lat": 44.49,
+    "lon": 11.34
+   }
+  },
+  {
+   "id": "clermont-crusade",
+   "sortKey": 1095,
+   "displayDate": "1095",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "El papa Urbano II convoca la Primera Cruzada",
+   "location": "Clermont",
+   "summary": "En Clermont llama a los caballeros de Occidente a marchar a Oriente y tomar Jerusalén.",
+   "context": "En Clermont llama a los caballeros de Occidente a marchar a Oriente y tomar Jerusalén. En el camino, algunas bandas masacran comunidades judías del Rin.",
+   "keyTakeaway": "Religión, guerra y política se unieron en un movimiento que duró dos siglos.",
+   "relatedEventIds": [
+    "crusaders-take-jerusalem",
+    "rashi-crusades-1096"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "Cruzadas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "clermont",
+    "lat": 45.78,
+    "lon": 3.08
+   }
+  },
+  {
    "id": "rashi-crusades-1096",
    "sortKey": 1096,
    "displayDate": "1096",
@@ -3610,6 +4081,7 @@
    "relatedEventIds": [
     "jews-of-muslim-spain",
     "expulsions-england-1290",
+    "clermont-crusade",
     "crusaders-take-jerusalem"
    ],
    "media": {
@@ -3650,7 +4122,8 @@
    "relatedEventIds": [
     "jerusalem-to-umar",
     "rashi-crusades-1096",
-    "saladin-jerusalem"
+    "saladin-jerusalem",
+    "clermont-crusade"
    ],
    "media": {
     "imageUrl": "",
@@ -3763,6 +4236,45 @@
    }
   },
   {
+   "id": "gothic-cathedrals",
+   "sortKey": 1144,
+   "displayDate": "1144",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Nace la arquitectura gótica",
+   "location": "Saint-Denis",
+   "summary": "El nuevo coro de Saint-Denis, junto a París, combina altura y vitrales.",
+   "context": "El nuevo coro de Saint-Denis, junto a París, combina altura y vitrales. Después llegan las catedrales por toda Europa.",
+   "keyTakeaway": "Las ciudades en crecimiento mostraron su riqueza y su fe construyendo hacia arriba.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "arquitectura"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "saintdenis",
+    "lat": 48.94,
+    "lon": 2.36
+   }
+  },
+  {
    "id": "saladin-jerusalem",
    "sortKey": 1187,
    "displayDate": "1187",
@@ -3805,6 +4317,48 @@
    }
   },
   {
+   "id": "fourth-crusade",
+   "sortKey": 1204,
+   "displayDate": "1204",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La Cuarta Cruzada saquea Constantinopla",
+   "location": "Constantinopla (Estambul)",
+   "summary": "Cruzados que salieron a combatir en Oriente terminan tomando y saqueando una ciudad cristiana.",
+   "context": "Cruzados que salieron a combatir en Oriente terminan tomando y saqueando una ciudad cristiana.",
+   "keyTakeaway": "Profundizó la ruptura con los ortodoxos y dejó muy debilitada a Bizancio.",
+   "relatedEventIds": [
+    "great-schism-1054",
+    "fall-of-constantinople"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "Cruzadas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "constantinople",
+    "lat": 41.01,
+    "lon": 28.98
+   }
+  },
+  {
    "id": "magna-carta",
    "sortKey": 1215,
    "displayDate": "1215",
@@ -3820,7 +4374,9 @@
    "summary": "Los barones ingleses obligan al rey Juan a aceptar límites a su poder.",
    "context": "Los barones ingleses obligan al rey Juan a aceptar límites a su poder.",
    "keyTakeaway": "Dejó asentado que el rey también está sujeto a la ley, una idea que después llegó mucho más allá de los barones.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "norman-conquest"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -3899,19 +4455,23 @@
    "location": "Roma",
    "summary": "Une a Aristóteles con la fe cristiana.",
    "context": "Une a Aristóteles con la fe cristiana.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Fe y razón podían trabajar juntas: esa fue su gran apuesta.",
    "relatedEventIds": [
     "aristotle-alexander",
     "averroes",
-    "aristotle-dies"
+    "aristotle-dies",
+    "university-of-bologna"
    ],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Edad Media",
+    "filosofía"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -3922,6 +4482,48 @@
     "id": "rome",
     "lat": 41.9,
     "lon": 12.5
+   }
+  },
+  {
+   "id": "marco-polo",
+   "sortKey": 1271,
+   "displayDate": "1271",
+   "endSortKey": 1295,
+   "displayEndDate": "1295",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Marco Polo viaja a China",
+   "location": "Venecia",
+   "summary": "El veneciano parte hacia la corte de Kublai Kan y vuelve más de veinte años después.",
+   "context": "El veneciano parte hacia la corte de Kublai Kan y vuelve más de veinte años después. Su relato asombra a Europa.",
+   "keyTakeaway": "Las rutas que traían mercancías y relatos de Asia alimentaron después la era de las exploraciones.",
+   "relatedEventIds": [
+    "black-death",
+    "columbus-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "comercio"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "venice",
+    "lat": 45.44,
+    "lon": 12.32
    }
   },
   {
@@ -3964,6 +4566,89 @@
    }
   },
   {
+   "id": "avignon-papacy",
+   "sortKey": 1309,
+   "displayDate": "1309",
+   "endSortKey": 1377,
+   "displayEndDate": "1377",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Los papas se mudan a Aviñón",
+   "location": "Aviñón",
+   "summary": "Durante casi setenta años el papado reside en Aviñón, bajo fuerte influencia francesa.",
+   "context": "Durante casi setenta años el papado reside en Aviñón, bajo fuerte influencia francesa.",
+   "keyTakeaway": "La autoridad de los papas se resintió y después vino un cisma con papas rivales.",
+   "relatedEventIds": [
+    "canossa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "papado"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "avignon",
+    "lat": 43.95,
+    "lon": 4.81
+   }
+  },
+  {
+   "id": "hundred-years-war",
+   "sortKey": 1337,
+   "displayDate": "1337",
+   "endSortKey": 1453,
+   "displayEndDate": "1453",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "La guerra de los Cien Años",
+   "location": "París",
+   "summary": "Inglaterra y Francia pelean, con largas treguas, por la corona y los territorios franceses.",
+   "context": "Inglaterra y Francia pelean, con largas treguas, por la corona y los territorios franceses.",
+   "keyTakeaway": "Fortaleció el poder de los reyes y el sentimiento de nación en los dos bandos.",
+   "relatedEventIds": [
+    "joan-of-arc",
+    "black-death"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "guerra"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
+   }
+  },
+  {
    "id": "black-death",
    "sortKey": 1347,
    "displayDate": "1347",
@@ -3980,7 +4665,9 @@
    "context": "Barcos del mar Negro llevan la peste a Sicilia. En pocos años mata quizá a un tercio de Europa o más, y los judíos son acusados falsamente de provocarla y masacrados.",
    "keyTakeaway": "Una epidemia cambió el trabajo, la fe y el poder, y el miedo buscó chivos expiatorios.",
    "relatedEventIds": [
-    "poland-lithuania"
+    "poland-lithuania",
+    "marco-polo",
+    "hundred-years-war"
    ],
    "media": {
     "imageUrl": "",
@@ -4003,6 +4690,47 @@
     "id": "messina",
     "lat": 38.19,
     "lon": 15.55
+   }
+  },
+  {
+   "id": "joan-of-arc",
+   "sortKey": 1429,
+   "displayDate": "1429",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Juana de Arco levanta el sitio de Orleans",
+   "location": "Orleans",
+   "summary": "Una campesina adolescente conduce a los franceses a la victoria.",
+   "context": "Una campesina adolescente conduce a los franceses a la victoria. Dos años después muere en la hoguera.",
+   "keyTakeaway": "Su campaña cambió el rumbo de la guerra.",
+   "relatedEventIds": [
+    "hundred-years-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Edad Media",
+    "Francia"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "orleans",
+    "lat": 47.9,
+    "lon": 1.9
    }
   },
   {
@@ -4065,7 +4793,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "hagia-sophia",
-    "constantinople-founded"
+    "constantinople-founded",
+    "fourth-crusade"
    ],
    "media": {
     "imageUrl": "",
@@ -4148,6 +4877,7 @@
    "keyTakeaway": "El mismo año en que España expulsó a sus judíos, abrió una ruta que conectaría, y conquistaría, dos mundos.",
    "relatedEventIds": [
     "expulsion-1492",
+    "marco-polo",
     "fall-of-granada"
    ],
    "media": {

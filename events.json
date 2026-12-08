@@ -1417,6 +1417,29 @@
       "place": "ravenna"
     },
     {
+      "id": "clovis-baptism",
+      "year": 496,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Clovis, king of the Franks, is baptized",
+        "es": "Se bautiza Clodoveo, rey de los francos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The ruler who unites much of Gaul adopts Catholic Christianity. The exact year is debated.",
+        "es": "El rey que une buena parte de la Galia adopta el cristianismo católico. El año exacto se discute."
+      },
+      "connections": [
+        "fall-of-western-rome",
+        "charlemagne"
+      ],
+      "place": "reims"
+    },
+    {
       "id": "himyar",
       "year": 523,
       "approx": true,
@@ -1441,11 +1464,55 @@
       "folder": ""
     },
     {
+      "id": "benedict-monte-cassino",
+      "year": 529,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Benedict founds Monte Cassino",
+        "es": "Benito funda Montecasino"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "His rule organizes monastic life around prayer and work.",
+        "es": "Su regla organiza la vida de los monjes en torno a la oración y el trabajo."
+      },
+      "connections": [
+        "theodosius-christianity"
+      ],
+      "place": "montecassino"
+    },
+    {
+      "id": "justinian-code",
+      "year": 534,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Justinian's code of Roman law",
+        "es": "El código de Justiniano"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The emperor has centuries of Roman law gathered and ordered.",
+        "es": "El emperador manda reunir y ordenar siglos de derecho romano."
+      },
+      "connections": [
+        "hagia-sophia"
+      ],
+      "place": "constantinople"
+    },
+    {
       "id": "hagia-sophia",
       "year": 537,
       "approx": false,
       "playlist": "rom",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Justinian inaugurates Hagia Sophia",
         "es": "Justiniano inaugura Santa Sofía"
@@ -1783,6 +1850,28 @@
       "place": "baghdad"
     },
     {
+      "id": "vikings-lindisfarne",
+      "year": 793,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Vikings attack Lindisfarne",
+        "es": "Los vikingos atacan Lindisfarne"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Raiders from Scandinavia sack a monastery on the English coast.",
+        "es": "Hombres llegados de Escandinavia saquean un monasterio de la costa inglesa."
+      },
+      "connections": [
+        "charlemagne"
+      ],
+      "place": "lindisfarne"
+    },
+    {
       "id": "charlemagne",
       "year": 800,
       "approx": false,
@@ -1851,6 +1940,28 @@
       "place": "baghdad"
     },
     {
+      "id": "treaty-of-verdun",
+      "year": 843,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Treaty of Verdun divides Charlemagne's empire",
+        "es": "El Tratado de Verdún divide el imperio de Carlomagno"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Three grandsons split the territory among themselves.",
+        "es": "Tres nietos se reparten el territorio."
+      },
+      "connections": [
+        "charlemagne"
+      ],
+      "place": "verdun"
+    },
+    {
       "id": "cordoba-caliphate",
       "year": 929,
       "approx": false,
@@ -1901,6 +2012,50 @@
       "folder": "produccion/video-07"
     },
     {
+      "id": "otto-emperor",
+      "year": 962,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Otto I is crowned emperor",
+        "es": "Otón I es coronado emperador"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The German king receives the imperial crown from the pope.",
+        "es": "El rey alemán recibe del papa la corona imperial."
+      },
+      "connections": [
+        "charlemagne"
+      ],
+      "place": "rome"
+    },
+    {
+      "id": "baptism-of-rus",
+      "year": 988,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Kievan Rus adopts Christianity",
+        "es": "La Rus de Kiev adopta el cristianismo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Prince Vladimir is baptized in the Byzantine rite and imposes the faith on his people.",
+        "es": "El príncipe Vladimiro se bautiza en el rito bizantino e impone la fe a su pueblo."
+      },
+      "connections": [
+        "constantinople-founded"
+      ],
+      "place": "kyiv"
+    },
+    {
       "id": "avicenna",
       "year": 1025,
       "approx": true,
@@ -1944,6 +2099,97 @@
         "constantinople-founded"
       ],
       "place": "constantinople"
+    },
+    {
+      "id": "norman-conquest",
+      "year": 1066,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Normans conquer England",
+        "es": "Los normandos conquistan Inglaterra"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "William of Normandy wins at Hastings and takes the English throne.",
+        "es": "Guillermo de Normandía vence en Hastings y se queda con el trono inglés."
+      },
+      "connections": [
+        "magna-carta"
+      ],
+      "place": "hastings"
+    },
+    {
+      "id": "canossa",
+      "year": 1077,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Canossa: the emperor before the pope",
+        "es": "Canossa: el emperador ante el papa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Henry IV goes to ask Pope Gregory VII to lift his excommunication, in the dispute over who appoints bishops.",
+        "es": "Enrique IV va a pedirle al papa Gregorio VII que le levante la excomunión, en la disputa sobre quién nombra a los obispos."
+      },
+      "connections": [
+        "otto-emperor",
+        "great-schism-1054"
+      ],
+      "place": "canossa"
+    },
+    {
+      "id": "university-of-bologna",
+      "year": 1088,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first universities: Bologna",
+        "es": "Las primeras universidades: Bolonia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Students and masters of law organize around Bologna; 1088 is the traditional date.",
+        "es": "Estudiantes y maestros de derecho se organizan en Bolonia; 1088 es la fecha tradicional."
+      },
+      "connections": [
+        "justinian-code",
+        "aquinas"
+      ],
+      "place": "bologna"
+    },
+    {
+      "id": "clermont-crusade",
+      "year": 1095,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Pope Urban II calls the First Crusade",
+        "es": "El papa Urbano II convoca la Primera Cruzada"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "At Clermont he urges Western knights to go east and take Jerusalem. On the way, some bands massacre Jewish communities on the Rhine.",
+        "es": "En Clermont llama a los caballeros de Occidente a marchar a Oriente y tomar Jerusalén. En el camino, algunas bandas masacran comunidades judías del Rin."
+      },
+      "connections": [
+        "crusaders-take-jerusalem",
+        "rashi-crusades-1096"
+      ],
+      "place": "clermont"
     },
     {
       "id": "rashi-crusades-1096",
@@ -2049,6 +2295,26 @@
       "folder": "produccion/video-08"
     },
     {
+      "id": "gothic-cathedrals",
+      "year": 1144,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gothic architecture is born",
+        "es": "Nace la arquitectura gótica"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The new choir of Saint-Denis, near Paris, combines height and stained glass. Cathedrals follow across Europe.",
+        "es": "El nuevo coro de Saint-Denis, junto a París, combina altura y vitrales. Después llegan las catedrales por toda Europa."
+      },
+      "connections": [],
+      "place": "saintdenis"
+    },
+    {
       "id": "saladin-jerusalem",
       "year": 1187,
       "approx": false,
@@ -2069,6 +2335,29 @@
         "maimonides"
       ],
       "place": "jerusalem"
+    },
+    {
+      "id": "fourth-crusade",
+      "year": 1204,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Fourth Crusade sacks Constantinople",
+        "es": "La Cuarta Cruzada saquea Constantinopla"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Crusaders who set out to fight in the East end up taking and plundering a Christian city.",
+        "es": "Cruzados que salieron a combatir en Oriente terminan tomando y saqueando una ciudad cristiana."
+      },
+      "connections": [
+        "great-schism-1054",
+        "fall-of-constantinople"
+      ],
+      "place": "constantinople"
     },
     {
       "id": "magna-carta",
@@ -2117,7 +2406,7 @@
       "year": 1265,
       "approx": true,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Aquinas begins the Summa Theologiae",
         "es": "Tomás de Aquino empieza la Suma teológica"
@@ -2134,6 +2423,29 @@
         "averroes"
       ],
       "place": "rome"
+    },
+    {
+      "id": "marco-polo",
+      "year": 1271,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Marco Polo travels to China",
+        "es": "Marco Polo viaja a China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Venetian leaves for the court of Kublai Khan and returns more than twenty years later. His account amazes Europe.",
+        "es": "El veneciano parte hacia la corte de Kublai Kan y vuelve más de veinte años después. Su relato asombra a Europa."
+      },
+      "connections": [
+        "black-death",
+        "columbus-1492"
+      ],
+      "place": "venice"
     },
     {
       "id": "expulsions-england-1290",
@@ -2162,6 +2474,51 @@
       "folder": ""
     },
     {
+      "id": "avignon-papacy",
+      "year": 1309,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The popes move to Avignon",
+        "es": "Los papas se mudan a Aviñón"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "For almost seventy years the papacy resides in Avignon, under strong French influence.",
+        "es": "Durante casi setenta años el papado reside en Aviñón, bajo fuerte influencia francesa."
+      },
+      "connections": [
+        "canossa"
+      ],
+      "place": "avignon"
+    },
+    {
+      "id": "hundred-years-war",
+      "year": 1337,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Hundred Years' War",
+        "es": "La guerra de los Cien Años"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "England and France fight, with long truces, over the French crown and territories.",
+        "es": "Inglaterra y Francia pelean, con largas treguas, por la corona y los territorios franceses."
+      },
+      "connections": [
+        "joan-of-arc",
+        "black-death"
+      ],
+      "place": "paris"
+    },
+    {
       "id": "black-death",
       "year": 1347,
       "approx": false,
@@ -2182,6 +2539,28 @@
         "poland-lithuania"
       ],
       "place": "messina"
+    },
+    {
+      "id": "joan-of-arc",
+      "year": 1429,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Joan of Arc lifts the siege of Orléans",
+        "es": "Juana de Arco levanta el sitio de Orleans"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A teenage peasant leads the French to victory. Two years later she is burned at the stake.",
+        "es": "Una campesina adolescente conduce a los franceses a la victoria. Dos años después muere en la hoguera."
+      },
+      "connections": [
+        "hundred-years-war"
+      ],
+      "place": "orleans"
     },
     {
       "id": "gutenberg-press",
@@ -3766,6 +4145,102 @@
       "name": {
         "en": "Isfahan",
         "es": "Isfahán"
+      }
+    },
+    "reims": {
+      "lat": 49.25,
+      "lon": 4.03,
+      "name": {
+        "en": "Reims",
+        "es": "Reims"
+      }
+    },
+    "montecassino": {
+      "lat": 41.49,
+      "lon": 13.81,
+      "name": {
+        "en": "Monte Cassino",
+        "es": "Montecasino"
+      }
+    },
+    "lindisfarne": {
+      "lat": 55.67,
+      "lon": -1.8,
+      "name": {
+        "en": "Lindisfarne",
+        "es": "Lindisfarne"
+      }
+    },
+    "verdun": {
+      "lat": 49.16,
+      "lon": 5.38,
+      "name": {
+        "en": "Verdun",
+        "es": "Verdún"
+      }
+    },
+    "kyiv": {
+      "lat": 50.45,
+      "lon": 30.52,
+      "name": {
+        "en": "Kyiv",
+        "es": "Kiev"
+      }
+    },
+    "hastings": {
+      "lat": 50.91,
+      "lon": 0.49,
+      "name": {
+        "en": "Hastings",
+        "es": "Hastings"
+      }
+    },
+    "canossa": {
+      "lat": 44.58,
+      "lon": 10.45,
+      "name": {
+        "en": "Canossa",
+        "es": "Canossa"
+      }
+    },
+    "clermont": {
+      "lat": 45.78,
+      "lon": 3.08,
+      "name": {
+        "en": "Clermont",
+        "es": "Clermont"
+      }
+    },
+    "bologna": {
+      "lat": 44.49,
+      "lon": 11.34,
+      "name": {
+        "en": "Bologna",
+        "es": "Bolonia"
+      }
+    },
+    "saintdenis": {
+      "lat": 48.94,
+      "lon": 2.36,
+      "name": {
+        "en": "Saint-Denis",
+        "es": "Saint-Denis"
+      }
+    },
+    "avignon": {
+      "lat": 43.95,
+      "lon": 4.81,
+      "name": {
+        "en": "Avignon",
+        "es": "Aviñón"
+      }
+    },
+    "orleans": {
+      "lat": 47.9,
+      "lon": 1.9,
+      "name": {
+        "en": "Orléans",
+        "es": "Orleans"
       }
     }
   }
