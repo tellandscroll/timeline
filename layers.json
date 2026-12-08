@@ -2116,6 +2116,264 @@
     40,
     101
    ]
+  ],
+  "nubia": [
+   [
+    22,
+    31
+   ],
+   [
+    22,
+    34.5
+   ],
+   [
+    19,
+    36.5
+   ],
+   [
+    16,
+    35
+   ],
+   [
+    13.5,
+    34
+   ],
+   [
+    13.5,
+    32
+   ],
+   [
+    16,
+    31.5
+   ],
+   [
+    18,
+    29.5
+   ],
+   [
+    20,
+    30
+   ]
+  ],
+  "aksum": [
+   [
+    18,
+    38.3
+   ],
+   [
+    15.5,
+    39.8
+   ],
+   [
+    12.5,
+    43
+   ],
+   [
+    11.3,
+    42
+   ],
+   [
+    12,
+    39
+   ],
+   [
+    13,
+    37
+   ],
+   [
+    15,
+    36.5
+   ],
+   [
+    17,
+    37
+   ]
+  ],
+  "yemen": [
+   [
+    17.5,
+    42.5
+   ],
+   [
+    17.5,
+    48
+   ],
+   [
+    15.2,
+    50.5
+   ],
+   [
+    13,
+    45
+   ],
+   [
+    12.7,
+    43.5
+   ],
+   [
+    15,
+    42.7
+   ]
+  ],
+  "wagadu": [
+   [
+    18,
+    -11
+   ],
+   [
+    18,
+    -6
+   ],
+   [
+    16,
+    -5
+   ],
+   [
+    14,
+    -7
+   ],
+   [
+    13.8,
+    -10
+   ],
+   [
+    15,
+    -12
+   ]
+  ],
+  "manden": [
+   [
+    14,
+    -10.5
+   ],
+   [
+    14,
+    -7
+   ],
+   [
+    13,
+    -4.5
+   ],
+   [
+    11,
+    -6
+   ],
+   [
+    10,
+    -9
+   ],
+   [
+    11,
+    -11.5
+   ]
+  ],
+  "senegambia": [
+   [
+    16.5,
+    -16.3
+   ],
+   [
+    15,
+    -12
+   ],
+   [
+    14,
+    -10.5
+   ],
+   [
+    11,
+    -11.5
+   ],
+   [
+    11.8,
+    -15.5
+   ],
+   [
+    13.5,
+    -16.7
+   ]
+  ],
+  "nigerBend": [
+   [
+    18,
+    -6
+   ],
+   [
+    18.5,
+    -1.5
+   ],
+   [
+    17.5,
+    -0.5
+   ],
+   [
+    15,
+    -0.5
+   ],
+   [
+    13,
+    -4.5
+   ],
+   [
+    14,
+    -7
+   ],
+   [
+    16,
+    -5
+   ]
+  ],
+  "gao": [
+   [
+    17.5,
+    -0.5
+   ],
+   [
+    17,
+    2
+   ],
+   [
+    14,
+    3
+   ],
+   [
+    13,
+    2
+   ],
+   [
+    15,
+    -0.5
+   ]
+  ],
+  "air": [
+   [
+    19.5,
+    2
+   ],
+   [
+    19.5,
+    9
+   ],
+   [
+    15,
+    9.5
+   ],
+   [
+    13,
+    6
+   ],
+   [
+    13,
+    3.5
+   ],
+   [
+    14,
+    3
+   ],
+   [
+    17,
+    2
+   ]
   ]
  },
  "empires": [
@@ -3435,6 +3693,189 @@
       "bosnia"
      ],
      "until": 1918
+    }
+   ]
+  },
+  {
+   "id": "kush",
+   "color": "#ff9f7a",
+   "name": {
+    "en": "Kingdom of Kush",
+    "es": "Reino de Kush"
+   },
+   "stages": [
+    {
+     "year": -780,
+     "label": {
+      "en": "Nubia: Napata and later Meroë",
+      "es": "Nubia: Napata y después Meroe"
+     },
+     "shapes": [
+      "nubia"
+     ],
+     "until": 350
+    },
+    {
+     "year": -744,
+     "label": {
+      "en": "Kush rules Egypt",
+      "es": "Kush gobierna Egipto"
+     },
+     "shapes": [
+      "egypt"
+     ],
+     "until": -664
+    }
+   ]
+  },
+  {
+   "id": "aksum",
+   "color": "#5f8fff",
+   "name": {
+    "en": "Kingdom of Aksum",
+    "es": "Reino de Aksum"
+   },
+   "stages": [
+    {
+     "year": 100,
+     "label": {
+      "en": "The highlands and the Red Sea",
+      "es": "Las tierras altas y el mar Rojo"
+     },
+     "shapes": [
+      "aksum"
+     ],
+     "until": 940
+    },
+    {
+     "year": 525,
+     "label": {
+      "en": "Aksum in South Arabia",
+      "es": "Aksum en el sur de Arabia"
+     },
+     "shapes": [
+      "yemen"
+     ],
+     "until": 570
+    }
+   ]
+  },
+  {
+   "id": "ghana",
+   "color": "#ffd23f",
+   "name": {
+    "en": "Ghana Empire",
+    "es": "Imperio de Ghana"
+   },
+   "stages": [
+    {
+     "year": 700,
+     "label": {
+      "en": "Gold and salt of the Sahel",
+      "es": "El oro y la sal del Sahel"
+     },
+     "shapes": [
+      "wagadu"
+     ],
+     "until": 1235
+    }
+   ]
+  },
+  {
+   "id": "mali",
+   "color": "#ff6fa5",
+   "name": {
+    "en": "Mali Empire",
+    "es": "Imperio de Malí"
+   },
+   "stages": [
+    {
+     "year": 1235,
+     "label": {
+      "en": "Sundiata and the Manden",
+      "es": "Sundiata y el país mandinga"
+     },
+     "shapes": [
+      "manden"
+     ],
+     "until": 1600
+    },
+    {
+     "year": 1240,
+     "label": {
+      "en": "The old lands of Ghana",
+      "es": "Las antiguas tierras de Ghana"
+     },
+     "shapes": [
+      "wagadu"
+     ],
+     "until": 1464
+    },
+    {
+     "year": 1250,
+     "label": {
+      "en": "Towards the Atlantic",
+      "es": "Hacia el Atlántico"
+     },
+     "shapes": [
+      "senegambia"
+     ],
+     "until": 1600
+    },
+    {
+     "year": 1300,
+     "label": {
+      "en": "Timbuktu and the Niger bend",
+      "es": "Tombuctú y el recodo del Níger"
+     },
+     "shapes": [
+      "nigerBend"
+     ],
+     "until": 1433
+    }
+   ]
+  },
+  {
+   "id": "songhai",
+   "color": "#9be15d",
+   "name": {
+    "en": "Songhai Empire",
+    "es": "Imperio songhai"
+   },
+   "stages": [
+    {
+     "year": 1464,
+     "label": {
+      "en": "Sonni Ali, from Gao",
+      "es": "Sonni Alí, desde Gao"
+     },
+     "shapes": [
+      "gao"
+     ],
+     "until": 1591
+    },
+    {
+     "year": 1468,
+     "label": {
+      "en": "Timbuktu and Djenné",
+      "es": "Tombuctú y Yenné"
+     },
+     "shapes": [
+      "nigerBend"
+     ],
+     "until": 1591
+    },
+    {
+     "year": 1500,
+     "label": {
+      "en": "Askia Muhammad: greatest extent",
+      "es": "Askia Muhammad: máxima extensión"
+     },
+     "shapes": [
+      "wagadu",
+      "air"
+     ],
+     "until": 1591
     }
    ]
   }
