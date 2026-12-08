@@ -78,6 +78,48 @@
  ],
  "events": [
   {
+   "id": "bronze-age-collapse",
+   "sortKey": -1200,
+   "displayDate": "1200 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Late Bronze Age collapse",
+   "location": "Ugarit",
+   "summary": "Within a few decades great palaces and cities of the eastern Mediterranean fall: the Hittite Empire disappears, Ugarit is destroyed and Egypt is weakened.",
+   "context": "Within a few decades great palaces and cities of the eastern Mediterranean fall: the Hittite Empire disappears, Ugarit is destroyed and Egypt is weakened. Historians still debate the causes.",
+   "keyTakeaway": "A whole world order broke down, and in the gap new peoples and kingdoms appeared, among them Philistines and Israelites.",
+   "relatedEventIds": [
+    "philistines"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Bronze Age",
+    "crisis",
+    "Mediterranean"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ugarit",
+    "lat": 35.6,
+    "lon": 35.78
+   }
+  },
+  {
    "id": "philistines",
    "sortKey": -1175,
    "displayDate": "1175 BCE",
@@ -94,7 +136,8 @@
    "context": "The \"Sea Peoples\" settle on the southern coast of Canaan. DNA from their cemeteries points to an Aegean origin.",
    "keyTakeaway": "Archaeology and ancient DNA let the Philistines be heard beyond what their enemies wrote about them.",
    "relatedEventIds": [
-    "babylonian-exile"
+    "babylonian-exile",
+    "bronze-age-collapse"
    ],
    "media": {
     "imageUrl": "",
@@ -317,6 +360,47 @@
     "id": "persepolis",
     "lat": 29.93,
     "lon": 52.89
+   }
+  },
+  {
+   "id": "roman-republic",
+   "sortKey": -509,
+   "displayDate": "509 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Rome becomes a republic",
+   "location": "Rome",
+   "summary": "According to tradition, the Romans expel their last king and begin to elect two consuls every year.",
+   "context": "According to tradition, the Romans expel their last king and begin to elect two consuls every year.",
+   "keyTakeaway": "The city that would later rule Jerusalem built its power on shared and temporary offices.",
+   "relatedEventIds": [
+    "caesar-assassination"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "government"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
    }
   },
   {
@@ -668,6 +752,88 @@
    }
   },
   {
+   "id": "qin-unifies-china",
+   "sortKey": -221,
+   "displayDate": "221 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Qin unifies China",
+   "location": "Xianyang",
+   "summary": "Qin Shi Huang becomes the first emperor and imposes a common script, coinage and system of measures.",
+   "context": "Qin Shi Huang becomes the first emperor and imposes a common script, coinage and system of measures.",
+   "keyTakeaway": "While Rome fought for the Mediterranean, another empire was taking shape at the other end of Asia.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "empire"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "xianyang",
+    "lat": 34.33,
+    "lon": 108.71
+   }
+  },
+  {
+   "id": "caesar-assassination",
+   "sortKey": -44,
+   "displayDate": "44 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Julius Caesar is assassinated",
+   "location": "Rome",
+   "summary": "A group of senators kills Caesar to save the Republic.",
+   "context": "A group of senators kills Caesar to save the Republic. Civil war follows, and his heir Octavian ends up as the first emperor.",
+   "keyTakeaway": "Killing one man did not save the Republic: Rome moved on to rule by emperors.",
+   "relatedEventIds": [
+    "pax-romana",
+    "roman-republic"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "empire",
+    "civil war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
    "id": "pax-romana",
    "sortKey": -27,
    "displayDate": "27 BCE",
@@ -686,6 +852,7 @@
    "relatedEventIds": [
     "marcus-aurelius",
     "rome-destroys-jerusalem",
+    "caesar-assassination",
     "pompeii"
    ],
    "media": {
@@ -1197,6 +1364,48 @@
    }
   },
   {
+   "id": "edict-of-milan",
+   "sortKey": 313,
+   "displayDate": "313 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Edict of Milan",
+   "location": "Milan",
+   "summary": "The emperors Constantine and Licinius agree to tolerate all religions, ending the persecution of Christians.",
+   "context": "The emperors Constantine and Licinius agree to tolerate all religions, ending the persecution of Christians.",
+   "keyTakeaway": "Christianity went from persecuted to protected, and by 380 it was the official religion of the empire.",
+   "relatedEventIds": [
+    "augustine"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Christianity",
+    "religion"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "milan",
+    "lat": 45.46,
+    "lon": 9.19
+   }
+  },
+  {
    "id": "hypatia",
    "sortKey": 415,
    "displayDate": "415 CE",
@@ -1251,7 +1460,9 @@
    "context": "Written after the sack of Rome in 410. It joins Plato to Christianity.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "plato-academy"
+    "plato-academy",
+    "edict-of-milan",
+    "fall-of-western-rome"
    ],
    "media": {
     "imageUrl": "",
@@ -1270,6 +1481,48 @@
     "id": "hippo",
     "lat": 36.9,
     "lon": 7.76
+   }
+  },
+  {
+   "id": "fall-of-western-rome",
+   "sortKey": 476,
+   "displayDate": "476 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Western Roman Empire falls",
+   "location": "Ravenna",
+   "summary": "The Germanic leader Odoacer deposes the emperor Romulus Augustulus.",
+   "context": "The Germanic leader Odoacer deposes the emperor Romulus Augustulus. The eastern empire, ruled from Constantinople, carries on.",
+   "keyTakeaway": "It is the conventional start of the Middle Ages, although Rome did not end in a single day.",
+   "relatedEventIds": [
+    "augustine",
+    "hagia-sophia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Rome",
+    "Middle Ages"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ravenna",
+    "lat": 44.42,
+    "lon": 12.2
    }
   },
   {
@@ -1327,7 +1580,8 @@
    "context": "Justinian's Constantinople: the Hippodrome, the chariot races and the largest dome in the world.",
    "keyTakeaway": "",
    "relatedEventIds": [
-    "fall-of-constantinople"
+    "fall-of-constantinople",
+    "fall-of-western-rome"
    ],
    "media": {
     "imageUrl": "",
@@ -1482,7 +1736,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "khazars",
-    "averroes"
+    "averroes",
+    "mongols-sack-baghdad"
    ],
    "media": {
     "imageUrl": "",
@@ -1707,6 +1962,47 @@
    }
   },
   {
+   "id": "mongols-sack-baghdad",
+   "sortKey": 1258,
+   "displayDate": "1258",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Mongols destroy Baghdad",
+   "location": "Baghdad",
+   "summary": "Hulagu's army takes the city and the Abbasid caliph is executed.",
+   "context": "Hulagu's army takes the city and the Abbasid caliph is executed.",
+   "keyTakeaway": "It ended five centuries of the Abbasid caliphate in Baghdad and shifted the center of the Islamic world.",
+   "relatedEventIds": [
+    "baghdad"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Mongols",
+    "Abbasids"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "baghdad",
+    "lat": 33.31,
+    "lon": 44.36
+   }
+  },
+  {
    "id": "aquinas",
    "sortKey": 1265,
    "displayDate": "1265",
@@ -1785,6 +2081,90 @@
    }
   },
   {
+   "id": "black-death",
+   "sortKey": 1347,
+   "displayDate": "1347",
+   "endSortKey": 1351,
+   "displayEndDate": "1351",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Black Death reaches Europe",
+   "location": "Messina",
+   "summary": "Ships from the Black Sea bring the plague to Sicily.",
+   "context": "Ships from the Black Sea bring the plague to Sicily. In a few years it kills perhaps a third of Europe or more, and Jews are falsely accused of causing it and massacred.",
+   "keyTakeaway": "An epidemic changed work, faith and power, and fear looked for scapegoats.",
+   "relatedEventIds": [
+    "poland-lithuania"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "plague",
+    "persecution",
+    "crisis"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "messina",
+    "lat": 38.19,
+    "lon": 15.55
+   }
+  },
+  {
+   "id": "gutenberg-press",
+   "sortKey": 1450,
+   "displayDate": "1450",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Gutenberg's printing press",
+   "location": "Mainz",
+   "summary": "In Mainz, Johannes Gutenberg develops printing with movable metal type; his Bible appears around 1455.",
+   "context": "In Mainz, Johannes Gutenberg develops printing with movable metal type; his Bible appears around 1455. China and Korea had used movable type earlier.",
+   "keyTakeaway": "Books became cheaper and faster to copy, so ideas could spread far beyond monasteries and courts.",
+   "relatedEventIds": [
+    "luther-reformation"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "printing",
+    "technology",
+    "books"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mainz",
+    "lat": 49.99,
+    "lon": 8.27
+   }
+  },
+  {
    "id": "fall-of-constantinople",
    "sortKey": 1453,
    "displayDate": "1453",
@@ -1843,7 +2223,8 @@
     "venice-ghetto",
     "spinoza",
     "ottoman-refuge",
-    "expulsions-england-1290"
+    "expulsions-england-1290",
+    "columbus-1492"
    ],
    "media": {
     "imageUrl": "",
@@ -1862,6 +2243,48 @@
     "id": "granada",
     "lat": 37.18,
     "lon": -3.6
+   }
+  },
+  {
+   "id": "columbus-1492",
+   "sortKey": 1492,
+   "displayDate": "1492",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Columbus reaches America",
+   "location": "Bahamas",
+   "summary": "Sailing for the Spanish monarchs, Columbus lands in the Bahamas, in a continent already home to millions of people.",
+   "context": "Sailing for the Spanish monarchs, Columbus lands in the Bahamas, in a continent already home to millions of people.",
+   "keyTakeaway": "The same year Spain expelled its Jews, it opened a route that would connect, and conquer, two worlds.",
+   "relatedEventIds": [
+    "expulsion-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "America",
+    "Spain",
+    "exploration"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "bahamas",
+    "lat": 24.05,
+    "lon": -74.5
    }
   },
   {
@@ -1940,6 +2363,48 @@
    }
   },
   {
+   "id": "luther-reformation",
+   "sortKey": 1517,
+   "displayDate": "1517",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Luther starts the Reformation",
+   "location": "Wittenberg",
+   "summary": "Martin Luther publishes his 95 theses against the sale of indulgences.",
+   "context": "Martin Luther publishes his 95 theses against the sale of indulgences. The printing press spreads them and Western Christianity splits.",
+   "keyTakeaway": "The break led to more than a century of religious wars and changed the map of Europe.",
+   "relatedEventIds": [
+    "gutenberg-press"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Reformation",
+    "religion",
+    "printing"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "wittenberg",
+    "lat": 51.87,
+    "lon": 12.65
+   }
+  },
+  {
    "id": "ottoman-refuge",
    "sortKey": 1553,
    "displayDate": "1553",
@@ -1999,6 +2464,7 @@
    "relatedEventIds": [
     "ottoman-refuge",
     "sabbatai-zevi-1648",
+    "black-death",
     "hasidim-vilna-gaon"
    ],
    "media": {
@@ -2584,7 +3050,8 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "holocaust-1942",
-    "venice-ghetto"
+    "venice-ghetto",
+    "world-war-two"
    ],
    "media": {
     "imageUrl": "",
@@ -2603,6 +3070,50 @@
     "id": "berlin",
     "lat": 52.52,
     "lon": 13.4
+   }
+  },
+  {
+   "id": "world-war-two",
+   "sortKey": 1939,
+   "displayDate": "1939",
+   "endSortKey": 1945,
+   "displayEndDate": "1945",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Second World War",
+   "location": "Warsaw",
+   "summary": "Germany invades Poland and the war spreads across the world.",
+   "context": "Germany invades Poland and the war spreads across the world. It leaves tens of millions dead, and under its cover the Nazis murder six million Jews.",
+   "keyTakeaway": "The world that came out of it, with the United Nations and two superpowers, shaped the rest of the century.",
+   "relatedEventIds": [
+    "holocaust-1933",
+    "holocaust-1942",
+    "israel-1948"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "war",
+    "Holocaust",
+    "20th century"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "warsaw",
+    "lat": 52.23,
+    "lon": 21.01
    }
   },
   {
@@ -2664,6 +3175,7 @@
    "relatedEventIds": [
     "holocaust-1933",
     "arendt-eichmann",
+    "world-war-two",
     "jewish-world-today"
    ],
    "media": {
@@ -2704,7 +3216,8 @@
    "relatedEventIds": [
     "balfour-declaration",
     "exodus-arab-countries",
-    "wars-1967-1973"
+    "wars-1967-1973",
+    "world-war-two"
    ],
    "media": {
     "imageUrl": "",

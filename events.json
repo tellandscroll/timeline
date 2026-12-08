@@ -24,6 +24,28 @@
   },
   "events": [
     {
+      "id": "bronze-age-collapse",
+      "year": -1200,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Late Bronze Age collapse",
+        "es": "El colapso de la Edad del Bronce"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Within a few decades great palaces and cities of the eastern Mediterranean fall: the Hittite Empire disappears, Ugarit is destroyed and Egypt is weakened. Historians still debate the causes.",
+        "es": "En pocas décadas caen grandes palacios y ciudades del Mediterráneo oriental: desaparece el Imperio hitita, Ugarit es destruida y Egipto se debilita. Los historiadores todavía discuten las causas."
+      },
+      "connections": [
+        "philistines"
+      ],
+      "place": "ugarit"
+    },
+    {
       "id": "philistines",
       "year": -1175,
       "approx": true,
@@ -166,6 +188,28 @@
         "persepolis-burns"
       ],
       "place": "persepolis"
+    },
+    {
+      "id": "roman-republic",
+      "year": -509,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Rome becomes a republic",
+        "es": "Roma se convierte en república"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "According to tradition, the Romans expel their last king and begin to elect two consuls every year.",
+        "es": "Según la tradición, los romanos expulsan a su último rey y empiezan a elegir dos cónsules por año."
+      },
+      "connections": [
+        "caesar-assassination"
+      ],
+      "place": "rome"
     },
     {
       "id": "heraclitus-parmenides",
@@ -370,6 +414,48 @@
       "place": "alexandria",
       "kind": "special",
       "folder": ""
+    },
+    {
+      "id": "qin-unifies-china",
+      "year": -221,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Qin unifies China",
+        "es": "Qin unifica China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Qin Shi Huang becomes the first emperor and imposes a common script, coinage and system of measures.",
+        "es": "Qin Shi Huang se convierte en el primer emperador e impone una escritura, una moneda y unas medidas comunes."
+      },
+      "connections": [],
+      "place": "xianyang"
+    },
+    {
+      "id": "caesar-assassination",
+      "year": -44,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Julius Caesar is assassinated",
+        "es": "Asesinan a Julio César"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A group of senators kills Caesar to save the Republic. Civil war follows, and his heir Octavian ends up as the first emperor.",
+        "es": "Un grupo de senadores mata a César para salvar la República. Sigue la guerra civil y su heredero Octavio termina siendo el primer emperador."
+      },
+      "connections": [
+        "pax-romana"
+      ],
+      "place": "rome"
     },
     {
       "id": "pax-romana",
@@ -693,6 +779,28 @@
       "folder": "produccion/video-06"
     },
     {
+      "id": "edict-of-milan",
+      "year": 313,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Edict of Milan",
+        "es": "El Edicto de Milán"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The emperors Constantine and Licinius agree to tolerate all religions, ending the persecution of Christians.",
+        "es": "Los emperadores Constantino y Licinio acuerdan tolerar todas las religiones y termina la persecución de los cristianos."
+      },
+      "connections": [
+        "augustine"
+      ],
+      "place": "milan"
+    },
+    {
       "id": "hypatia",
       "year": 415,
       "approx": false,
@@ -735,6 +843,29 @@
         "plato-academy"
       ],
       "place": "hippo"
+    },
+    {
+      "id": "fall-of-western-rome",
+      "year": 476,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Western Roman Empire falls",
+        "es": "Cae el Imperio romano de Occidente"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Germanic leader Odoacer deposes the emperor Romulus Augustulus. The eastern empire, ruled from Constantinople, carries on.",
+        "es": "El jefe germano Odoacro depone al emperador Rómulo Augústulo. El imperio de Oriente, gobernado desde Constantinopla, continúa."
+      },
+      "connections": [
+        "augustine",
+        "hagia-sophia"
+      ],
+      "place": "ravenna"
     },
     {
       "id": "himyar",
@@ -1005,6 +1136,28 @@
       "folder": "produccion/video-08"
     },
     {
+      "id": "mongols-sack-baghdad",
+      "year": 1258,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Mongols destroy Baghdad",
+        "es": "Los mongoles destruyen Bagdad"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Hulagu's army takes the city and the Abbasid caliph is executed.",
+        "es": "El ejército de Hulagu toma la ciudad y el califa abasí es ejecutado."
+      },
+      "connections": [
+        "baghdad"
+      ],
+      "place": "baghdad"
+    },
+    {
       "id": "aquinas",
       "year": 1265,
       "approx": true,
@@ -1052,6 +1205,50 @@
       "kind": "episode",
       "episode": 10,
       "folder": ""
+    },
+    {
+      "id": "black-death",
+      "year": 1347,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Black Death reaches Europe",
+        "es": "La peste negra llega a Europa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Ships from the Black Sea bring the plague to Sicily. In a few years it kills perhaps a third of Europe or more, and Jews are falsely accused of causing it and massacred.",
+        "es": "Barcos del mar Negro llevan la peste a Sicilia. En pocos años mata quizá a un tercio de Europa o más, y los judíos son acusados falsamente de provocarla y masacrados."
+      },
+      "connections": [
+        "poland-lithuania"
+      ],
+      "place": "messina"
+    },
+    {
+      "id": "gutenberg-press",
+      "year": 1450,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gutenberg's printing press",
+        "es": "La imprenta de Gutenberg"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In Mainz, Johannes Gutenberg develops printing with movable metal type; his Bible appears around 1455. China and Korea had used movable type earlier.",
+        "es": "En Maguncia, Johannes Gutenberg desarrolla la imprenta de tipos móviles de metal; su Biblia aparece hacia 1455. China y Corea ya habían usado tipos móviles antes."
+      },
+      "connections": [
+        "luther-reformation"
+      ],
+      "place": "mainz"
     },
     {
       "id": "fall-of-constantinople",
@@ -1104,6 +1301,28 @@
       "folder": ""
     },
     {
+      "id": "columbus-1492",
+      "year": 1492,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Columbus reaches America",
+        "es": "Colón llega a América"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Sailing for the Spanish monarchs, Columbus lands in the Bahamas, in a continent already home to millions of people.",
+        "es": "Al servicio de los Reyes Católicos, Colón desembarca en las Bahamas, en un continente donde ya vivían millones de personas."
+      },
+      "connections": [
+        "expulsion-1492"
+      ],
+      "place": "bahamas"
+    },
+    {
       "id": "machiavelli",
       "year": 1513,
       "approx": false,
@@ -1146,6 +1365,28 @@
       "place": "venice",
       "kind": "special",
       "folder": ""
+    },
+    {
+      "id": "luther-reformation",
+      "year": 1517,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Luther starts the Reformation",
+        "es": "Lutero inicia la Reforma"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Martin Luther publishes his 95 theses against the sale of indulgences. The printing press spreads them and Western Christianity splits.",
+        "es": "Martín Lutero publica sus 95 tesis contra la venta de indulgencias. La imprenta las difunde y el cristianismo occidental se divide."
+      },
+      "connections": [
+        "gutenberg-press"
+      ],
+      "place": "wittenberg"
     },
     {
       "id": "ottoman-refuge",
@@ -1560,6 +1801,30 @@
       "kind": "episode",
       "episode": 21,
       "folder": ""
+    },
+    {
+      "id": "world-war-two",
+      "year": 1939,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Second World War",
+        "es": "La Segunda Guerra Mundial"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Germany invades Poland and the war spreads across the world. It leaves tens of millions dead, and under its cover the Nazis murder six million Jews.",
+        "es": "Alemania invade Polonia y la guerra se extiende por el mundo. Deja decenas de millones de muertos y, a su amparo, los nazis asesinan a seis millones de judíos."
+      },
+      "connections": [
+        "holocaust-1933",
+        "holocaust-1942",
+        "israel-1948"
+      ],
+      "place": "warsaw"
     },
     {
       "id": "exodus-arab-countries",
@@ -2111,6 +2376,70 @@
       "name": {
         "en": "Tel Aviv",
         "es": "Tel Aviv"
+      }
+    },
+    "ugarit": {
+      "lat": 35.6,
+      "lon": 35.78,
+      "name": {
+        "en": "Ugarit",
+        "es": "Ugarit"
+      }
+    },
+    "xianyang": {
+      "lat": 34.33,
+      "lon": 108.71,
+      "name": {
+        "en": "Xianyang",
+        "es": "Xianyang"
+      }
+    },
+    "milan": {
+      "lat": 45.46,
+      "lon": 9.19,
+      "name": {
+        "en": "Milan",
+        "es": "Milán"
+      }
+    },
+    "ravenna": {
+      "lat": 44.42,
+      "lon": 12.2,
+      "name": {
+        "en": "Ravenna",
+        "es": "Rávena"
+      }
+    },
+    "messina": {
+      "lat": 38.19,
+      "lon": 15.55,
+      "name": {
+        "en": "Messina",
+        "es": "Mesina"
+      }
+    },
+    "bahamas": {
+      "lat": 24.05,
+      "lon": -74.5,
+      "name": {
+        "en": "Bahamas",
+        "es": "Bahamas"
+      }
+    },
+    "wittenberg": {
+      "lat": 51.87,
+      "lon": 12.65,
+      "name": {
+        "en": "Wittenberg",
+        "es": "Wittenberg"
+      }
+    },
+    "warsaw": {
+      "lat": 52.23,
+      "lon": 21.01,
+      "name": {
+        "en": "Warsaw",
+        "es": "Varsovia"
       }
     }
   }
