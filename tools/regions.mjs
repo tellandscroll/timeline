@@ -8,7 +8,8 @@ export const REGIONS = [
   ["africa", "Africa", "África"],
   ["americas", "Americas", "América"]
 ];
-const AFRICAN_PLACES = new Set(["alexandria", "elephantine", "hippo", "elmina", "pretoria"]);
+const AFRICAN_PLACES = new Set(["alexandria", "elephantine", "hippo", "elmina", "pretoria",
+  "carthage", "tunis", "algiers", "marrakesh", "tangier", "cairo", "suez", "aksum", "lalibela", "adwa", "addis", "kilwa"]);
 
 function fromPlace(id, p) {
   if (!p) return null;
@@ -32,7 +33,10 @@ const OVERRIDES = {
   "world-war-one": [EU, ME], "world-war-two": [EU, AS, AF], "balfour-declaration": [ME, EU],
   "cold-war": [EU, AM, AS], "crash-1929": [AM, EU], "financial-crisis-2008": [AM, EU], "covid-pandemic": [AS, EU, AM, AF, ME],
   "spanish-american-war": [AM, EU, AS], "louisiana-purchase": [AM], "plassey": [AS], "opium-war": [AS],
-  "latin-american-independence": [AM], "haitian-revolution": [AM], "falklands-war": [AM, EU]
+  "latin-american-independence": [AM], "haitian-revolution": [AM], "falklands-war": [AM, EU],
+  "punic-wars": [AF, EU], "cleopatra": [AF, EU], "hijra-to-abyssinia": [AF, ME], "cairo-founded": [AF, ME],
+  "almoravids": [AF, EU], "ibn-battuta": [AF, ME, AS], "suez-canal": [AF, ME], "suez-crisis": [AF, ME],
+  "italy-invades-ethiopia": [AF, EU], "arab-spring": [AF, ME]
 };
 
 export function regionsOf(event, place) {

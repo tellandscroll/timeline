@@ -326,6 +326,138 @@
    }
   },
   {
+   "id": "nok-culture",
+   "sortKey": -900,
+   "displayDate": "900 BCE",
+   "endSortKey": 200,
+   "displayEndDate": "200 CE",
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Nok culture",
+   "location": "Nok",
+   "summary": "In what is now Nigeria, farming communities model striking terracotta figures and later work iron.",
+   "context": "In what is now Nigeria, farming communities model striking terracotta figures and later work iron.",
+   "keyTakeaway": "It is one of the oldest sculptural traditions known south of the Sahara.",
+   "relatedEventIds": [
+    "bantu-expansion"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "art"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nok",
+    "lat": 9.5,
+    "lon": 8.02
+   }
+  },
+  {
+   "id": "carthage-founded",
+   "sortKey": -814,
+   "displayDate": "814 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Carthage is founded",
+   "location": "Carthage",
+   "summary": "Phoenicians from Tyre settle on the coast of today's Tunisia.",
+   "context": "Phoenicians from Tyre settle on the coast of today's Tunisia. The date is the traditional one; the oldest remains found are somewhat later.",
+   "keyTakeaway": "That trading colony became the great rival of Rome.",
+   "relatedEventIds": [
+    "punic-wars"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "carthage",
+    "lat": 36.85,
+    "lon": 10.32
+   }
+  },
+  {
+   "id": "kush-rules-egypt",
+   "sortKey": -744,
+   "displayDate": "744 BCE",
+   "endSortKey": -656,
+   "displayEndDate": "656 BCE",
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The kings of Kush rule Egypt",
+   "location": "Napata",
+   "summary": "From Nubia, in today's Sudan, Piye and his successors conquer Egypt and reign as pharaohs of the Twenty-fifth Dynasty.",
+   "context": "From Nubia, in today's Sudan, Piye and his successors conquer Egypt and reign as pharaohs of the Twenty-fifth Dynasty.",
+   "keyTakeaway": "Egypt's history also runs up the Nile: for almost a century it was ruled from the south.",
+   "relatedEventIds": [
+    "meroe"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Egypt"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "napata",
+    "lat": 18.54,
+    "lon": 31.83
+   }
+  },
+  {
    "id": "babylonian-exile",
    "sortKey": -586,
    "displayDate": "586 BCE",
@@ -762,6 +894,51 @@
    }
   },
   {
+   "id": "bantu-expansion",
+   "sortKey": -500,
+   "displayDate": "500 BCE",
+   "endSortKey": 500,
+   "displayEndDate": "500 CE",
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Bantu migrations",
+   "location": "Nigeria–Cameroon highlands",
+   "summary": "Over many centuries, speakers of Bantu languages spread from west-central Africa to the east and the south, with farming and, in time, iron.",
+   "context": "Over many centuries, speakers of Bantu languages spread from west-central Africa to the east and the south, with farming and, in time, iron.",
+   "keyTakeaway": "That is why hundreds of related languages are spoken today across half the continent.",
+   "relatedEventIds": [
+    "great-zimbabwe",
+    "nok-culture"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "migration"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "bantuland",
+    "lat": 5.96,
+    "lon": 10.15
+   }
+  },
+  {
    "id": "peloponnesian-war",
    "sortKey": -431,
    "displayDate": "431 BCE",
@@ -1195,7 +1372,8 @@
    "relatedEventIds": [
     "alexander-invades-persia",
     "septuagint",
-    "hypatia"
+    "hypatia",
+    "cleopatra"
    ],
    "media": {
     "imageUrl": "",
@@ -1543,6 +1721,51 @@
    }
   },
   {
+   "id": "meroe",
+   "sortKey": -270,
+   "displayDate": "270 BCE",
+   "endSortKey": 350,
+   "displayEndDate": "350 CE",
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Meroë, capital of Kush",
+   "location": "Meroë",
+   "summary": "The Kingdom of Kush flourishes around Meroë: iron working, its own script and hundreds of steep pyramids.",
+   "context": "The Kingdom of Kush flourishes around Meroë: iron working, its own script and hundreds of steep pyramids.",
+   "keyTakeaway": "Sudan has more ancient pyramids than Egypt.",
+   "relatedEventIds": [
+    "aksum-christian",
+    "kush-rules-egypt"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "writing"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "meroe",
+    "lat": 16.94,
+    "lon": 33.75
+   }
+  },
+  {
    "id": "ashoka",
    "sortKey": -268,
    "displayDate": "268 BCE",
@@ -1585,6 +1808,52 @@
     "id": "pataliputra",
     "lat": 25.61,
     "lon": 85.14
+   }
+  },
+  {
+   "id": "punic-wars",
+   "sortKey": -264,
+   "displayDate": "264 BCE",
+   "endSortKey": -146,
+   "displayEndDate": "146 BCE",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "europe"
+   ],
+   "title": "The Punic Wars",
+   "location": "Carthage",
+   "summary": "Rome and Carthage fight three wars for the western Mediterranean.",
+   "context": "Rome and Carthage fight three wars for the western Mediterranean. Hannibal crosses the Alps into Italy, but in 146 BC Carthage is destroyed.",
+   "keyTakeaway": "The victory turned Rome into the dominant power of the Mediterranean.",
+   "relatedEventIds": [
+    "carthage-founded"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Rome",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "carthage",
+    "lat": 36.85,
+    "lon": 10.32
    }
   },
   {
@@ -1818,6 +2087,53 @@
    }
   },
   {
+   "id": "cleopatra",
+   "sortKey": -30,
+   "displayDate": "30 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "europe"
+   ],
+   "title": "Cleopatra dies: Egypt becomes Roman",
+   "location": "Alexandria",
+   "summary": "After the defeat at Actium, Mark Antony and Cleopatra take their own lives and Octavian annexes Egypt.",
+   "context": "After the defeat at Actium, Mark Antony and Cleopatra take their own lives and Octavian annexes Egypt.",
+   "keyTakeaway": "The last of the kingdoms born from Alexander's conquests came to an end.",
+   "relatedEventIds": [
+    "alexandria-founded",
+    "pax-romana"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Egypt",
+    "Rome"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "alexandria",
+    "lat": 31.2,
+    "lon": 29.92
+   }
+  },
+  {
    "id": "pax-romana",
    "sortKey": -27,
    "displayDate": "27 BCE",
@@ -1843,6 +2159,7 @@
     "rome-destroys-jerusalem",
     "silk-road",
     "caesar-assassination",
+    "cleopatra",
     "jesus-birth",
     "pompeii"
    ],
@@ -3055,6 +3372,52 @@
    }
   },
   {
+   "id": "aksum-christian",
+   "sortKey": 330,
+   "displayDate": "330 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Aksum adopts Christianity",
+   "location": "Aksum",
+   "summary": "King Ezana of Aksum, a trading power on the Red Sea that mints its own coins, becomes a Christian.",
+   "context": "King Ezana of Aksum, a trading power on the Red Sea that mints its own coins, becomes a Christian.",
+   "keyTakeaway": "Ethiopia is one of the oldest Christian nations in the world.",
+   "relatedEventIds": [
+    "meroe",
+    "lalibela"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Christianity",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "aksum",
+    "lat": 14.13,
+    "lon": 38.72
+   }
+  },
+  {
    "id": "theodosius-christianity",
    "sortKey": 380,
    "displayDate": "380 CE",
@@ -3619,7 +3982,8 @@
    "keyTakeaway": "A new monotheism was born, presenting itself as heir to the line of Abraham.",
    "relatedEventIds": [
     "hijra",
-    "muhammad-birth"
+    "muhammad-birth",
+    "hijra-to-abyssinia"
    ],
    "media": {
     "imageUrl": "",
@@ -3641,6 +4005,53 @@
     "id": "mecca",
     "lat": 21.42,
     "lon": 39.83
+   }
+  },
+  {
+   "id": "hijra-to-abyssinia",
+   "sortKey": 615,
+   "displayDate": "615",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "middle-east"
+   ],
+   "title": "The first Muslims take refuge in Aksum",
+   "location": "Aksum",
+   "summary": "Persecuted in Mecca, a group of Muhammad's followers crosses the Red Sea and, according to Islamic tradition, the Christian king protects them.",
+   "context": "Persecuted in Mecca, a group of Muhammad's followers crosses the Red Sea and, according to Islamic tradition, the Christian king protects them.",
+   "keyTakeaway": "Islam reached Africa before it reached Medina.",
+   "relatedEventIds": [
+    "first-revelation",
+    "hijra"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam",
+    "Christianity"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "aksum",
+    "lat": 14.13,
+    "lon": 38.72
    }
   },
   {
@@ -3710,6 +4121,7 @@
     "himyar",
     "umayyads",
     "first-revelation",
+    "hijra-to-abyssinia",
     "muhammad-dies"
    ],
    "media": {
@@ -4168,7 +4580,8 @@
    "relatedEventIds": [
     "umayyads",
     "baghdad",
-    "cordoba-caliphate"
+    "cordoba-caliphate",
+    "cairo-founded"
    ],
    "media": {
     "imageUrl": "",
@@ -4335,6 +4748,50 @@
    }
   },
   {
+   "id": "ghana-empire",
+   "sortKey": 800,
+   "displayDate": "800",
+   "endSortKey": 1100,
+   "displayEndDate": "1100",
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Ghana Empire",
+   "location": "Koumbi Saleh",
+   "summary": "In the western Sahel, a kingdom grows rich by taxing the trade of gold and salt that crosses the Sahara.",
+   "context": "In the western Sahel, a kingdom grows rich by taxing the trade of gold and salt that crosses the Sahara.",
+   "keyTakeaway": "Despite the name, it lay far from today's Ghana, between Mauritania and Mali.",
+   "relatedEventIds": [
+    "mali-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "koumbi",
+    "lat": 15.77,
+    "lon": -7.97
+   }
+  },
+  {
    "id": "al-khwarizmi",
    "sortKey": 820,
    "displayDate": "820",
@@ -4495,7 +4952,8 @@
     "umayyads",
     "conquest-of-iberia",
     "abbasid-revolution",
-    "jews-of-muslim-spain"
+    "jews-of-muslim-spain",
+    "almoravids"
    ],
    "media": {
     "imageUrl": "",
@@ -4605,6 +5063,52 @@
     "id": "rome",
     "lat": 41.9,
     "lon": 12.5
+   }
+  },
+  {
+   "id": "cairo-founded",
+   "sortKey": 969,
+   "displayDate": "969",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "middle-east"
+   ],
+   "title": "The Fatimids found Cairo",
+   "location": "Cairo",
+   "summary": "A Shiite dynasty that arose in North Africa conquers Egypt, builds a new capital and soon after opens the al-Azhar mosque.",
+   "context": "A Shiite dynasty that arose in North Africa conquers Egypt, builds a new capital and soon after opens the al-Azhar mosque.",
+   "keyTakeaway": "Al-Azhar is still one of the main centers of learning in Islam.",
+   "relatedEventIds": [
+    "abbasid-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam",
+    "Egypt"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cairo",
+    "lat": 30.04,
+    "lon": 31.24
    }
   },
   {
@@ -4877,6 +5381,51 @@
    }
   },
   {
+   "id": "almoravids",
+   "sortKey": 1070,
+   "displayDate": "1070",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "europe"
+   ],
+   "title": "The Almoravids found Marrakesh",
+   "location": "Marrakesh",
+   "summary": "A Berber reform movement builds an empire from the Sahara to the Maghreb and then crosses into al-Andalus.",
+   "context": "A Berber reform movement builds an empire from the Sahara to the Maghreb and then crosses into al-Andalus.",
+   "keyTakeaway": "The history of medieval Spain was also decided in North Africa.",
+   "relatedEventIds": [
+    "cordoba-caliphate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "marrakesh",
+    "lat": 31.63,
+    "lon": -7.99
+   }
+  },
+  {
    "id": "canossa",
    "sortKey": 1077,
    "displayDate": "1077",
@@ -5106,6 +5655,53 @@
    }
   },
   {
+   "id": "swahili-coast",
+   "sortKey": 1100,
+   "displayDate": "1100",
+   "endSortKey": 1500,
+   "displayEndDate": "1500",
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Swahili coast",
+   "location": "Kilwa",
+   "summary": "Port cities such as Kilwa and Mombasa trade with Arabia, India and China.",
+   "context": "Port cities such as Kilwa and Mombasa trade with Arabia, India and China.",
+   "keyTakeaway": "The Indian Ocean was a busy trade network long before the Europeans arrived.",
+   "relatedEventIds": [
+    "zheng-he",
+    "vasco-da-gama",
+    "great-zimbabwe"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "trade",
+    "Islam"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kilwa",
+    "lat": -8.96,
+    "lon": 39.51
+   }
+  },
+  {
    "id": "averroes",
    "sortKey": 1126,
    "displayDate": "1126",
@@ -5130,7 +5726,8 @@
     "aquinas",
     "cordoba-caliphate",
     "baghdad",
-    "avicenna"
+    "avicenna",
+    "ibn-khaldun"
    ],
    "media": {
     "imageUrl": "",
@@ -5329,6 +5926,51 @@
    }
   },
   {
+   "id": "lalibela",
+   "sortKey": 1200,
+   "displayDate": "1200",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The rock churches of Lalibela",
+   "location": "Lalibela",
+   "summary": "In the Ethiopian highlands, churches are carved downwards out of solid rock, under the name of King Lalibela.",
+   "context": "In the Ethiopian highlands, churches are carved downwards out of solid rock, under the name of King Lalibela.",
+   "keyTakeaway": "They are still places of worship and pilgrimage today.",
+   "relatedEventIds": [
+    "aksum-christian"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Christianity",
+    "art"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "lalibela",
+    "lat": 12.03,
+    "lon": 39.04
+   }
+  },
+  {
    "id": "fourth-crusade",
    "sortKey": 1204,
    "displayDate": "1204",
@@ -5508,6 +6150,52 @@
    }
   },
   {
+   "id": "mali-empire",
+   "sortKey": 1235,
+   "displayDate": "1235",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Sundiata founds the Mali Empire",
+   "location": "Niani",
+   "summary": "After the battle of Kirina, Sundiata Keita unites the Mandinka and builds the great power of West Africa.",
+   "context": "After the battle of Kirina, Sundiata Keita unites the Mandinka and builds the great power of West Africa.",
+   "keyTakeaway": "His story has been passed down for centuries by griots, keepers of oral memory.",
+   "relatedEventIds": [
+    "ghana-empire",
+    "mansa-musa",
+    "songhai-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "niani",
+    "lat": 11.38,
+    "lon": -8.38
+   }
+  },
+  {
    "id": "mongols-sack-baghdad",
    "sortKey": 1258,
    "displayDate": "1258",
@@ -5625,6 +6313,7 @@
     "columbus-1492",
     "silk-road",
     "yuan-dynasty",
+    "ibn-battuta",
     "vasco-da-gama"
    ],
    "media": {
@@ -5828,6 +6517,51 @@
    }
   },
   {
+   "id": "great-zimbabwe",
+   "sortKey": 1300,
+   "displayDate": "1300",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Great Zimbabwe",
+   "location": "Great Zimbabwe",
+   "summary": "A city with huge stone walls built without mortar controls the gold trade towards the coast.",
+   "context": "A city with huge stone walls built without mortar controls the gold trade towards the coast.",
+   "keyTakeaway": "It gave its name to the modern country.",
+   "relatedEventIds": [
+    "bantu-expansion",
+    "swahili-coast"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "greatzimbabwe",
+    "lat": -20.27,
+    "lon": 30.93
+   }
+  },
+  {
    "id": "avignon-papacy",
    "sortKey": 1309,
    "displayDate": "1309",
@@ -5869,6 +6603,52 @@
     "id": "avignon",
     "lat": 43.95,
     "lon": 4.81
+   }
+  },
+  {
+   "id": "mansa-musa",
+   "sortKey": 1324,
+   "displayDate": "1324",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Mansa Musa's pilgrimage",
+   "location": "Timbuktu",
+   "summary": "The ruler of Mali travels to Mecca with a vast caravan and spends so much gold in Cairo that its value falls for years.",
+   "context": "The ruler of Mali travels to Mecca with a vast caravan and spends so much gold in Cairo that its value falls for years.",
+   "keyTakeaway": "From then on Mali appears on European maps.",
+   "relatedEventIds": [
+    "mali-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam",
+    "trade",
+    "economy"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "timbuktu",
+    "lat": 16.77,
+    "lon": -3.01
    }
   },
   {
@@ -5914,6 +6694,53 @@
     "id": "tenochtitlan",
     "lat": 19.43,
     "lon": -99.13
+   }
+  },
+  {
+   "id": "ibn-battuta",
+   "sortKey": 1325,
+   "displayDate": "1325",
+   "endSortKey": 1354,
+   "displayEndDate": "1354",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "middle-east",
+    "asia"
+   ],
+   "title": "Ibn Battuta sets out",
+   "location": "Tangier",
+   "summary": "A young man from Tangier leaves for Mecca and ends up travelling for almost thirty years through Africa, Asia and Europe.",
+   "context": "A young man from Tangier leaves for Mecca and ends up travelling for almost thirty years through Africa, Asia and Europe.",
+   "keyTakeaway": "His account is a unique window on the world of the 14th century.",
+   "relatedEventIds": [
+    "marco-polo"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam",
+    "exploration"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tangier",
+    "lat": 35.77,
+    "lon": -5.8
    }
   },
   {
@@ -6056,6 +6883,51 @@
    }
   },
   {
+   "id": "ibn-khaldun",
+   "sortKey": 1377,
+   "displayDate": "1377",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Ibn Khaldun writes the Muqaddimah",
+   "location": "Tunis",
+   "summary": "Born in Tunis, he sets out to explain why states rise and fall by studying society, the economy and group solidarity.",
+   "context": "Born in Tunis, he sets out to explain why states rise and fall by studying society, the economy and group solidarity.",
+   "keyTakeaway": "He is seen as a forerunner of sociology and economics.",
+   "relatedEventIds": [
+    "averroes"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam",
+    "ideas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tunis",
+    "lat": 36.81,
+    "lon": 10.18
+   }
+  },
+  {
    "id": "zheng-he",
    "sortKey": 1405,
    "displayDate": "1405",
@@ -6076,6 +6948,7 @@
    "keyTakeaway": "China had the means to explore the world decades before Europe, and chose to stop.",
    "relatedEventIds": [
     "vasco-da-gama",
+    "swahili-coast",
     "ming-dynasty"
    ],
    "media": {
@@ -6328,6 +7201,52 @@
    }
   },
   {
+   "id": "songhai-empire",
+   "sortKey": 1468,
+   "displayDate": "1468",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Songhai takes Timbuktu",
+   "location": "Timbuktu",
+   "summary": "Sonni Ali conquers the city and Songhai replaces Mali as the great empire of the Niger.",
+   "context": "Sonni Ali conquers the city and Songhai replaces Mali as the great empire of the Niger. Timbuktu is a center of scholars and manuscripts.",
+   "keyTakeaway": "Thousands of those manuscripts survive to this day.",
+   "relatedEventIds": [
+    "mali-empire",
+    "songhai-falls"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Islam",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "timbuktu",
+    "lat": 16.77,
+    "lon": -3.01
+   }
+  },
+  {
    "id": "maximilian-marriage",
    "sortKey": 1477,
    "displayDate": "1477",
@@ -6370,6 +7289,52 @@
     "id": "ghent",
     "lat": 51.05,
     "lon": 3.72
+   }
+  },
+  {
+   "id": "kongo-baptism",
+   "sortKey": 1491,
+   "displayDate": "1491",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The king of Kongo is baptized",
+   "location": "Mbanza Kongo",
+   "summary": "Nzinga a Nkuwu is baptized as João I after contact with the Portuguese.",
+   "context": "Nzinga a Nkuwu is baptized as João I after contact with the Portuguese. His son Afonso I later complains that the slave trade is bleeding his kingdom.",
+   "keyTakeaway": "The relationship began as diplomacy between kingdoms and ended in plunder.",
+   "relatedEventIds": [
+    "atlantic-slave-trade",
+    "queen-nzinga"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Christianity",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "mbanzakongo",
+    "lat": -6.27,
+    "lon": 14.24
    }
   },
   {
@@ -6588,6 +7553,7 @@
    "relatedEventIds": [
     "columbus-1492",
     "marco-polo",
+    "swahili-coast",
     "zheng-he",
     "cabral-brazil"
    ],
@@ -6862,6 +7828,7 @@
    "keyTakeaway": "Much of the wealth of the Atlantic world was built on this crime.",
    "relatedEventIds": [
     "columbus-1492",
+    "kongo-baptism",
     "haitian-revolution",
     "us-civil-war",
     "brazil-abolition"
@@ -7615,6 +8582,50 @@
    }
   },
   {
+   "id": "songhai-falls",
+   "sortKey": 1591,
+   "displayDate": "1591",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Morocco defeats Songhai",
+   "location": "Tondibi",
+   "summary": "An army from Morocco armed with firearms crosses the Sahara and wins at Tondibi.",
+   "context": "An army from Morocco armed with firearms crosses the Sahara and wins at Tondibi.",
+   "keyTakeaway": "It was the end of the last great empire of the western Sahel.",
+   "relatedEventIds": [
+    "songhai-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tondibi",
+    "lat": 16.65,
+    "lon": -0.2
+   }
+  },
+  {
    "id": "tokugawa-japan",
    "sortKey": 1603,
    "displayDate": "1603",
@@ -7927,6 +8938,50 @@
    }
   },
   {
+   "id": "queen-nzinga",
+   "sortKey": 1624,
+   "displayDate": "1624",
+   "endSortKey": 1663,
+   "displayEndDate": "1663",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Queen Nzinga resists the Portuguese",
+   "location": "Angola",
+   "summary": "Ruler of Ndongo and later of Matamba, in today's Angola, she negotiates and fights for some four decades.",
+   "context": "Ruler of Ndongo and later of Matamba, in today's Angola, she negotiates and fights for some four decades.",
+   "keyTakeaway": "She is one of the great figures of African resistance.",
+   "relatedEventIds": [
+    "kongo-baptism"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "luanda",
+    "lat": -8.84,
+    "lon": 13.23
+   }
+  },
+  {
    "id": "taj-mahal",
    "sortKey": 1632,
    "displayDate": "1632",
@@ -8193,6 +9248,52 @@
     "id": "munster",
     "lat": 51.96,
     "lon": 7.63
+   }
+  },
+  {
+   "id": "cape-colony",
+   "sortKey": 1652,
+   "displayDate": "1652",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Dutch settle at the Cape",
+   "location": "Cape Town",
+   "summary": "The Dutch East India Company founds a supply station that grows into a settler colony, with slaves and wars against the local peoples.",
+   "context": "The Dutch East India Company founds a supply station that grows into a settler colony, with slaves and wars against the local peoples.",
+   "keyTakeaway": "That is where the Afrikaners and much of South Africa's later conflict come from.",
+   "relatedEventIds": [
+    "boer-war",
+    "apartheid",
+    "shaka-zulu"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "capetown",
+    "lat": -33.92,
+    "lon": 18.42
    }
   },
   {
@@ -9385,6 +10486,50 @@
    }
   },
   {
+   "id": "shaka-zulu",
+   "sortKey": 1816,
+   "displayDate": "1816",
+   "endSortKey": 1828,
+   "displayEndDate": "1828",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Shaka builds the Zulu kingdom",
+   "location": "Zululand",
+   "summary": "With a new military organization, Shaka turns a small chiefdom into the strongest state in southern Africa, in years of great upheaval.",
+   "context": "With a new military organization, Shaka turns a small chiefdom into the strongest state in southern Africa, in years of great upheaval.",
+   "keyTakeaway": "In 1879 the Zulus would defeat a British army at Isandlwana.",
+   "relatedEventIds": [
+    "cape-colony"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "zululand",
+    "lat": -28.33,
+    "lon": 31.42
+   }
+  },
+  {
    "id": "san-martin-andes",
    "sortKey": 1817,
    "displayDate": "1817",
@@ -10061,6 +11206,53 @@
    }
   },
   {
+   "id": "suez-canal",
+   "sortKey": 1869,
+   "displayDate": "1869",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "middle-east"
+   ],
+   "title": "The Suez Canal opens",
+   "location": "Suez Canal",
+   "summary": "The waterway joins the Mediterranean and the Red Sea, cutting the voyage between Europe and Asia by thousands of kilometres.",
+   "context": "The waterway joins the Mediterranean and the Red Sea, cutting the voyage between Europe and Asia by thousands of kilometres.",
+   "keyTakeaway": "Egypt ran into debt, and in 1882 Britain occupied it.",
+   "relatedEventIds": [
+    "panama-canal",
+    "suez-crisis"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Egypt",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "suez",
+    "lat": 30.59,
+    "lon": 32.27
+   }
+  },
+  {
    "id": "germany-unification",
    "sortKey": 1871,
    "displayDate": "1871",
@@ -10300,6 +11492,8 @@
    "context": "European powers set rules for claiming African territory, with no Africans at the table.",
    "keyTakeaway": "Many borders drawn in the colonial scramble still exist today.",
    "relatedEventIds": [
+    "battle-of-adwa",
+    "year-of-africa",
     "mandela-president"
    ],
    "media": {
@@ -10456,6 +11650,52 @@
    }
   },
   {
+   "id": "battle-of-adwa",
+   "sortKey": 1896,
+   "displayDate": "1896",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Ethiopia defeats Italy at Adwa",
+   "location": "Adwa",
+   "summary": "The army of Emperor Menelik II and Empress Taytu crushes the Italian invasion.",
+   "context": "The army of Emperor Menelik II and Empress Taytu crushes the Italian invasion.",
+   "keyTakeaway": "Ethiopia stayed independent in the middle of the scramble for Africa.",
+   "relatedEventIds": [
+    "berlin-conference",
+    "italy-invades-ethiopia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "colonialism",
+    "independence"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "adwa",
+    "lat": 14.17,
+    "lon": 38.9
+   }
+  },
+  {
    "id": "spanish-american-war",
    "sortKey": 1898,
    "displayDate": "1898",
@@ -10500,6 +11740,52 @@
     "id": "havana",
     "lat": 23.11,
     "lon": -82.37
+   }
+  },
+  {
+   "id": "boer-war",
+   "sortKey": 1899,
+   "displayDate": "1899",
+   "endSortKey": 1902,
+   "displayEndDate": "1902",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Boer War",
+   "location": "Pretoria",
+   "summary": "The British Empire fights the Boer republics for control of a region rich in gold.",
+   "context": "The British Empire fights the Boer republics for control of a region rich in gold. Civilians, white and black, die in concentration camps.",
+   "keyTakeaway": "The Union of South Africa that followed left the black majority without political rights.",
+   "relatedEventIds": [
+    "cape-colony",
+    "apartheid"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "colonialism",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pretoria",
+    "lat": -25.75,
+    "lon": 28.19
    }
   },
   {
@@ -10792,7 +12078,9 @@
    "summary": "The United States completes the passage between the Atlantic and the Pacific.",
    "context": "The United States completes the passage between the Atlantic and the Pacific.",
    "keyTakeaway": "It shortened world trade routes and increased US weight in the region.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "suez-canal"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -11140,6 +12428,53 @@
    }
   },
   {
+   "id": "italy-invades-ethiopia",
+   "sortKey": 1935,
+   "displayDate": "1935",
+   "endSortKey": 1941,
+   "displayEndDate": "1941",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "europe"
+   ],
+   "title": "Fascist Italy invades Ethiopia",
+   "location": "Addis Ababa",
+   "summary": "Mussolini's army conquers the country, using poison gas.",
+   "context": "Mussolini's army conquers the country, using poison gas. Haile Selassie denounces it before the League of Nations.",
+   "keyTakeaway": "The League's failure to stop it showed how weak it was before the Second World War.",
+   "relatedEventIds": [
+    "battle-of-adwa",
+    "world-war-two"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "colonialism",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "addis",
+    "lat": 9.03,
+    "lon": 38.74
+   }
+  },
+  {
    "id": "world-war-two",
    "sortKey": 1939,
    "displayDate": "1939",
@@ -11166,6 +12501,7 @@
     "israel-1948",
     "world-war-one",
     "crash-1929",
+    "italy-invades-ethiopia",
     "hiroshima",
     "united-nations",
     "india-independence",
@@ -11352,7 +12688,8 @@
    "context": "Fifty countries sign the Charter. In 1948 the Universal Declaration of Human Rights follows.",
    "keyTakeaway": "After the war, there was an attempt to set common rules among states and for people.",
    "relatedEventIds": [
-    "world-war-two"
+    "world-war-two",
+    "rwanda-genocide"
    ],
    "media": {
     "imageUrl": "",
@@ -11493,6 +12830,7 @@
     "china-1949",
     "korean-war",
     "vietnam-war",
+    "suez-crisis",
     "moon-landing",
     "chile-coup",
     "iranian-revolution",
@@ -11565,6 +12903,52 @@
     "id": "telaviv",
     "lat": 32.08,
     "lon": 34.78
+   }
+  },
+  {
+   "id": "apartheid",
+   "sortKey": 1948,
+   "displayDate": "1948",
+   "endSortKey": 1994,
+   "displayEndDate": "1994",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Apartheid begins",
+   "location": "Pretoria",
+   "summary": "The South African government turns racial segregation into a system of laws: where to live, whom to marry, what to study.",
+   "context": "The South African government turns racial segregation into a system of laws: where to live, whom to marry, what to study.",
+   "keyTakeaway": "It lasted more than four decades, against internal resistance and international pressure.",
+   "relatedEventIds": [
+    "boer-war",
+    "mandela-president",
+    "cape-colony"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "human rights"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pretoria",
+    "lat": -25.75,
+    "lon": 28.19
    }
   },
   {
@@ -11703,6 +13087,98 @@
    }
   },
   {
+   "id": "suez-crisis",
+   "sortKey": 1956,
+   "displayDate": "1956",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "middle-east"
+   ],
+   "title": "The Suez Crisis",
+   "location": "Suez Canal",
+   "summary": "Nasser nationalizes the canal; Britain, France and Israel attack, and pressure from the United States and the Soviet Union forces them to withdraw.",
+   "context": "Nasser nationalizes the canal; Britain, France and Israel attack, and pressure from the United States and the Soviet Union forces them to withdraw.",
+   "keyTakeaway": "It made clear that the old European powers no longer called the shots.",
+   "relatedEventIds": [
+    "suez-canal",
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "Egypt",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "suez",
+    "lat": 30.59,
+    "lon": 32.27
+   }
+  },
+  {
+   "id": "ghana-independence",
+   "sortKey": 1957,
+   "displayDate": "1957",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Ghana becomes independent",
+   "location": "Accra",
+   "summary": "Led by Kwame Nkrumah, it is the first colony in sub-Saharan Africa under European rule to win independence after the war.",
+   "context": "Led by Kwame Nkrumah, it is the first colony in sub-Saharan Africa under European rule to win independence after the war.",
+   "keyTakeaway": "It became the model and inspiration for the rest of the continent.",
+   "relatedEventIds": [
+    "year-of-africa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "independence",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "accra",
+    "lat": 5.6,
+    "lon": -0.19
+   }
+  },
+  {
    "id": "cuban-revolution",
    "sortKey": 1959,
    "displayDate": "1959",
@@ -11745,6 +13221,54 @@
     "id": "havana",
     "lat": 23.11,
     "lon": -82.37
+   }
+  },
+  {
+   "id": "year-of-africa",
+   "sortKey": 1960,
+   "displayDate": "1960",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The Year of Africa",
+   "location": "Kinshasa",
+   "summary": "Seventeen countries become independent, among them Nigeria, Senegal and the Congo, which soon falls into a grave crisis.",
+   "context": "Seventeen countries become independent, among them Nigeria, Senegal and the Congo, which soon falls into a grave crisis.",
+   "keyTakeaway": "The new states inherited borders drawn by Europeans.",
+   "relatedEventIds": [
+    "ghana-independence",
+    "berlin-conference",
+    "algeria-independence",
+    "african-union"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "independence",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "leopoldville",
+    "lat": -4.32,
+    "lon": 15.31
    }
   },
   {
@@ -11836,6 +13360,52 @@
     "id": "havana",
     "lat": 23.11,
     "lon": -82.37
+   }
+  },
+  {
+   "id": "algeria-independence",
+   "sortKey": 1962,
+   "displayDate": "1962",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "Algeria wins independence",
+   "location": "Algiers",
+   "summary": "After almost eight years of a very bloody war against France, Algeria becomes a sovereign state.",
+   "context": "After almost eight years of a very bloody war against France, Algeria becomes a sovereign state.",
+   "keyTakeaway": "The war brought down a French republic and still weighs on both countries.",
+   "relatedEventIds": [
+    "year-of-africa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "independence",
+    "colonialism",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "algiers",
+    "lat": 36.75,
+    "lon": 3.06
    }
   },
   {
@@ -12129,7 +13699,8 @@
    "context": "The Shah is overthrown and an Islamic Republic led by Khomeini is established.",
    "keyTakeaway": "It changed the balance of the Middle East.",
    "relatedEventIds": [
-    "cold-war"
+    "cold-war",
+    "arab-spring"
    ],
    "media": {
     "imageUrl": "",
@@ -12398,7 +13969,8 @@
    "context": "After 27 years in prison he wins the first election in which the whole population can vote. Apartheid ends.",
    "keyTakeaway": "A negotiated transition replaced a system of legal racial segregation.",
    "relatedEventIds": [
-    "berlin-conference"
+    "berlin-conference",
+    "apartheid"
    ],
    "media": {
     "imageUrl": "",
@@ -12420,6 +13992,50 @@
     "id": "pretoria",
     "lat": -25.75,
     "lon": 28.19
+   }
+  },
+  {
+   "id": "rwanda-genocide",
+   "sortKey": 1994,
+   "displayDate": "1994",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The genocide in Rwanda",
+   "location": "Kigali",
+   "summary": "In about a hundred days, Hutu extremists murder hundreds of thousands of people, mostly Tutsi.",
+   "context": "In about a hundred days, Hutu extremists murder hundreds of thousands of people, mostly Tutsi. The world does not intervene in time.",
+   "keyTakeaway": "It led to international trials and a debate on the duty to protect civilians.",
+   "relatedEventIds": [
+    "united-nations"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "human rights"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kigali",
+    "lat": -1.95,
+    "lon": 30.06
    }
   },
   {
@@ -12510,6 +14126,50 @@
    }
   },
   {
+   "id": "african-union",
+   "sortKey": 2002,
+   "displayDate": "2002",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa"
+   ],
+   "title": "The African Union is born",
+   "location": "Durban",
+   "summary": "It replaces the Organization of African Unity of 1963 and brings together the states of the continent.",
+   "context": "It replaces the Organization of African Unity of 1963 and brings together the states of the continent.",
+   "keyTakeaway": "It seeks economic integration and an African voice of its own on conflicts.",
+   "relatedEventIds": [
+    "year-of-africa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "diplomacy"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "durban",
+    "lat": -29.86,
+    "lon": 31.02
+   }
+  },
+  {
    "id": "financial-crisis-2008",
    "sortKey": 2008,
    "displayDate": "2008",
@@ -12592,6 +14252,51 @@
     "id": "berlin",
     "lat": 52.52,
     "lon": 13.4
+   }
+  },
+  {
+   "id": "arab-spring",
+   "sortKey": 2010,
+   "displayDate": "2010",
+   "endSortKey": 2012,
+   "displayEndDate": "2012",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "regionIds": [
+    "africa",
+    "middle-east"
+   ],
+   "title": "The Arab Spring",
+   "location": "Tunis",
+   "summary": "Protests that begin in Tunisia spread to Egypt, Libya, Syria and Yemen and bring down several governments.",
+   "context": "Protests that begin in Tunisia spread to Egypt, Libya, Syria and Yemen and bring down several governments.",
+   "keyTakeaway": "The outcomes were very different: from fragile reforms to long civil wars.",
+   "relatedEventIds": [
+    "iranian-revolution"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Africa",
+    "revolution"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tunis",
+    "lat": 36.81,
+    "lon": 10.18
    }
   },
   {

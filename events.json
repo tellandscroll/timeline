@@ -137,6 +137,72 @@
       "place": "chavin"
     },
     {
+      "id": "nok-culture",
+      "year": -900,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Nok culture",
+        "es": "La cultura Nok"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In what is now Nigeria, farming communities model striking terracotta figures and later work iron.",
+        "es": "En la actual Nigeria, comunidades agrícolas modelan llamativas figuras de terracota y más tarde trabajan el hierro."
+      },
+      "connections": [
+        "bantu-expansion"
+      ],
+      "place": "nok"
+    },
+    {
+      "id": "carthage-founded",
+      "year": -814,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Carthage is founded",
+        "es": "Fundación de Cartago"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Phoenicians from Tyre settle on the coast of today's Tunisia. The date is the traditional one; the oldest remains found are somewhat later.",
+        "es": "Fenicios de Tiro se instalan en la costa del actual Túnez. La fecha es la tradicional; los restos más antiguos hallados son algo posteriores."
+      },
+      "connections": [
+        "punic-wars"
+      ],
+      "place": "carthage"
+    },
+    {
+      "id": "kush-rules-egypt",
+      "year": -744,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The kings of Kush rule Egypt",
+        "es": "Los reyes de Kush gobiernan Egipto"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "From Nubia, in today's Sudan, Piye and his successors conquer Egypt and reign as pharaohs of the Twenty-fifth Dynasty.",
+        "es": "Desde Nubia, en el actual Sudán, Pianjy y sus sucesores conquistan Egipto y reinan como faraones de la dinastía XXV."
+      },
+      "connections": [
+        "meroe"
+      ],
+      "place": "napata"
+    },
+    {
       "id": "babylonian-exile",
       "year": -586,
       "approx": false,
@@ -361,6 +427,28 @@
       },
       "connections": [],
       "place": "sarnath"
+    },
+    {
+      "id": "bantu-expansion",
+      "year": -500,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Bantu migrations",
+        "es": "Las migraciones bantúes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Over many centuries, speakers of Bantu languages spread from west-central Africa to the east and the south, with farming and, in time, iron.",
+        "es": "A lo largo de muchos siglos, pueblos de lenguas bantúes se expanden desde el centro-oeste de África hacia el este y el sur, con la agricultura y, con el tiempo, el hierro."
+      },
+      "connections": [
+        "great-zimbabwe"
+      ],
+      "place": "bantuland"
     },
     {
       "id": "peloponnesian-war",
@@ -754,6 +842,28 @@
       "place": "athens"
     },
     {
+      "id": "meroe",
+      "year": -270,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Meroë, capital of Kush",
+        "es": "Meroe, capital de Kush"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Kingdom of Kush flourishes around Meroë: iron working, its own script and hundreds of steep pyramids.",
+        "es": "El reino de Kush florece en torno a Meroe: trabajo del hierro, escritura propia y cientos de pirámides de lados empinados."
+      },
+      "connections": [
+        "aksum-christian"
+      ],
+      "place": "meroe"
+    },
+    {
       "id": "ashoka",
       "year": -268,
       "approx": true,
@@ -775,6 +885,28 @@
         "alexander-india"
       ],
       "place": "pataliputra"
+    },
+    {
+      "id": "punic-wars",
+      "year": -264,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Punic Wars",
+        "es": "Las guerras púnicas"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Rome and Carthage fight three wars for the western Mediterranean. Hannibal crosses the Alps into Italy, but in 146 BC Carthage is destroyed.",
+        "es": "Roma y Cartago libran tres guerras por el Mediterráneo occidental. Aníbal cruza los Alpes hasta Italia, pero en 146 a. C. Cartago es destruida."
+      },
+      "connections": [
+        "carthage-founded"
+      ],
+      "place": "carthage"
     },
     {
       "id": "septuagint",
@@ -887,6 +1019,29 @@
         "pax-romana"
       ],
       "place": "rome"
+    },
+    {
+      "id": "cleopatra",
+      "year": -30,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Cleopatra dies: Egypt becomes Roman",
+        "es": "Muere Cleopatra: Egipto pasa a Roma"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the defeat at Actium, Mark Antony and Cleopatra take their own lives and Octavian annexes Egypt.",
+        "es": "Tras la derrota de Accio, Marco Antonio y Cleopatra se quitan la vida y Octavio anexa Egipto."
+      },
+      "connections": [
+        "alexandria-founded",
+        "pax-romana"
+      ],
+      "place": "alexandria"
     },
     {
       "id": "pax-romana",
@@ -1528,6 +1683,29 @@
       "place": "constantinople"
     },
     {
+      "id": "aksum-christian",
+      "year": 330,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Aksum adopts Christianity",
+        "es": "Aksum adopta el cristianismo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "King Ezana of Aksum, a trading power on the Red Sea that mints its own coins, becomes a Christian.",
+        "es": "El rey Ezana de Aksum, una potencia comercial del mar Rojo que acuña su propia moneda, se hace cristiano."
+      },
+      "connections": [
+        "meroe",
+        "lalibela"
+      ],
+      "place": "aksum"
+    },
+    {
       "id": "theodosius-christianity",
       "year": 380,
       "approx": false,
@@ -1819,6 +1997,29 @@
         "hijra"
       ],
       "place": "mecca"
+    },
+    {
+      "id": "hijra-to-abyssinia",
+      "year": 615,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first Muslims take refuge in Aksum",
+        "es": "Los primeros musulmanes se refugian en Aksum"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Persecuted in Mecca, a group of Muhammad's followers crosses the Red Sea and, according to Islamic tradition, the Christian king protects them.",
+        "es": "Perseguidos en La Meca, un grupo de seguidores de Mahoma cruza el mar Rojo y, según la tradición islámica, el rey cristiano los protege."
+      },
+      "connections": [
+        "first-revelation",
+        "hijra"
+      ],
+      "place": "aksum"
     },
     {
       "id": "tang-dynasty",
@@ -2163,6 +2364,28 @@
       "place": "rome"
     },
     {
+      "id": "ghana-empire",
+      "year": 800,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Ghana Empire",
+        "es": "El Imperio de Ghana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the western Sahel, a kingdom grows rich by taxing the trade of gold and salt that crosses the Sahara.",
+        "es": "En el Sahel occidental, un reino se enriquece cobrando sobre el comercio de oro y sal que cruza el Sahara."
+      },
+      "connections": [
+        "mali-empire"
+      ],
+      "place": "koumbi"
+    },
+    {
       "id": "al-khwarizmi",
       "year": 820,
       "approx": true,
@@ -2303,6 +2526,28 @@
       "place": "rome"
     },
     {
+      "id": "cairo-founded",
+      "year": 969,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Fatimids found Cairo",
+        "es": "Los fatimíes fundan El Cairo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Shiite dynasty that arose in North Africa conquers Egypt, builds a new capital and soon after opens the al-Azhar mosque.",
+        "es": "Una dinastía chiita surgida en el norte de África conquista Egipto, levanta una nueva capital y poco después inaugura la mezquita de al-Azhar."
+      },
+      "connections": [
+        "abbasid-revolution"
+      ],
+      "place": "cairo"
+    },
+    {
       "id": "baptism-of-rus",
       "year": 988,
       "approx": false,
@@ -2435,6 +2680,28 @@
       "place": "hastings"
     },
     {
+      "id": "almoravids",
+      "year": 1070,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Almoravids found Marrakesh",
+        "es": "Los almorávides fundan Marrakech"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Berber reform movement builds an empire from the Sahara to the Maghreb and then crosses into al-Andalus.",
+        "es": "Un movimiento reformista bereber forma un imperio desde el Sahara hasta el Magreb y después cruza a al-Ándalus."
+      },
+      "connections": [
+        "cordoba-caliphate"
+      ],
+      "place": "marrakesh"
+    },
+    {
       "id": "canossa",
       "year": 1077,
       "approx": false,
@@ -2554,6 +2821,29 @@
       "place": "jerusalem"
     },
     {
+      "id": "swahili-coast",
+      "year": 1100,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Swahili coast",
+        "es": "La costa suajili"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Port cities such as Kilwa and Mombasa trade with Arabia, India and China.",
+        "es": "Ciudades portuarias como Kilwa y Mombasa comercian con Arabia, India y China."
+      },
+      "connections": [
+        "zheng-he",
+        "vasco-da-gama"
+      ],
+      "place": "kilwa"
+    },
+    {
       "id": "averroes",
       "year": 1126,
       "approx": false,
@@ -2669,6 +2959,28 @@
       "place": "jerusalem"
     },
     {
+      "id": "lalibela",
+      "year": 1200,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The rock churches of Lalibela",
+        "es": "Las iglesias excavadas de Lalibela"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In the Ethiopian highlands, churches are carved downwards out of solid rock, under the name of King Lalibela.",
+        "es": "En las montañas de Etiopía se excavan iglesias hacia abajo en la roca maciza, asociadas al rey Lalibela."
+      },
+      "connections": [
+        "aksum-christian"
+      ],
+      "place": "lalibela"
+    },
+    {
       "id": "fourth-crusade",
       "year": 1204,
       "approx": false,
@@ -2755,6 +3067,29 @@
       },
       "connections": [],
       "place": "runnymede"
+    },
+    {
+      "id": "mali-empire",
+      "year": 1235,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Sundiata founds the Mali Empire",
+        "es": "Sundiata funda el Imperio de Malí"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the battle of Kirina, Sundiata Keita unites the Mandinka and builds the great power of West Africa.",
+        "es": "Tras la batalla de Kirina, Sundiata Keita une a los mandingas y construye la gran potencia de África occidental."
+      },
+      "connections": [
+        "ghana-empire",
+        "mansa-musa"
+      ],
+      "place": "niani"
     },
     {
       "id": "mongols-sack-baghdad",
@@ -2918,6 +3253,29 @@
       "folder": ""
     },
     {
+      "id": "great-zimbabwe",
+      "year": 1300,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Great Zimbabwe",
+        "es": "El Gran Zimbabue"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A city with huge stone walls built without mortar controls the gold trade towards the coast.",
+        "es": "Una ciudad con enormes muros de piedra levantados sin argamasa controla el comercio de oro hacia la costa."
+      },
+      "connections": [
+        "bantu-expansion",
+        "swahili-coast"
+      ],
+      "place": "greatzimbabwe"
+    },
+    {
       "id": "avignon-papacy",
       "year": 1309,
       "approx": false,
@@ -2940,6 +3298,28 @@
       "place": "avignon"
     },
     {
+      "id": "mansa-musa",
+      "year": 1324,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Mansa Musa's pilgrimage",
+        "es": "La peregrinación de Mansa Musa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The ruler of Mali travels to Mecca with a vast caravan and spends so much gold in Cairo that its value falls for years.",
+        "es": "El soberano de Malí viaja a La Meca con una enorme caravana y reparte tanto oro en El Cairo que su valor cae durante años."
+      },
+      "connections": [
+        "mali-empire"
+      ],
+      "place": "timbuktu"
+    },
+    {
       "id": "mexica-tenochtitlan",
       "year": 1325,
       "approx": false,
@@ -2960,6 +3340,28 @@
         "fall-of-tenochtitlan"
       ],
       "place": "tenochtitlan"
+    },
+    {
+      "id": "ibn-battuta",
+      "year": 1325,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Ibn Battuta sets out",
+        "es": "Ibn Battuta empieza sus viajes"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A young man from Tangier leaves for Mecca and ends up travelling for almost thirty years through Africa, Asia and Europe.",
+        "es": "Un joven de Tánger parte hacia La Meca y termina viajando casi treinta años por África, Asia y Europa."
+      },
+      "connections": [
+        "marco-polo"
+      ],
+      "place": "tangier"
     },
     {
       "id": "hundred-years-war",
@@ -3028,6 +3430,28 @@
         "qing-dynasty"
       ],
       "place": "nanjing"
+    },
+    {
+      "id": "ibn-khaldun",
+      "year": 1377,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Ibn Khaldun writes the Muqaddimah",
+        "es": "Ibn Jaldún escribe la Muqaddima"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Born in Tunis, he sets out to explain why states rise and fall by studying society, the economy and group solidarity.",
+        "es": "Nacido en Túnez, busca explicar por qué los Estados surgen y caen estudiando la sociedad, la economía y la cohesión del grupo."
+      },
+      "connections": [
+        "averroes"
+      ],
+      "place": "tunis"
     },
     {
       "id": "zheng-he",
@@ -3160,6 +3584,29 @@
       "place": "constantinople"
     },
     {
+      "id": "songhai-empire",
+      "year": 1468,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Songhai takes Timbuktu",
+        "es": "Songhai toma Tombuctú"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Sonni Ali conquers the city and Songhai replaces Mali as the great empire of the Niger. Timbuktu is a center of scholars and manuscripts.",
+        "es": "Sonni Alí conquista la ciudad y Songhai reemplaza a Malí como gran imperio del Níger. Tombuctú es un centro de sabios y manuscritos."
+      },
+      "connections": [
+        "mali-empire",
+        "songhai-falls"
+      ],
+      "place": "timbuktu"
+    },
+    {
       "id": "maximilian-marriage",
       "year": 1477,
       "approx": false,
@@ -3180,6 +3627,29 @@
         "charles-v"
       ],
       "place": "ghent"
+    },
+    {
+      "id": "kongo-baptism",
+      "year": 1491,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The king of Kongo is baptized",
+        "es": "El rey del Congo se bautiza"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Nzinga a Nkuwu is baptized as João I after contact with the Portuguese. His son Afonso I later complains that the slave trade is bleeding his kingdom.",
+        "es": "Nzinga a Nkuwu se bautiza como João I tras el contacto con los portugueses. Su hijo Afonso I se quejará de que la trata desangra el reino."
+      },
+      "connections": [
+        "atlantic-slave-trade",
+        "queen-nzinga"
+      ],
+      "place": "mbanzakongo"
     },
     {
       "id": "expulsion-1492",
@@ -3801,6 +4271,28 @@
       "place": "plymouth"
     },
     {
+      "id": "songhai-falls",
+      "year": 1591,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Morocco defeats Songhai",
+        "es": "Marruecos derrota a Songhai"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "An army from Morocco armed with firearms crosses the Sahara and wins at Tondibi.",
+        "es": "Un ejército marroquí con armas de fuego cruza el Sahara y vence en Tondibi."
+      },
+      "connections": [
+        "songhai-empire"
+      ],
+      "place": "tondibi"
+    },
+    {
       "id": "tokugawa-japan",
       "year": 1603,
       "approx": false,
@@ -3954,6 +4446,28 @@
       "place": "plymouthma"
     },
     {
+      "id": "queen-nzinga",
+      "year": 1624,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Queen Nzinga resists the Portuguese",
+        "es": "La reina Nzinga resiste a los portugueses"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Ruler of Ndongo and later of Matamba, in today's Angola, she negotiates and fights for some four decades.",
+        "es": "Soberana de Ndongo y luego de Matamba, en la actual Angola, negocia y combate durante unas cuatro décadas."
+      },
+      "connections": [
+        "kongo-baptism"
+      ],
+      "place": "luanda"
+    },
+    {
       "id": "taj-mahal",
       "year": 1632,
       "approx": false,
@@ -4088,6 +4602,29 @@
         "luther-reformation"
       ],
       "place": "munster"
+    },
+    {
+      "id": "cape-colony",
+      "year": 1652,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Dutch settle at the Cape",
+        "es": "Los holandeses se instalan en el Cabo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Dutch East India Company founds a supply station that grows into a settler colony, with slaves and wars against the local peoples.",
+        "es": "La Compañía Holandesa de las Indias Orientales funda una escala de abastecimiento que se convierte en colonia de colonos, con esclavos y guerras contra los pueblos locales."
+      },
+      "connections": [
+        "boer-war",
+        "apartheid"
+      ],
+      "place": "capetown"
     },
     {
       "id": "spinoza",
@@ -4677,6 +5214,28 @@
       "place": "tucuman"
     },
     {
+      "id": "shaka-zulu",
+      "year": 1816,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Shaka builds the Zulu kingdom",
+        "es": "Shaka forma el reino zulú"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "With a new military organization, Shaka turns a small chiefdom into the strongest state in southern Africa, in years of great upheaval.",
+        "es": "Con una nueva organización militar, Shaka convierte una pequeña jefatura en el Estado más fuerte del sur de África, en años de gran convulsión."
+      },
+      "connections": [
+        "cape-colony"
+      ],
+      "place": "zululand"
+    },
+    {
       "id": "san-martin-andes",
       "year": 1817,
       "approx": false,
@@ -5012,6 +5571,29 @@
       "place": "tokyo"
     },
     {
+      "id": "suez-canal",
+      "year": 1869,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Suez Canal opens",
+        "es": "Se inaugura el canal de Suez"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The waterway joins the Mediterranean and the Red Sea, cutting the voyage between Europe and Asia by thousands of kilometres.",
+        "es": "La vía une el Mediterráneo con el mar Rojo y acorta en miles de kilómetros el viaje entre Europa y Asia."
+      },
+      "connections": [
+        "panama-canal",
+        "suez-crisis"
+      ],
+      "place": "suez"
+    },
+    {
       "id": "germany-unification",
       "year": 1871,
       "approx": false,
@@ -5211,6 +5793,29 @@
       "folder": ""
     },
     {
+      "id": "battle-of-adwa",
+      "year": 1896,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Ethiopia defeats Italy at Adwa",
+        "es": "Etiopía derrota a Italia en Adua"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The army of Emperor Menelik II and Empress Taytu crushes the Italian invasion.",
+        "es": "El ejército del emperador Menelik II y la emperatriz Taytu aplasta la invasión italiana."
+      },
+      "connections": [
+        "berlin-conference",
+        "italy-invades-ethiopia"
+      ],
+      "place": "adwa"
+    },
+    {
       "id": "spanish-american-war",
       "year": 1898,
       "approx": false,
@@ -5231,6 +5836,29 @@
         "monroe-doctrine"
       ],
       "place": "havana"
+    },
+    {
+      "id": "boer-war",
+      "year": 1899,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Boer War",
+        "es": "La guerra de los bóers"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The British Empire fights the Boer republics for control of a region rich in gold. Civilians, white and black, die in concentration camps.",
+        "es": "El Imperio británico combate a las repúblicas bóers por el control de una región rica en oro. Mueren civiles, blancos y negros, en campos de concentración."
+      },
+      "connections": [
+        "cape-colony",
+        "apartheid"
+      ],
+      "place": "pretoria"
     },
     {
       "id": "wright-brothers",
@@ -5548,6 +6176,29 @@
       "place": "washington"
     },
     {
+      "id": "italy-invades-ethiopia",
+      "year": 1935,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Fascist Italy invades Ethiopia",
+        "es": "La Italia fascista invade Etiopía"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Mussolini's army conquers the country, using poison gas. Haile Selassie denounces it before the League of Nations.",
+        "es": "El ejército de Mussolini conquista el país usando gas venenoso. Haile Selassie lo denuncia ante la Sociedad de Naciones."
+      },
+      "connections": [
+        "battle-of-adwa",
+        "world-war-two"
+      ],
+      "place": "addis"
+    },
+    {
       "id": "world-war-two",
       "year": 1939,
       "approx": false,
@@ -5762,6 +6413,29 @@
       "folder": ""
     },
     {
+      "id": "apartheid",
+      "year": 1948,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Apartheid begins",
+        "es": "Comienza el apartheid"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The South African government turns racial segregation into a system of laws: where to live, whom to marry, what to study.",
+        "es": "El gobierno sudafricano convierte la segregación racial en un sistema de leyes: dónde vivir, con quién casarse, qué estudiar."
+      },
+      "connections": [
+        "boer-war",
+        "mandela-president"
+      ],
+      "place": "pretoria"
+    },
+    {
       "id": "china-1949",
       "year": 1949,
       "approx": false,
@@ -5829,6 +6503,51 @@
       "place": "saigon"
     },
     {
+      "id": "suez-crisis",
+      "year": 1956,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Suez Crisis",
+        "es": "La crisis de Suez"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Nasser nationalizes the canal; Britain, France and Israel attack, and pressure from the United States and the Soviet Union forces them to withdraw.",
+        "es": "Nasser nacionaliza el canal; Gran Bretaña, Francia e Israel atacan y la presión de Estados Unidos y la Unión Soviética los obliga a retirarse."
+      },
+      "connections": [
+        "suez-canal",
+        "cold-war"
+      ],
+      "place": "suez"
+    },
+    {
+      "id": "ghana-independence",
+      "year": 1957,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Ghana becomes independent",
+        "es": "Independencia de Ghana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Led by Kwame Nkrumah, it is the first colony in sub-Saharan Africa under European rule to win independence after the war.",
+        "es": "Encabezada por Kwame Nkrumah, es la primera colonia del África subsahariana que logra la independencia en la posguerra."
+      },
+      "connections": [
+        "year-of-africa"
+      ],
+      "place": "accra"
+    },
+    {
       "id": "cuban-revolution",
       "year": 1959,
       "approx": false,
@@ -5849,6 +6568,29 @@
         "cuban-missile-crisis"
       ],
       "place": "havana"
+    },
+    {
+      "id": "year-of-africa",
+      "year": 1960,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Year of Africa",
+        "es": "El año de África"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Seventeen countries become independent, among them Nigeria, Senegal and the Congo, which soon falls into a grave crisis.",
+        "es": "Diecisiete países se independizan, entre ellos Nigeria, Senegal y el Congo, que enseguida cae en una grave crisis."
+      },
+      "connections": [
+        "ghana-independence",
+        "berlin-conference"
+      ],
+      "place": "leopoldville"
     },
     {
       "id": "arendt-eichmann",
@@ -5893,6 +6635,28 @@
         "hiroshima"
       ],
       "place": "havana"
+    },
+    {
+      "id": "algeria-independence",
+      "year": 1962,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Algeria wins independence",
+        "es": "Independencia de Argelia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After almost eight years of a very bloody war against France, Algeria becomes a sovereign state.",
+        "es": "Tras casi ocho años de una guerra muy sangrienta contra Francia, Argelia se convierte en un Estado soberano."
+      },
+      "connections": [
+        "year-of-africa"
+      ],
+      "place": "algiers"
     },
     {
       "id": "civil-rights-march",
@@ -6185,6 +6949,28 @@
       "place": "pretoria"
     },
     {
+      "id": "rwanda-genocide",
+      "year": 1994,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The genocide in Rwanda",
+        "es": "El genocidio de Ruanda"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "In about a hundred days, Hutu extremists murder hundreds of thousands of people, mostly Tutsi. The world does not intervene in time.",
+        "es": "En unos cien días, extremistas hutus asesinan a cientos de miles de personas, en su mayoría tutsis. El mundo no interviene a tiempo."
+      },
+      "connections": [
+        "united-nations"
+      ],
+      "place": "kigali"
+    },
+    {
       "id": "september-11",
       "year": 2001,
       "approx": false,
@@ -6227,6 +7013,28 @@
       "place": "buenosaires"
     },
     {
+      "id": "african-union",
+      "year": 2002,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The African Union is born",
+        "es": "Nace la Unión Africana"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "It replaces the Organization of African Unity of 1963 and brings together the states of the continent.",
+        "es": "Reemplaza a la Organización para la Unidad Africana de 1963 y reúne a los Estados del continente."
+      },
+      "connections": [
+        "year-of-africa"
+      ],
+      "place": "durban"
+    },
+    {
       "id": "financial-crisis-2008",
       "year": 2008,
       "approx": false,
@@ -6267,6 +7075,28 @@
       },
       "connections": [],
       "place": "berlin"
+    },
+    {
+      "id": "arab-spring",
+      "year": 2010,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Arab Spring",
+        "es": "La Primavera Árabe"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Protests that begin in Tunisia spread to Egypt, Libya, Syria and Yemen and bring down several governments.",
+        "es": "Protestas que empiezan en Túnez se extienden a Egipto, Libia, Siria y Yemen y derriban varios gobiernos."
+      },
+      "connections": [
+        "iranian-revolution"
+      ],
+      "place": "tunis"
     },
     {
       "id": "jewish-world-today",
@@ -7636,6 +8466,238 @@
       "name": {
         "en": "Falkland / Malvinas Islands",
         "es": "Islas Malvinas"
+      }
+    },
+    "napata": {
+      "lat": 18.54,
+      "lon": 31.83,
+      "name": {
+        "en": "Napata",
+        "es": "Napata"
+      }
+    },
+    "carthage": {
+      "lat": 36.85,
+      "lon": 10.32,
+      "name": {
+        "en": "Carthage",
+        "es": "Cartago"
+      }
+    },
+    "nok": {
+      "lat": 9.5,
+      "lon": 8.02,
+      "name": {
+        "en": "Nok",
+        "es": "Nok"
+      }
+    },
+    "bantuland": {
+      "lat": 5.96,
+      "lon": 10.15,
+      "name": {
+        "en": "Nigeria–Cameroon highlands",
+        "es": "Tierras altas entre Nigeria y Camerún"
+      }
+    },
+    "meroe": {
+      "lat": 16.94,
+      "lon": 33.75,
+      "name": {
+        "en": "Meroë",
+        "es": "Meroe"
+      }
+    },
+    "aksum": {
+      "lat": 14.13,
+      "lon": 38.72,
+      "name": {
+        "en": "Aksum",
+        "es": "Aksum"
+      }
+    },
+    "koumbi": {
+      "lat": 15.77,
+      "lon": -7.97,
+      "name": {
+        "en": "Koumbi Saleh",
+        "es": "Koumbi Saleh"
+      }
+    },
+    "cairo": {
+      "lat": 30.04,
+      "lon": 31.24,
+      "name": {
+        "en": "Cairo",
+        "es": "El Cairo"
+      }
+    },
+    "marrakesh": {
+      "lat": 31.63,
+      "lon": -7.99,
+      "name": {
+        "en": "Marrakesh",
+        "es": "Marrakech"
+      }
+    },
+    "kilwa": {
+      "lat": -8.96,
+      "lon": 39.51,
+      "name": {
+        "en": "Kilwa",
+        "es": "Kilwa"
+      }
+    },
+    "lalibela": {
+      "lat": 12.03,
+      "lon": 39.04,
+      "name": {
+        "en": "Lalibela",
+        "es": "Lalibela"
+      }
+    },
+    "niani": {
+      "lat": 11.38,
+      "lon": -8.38,
+      "name": {
+        "en": "Niani",
+        "es": "Niani"
+      }
+    },
+    "greatzimbabwe": {
+      "lat": -20.27,
+      "lon": 30.93,
+      "name": {
+        "en": "Great Zimbabwe",
+        "es": "Gran Zimbabue"
+      }
+    },
+    "tangier": {
+      "lat": 35.77,
+      "lon": -5.8,
+      "name": {
+        "en": "Tangier",
+        "es": "Tánger"
+      }
+    },
+    "tunis": {
+      "lat": 36.81,
+      "lon": 10.18,
+      "name": {
+        "en": "Tunis",
+        "es": "Túnez"
+      }
+    },
+    "timbuktu": {
+      "lat": 16.77,
+      "lon": -3.01,
+      "name": {
+        "en": "Timbuktu",
+        "es": "Tombuctú"
+      }
+    },
+    "mbanzakongo": {
+      "lat": -6.27,
+      "lon": 14.24,
+      "name": {
+        "en": "Mbanza Kongo",
+        "es": "Mbanza Kongo"
+      }
+    },
+    "tondibi": {
+      "lat": 16.65,
+      "lon": -0.2,
+      "name": {
+        "en": "Tondibi",
+        "es": "Tondibi"
+      }
+    },
+    "luanda": {
+      "lat": -8.84,
+      "lon": 13.23,
+      "name": {
+        "en": "Angola",
+        "es": "Angola"
+      }
+    },
+    "capetown": {
+      "lat": -33.92,
+      "lon": 18.42,
+      "name": {
+        "en": "Cape Town",
+        "es": "Ciudad del Cabo"
+      }
+    },
+    "zululand": {
+      "lat": -28.33,
+      "lon": 31.42,
+      "name": {
+        "en": "Zululand",
+        "es": "Zululandia"
+      }
+    },
+    "suez": {
+      "lat": 30.59,
+      "lon": 32.27,
+      "name": {
+        "en": "Suez Canal",
+        "es": "Canal de Suez"
+      }
+    },
+    "adwa": {
+      "lat": 14.17,
+      "lon": 38.9,
+      "name": {
+        "en": "Adwa",
+        "es": "Adua"
+      }
+    },
+    "addis": {
+      "lat": 9.03,
+      "lon": 38.74,
+      "name": {
+        "en": "Addis Ababa",
+        "es": "Adís Abeba"
+      }
+    },
+    "accra": {
+      "lat": 5.6,
+      "lon": -0.19,
+      "name": {
+        "en": "Accra",
+        "es": "Acra"
+      }
+    },
+    "leopoldville": {
+      "lat": -4.32,
+      "lon": 15.31,
+      "name": {
+        "en": "Kinshasa",
+        "es": "Kinsasa"
+      }
+    },
+    "algiers": {
+      "lat": 36.75,
+      "lon": 3.06,
+      "name": {
+        "en": "Algiers",
+        "es": "Argel"
+      }
+    },
+    "kigali": {
+      "lat": -1.95,
+      "lon": 30.06,
+      "name": {
+        "en": "Kigali",
+        "es": "Kigali"
+      }
+    },
+    "durban": {
+      "lat": -29.86,
+      "lon": 31.02,
+      "name": {
+        "en": "Durban",
+        "es": "Durban"
       }
     }
   }
