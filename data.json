@@ -120,6 +120,47 @@
    }
   },
   {
+   "id": "shang-oracle-bones",
+   "sortKey": -1200,
+   "displayDate": "1200 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "antiquity",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The first Chinese writing: oracle bones",
+   "location": "Anyang",
+   "summary": "The Shang kings consult their ancestors by writing questions on bones and turtle shells.",
+   "context": "The Shang kings consult their ancestors by writing questions on bones and turtle shells.",
+   "keyTakeaway": "Those signs are the oldest direct ancestors of today's Chinese characters.",
+   "relatedEventIds": [
+    "confucius"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "writing"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "anyang",
+    "lat": 36.12,
+    "lon": 114.33
+   }
+  },
+  {
    "id": "philistines",
    "sortKey": -1175,
    "displayDate": "1175 BCE",
@@ -260,7 +301,8 @@
    "context": "In a divided China, Confucius teaches that order depends on virtue, ritual and mutual duties.",
    "keyTakeaway": "His ideas shaped government and family life in East Asia for more than two thousand years.",
    "relatedEventIds": [
-    "qin-unifies-china"
+    "qin-unifies-china",
+    "shang-oracle-bones"
    ],
    "media": {
     "imageUrl": "",
@@ -542,7 +584,9 @@
    "summary": "In northern India, Siddhartha Gautama teaches a way out of suffering.",
    "context": "In northern India, Siddhartha Gautama teaches a way out of suffering. Historians debate the exact dates of his life.",
    "keyTakeaway": "Around the same centuries, Greece, India and China were asking how a person should live.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "ashoka"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -1095,7 +1139,8 @@
    "context": "He defeats King Porus at the Hydaspes River. Soon afterwards his exhausted army refuses to go further east.",
    "keyTakeaway": "The conquest stopped where his soldiers said enough.",
    "relatedEventIds": [
-    "alexander-dies"
+    "alexander-dies",
+    "ashoka"
    ],
    "media": {
     "imageUrl": "",
@@ -1294,6 +1339,48 @@
    }
   },
   {
+   "id": "ashoka",
+   "sortKey": -268,
+   "displayDate": "268 BCE",
+   "endSortKey": -232,
+   "displayEndDate": "232 BCE",
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Ashoka and the Maurya Empire",
+   "location": "Pataliputra (Patna)",
+   "summary": "After a bloody conquest, the emperor embraces Buddhist principles and has his edicts carved across India.",
+   "context": "After a bloody conquest, the emperor embraces Buddhist principles and has his edicts carved across India.",
+   "keyTakeaway": "His support helped Buddhism spread beyond India.",
+   "relatedEventIds": [
+    "buddha",
+    "alexander-india"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "Buddhism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pataliputra",
+    "lat": 25.61,
+    "lon": 85.14
+   }
+  },
+  {
    "id": "septuagint",
    "sortKey": -250,
    "displayDate": "250 BCE",
@@ -1351,6 +1438,7 @@
    "keyTakeaway": "While Rome fought for the Mediterranean, another empire was taking shape at the other end of Asia.",
    "relatedEventIds": [
     "confucius",
+    "han-dynasty",
     "china-1949"
    ],
    "media": {
@@ -1373,6 +1461,94 @@
     "id": "xianyang",
     "lat": 34.33,
     "lon": 108.71
+   }
+  },
+  {
+   "id": "han-dynasty",
+   "sortKey": -202,
+   "displayDate": "202 BCE",
+   "endSortKey": 220,
+   "displayEndDate": "220 CE",
+   "isApproximate": false,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Han dynasty",
+   "location": "Chang'an (Xi'an)",
+   "summary": "For four centuries the Han consolidate the empire, adopt Confucian learning and expand westwards.",
+   "context": "For four centuries the Han consolidate the empire, adopt Confucian learning and expand westwards.",
+   "keyTakeaway": "Most Chinese still call themselves Han, after this dynasty.",
+   "relatedEventIds": [
+    "qin-unifies-china",
+    "silk-road",
+    "chinese-paper"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "empire"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
+   }
+  },
+  {
+   "id": "silk-road",
+   "sortKey": -130,
+   "displayDate": "130 BCE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "classical",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Silk Road opens",
+   "location": "Chang'an (Xi'an)",
+   "summary": "The envoy Zhang Qian returns from Central Asia, and caravan routes soon link China with the West.",
+   "context": "The envoy Zhang Qian returns from Central Asia, and caravan routes soon link China with the West.",
+   "keyTakeaway": "Goods, religions, techniques and diseases travelled across Eurasia.",
+   "relatedEventIds": [
+    "pax-romana",
+    "marco-polo",
+    "han-dynasty",
+    "tang-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "Asia",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
    }
   },
   {
@@ -1437,6 +1613,7 @@
    "relatedEventIds": [
     "marcus-aurelius",
     "rome-destroys-jerusalem",
+    "silk-road",
     "caesar-assassination",
     "jesus-birth",
     "pompeii"
@@ -1970,6 +2147,49 @@
    }
   },
   {
+   "id": "chinese-paper",
+   "sortKey": 105,
+   "displayDate": "105 CE",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "China perfects paper",
+   "location": "Luoyang",
+   "summary": "The court official Cai Lun is credited with an improved method of papermaking.",
+   "context": "The court official Cai Lun is credited with an improved method of papermaking.",
+   "keyTakeaway": "Paper took about a thousand years to become common in Europe, and without it printing would have mattered far less.",
+   "relatedEventIds": [
+    "han-dynasty",
+    "gutenberg-press",
+    "song-inventions"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "technology"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "luoyang",
+    "lat": 34.62,
+    "lon": 112.45
+   }
+  },
+  {
    "id": "bar-kokhba",
    "sortKey": 132,
    "displayDate": "132 CE",
@@ -2310,6 +2530,47 @@
     "id": "milan",
     "lat": 45.46,
     "lon": 9.19
+   }
+  },
+  {
+   "id": "gupta-empire",
+   "sortKey": 320,
+   "displayDate": "320 CE",
+   "endSortKey": 550,
+   "displayEndDate": "550 CE",
+   "isApproximate": true,
+   "eraId": "roman",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Gupta age: mathematics and the zero",
+   "location": "Pataliputra (Patna)",
+   "summary": "Science, literature and art flourish.",
+   "context": "Science, literature and art flourish. Indian mathematicians develop the decimal system with zero.",
+   "keyTakeaway": "The numerals we use today were born in India and reached Europe through the Arabs.",
+   "relatedEventIds": [
+    "al-khwarizmi"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "mathematics"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "pataliputra",
+    "lat": 25.61,
+    "lon": 85.14
    }
   },
   {
@@ -2908,6 +3169,47 @@
     "id": "mecca",
     "lat": 21.42,
     "lon": 39.83
+   }
+  },
+  {
+   "id": "tang-dynasty",
+   "sortKey": 618,
+   "displayDate": "618",
+   "endSortKey": 907,
+   "displayEndDate": "907",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Tang dynasty",
+   "location": "Chang'an (Xi'an)",
+   "summary": "Chang'an becomes one of the largest cities in the world, open to merchants, monks and poets.",
+   "context": "Chang'an becomes one of the largest cities in the world, open to merchants, monks and poets.",
+   "keyTakeaway": "While western Europe was fragmented, China lived one of its most brilliant ages.",
+   "relatedEventIds": [
+    "silk-road"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "culture"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "changan",
+    "lat": 34.27,
+    "lon": 108.95
    }
   },
   {
@@ -3530,7 +3832,8 @@
    "context": "The Persian scholar sets out general methods for solving equations. His name gave us the word algorithm.",
    "keyTakeaway": "Algebra, algorithm and the spread of Indian numerals come from this world.",
    "relatedEventIds": [
-    "house-of-wisdom"
+    "house-of-wisdom",
+    "gupta-empire"
    ],
    "media": {
     "imageUrl": "",
@@ -3848,6 +4151,48 @@
     "id": "isfahan",
     "lat": 32.65,
     "lon": 51.67
+   }
+  },
+  {
+   "id": "song-inventions",
+   "sortKey": 1040,
+   "displayDate": "1040",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Song China: movable type and gunpowder",
+   "location": "Kaifeng",
+   "summary": "Bi Sheng devises movable type, and military manuals record gunpowder formulas.",
+   "context": "Bi Sheng devises movable type, and military manuals record gunpowder formulas. The compass comes into use at sea.",
+   "keyTakeaway": "Several inventions that changed Europe had appeared in China centuries earlier.",
+   "relatedEventIds": [
+    "gutenberg-press",
+    "chinese-paper"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "technology"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "kaifeng",
+    "lat": 34.8,
+    "lon": 114.31
    }
   },
   {
@@ -4276,6 +4621,45 @@
    }
   },
   {
+   "id": "angkor-wat",
+   "sortKey": 1150,
+   "displayDate": "1150",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": true,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Angkor Wat",
+   "location": "Angkor",
+   "summary": "The Khmer Empire builds a gigantic temple, first Hindu and later Buddhist.",
+   "context": "The Khmer Empire builds a gigantic temple, first Hindu and later Buddhist.",
+   "keyTakeaway": "Southeast Asia had its own great powers, with Indian influences.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "architecture"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "angkor",
+    "lat": 13.41,
+    "lon": 103.87
+   }
+  },
+  {
    "id": "saladin-jerusalem",
    "sortKey": 1187,
    "displayDate": "1187",
@@ -4360,6 +4744,89 @@
    }
   },
   {
+   "id": "genghis-khan",
+   "sortKey": 1206,
+   "displayDate": "1206",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Genghis Khan unites the Mongols",
+   "location": "Mongolia",
+   "summary": "Temujin is proclaimed Genghis Khan and begins the conquests that will create the largest contiguous land empire.",
+   "context": "Temujin is proclaimed Genghis Khan and begins the conquests that will create the largest contiguous land empire.",
+   "keyTakeaway": "Destruction was enormous, and so was the exchange it later allowed across Asia.",
+   "relatedEventIds": [
+    "mongols-sack-baghdad",
+    "yuan-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "Mongols"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "karakorum",
+    "lat": 47.2,
+    "lon": 102.83
+   }
+  },
+  {
+   "id": "delhi-sultanate",
+   "sortKey": 1206,
+   "displayDate": "1206",
+   "endSortKey": 1526,
+   "displayEndDate": "1526",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Delhi Sultanate",
+   "location": "Delhi",
+   "summary": "Muslim dynasties of Central Asian origin rule much of northern India.",
+   "context": "Muslim dynasties of Central Asian origin rule much of northern India.",
+   "keyTakeaway": "Hindu and Muslim cultures began a long and complex coexistence.",
+   "relatedEventIds": [
+    "mughal-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "Islam"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
    "id": "magna-carta",
    "sortKey": 1215,
    "displayDate": "1215",
@@ -4418,7 +4885,8 @@
    "context": "Hulagu's army takes the city and the Abbasid caliph is executed.",
    "keyTakeaway": "It ended five centuries of the Abbasid caliphate in Baghdad and shifted the center of the Islamic world.",
    "relatedEventIds": [
-    "baghdad"
+    "baghdad",
+    "genghis-khan"
    ],
    "media": {
     "imageUrl": "",
@@ -4505,6 +4973,8 @@
    "relatedEventIds": [
     "black-death",
     "columbus-1492",
+    "silk-road",
+    "yuan-dynasty",
     "vasco-da-gama"
    ],
    "media": {
@@ -4527,6 +4997,133 @@
     "id": "venice",
     "lat": 45.44,
     "lon": 12.32
+   }
+  },
+  {
+   "id": "yuan-dynasty",
+   "sortKey": 1271,
+   "displayDate": "1271",
+   "endSortKey": 1368,
+   "displayEndDate": "1368",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Kublai Khan founds the Yuan dynasty",
+   "location": "Beijing",
+   "summary": "A Mongol ruler takes a Chinese dynastic name and soon rules all of China.",
+   "context": "A Mongol ruler takes a Chinese dynastic name and soon rules all of China.",
+   "keyTakeaway": "This is the China that Marco Polo described.",
+   "relatedEventIds": [
+    "marco-polo",
+    "ming-dynasty",
+    "genghis-khan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "Mongols"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
+   }
+  },
+  {
+   "id": "rudolf-habsburg",
+   "sortKey": 1273,
+   "displayDate": "1273",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The first Habsburg king",
+   "location": "Frankfurt",
+   "summary": "The princes elect Rudolf of Habsburg king of the Germans, expecting a manageable ruler.",
+   "context": "The princes elect Rudolf of Habsburg king of the Germans, expecting a manageable ruler.",
+   "keyTakeaway": "A modest family began its climb to the top of Europe.",
+   "relatedEventIds": [
+    "habsburg-austria",
+    "habsburg-end"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "dynasty"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "frankfurt",
+    "lat": 50.11,
+    "lon": 8.68
+   }
+  },
+  {
+   "id": "habsburg-austria",
+   "sortKey": 1278,
+   "displayDate": "1278",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Habsburgs win Austria",
+   "location": "Marchfeld",
+   "summary": "Rudolf defeats Ottokar II of Bohemia, and Austria soon passes to his family.",
+   "context": "Rudolf defeats Ottokar II of Bohemia, and Austria soon passes to his family.",
+   "keyTakeaway": "Austria would be the heart of their power for more than six centuries.",
+   "relatedEventIds": [
+    "maximilian-marriage",
+    "rudolf-habsburg"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "Austria"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "marchfeld",
+    "lat": 48.3,
+    "lon": 16.7
    }
   },
   {
@@ -4697,6 +5294,91 @@
    }
   },
   {
+   "id": "ming-dynasty",
+   "sortKey": 1368,
+   "displayDate": "1368",
+   "endSortKey": 1644,
+   "displayEndDate": "1644",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Ming dynasty",
+   "location": "Nanjing",
+   "summary": "A rebellion expels the Mongols.",
+   "context": "A rebellion expels the Mongols. The Ming rebuild the state, the Great Wall and, in Beijing, the Forbidden City.",
+   "keyTakeaway": "Much of the China that Europeans later met was shaped in this period.",
+   "relatedEventIds": [
+    "zheng-he",
+    "qing-dynasty",
+    "yuan-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "empire"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nanjing",
+    "lat": 32.06,
+    "lon": 118.8
+   }
+  },
+  {
+   "id": "zheng-he",
+   "sortKey": 1405,
+   "displayDate": "1405",
+   "endSortKey": 1433,
+   "displayEndDate": "1433",
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Zheng He's treasure fleets",
+   "location": "Nanjing",
+   "summary": "Huge Chinese fleets sail through Southeast Asia and the Indian Ocean as far as East Africa.",
+   "context": "Huge Chinese fleets sail through Southeast Asia and the Indian Ocean as far as East Africa.",
+   "keyTakeaway": "China had the means to explore the world decades before Europe, and chose to stop.",
+   "relatedEventIds": [
+    "vasco-da-gama",
+    "ming-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "exploration"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nanjing",
+    "lat": 32.06,
+    "lon": 118.8
+   }
+  },
+  {
    "id": "joan-of-arc",
    "sortKey": 1429,
    "displayDate": "1429",
@@ -4738,6 +5420,45 @@
    }
   },
   {
+   "id": "hangul",
+   "sortKey": 1446,
+   "displayDate": "1446",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Korea creates its alphabet, hangul",
+   "location": "Seoul",
+   "summary": "King Sejong promulgates a simple script designed so that ordinary people can learn to read.",
+   "context": "King Sejong promulgates a simple script designed so that ordinary people can learn to read.",
+   "keyTakeaway": "It is a rare case of an alphabet designed on purpose and still in use.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "writing"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "seoul",
+    "lat": 37.57,
+    "lon": 126.98
+   }
+  },
+  {
    "id": "gutenberg-press",
    "sortKey": 1450,
    "displayDate": "1450",
@@ -4755,6 +5476,8 @@
    "keyTakeaway": "Books became cheaper and faster to copy, so ideas could spread far beyond monasteries and courts.",
    "relatedEventIds": [
     "luther-reformation",
+    "chinese-paper",
+    "song-inventions",
     "sistine-chapel",
     "world-wide-web"
    ],
@@ -4820,6 +5543,48 @@
     "id": "constantinople",
     "lat": 41.01,
     "lon": 28.98
+   }
+  },
+  {
+   "id": "maximilian-marriage",
+   "sortKey": 1477,
+   "displayDate": "1477",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Marriage instead of war: Burgundy",
+   "location": "Ghent",
+   "summary": "Maximilian marries Mary of Burgundy.",
+   "context": "Maximilian marries Mary of Burgundy. The marriage of their son to Joanna of Castile will later bring Spain.",
+   "keyTakeaway": "The Habsburgs built an empire largely through marriages and inheritances.",
+   "relatedEventIds": [
+    "charles-v",
+    "habsburg-austria"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "dynasty"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "ghent",
+    "lat": 51.05,
+    "lon": 3.72
    }
   },
   {
@@ -4975,7 +5740,8 @@
    "keyTakeaway": "Europe gained a direct sea route to Asian trade, and Portugal built an empire on it.",
    "relatedEventIds": [
     "columbus-1492",
-    "marco-polo"
+    "marco-polo",
+    "zheng-he"
    ],
    "media": {
     "imageUrl": "",
@@ -5138,6 +5904,7 @@
    "relatedEventIds": [
     "gutenberg-press",
     "sistine-chapel",
+    "charles-v",
     "church-of-england",
     "council-of-trent",
     "thirty-years-war",
@@ -5250,6 +6017,51 @@
    }
   },
   {
+   "id": "charles-v",
+   "sortKey": 1519,
+   "displayDate": "1519",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Charles V is elected emperor",
+   "location": "Frankfurt",
+   "summary": "Already king of Spain, he adds the imperial crown: his lands stretch from Austria and the Netherlands to America.",
+   "context": "Already king of Spain, he adds the imperial crown: his lands stretch from Austria and the Netherlands to America.",
+   "keyTakeaway": "One man faced the Reformation, France and the Ottomans at the same time.",
+   "relatedEventIds": [
+    "maximilian-marriage",
+    "charles-v-abdicates",
+    "luther-reformation",
+    "siege-of-vienna-1529"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "empire",
+    "Spain"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "frankfurt",
+    "lat": 50.11,
+    "lon": 8.68
+   }
+  },
+  {
    "id": "fall-of-tenochtitlan",
    "sortKey": 1521,
    "displayDate": "1521",
@@ -5292,6 +6104,49 @@
    }
   },
   {
+   "id": "mughal-empire",
+   "sortKey": 1526,
+   "displayDate": "1526",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Babur founds the Mughal Empire",
+   "location": "Delhi",
+   "summary": "Victory at Panipat opens a dynasty that will rule most of the subcontinent.",
+   "context": "Victory at Panipat opens a dynasty that will rule most of the subcontinent.",
+   "keyTakeaway": "Under the Mughals, India was one of the richest economies in the world.",
+   "relatedEventIds": [
+    "taj-mahal",
+    "plassey",
+    "delhi-sultanate"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "empire"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "delhi",
+    "lat": 28.61,
+    "lon": 77.21
+   }
+  },
+  {
    "id": "siege-of-vienna-1529",
    "sortKey": 1529,
    "displayDate": "1529",
@@ -5309,7 +6164,9 @@
    "keyTakeaway": "The Ottoman Empire was a great European power, not only an Asian one.",
    "relatedEventIds": [
     "fall-of-constantinople",
-    "lepanto"
+    "charles-v",
+    "lepanto",
+    "siege-of-vienna-1683"
    ],
    "media": {
     "imageUrl": "",
@@ -5540,6 +6397,49 @@
    }
   },
   {
+   "id": "charles-v-abdicates",
+   "sortKey": 1556,
+   "displayDate": "1556",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Charles V divides the inheritance",
+   "location": "Brussels",
+   "summary": "He steps down: his son Philip II receives Spain and its possessions, and his brother Ferdinand the Austrian lands and, soon, the empire.",
+   "context": "He steps down: his son Philip II receives Spain and its possessions, and his brother Ferdinand the Austrian lands and, soon, the empire.",
+   "keyTakeaway": "From then on there were two Habsburg branches, in Madrid and in Vienna.",
+   "relatedEventIds": [
+    "spanish-succession",
+    "charles-v"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "Spain",
+    "Austria"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "brussels",
+    "lat": 50.85,
+    "lon": 4.35
+   }
+  },
+  {
    "id": "lepanto",
    "sortKey": 1571,
    "displayDate": "1571",
@@ -5661,6 +6561,47 @@
     "id": "plymouth",
     "lat": 50.37,
     "lon": -4.14
+   }
+  },
+  {
+   "id": "tokugawa-japan",
+   "sortKey": 1603,
+   "displayDate": "1603",
+   "endSortKey": 1868,
+   "displayEndDate": "1868",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Tokugawa Japan",
+   "location": "Tokyo",
+   "summary": "The shoguns bring more than two centuries of peace and strictly limit contact with foreigners.",
+   "context": "The shoguns bring more than two centuries of peace and strictly limit contact with foreigners.",
+   "keyTakeaway": "When Japan opened in the nineteenth century, it modernized from a unified and literate society.",
+   "relatedEventIds": [
+    "meiji-restoration"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "Japan"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tokyo",
+    "lat": 35.68,
+    "lon": 139.69
    }
   },
   {
@@ -5788,6 +6729,47 @@
    }
   },
   {
+   "id": "taj-mahal",
+   "sortKey": 1632,
+   "displayDate": "1632",
+   "endSortKey": 1653,
+   "displayEndDate": "1653",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Taj Mahal is built",
+   "location": "Agra",
+   "summary": "Shah Jahan raises a mausoleum for his wife Mumtaz Mahal.",
+   "context": "Shah Jahan raises a mausoleum for his wife Mumtaz Mahal.",
+   "keyTakeaway": "It sums up the blend of Persian and Indian art of the Mughal court.",
+   "relatedEventIds": [
+    "mughal-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "art"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "agra",
+    "lat": 27.18,
+    "lon": 78.04
+   }
+  },
+  {
    "id": "galileo-trial",
    "sortKey": 1633,
    "displayDate": "1633",
@@ -5869,6 +6851,49 @@
     "id": "leiden",
     "lat": 52.16,
     "lon": 4.49
+   }
+  },
+  {
+   "id": "qing-dynasty",
+   "sortKey": 1644,
+   "displayDate": "1644",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Qing dynasty",
+   "location": "Beijing",
+   "summary": "The Manchus take Beijing and found the last imperial dynasty, which greatly expands the territory.",
+   "context": "The Manchus take Beijing and found the last imperial dynasty, which greatly expands the territory.",
+   "keyTakeaway": "Many of China's present borders come from Qing conquests.",
+   "relatedEventIds": [
+    "opium-war",
+    "qing-falls",
+    "ming-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "empire"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "beijing",
+    "lat": 39.9,
+    "lon": 116.4
    }
   },
   {
@@ -5999,6 +7024,48 @@
    }
   },
   {
+   "id": "siege-of-vienna-1683",
+   "sortKey": 1683,
+   "displayDate": "1683",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Vienna resists the Ottomans again",
+   "location": "Vienna",
+   "summary": "A relief army with the Polish king John III Sobieski breaks the siege.",
+   "context": "A relief army with the Polish king John III Sobieski breaks the siege.",
+   "keyTakeaway": "From then on the Habsburgs advanced into Hungary and the Ottomans began to retreat.",
+   "relatedEventIds": [
+    "siege-of-vienna-1529"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "Ottomans",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vienna",
+    "lat": 48.21,
+    "lon": 16.37
+   }
+  },
+  {
    "id": "newton-principia",
    "sortKey": 1687,
    "displayDate": "1687",
@@ -6087,6 +7154,48 @@
    }
   },
   {
+   "id": "spanish-succession",
+   "sortKey": 1701,
+   "displayDate": "1701",
+   "endSortKey": 1714,
+   "displayEndDate": "1714",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The War of the Spanish Succession",
+   "location": "Madrid",
+   "summary": "The last Spanish Habsburg dies without children and Europe fights over his inheritance.",
+   "context": "The last Spanish Habsburg dies without children and Europe fights over his inheritance. The Bourbons keep the throne.",
+   "keyTakeaway": "Spain changed dynasty and the balance of Europe was redrawn.",
+   "relatedEventIds": [
+    "charles-v-abdicates"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "Spain",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "madrid",
+    "lat": 40.42,
+    "lon": -3.7
+   }
+  },
+  {
    "id": "saint-petersburg",
    "sortKey": 1703,
    "displayDate": "1703",
@@ -6126,6 +7235,47 @@
    }
   },
   {
+   "id": "maria-theresa",
+   "sortKey": 1740,
+   "displayDate": "1740",
+   "endSortKey": 1780,
+   "displayEndDate": "1780",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Maria Theresa inherits the throne",
+   "location": "Vienna",
+   "summary": "Her right to succeed is challenged by war.",
+   "context": "Her right to succeed is challenged by war. She keeps most of her lands and reforms the state for forty years.",
+   "keyTakeaway": "She was the only woman to rule the Habsburg lands in her own right.",
+   "relatedEventIds": [
+    "joseph-ii-tolerance"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "Austria"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vienna",
+    "lat": 48.21,
+    "lon": 16.37
+   }
+  },
+  {
    "id": "encyclopedie",
    "sortKey": 1751,
    "displayDate": "1751",
@@ -6143,7 +7293,8 @@
    "keyTakeaway": "It was the great collective project of the Enlightenment.",
    "relatedEventIds": [
     "french-revolution",
-    "social-contract"
+    "social-contract",
+    "joseph-ii-tolerance"
    ],
    "media": {
     "imageUrl": "",
@@ -6165,6 +7316,48 @@
     "id": "paris",
     "lat": 48.86,
     "lon": 2.35
+   }
+  },
+  {
+   "id": "plassey",
+   "sortKey": 1757,
+   "displayDate": "1757",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Plassey: the East India Company takes Bengal",
+   "location": "Plassey",
+   "summary": "A British trading company defeats the ruler of Bengal and begins to govern territory.",
+   "context": "A British trading company defeats the ruler of Bengal and begins to govern territory.",
+   "keyTakeaway": "The colonial rule of India started in the hands of a private company.",
+   "relatedEventIds": [
+    "indian-rebellion-1857",
+    "mughal-empire"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "plassey",
+    "lat": 23.8,
+    "lon": 88.25
    }
   },
   {
@@ -6379,6 +7572,48 @@
     "id": "konigsberg",
     "lat": 54.71,
     "lon": 20.51
+   }
+  },
+  {
+   "id": "joseph-ii-tolerance",
+   "sortKey": 1781,
+   "displayDate": "1781",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Joseph II's edicts of toleration",
+   "location": "Vienna",
+   "summary": "The emperor grants more rights to Protestants and Orthodox Christians, and from 1782 to Jews.",
+   "context": "The emperor grants more rights to Protestants and Orthodox Christians, and from 1782 to Jews.",
+   "keyTakeaway": "Enlightenment ideas reached government from above.",
+   "relatedEventIds": [
+    "encyclopedie",
+    "maria-theresa"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "rights"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vienna",
+    "lat": 48.21,
+    "lon": 16.37
    }
   },
   {
@@ -6637,6 +7872,49 @@
    }
   },
   {
+   "id": "opium-war",
+   "sortKey": 1839,
+   "displayDate": "1839",
+   "endSortKey": 1842,
+   "displayEndDate": "1842",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The First Opium War",
+   "location": "Guangzhou",
+   "summary": "China tries to stop the opium trade and Britain responds with force.",
+   "context": "China tries to stop the opium trade and Britain responds with force. Hong Kong is ceded.",
+   "keyTakeaway": "It opened what China remembers as a century of humiliation.",
+   "relatedEventIds": [
+    "meiji-restoration",
+    "qing-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "war",
+    "colonialism"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "guangzhou",
+    "lat": 23.13,
+    "lon": 113.26
+   }
+  },
+  {
    "id": "jews-ottoman-arab-world",
    "sortKey": 1840,
    "displayDate": "1840",
@@ -6758,6 +8036,48 @@
     "id": "paris",
     "lat": 48.86,
     "lon": 2.35
+   }
+  },
+  {
+   "id": "indian-rebellion-1857",
+   "sortKey": 1857,
+   "displayDate": "1857",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Indian Rebellion of 1857",
+   "location": "Meerut",
+   "summary": "A revolt of soldiers spreads across the north and is crushed.",
+   "context": "A revolt of soldiers spreads across the north and is crushed. The British Crown takes over direct rule.",
+   "keyTakeaway": "Indians remember it as an early struggle for independence.",
+   "relatedEventIds": [
+    "india-independence",
+    "plassey"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "revolution"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "meerut",
+    "lat": 28.98,
+    "lon": 77.71
    }
   },
   {
@@ -6885,6 +8205,48 @@
    }
   },
   {
+   "id": "austria-hungary",
+   "sortKey": 1867,
+   "displayDate": "1867",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Austria-Hungary is born",
+   "location": "Budapest",
+   "summary": "Franz Joseph agrees to share power with the Hungarians in a dual monarchy.",
+   "context": "Franz Joseph agrees to share power with the Hungarians in a dual monarchy.",
+   "keyTakeaway": "A state of many nations tried to survive in the age of nationalism.",
+   "relatedEventIds": [
+    "habsburg-end",
+    "germany-unification"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "nation"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "budapest",
+    "lat": 47.5,
+    "lon": 19.04
+   }
+  },
+  {
    "id": "meiji-restoration",
    "sortKey": 1868,
    "displayDate": "1868",
@@ -6900,7 +8262,10 @@
    "summary": "Power returns to the emperor and the country modernizes its army, industry and schools at great speed.",
    "context": "Power returns to the emperor and the country modernizes its army, industry and schools at great speed.",
    "keyTakeaway": "A non-Western country industrialized and became a great power.",
-   "relatedEventIds": [],
+   "relatedEventIds": [
+    "tokugawa-japan",
+    "opium-war"
+   ],
    "media": {
     "imageUrl": "",
     "caption": "",
@@ -6941,7 +8306,8 @@
    "keyTakeaway": "A new power at the center of Europe upset the balance agreed in 1815.",
    "relatedEventIds": [
     "world-war-one",
-    "italy-unification"
+    "italy-unification",
+    "austria-hungary"
    ],
    "media": {
     "imageUrl": "",
@@ -7290,6 +8656,48 @@
    }
   },
   {
+   "id": "qing-falls",
+   "sortKey": 1912,
+   "displayDate": "1912",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The empire ends: the Republic of China",
+   "location": "Nanjing",
+   "summary": "After the 1911 revolution, the last emperor abdicates.",
+   "context": "After the 1911 revolution, the last emperor abdicates. Sun Yat-sen is a central figure of the new republic.",
+   "keyTakeaway": "More than two thousand years of imperial rule came to an end.",
+   "relatedEventIds": [
+    "china-1949",
+    "qing-dynasty"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "revolution"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "nanjing",
+    "lat": 32.06,
+    "lon": 118.8
+   }
+  },
+  {
    "id": "world-war-one",
    "sortKey": 1914,
    "displayDate": "1914",
@@ -7309,7 +8717,8 @@
     "world-war-two",
     "balfour-declaration",
     "germany-unification",
-    "russian-revolution"
+    "russian-revolution",
+    "habsburg-end"
    ],
    "media": {
     "imageUrl": "",
@@ -7423,6 +8832,49 @@
    }
   },
   {
+   "id": "habsburg-end",
+   "sortKey": 1918,
+   "displayDate": "1918",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The end of the Habsburg monarchy",
+   "location": "Vienna",
+   "summary": "Defeat in the First World War breaks up the empire and Charles I withdraws from government.",
+   "context": "Defeat in the First World War breaks up the empire and Charles I withdraws from government.",
+   "keyTakeaway": "More than six centuries of rule ended and several new states appeared.",
+   "relatedEventIds": [
+    "world-war-one",
+    "rudolf-habsburg",
+    "austria-hungary"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Habsburgs",
+    "empire"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vienna",
+    "lat": 48.21,
+    "lon": 16.37
+   }
+  },
+  {
    "id": "crash-1929",
    "sortKey": 1929,
    "displayDate": "1929",
@@ -7462,6 +8914,47 @@
     "id": "newyork",
     "lat": 40.71,
     "lon": -74.01
+   }
+  },
+  {
+   "id": "salt-march",
+   "sortKey": 1930,
+   "displayDate": "1930",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Gandhi's Salt March",
+   "location": "Dandi",
+   "summary": "Gandhi walks to the sea to make salt, defying the British monopoly.",
+   "context": "Gandhi walks to the sea to make salt, defying the British monopoly.",
+   "keyTakeaway": "Nonviolent civil disobedience showed its political power to the world.",
+   "relatedEventIds": [
+    "india-independence"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "India",
+    "independence"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "dandi",
+    "lat": 20.89,
+    "lon": 72.8
    }
   },
   {
@@ -7743,7 +9236,9 @@
    "context": "British rule ends and the territory is divided into India and Pakistan, with massive violence and displacement.",
    "keyTakeaway": "It marked the start of a wave of decolonization in Asia and Africa.",
    "relatedEventIds": [
-    "world-war-two"
+    "world-war-two",
+    "indian-rebellion-1857",
+    "salt-march"
    ],
    "media": {
     "imageUrl": "",
@@ -7789,7 +9284,10 @@
     "russian-revolution",
     "hiroshima",
     "china-1949",
+    "korean-war",
+    "vietnam-war",
     "moon-landing",
+    "iranian-revolution",
     "ussr-dissolves"
    ],
    "media": {
@@ -7876,7 +9374,9 @@
    "keyTakeaway": "The most populous country in the world changed its system and, decades later, the global economy.",
    "relatedEventIds": [
     "qin-unifies-china",
-    "cold-war"
+    "cold-war",
+    "qing-falls",
+    "deng-reforms"
    ],
    "media": {
     "imageUrl": "",
@@ -7898,6 +9398,88 @@
     "id": "beijing",
     "lat": 39.9,
     "lon": 116.4
+   }
+  },
+  {
+   "id": "korean-war",
+   "sortKey": 1950,
+   "displayDate": "1950",
+   "endSortKey": 1953,
+   "displayEndDate": "1953",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Korean War",
+   "location": "Seoul",
+   "summary": "North Korea invades the South; the United Nations, led by the United States, and later China join in.",
+   "context": "North Korea invades the South; the United Nations, led by the United States, and later China join in. An armistice leaves the peninsula divided.",
+   "keyTakeaway": "The Cold War turned hot, and the border is still there.",
+   "relatedEventIds": [
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "seoul",
+    "lat": 37.57,
+    "lon": 126.98
+   }
+  },
+  {
+   "id": "vietnam-war",
+   "sortKey": 1955,
+   "displayDate": "1955",
+   "endSortKey": 1975,
+   "displayEndDate": "1975",
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Vietnam War",
+   "location": "Vietnam",
+   "summary": "The communist North and the US-backed South fight for years.",
+   "context": "The communist North and the US-backed South fight for years. The war ends with the fall of Saigon.",
+   "keyTakeaway": "A great power was defeated, and public opinion weighed as much as the battlefield.",
+   "relatedEventIds": [
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "saigon",
+    "lat": 10.82,
+    "lon": 106.63
    }
   },
   {
@@ -8067,6 +9649,88 @@
     "id": "canaveral",
     "lat": 28.39,
     "lon": -80.6
+   }
+  },
+  {
+   "id": "deng-reforms",
+   "sortKey": 1978,
+   "displayDate": "1978",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "China opens its economy",
+   "location": "Shenzhen",
+   "summary": "Under Deng Xiaoping, markets and foreign investment are allowed, starting with special economic zones such as Shenzhen.",
+   "context": "Under Deng Xiaoping, markets and foreign investment are allowed, starting with special economic zones such as Shenzhen.",
+   "keyTakeaway": "Hundreds of millions of people left poverty and China became a leading economy.",
+   "relatedEventIds": [
+    "china-1949"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "China",
+    "economy"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "shenzhen",
+    "lat": 22.54,
+    "lon": 114.06
+   }
+  },
+  {
+   "id": "iranian-revolution",
+   "sortKey": 1979,
+   "displayDate": "1979",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "contemporary",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Iranian Revolution",
+   "location": "Tehran",
+   "summary": "The Shah is overthrown and an Islamic Republic led by Khomeini is established.",
+   "context": "The Shah is overthrown and an Islamic Republic led by Khomeini is established.",
+   "keyTakeaway": "It changed the balance of the Middle East.",
+   "relatedEventIds": [
+    "cold-war"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Asia",
+    "revolution"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tehran",
+    "lat": 35.69,
+    "lon": 51.39
    }
   },
   {

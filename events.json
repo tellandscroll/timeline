@@ -46,6 +46,28 @@
       "place": "ugarit"
     },
     {
+      "id": "shang-oracle-bones",
+      "year": -1200,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first Chinese writing: oracle bones",
+        "es": "La primera escritura china: los huesos oraculares"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Shang kings consult their ancestors by writing questions on bones and turtle shells.",
+        "es": "Los reyes Shang consultan a sus antepasados escribiendo preguntas en huesos y caparazones de tortuga."
+      },
+      "connections": [
+        "confucius"
+      ],
+      "place": "anyang"
+    },
+    {
       "id": "philistines",
       "year": -1175,
       "approx": true,
@@ -688,6 +710,29 @@
       "place": "athens"
     },
     {
+      "id": "ashoka",
+      "year": -268,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Ashoka and the Maurya Empire",
+        "es": "Ashoka y el Imperio maurya"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After a bloody conquest, the emperor embraces Buddhist principles and has his edicts carved across India.",
+        "es": "Tras una conquista sangrienta, el emperador abraza principios budistas y hace grabar sus edictos por toda la India."
+      },
+      "connections": [
+        "buddha",
+        "alexander-india"
+      ],
+      "place": "pataliputra"
+    },
+    {
       "id": "septuagint",
       "year": -250,
       "approx": true,
@@ -730,6 +775,52 @@
       },
       "connections": [],
       "place": "xianyang"
+    },
+    {
+      "id": "han-dynasty",
+      "year": -202,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Han dynasty",
+        "es": "La dinastía Han"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "For four centuries the Han consolidate the empire, adopt Confucian learning and expand westwards.",
+        "es": "Durante cuatro siglos los Han consolidan el imperio, adoptan el saber confuciano y se expanden hacia el oeste."
+      },
+      "connections": [
+        "qin-unifies-china",
+        "silk-road"
+      ],
+      "place": "changan"
+    },
+    {
+      "id": "silk-road",
+      "year": -130,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Silk Road opens",
+        "es": "Se abre la Ruta de la Seda"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The envoy Zhang Qian returns from Central Asia, and caravan routes soon link China with the West.",
+        "es": "El enviado Zhang Qian regresa de Asia Central y pronto las rutas de caravanas unen China con Occidente."
+      },
+      "connections": [
+        "pax-romana",
+        "marco-polo"
+      ],
+      "place": "changan"
     },
     {
       "id": "caesar-assassination",
@@ -1064,6 +1155,29 @@
       "place": "pompeii"
     },
     {
+      "id": "chinese-paper",
+      "year": 105,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "China perfects paper",
+        "es": "China perfecciona el papel"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The court official Cai Lun is credited with an improved method of papermaking.",
+        "es": "Al funcionario Cai Lun se le atribuye un método mejorado para fabricar papel."
+      },
+      "connections": [
+        "han-dynasty",
+        "gutenberg-press"
+      ],
+      "place": "luoyang"
+    },
+    {
       "id": "bar-kokhba",
       "year": 132,
       "approx": false,
@@ -1255,6 +1369,28 @@
         "augustine"
       ],
       "place": "milan"
+    },
+    {
+      "id": "gupta-empire",
+      "year": 320,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Gupta age: mathematics and the zero",
+        "es": "La era Gupta: matemática y el cero"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Science, literature and art flourish. Indian mathematicians develop the decimal system with zero.",
+        "es": "Florecen la ciencia, la literatura y el arte. Los matemáticos indios desarrollan el sistema decimal con el cero."
+      },
+      "connections": [
+        "al-khwarizmi"
+      ],
+      "place": "pataliputra"
     },
     {
       "id": "council-of-nicaea",
@@ -1572,6 +1708,28 @@
         "hijra"
       ],
       "place": "mecca"
+    },
+    {
+      "id": "tang-dynasty",
+      "year": 618,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Tang dynasty",
+        "es": "La dinastía Tang"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Chang'an becomes one of the largest cities in the world, open to merchants, monks and poets.",
+        "es": "Chang'an llega a ser una de las ciudades más grandes del mundo, abierta a mercaderes, monjes y poetas."
+      },
+      "connections": [
+        "silk-road"
+      ],
+      "place": "changan"
     },
     {
       "id": "hijra",
@@ -2078,6 +2236,29 @@
       "place": "isfahan"
     },
     {
+      "id": "song-inventions",
+      "year": 1040,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Song China: movable type and gunpowder",
+        "es": "La China Song: tipos móviles y pólvora"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Bi Sheng devises movable type, and military manuals record gunpowder formulas. The compass comes into use at sea.",
+        "es": "Bi Sheng inventa los tipos móviles y los manuales militares registran fórmulas de pólvora. La brújula empieza a usarse en el mar."
+      },
+      "connections": [
+        "gutenberg-press",
+        "chinese-paper"
+      ],
+      "place": "kaifeng"
+    },
+    {
       "id": "great-schism-1054",
       "year": 1054,
       "approx": false,
@@ -2315,6 +2496,26 @@
       "place": "saintdenis"
     },
     {
+      "id": "angkor-wat",
+      "year": 1150,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Angkor Wat",
+        "es": "Angkor Wat"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Khmer Empire builds a gigantic temple, first Hindu and later Buddhist.",
+        "es": "El Imperio jemer construye un templo gigantesco, primero hindú y después budista."
+      },
+      "connections": [],
+      "place": "angkor"
+    },
+    {
       "id": "saladin-jerusalem",
       "year": 1187,
       "approx": false,
@@ -2358,6 +2559,51 @@
         "fall-of-constantinople"
       ],
       "place": "constantinople"
+    },
+    {
+      "id": "genghis-khan",
+      "year": 1206,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Genghis Khan unites the Mongols",
+        "es": "Gengis Kan une a los mongoles"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Temujin is proclaimed Genghis Khan and begins the conquests that will create the largest contiguous land empire.",
+        "es": "Temuyín es proclamado Gengis Kan y empieza las conquistas que crearán el mayor imperio terrestre continuo."
+      },
+      "connections": [
+        "mongols-sack-baghdad",
+        "yuan-dynasty"
+      ],
+      "place": "karakorum"
+    },
+    {
+      "id": "delhi-sultanate",
+      "year": 1206,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Delhi Sultanate",
+        "es": "El Sultanato de Delhi"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Muslim dynasties of Central Asian origin rule much of northern India.",
+        "es": "Dinastías musulmanas de origen centroasiático gobiernan buena parte del norte de la India."
+      },
+      "connections": [
+        "mughal-empire"
+      ],
+      "place": "delhi"
     },
     {
       "id": "magna-carta",
@@ -2446,6 +2692,73 @@
         "columbus-1492"
       ],
       "place": "venice"
+    },
+    {
+      "id": "yuan-dynasty",
+      "year": 1271,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Kublai Khan founds the Yuan dynasty",
+        "es": "Kublai Kan funda la dinastía Yuan"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Mongol ruler takes a Chinese dynastic name and soon rules all of China.",
+        "es": "Un soberano mongol adopta un nombre dinástico chino y pronto gobierna toda China."
+      },
+      "connections": [
+        "marco-polo",
+        "ming-dynasty"
+      ],
+      "place": "beijing"
+    },
+    {
+      "id": "rudolf-habsburg",
+      "year": 1273,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first Habsburg king",
+        "es": "El primer rey Habsburgo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The princes elect Rudolf of Habsburg king of the Germans, expecting a manageable ruler.",
+        "es": "Los príncipes eligen rey de los alemanes a Rodolfo de Habsburgo, esperando un gobernante manejable."
+      },
+      "connections": [
+        "habsburg-austria"
+      ],
+      "place": "frankfurt"
+    },
+    {
+      "id": "habsburg-austria",
+      "year": 1278,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Habsburgs win Austria",
+        "es": "Los Habsburgo ganan Austria"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Rudolf defeats Ottokar II of Bohemia, and Austria soon passes to his family.",
+        "es": "Rodolfo vence a Otakar II de Bohemia y Austria pasa pronto a su familia."
+      },
+      "connections": [
+        "maximilian-marriage"
+      ],
+      "place": "marchfeld"
     },
     {
       "id": "expulsions-england-1290",
@@ -2541,6 +2854,51 @@
       "place": "messina"
     },
     {
+      "id": "ming-dynasty",
+      "year": 1368,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Ming dynasty",
+        "es": "La dinastía Ming"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A rebellion expels the Mongols. The Ming rebuild the state, the Great Wall and, in Beijing, the Forbidden City.",
+        "es": "Una rebelión expulsa a los mongoles. Los Ming reconstruyen el Estado, la Gran Muralla y, en Pekín, la Ciudad Prohibida."
+      },
+      "connections": [
+        "zheng-he",
+        "qing-dynasty"
+      ],
+      "place": "nanjing"
+    },
+    {
+      "id": "zheng-he",
+      "year": 1405,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Zheng He's treasure fleets",
+        "es": "Las flotas del almirante Zheng He"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Huge Chinese fleets sail through Southeast Asia and the Indian Ocean as far as East Africa.",
+        "es": "Enormes flotas chinas navegan por el sudeste asiático y el océano Índico hasta el este de África."
+      },
+      "connections": [
+        "vasco-da-gama"
+      ],
+      "place": "nanjing"
+    },
+    {
       "id": "joan-of-arc",
       "year": 1429,
       "approx": false,
@@ -2561,6 +2919,26 @@
         "hundred-years-war"
       ],
       "place": "orleans"
+    },
+    {
+      "id": "hangul",
+      "year": 1446,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Korea creates its alphabet, hangul",
+        "es": "Corea crea su alfabeto, el hangul"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "King Sejong promulgates a simple script designed so that ordinary people can learn to read.",
+        "es": "El rey Sejong promulga una escritura sencilla, pensada para que la gente común aprenda a leer."
+      },
+      "connections": [],
+      "place": "seoul"
     },
     {
       "id": "gutenberg-press",
@@ -2605,6 +2983,28 @@
         "hagia-sophia"
       ],
       "place": "constantinople"
+    },
+    {
+      "id": "maximilian-marriage",
+      "year": 1477,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Marriage instead of war: Burgundy",
+        "es": "Casarse en vez de guerrear: Borgoña"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Maximilian marries Mary of Burgundy. The marriage of their son to Joanna of Castile will later bring Spain.",
+        "es": "Maximiliano se casa con María de Borgoña. La boda de su hijo con Juana de Castilla traerá después España."
+      },
+      "connections": [
+        "charles-v"
+      ],
+      "place": "ghent"
     },
     {
       "id": "expulsion-1492",
@@ -2837,6 +3237,31 @@
       "place": "seville"
     },
     {
+      "id": "charles-v",
+      "year": 1519,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Charles V is elected emperor",
+        "es": "Carlos V es elegido emperador"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Already king of Spain, he adds the imperial crown: his lands stretch from Austria and the Netherlands to America.",
+        "es": "Ya rey de España, suma la corona imperial: sus dominios van de Austria y los Países Bajos hasta América."
+      },
+      "connections": [
+        "maximilian-marriage",
+        "charles-v-abdicates",
+        "luther-reformation",
+        "siege-of-vienna-1529"
+      ],
+      "place": "frankfurt"
+    },
+    {
       "id": "fall-of-tenochtitlan",
       "year": 1521,
       "approx": false,
@@ -2858,6 +3283,29 @@
         "conquest-of-peru"
       ],
       "place": "tenochtitlan"
+    },
+    {
+      "id": "mughal-empire",
+      "year": 1526,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Babur founds the Mughal Empire",
+        "es": "Babur funda el Imperio mogol"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Victory at Panipat opens a dynasty that will rule most of the subcontinent.",
+        "es": "La victoria de Panipat abre una dinastía que gobernará casi todo el subcontinente."
+      },
+      "connections": [
+        "taj-mahal",
+        "plassey"
+      ],
+      "place": "delhi"
     },
     {
       "id": "siege-of-vienna-1529",
@@ -2997,6 +3445,28 @@
       "folder": ""
     },
     {
+      "id": "charles-v-abdicates",
+      "year": 1556,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Charles V divides the inheritance",
+        "es": "Carlos V divide la herencia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "He steps down: his son Philip II receives Spain and its possessions, and his brother Ferdinand the Austrian lands and, soon, the empire.",
+        "es": "Se retira: su hijo Felipe II recibe España y sus posesiones, y su hermano Fernando las tierras austríacas y, pronto, el imperio."
+      },
+      "connections": [
+        "spanish-succession"
+      ],
+      "place": "brussels"
+    },
+    {
       "id": "lepanto",
       "year": 1571,
       "approx": false,
@@ -3067,6 +3537,28 @@
       "place": "plymouth"
     },
     {
+      "id": "tokugawa-japan",
+      "year": 1603,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Tokugawa Japan",
+        "es": "El Japón de los Tokugawa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The shoguns bring more than two centuries of peace and strictly limit contact with foreigners.",
+        "es": "Los shogunes traen más de dos siglos de paz y limitan estrictamente el contacto con los extranjeros."
+      },
+      "connections": [
+        "meiji-restoration"
+      ],
+      "place": "tokyo"
+    },
+    {
       "id": "don-quixote",
       "year": 1605,
       "approx": false,
@@ -3134,6 +3626,26 @@
       "place": "prague"
     },
     {
+      "id": "taj-mahal",
+      "year": 1632,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Taj Mahal is built",
+        "es": "Se construye el Taj Mahal"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Shah Jahan raises a mausoleum for his wife Mumtaz Mahal.",
+        "es": "Shah Jahan levanta un mausoleo para su esposa Mumtaz Mahal."
+      },
+      "connections": [],
+      "place": "agra"
+    },
+    {
       "id": "galileo-trial",
       "year": 1633,
       "approx": false,
@@ -3176,6 +3688,29 @@
         "spinoza"
       ],
       "place": "leiden"
+    },
+    {
+      "id": "qing-dynasty",
+      "year": 1644,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Qing dynasty",
+        "es": "La dinastía Qing"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Manchus take Beijing and found the last imperial dynasty, which greatly expands the territory.",
+        "es": "Los manchúes toman Pekín y fundan la última dinastía imperial, que amplía mucho el territorio."
+      },
+      "connections": [
+        "opium-war",
+        "qing-falls"
+      ],
+      "place": "beijing"
     },
     {
       "id": "sabbatai-zevi-1648",
@@ -3250,6 +3785,28 @@
       "place": "amsterdam"
     },
     {
+      "id": "siege-of-vienna-1683",
+      "year": 1683,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Vienna resists the Ottomans again",
+        "es": "Viena vuelve a resistir a los otomanos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A relief army with the Polish king John III Sobieski breaks the siege.",
+        "es": "Un ejército de auxilio con el rey polaco Juan III Sobieski rompe el sitio."
+      },
+      "connections": [
+        "siege-of-vienna-1529"
+      ],
+      "place": "vienna"
+    },
+    {
       "id": "newton-principia",
       "year": 1687,
       "approx": false,
@@ -3296,6 +3853,28 @@
       "place": "london"
     },
     {
+      "id": "spanish-succession",
+      "year": 1701,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The War of the Spanish Succession",
+        "es": "La guerra de Sucesión española"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The last Spanish Habsburg dies without children and Europe fights over his inheritance. The Bourbons keep the throne.",
+        "es": "El último Habsburgo español muere sin hijos y Europa pelea por su herencia. Los Borbones se quedan con el trono."
+      },
+      "connections": [
+        "charles-v-abdicates"
+      ],
+      "place": "madrid"
+    },
+    {
       "id": "saint-petersburg",
       "year": 1703,
       "approx": false,
@@ -3314,6 +3893,28 @@
       },
       "connections": [],
       "place": "petersburg"
+    },
+    {
+      "id": "maria-theresa",
+      "year": 1740,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Maria Theresa inherits the throne",
+        "es": "María Teresa hereda el trono"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Her right to succeed is challenged by war. She keeps most of her lands and reforms the state for forty years.",
+        "es": "Su derecho a suceder es disputado con una guerra. Conserva casi todos sus dominios y reforma el Estado durante cuarenta años."
+      },
+      "connections": [
+        "joseph-ii-tolerance"
+      ],
+      "place": "vienna"
     },
     {
       "id": "encyclopedie",
@@ -3337,6 +3938,28 @@
         "social-contract"
       ],
       "place": "paris"
+    },
+    {
+      "id": "plassey",
+      "year": 1757,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Plassey: the East India Company takes Bengal",
+        "es": "Plassey: la Compañía de las Indias toma Bengala"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A British trading company defeats the ruler of Bengal and begins to govern territory.",
+        "es": "Una empresa comercial británica derrota al gobernante de Bengala y empieza a gobernar territorios."
+      },
+      "connections": [
+        "indian-rebellion-1857"
+      ],
+      "place": "plassey"
     },
     {
       "id": "social-contract",
@@ -3450,6 +4073,28 @@
       },
       "connections": [],
       "place": "konigsberg"
+    },
+    {
+      "id": "joseph-ii-tolerance",
+      "year": 1781,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Joseph II's edicts of toleration",
+        "es": "Los edictos de tolerancia de José II"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The emperor grants more rights to Protestants and Orthodox Christians, and from 1782 to Jews.",
+        "es": "El emperador amplía los derechos de protestantes y ortodoxos y, desde 1782, de los judíos."
+      },
+      "connections": [
+        "encyclopedie"
+      ],
+      "place": "vienna"
     },
     {
       "id": "french-revolution",
@@ -3592,6 +4237,28 @@
       "place": "waterloo"
     },
     {
+      "id": "opium-war",
+      "year": 1839,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The First Opium War",
+        "es": "La Primera Guerra del Opio"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "China tries to stop the opium trade and Britain responds with force. Hong Kong is ceded.",
+        "es": "China intenta frenar el comercio de opio y Gran Bretaña responde por la fuerza. Se cede Hong Kong."
+      },
+      "connections": [
+        "meiji-restoration"
+      ],
+      "place": "guangzhou"
+    },
+    {
       "id": "jews-ottoman-arab-world",
       "year": 1840,
       "approx": true,
@@ -3663,6 +4330,28 @@
       "place": "paris"
     },
     {
+      "id": "indian-rebellion-1857",
+      "year": 1857,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Indian Rebellion of 1857",
+        "es": "La rebelión de 1857 en la India"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A revolt of soldiers spreads across the north and is crushed. The British Crown takes over direct rule.",
+        "es": "Un levantamiento de soldados se extiende por el norte y es aplastado. La Corona británica asume el gobierno directo."
+      },
+      "connections": [
+        "india-independence"
+      ],
+      "place": "meerut"
+    },
+    {
       "id": "darwin-origin",
       "year": 1859,
       "approx": false,
@@ -3728,6 +4417,29 @@
         "germany-unification"
       ],
       "place": "rome"
+    },
+    {
+      "id": "austria-hungary",
+      "year": 1867,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Austria-Hungary is born",
+        "es": "Nace Austria-Hungría"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Franz Joseph agrees to share power with the Hungarians in a dual monarchy.",
+        "es": "Francisco José acepta compartir el poder con los húngaros en una monarquía doble."
+      },
+      "connections": [
+        "habsburg-end",
+        "germany-unification"
+      ],
+      "place": "budapest"
     },
     {
       "id": "meiji-restoration",
@@ -3950,6 +4662,28 @@
       "place": "bern"
     },
     {
+      "id": "qing-falls",
+      "year": 1912,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The empire ends: the Republic of China",
+        "es": "Termina el imperio: la República de China"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the 1911 revolution, the last emperor abdicates. Sun Yat-sen is a central figure of the new republic.",
+        "es": "Tras la revolución de 1911, abdica el último emperador. Sun Yat-sen es una figura central de la nueva república."
+      },
+      "connections": [
+        "china-1949"
+      ],
+      "place": "nanjing"
+    },
+    {
       "id": "world-war-one",
       "year": 1914,
       "approx": false,
@@ -4023,6 +4757,29 @@
       "place": "petersburg"
     },
     {
+      "id": "habsburg-end",
+      "year": 1918,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The end of the Habsburg monarchy",
+        "es": "Fin de la monarquía Habsburgo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Defeat in the First World War breaks up the empire and Charles I withdraws from government.",
+        "es": "La derrota en la Primera Guerra Mundial desarma el imperio y Carlos I se aparta del gobierno."
+      },
+      "connections": [
+        "world-war-one",
+        "rudolf-habsburg"
+      ],
+      "place": "vienna"
+    },
+    {
       "id": "crash-1929",
       "year": 1929,
       "approx": false,
@@ -4043,6 +4800,28 @@
         "world-war-two"
       ],
       "place": "newyork"
+    },
+    {
+      "id": "salt-march",
+      "year": 1930,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Gandhi's Salt March",
+        "es": "La Marcha de la Sal de Gandhi"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Gandhi walks to the sea to make salt, defying the British monopoly.",
+        "es": "Gandhi camina hasta el mar para fabricar sal y desafía el monopolio británico."
+      },
+      "connections": [
+        "india-independence"
+      ],
+      "place": "dandi"
     },
     {
       "id": "holocaust-1933",
@@ -4288,6 +5067,50 @@
       "place": "beijing"
     },
     {
+      "id": "korean-war",
+      "year": 1950,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Korean War",
+        "es": "La guerra de Corea"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "North Korea invades the South; the United Nations, led by the United States, and later China join in. An armistice leaves the peninsula divided.",
+        "es": "Corea del Norte invade el Sur; intervienen las Naciones Unidas, encabezadas por Estados Unidos, y luego China. Un armisticio deja la península dividida."
+      },
+      "connections": [
+        "cold-war"
+      ],
+      "place": "seoul"
+    },
+    {
+      "id": "vietnam-war",
+      "year": 1955,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Vietnam War",
+        "es": "La guerra de Vietnam"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The communist North and the US-backed South fight for years. The war ends with the fall of Saigon.",
+        "es": "El Norte comunista y el Sur apoyado por Estados Unidos combaten durante años. La guerra termina con la caída de Saigón."
+      },
+      "connections": [
+        "cold-war"
+      ],
+      "place": "saigon"
+    },
+    {
       "id": "arendt-eichmann",
       "year": 1961,
       "approx": false,
@@ -4379,6 +5202,50 @@
         "wright-brothers"
       ],
       "place": "canaveral"
+    },
+    {
+      "id": "deng-reforms",
+      "year": 1978,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "China opens its economy",
+        "es": "China abre su economía"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Under Deng Xiaoping, markets and foreign investment are allowed, starting with special economic zones such as Shenzhen.",
+        "es": "Con Deng Xiaoping se admiten el mercado y la inversión extranjera, empezando por zonas económicas especiales como Shenzhen."
+      },
+      "connections": [
+        "china-1949"
+      ],
+      "place": "shenzhen"
+    },
+    {
+      "id": "iranian-revolution",
+      "year": 1979,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Iranian Revolution",
+        "es": "La Revolución iraní"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Shah is overthrown and an Islamic Republic led by Khomeini is established.",
+        "es": "Cae el sha y se instaura una República Islámica encabezada por Jomeini."
+      },
+      "connections": [
+        "cold-war"
+      ],
+      "place": "tehran"
     },
     {
       "id": "berlin-wall-falls",
@@ -5547,6 +6414,182 @@
       "name": {
         "en": "Wuhan",
         "es": "Wuhan"
+      }
+    },
+    "anyang": {
+      "lat": 36.12,
+      "lon": 114.33,
+      "name": {
+        "en": "Anyang",
+        "es": "Anyang"
+      }
+    },
+    "changan": {
+      "lat": 34.27,
+      "lon": 108.95,
+      "name": {
+        "en": "Chang'an (Xi'an)",
+        "es": "Chang'an (Xi'an)"
+      }
+    },
+    "luoyang": {
+      "lat": 34.62,
+      "lon": 112.45,
+      "name": {
+        "en": "Luoyang",
+        "es": "Luoyang"
+      }
+    },
+    "kaifeng": {
+      "lat": 34.8,
+      "lon": 114.31,
+      "name": {
+        "en": "Kaifeng",
+        "es": "Kaifeng"
+      }
+    },
+    "karakorum": {
+      "lat": 47.2,
+      "lon": 102.83,
+      "name": {
+        "en": "Mongolia",
+        "es": "Mongolia"
+      }
+    },
+    "nanjing": {
+      "lat": 32.06,
+      "lon": 118.8,
+      "name": {
+        "en": "Nanjing",
+        "es": "Nankín"
+      }
+    },
+    "guangzhou": {
+      "lat": 23.13,
+      "lon": 113.26,
+      "name": {
+        "en": "Guangzhou",
+        "es": "Cantón"
+      }
+    },
+    "shenzhen": {
+      "lat": 22.54,
+      "lon": 114.06,
+      "name": {
+        "en": "Shenzhen",
+        "es": "Shenzhen"
+      }
+    },
+    "pataliputra": {
+      "lat": 25.61,
+      "lon": 85.14,
+      "name": {
+        "en": "Pataliputra (Patna)",
+        "es": "Pataliputra (Patna)"
+      }
+    },
+    "agra": {
+      "lat": 27.18,
+      "lon": 78.04,
+      "name": {
+        "en": "Agra",
+        "es": "Agra"
+      }
+    },
+    "plassey": {
+      "lat": 23.8,
+      "lon": 88.25,
+      "name": {
+        "en": "Plassey",
+        "es": "Plassey"
+      }
+    },
+    "meerut": {
+      "lat": 28.98,
+      "lon": 77.71,
+      "name": {
+        "en": "Meerut",
+        "es": "Meerut"
+      }
+    },
+    "dandi": {
+      "lat": 20.89,
+      "lon": 72.8,
+      "name": {
+        "en": "Dandi",
+        "es": "Dandi"
+      }
+    },
+    "angkor": {
+      "lat": 13.41,
+      "lon": 103.87,
+      "name": {
+        "en": "Angkor",
+        "es": "Angkor"
+      }
+    },
+    "seoul": {
+      "lat": 37.57,
+      "lon": 126.98,
+      "name": {
+        "en": "Seoul",
+        "es": "Seúl"
+      }
+    },
+    "saigon": {
+      "lat": 10.82,
+      "lon": 106.63,
+      "name": {
+        "en": "Vietnam",
+        "es": "Vietnam"
+      }
+    },
+    "tehran": {
+      "lat": 35.69,
+      "lon": 51.39,
+      "name": {
+        "en": "Tehran",
+        "es": "Teherán"
+      }
+    },
+    "marchfeld": {
+      "lat": 48.3,
+      "lon": 16.7,
+      "name": {
+        "en": "Marchfeld",
+        "es": "Marchfeld"
+      }
+    },
+    "ghent": {
+      "lat": 51.05,
+      "lon": 3.72,
+      "name": {
+        "en": "Ghent",
+        "es": "Gante"
+      }
+    },
+    "frankfurt": {
+      "lat": 50.11,
+      "lon": 8.68,
+      "name": {
+        "en": "Frankfurt",
+        "es": "Fráncfort"
+      }
+    },
+    "brussels": {
+      "lat": 50.85,
+      "lon": 4.35,
+      "name": {
+        "en": "Brussels",
+        "es": "Bruselas"
+      }
+    },
+    "budapest": {
+      "lat": 47.5,
+      "lon": 19.04,
+      "name": {
+        "en": "Budapest",
+        "es": "Budapest"
       }
     }
   }
