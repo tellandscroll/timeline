@@ -7349,7 +7349,7 @@
    "location": "London",
    "summary": "Britain promises support for a \"national home for the Jewish people\" in Palestine, while making other promises to Arab leaders.",
    "context": "Britain promises support for a \"national home for the Jewish people\" in Palestine, while making other promises to Arab leaders. The Mandate follows.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Overlapping promises about the same land are among the roots of a conflict that continues today.",
    "relatedEventIds": [
     "dreyfus-zionism",
     "israel-1948",
@@ -7360,8 +7360,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Israel",
+    "Palestinians",
+    "Britain"
+   ],
+   "status": "context",
    "videoTitle": "The Balfour Declaration and the British Mandate",
    "youtube": "",
    "publishDate": "",
@@ -7475,7 +7479,7 @@
    "location": "Berlin",
    "summary": "From the Nazi rise to power to Kristallnacht, the invasion of Poland and the ghettos: how persecution became a system.",
    "context": "From the Nazi rise to power to Kristallnacht, the invasion of Poland and the ghettos: how persecution became a system.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Persecution advanced step by step, through laws, propaganda and violence, before it turned into mass murder.",
    "relatedEventIds": [
     "holocaust-1942",
     "venice-ghetto",
@@ -7486,8 +7490,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Holocaust",
+    "Germany"
+   ],
+   "status": "context",
    "videoTitle": "The Holocaust, Part 1",
    "youtube": "",
    "publishDate": "",
@@ -7603,9 +7610,9 @@
    ],
    "title": "The Holocaust, part 2: the Final Solution",
    "location": "Auschwitz",
-   "summary": "From the Wannsee Conference to the death camps and the end of the war.",
-   "context": "From the Wannsee Conference to the death camps and the end of the war. Told with documents and testimony, without graphic images.",
-   "keyTakeaway": "",
+   "summary": "Mass shootings begin in 1941.",
+   "context": "Mass shootings begin in 1941. At the Wannsee Conference, Nazi officials coordinate the murder of Europe's Jews, deported to death camps such as Auschwitz until the end of the war.",
+   "keyTakeaway": "A state organized the murder of six million Jews; the Nazis also killed millions of other people.",
    "relatedEventIds": [
     "holocaust-1933",
     "arendt-eichmann",
@@ -7617,8 +7624,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Holocaust",
+    "war"
+   ],
+   "status": "context",
    "videoTitle": "The Holocaust, Part 2",
    "youtube": "",
    "publishDate": "",
@@ -7817,8 +7827,8 @@
    "title": "1948: Israel is founded and the first Arab-Israeli war begins",
    "location": "Tel Aviv",
    "summary": "Israel declares independence on May 14 and five Arab states enter the war.",
-   "context": "Israel declares independence on May 14 and five Arab states enter the war. Israelis remember independence; Palestinians remember the Nakba. This episode tells both narratives with sources from both sides.",
-   "keyTakeaway": "",
+   "context": "Israel declares independence on May 14 and five Arab states enter the war. Israelis remember independence; Palestinians remember the Nakba, when some 700,000 of them fled or were expelled.",
+   "keyTakeaway": "The same year is remembered in two very different ways, and both are needed to understand the conflict.",
    "relatedEventIds": [
     "balfour-declaration",
     "exodus-arab-countries",
@@ -7830,8 +7840,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Israel",
+    "Palestinians",
+    "war"
+   ],
+   "status": "context",
    "videoTitle": "1948: The Founding of Israel and the First Arab-Israeli War",
    "youtube": "",
    "publishDate": "",
@@ -7985,7 +7999,7 @@
    "location": "Jerusalem",
    "summary": "Two wars that redraw the map of the Middle East and change how Israelis, Palestinians and Arab states see each other.",
    "context": "Two wars that redraw the map of the Middle East and change how Israelis, Palestinians and Arab states see each other.",
-   "keyTakeaway": "",
+   "keyTakeaway": "The territories taken in 1967 are still at the heart of the dispute, and 1973 opened the way to peace between Israel and Egypt.",
    "relatedEventIds": [
     "israel-1948",
     "jewish-world-today"
@@ -7995,8 +8009,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Israel",
+    "Palestinians",
+    "war"
+   ],
+   "status": "context",
    "videoTitle": "1967 and 1973",
    "youtube": "",
    "publishDate": "",

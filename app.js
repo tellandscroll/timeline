@@ -124,8 +124,8 @@ const fdate = d => { try { return new Intl.DateTimeFormat(lang, { dateStyle: "me
 const statusText = e => e.st === "context" ? T().context_ : e.st === "scheduled" && e.publishDate ? T().soon + " · " + fdate(e.publishDate) : T()[e.st] || "";
 function badges(e, onCard) {
   let h = e.categoryIds.map(c => `<span class="badge" style="--c:${color(S.catById[c].badgeColor)}">${esc(S.catById[c].label)}</span>`).join("");
-  if (e.kind === "episode" && e.episode) h += `<span class="badge" style="--c:var(--mute)">${esc(T().episode)} ${esc(e.episode)}</span>`;
-  else if (e.kind === "special") h += `<span class="badge" style="--c:var(--mute)">${esc(T().special)}</span>`;
+  if (e.st !== "context" && e.kind === "episode" && e.episode) h += `<span class="badge" style="--c:var(--mute)">${esc(T().episode)} ${esc(e.episode)}</span>`;
+  else if (e.st !== "context" && e.kind === "special") h += `<span class="badge" style="--c:var(--mute)">${esc(T().special)}</span>`;
   // on a card the video thumbnail already says it is published
   if (e.st && !(onCard && e.st === "published" && e.vid)) h += `<span class="badge${e.st === "published" ? " solid" : ""}" style="--c:${e.st === "published" || e.st === "scheduled" ? "var(--gold)" : "var(--mute)"}">${esc(statusText(e))}</span>`;
   return h;
@@ -351,7 +351,7 @@ function drawPanel() {
   $("panelBody").innerHTML = `<div class="meta">${badges(e)}</div>
 <h3 id="p-title">${esc(e.title)}</h3>
 <div><strong>${esc(when(e))}</strong>${era ? ` · ${esc(era.label)}` : ""}</div>
-${e.videoTitle ? `<div><em>Video: ${esc(e.videoTitle)}</em></div>` : ""}${figure}${video}
+${e.videoTitle && e.st !== "context" ? `<div><em>Video: ${esc(e.videoTitle)}</em></div>` : ""}${figure}${video}
 <div class="actions">${e.link ? `<a class="btn" href="${esc(e.link)}" target="_blank" rel="noopener">▶ ${esc(t.watch)}</a>` : ""}${playlist ? `<a class="btn ghost" href="${esc(playlist)}" target="_blank" rel="noopener">${esc(t.playlist)}</a>` : ""}<button class="btn ghost" type="button" data-copy>${esc(t.copy)}</button></div>
 ${e.context || e.summary ? `<h4>${esc(t.context)}</h4><p>${esc(e.context || e.summary)}</p>` : ""}
 ${e.keyTakeaway ? `<div class="take"><strong>${esc(t.take)}</strong>${esc(e.keyTakeaway)}</div>` : ""}

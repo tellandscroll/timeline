@@ -3977,7 +3977,7 @@
       "year": 1917,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Balfour Declaration",
         "es": "La Declaración Balfour"
@@ -4049,7 +4049,7 @@
       "year": 1933,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Holocaust, part 1: from 1933 to the ghettos",
         "es": "El Holocausto, parte 1: de 1933 a los guetos"
@@ -4126,7 +4126,7 @@
       "year": 1942,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Holocaust, part 2: the Final Solution",
         "es": "El Holocausto, parte 2: la Solución Final"
@@ -4135,8 +4135,8 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "From the Wannsee Conference to the death camps and the end of the war. Told with documents and testimony, without graphic images.",
-        "es": "De la Conferencia de Wannsee a los campos de exterminio y el final de la guerra. Contado con documentos y testimonios, sin imágenes gráficas."
+        "en": "Mass shootings begin in 1941. At the Wannsee Conference, Nazi officials coordinate the murder of Europe's Jews, deported to death camps such as Auschwitz until the end of the war.",
+        "es": "Los fusilamientos masivos empiezan en 1941. En la Conferencia de Wannsee, jerarcas nazis coordinan el asesinato de los judíos de Europa, deportados a campos de exterminio como Auschwitz hasta el final de la guerra."
       },
       "connections": [
         "holocaust-1933",
@@ -4242,7 +4242,7 @@
       "year": 1948,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "1948: Israel is founded and the first Arab-Israeli war begins",
         "es": "1948: nace Israel y empieza la primera guerra árabe-israelí"
@@ -4251,8 +4251,8 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "Israel declares independence on May 14 and five Arab states enter the war. Israelis remember independence; Palestinians remember the Nakba. This episode tells both narratives with sources from both sides.",
-        "es": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra. Los israelíes recuerdan la independencia; los palestinos, la Nakba. El episodio cuenta las dos narrativas con fuentes de ambos lados."
+        "en": "Israel declares independence on May 14 and five Arab states enter the war. Israelis remember independence; Palestinians remember the Nakba, when some 700,000 of them fled or were expelled.",
+        "es": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra. Los israelíes recuerdan la independencia; los palestinos, la Nakba, cuando unos 700.000 huyeron o fueron expulsados."
       },
       "connections": [
         "balfour-declaration",
@@ -4336,7 +4336,7 @@
       "year": 1967,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "The Six-Day War of 1967 and the Yom Kippur War of 1973",
         "es": "La Guerra de los Seis Días (1967) y la de Yom Kipur (1973)"

@@ -7349,7 +7349,7 @@
    "location": "Londres",
    "summary": "Gran Bretaña promete apoyo a un \"hogar nacional para el pueblo judío\" en Palestina, mientras hace otras promesas a líderes árabes.",
    "context": "Gran Bretaña promete apoyo a un \"hogar nacional para el pueblo judío\" en Palestina, mientras hace otras promesas a líderes árabes. Después llega el Mandato.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Las promesas superpuestas sobre una misma tierra están entre las raíces de un conflicto que sigue abierto.",
    "relatedEventIds": [
     "dreyfus-zionism",
     "israel-1948",
@@ -7360,8 +7360,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Israel",
+    "palestinos",
+    "Gran Bretaña"
+   ],
+   "status": "context",
    "videoTitle": "The Balfour Declaration and the British Mandate",
    "youtube": "",
    "publishDate": "",
@@ -7475,7 +7479,7 @@
    "location": "Berlín",
    "summary": "Desde el ascenso nazi hasta la Noche de los Cristales Rotos, la invasión de Polonia y los guetos: cómo la persecución se volvió un sistema.",
    "context": "Desde el ascenso nazi hasta la Noche de los Cristales Rotos, la invasión de Polonia y los guetos: cómo la persecución se volvió un sistema.",
-   "keyTakeaway": "",
+   "keyTakeaway": "La persecución avanzó paso a paso, con leyes, propaganda y violencia, antes de convertirse en asesinato masivo.",
    "relatedEventIds": [
     "holocaust-1942",
     "venice-ghetto",
@@ -7486,8 +7490,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Holocausto",
+    "Alemania"
+   ],
+   "status": "context",
    "videoTitle": "The Holocaust, Part 1",
    "youtube": "",
    "publishDate": "",
@@ -7603,9 +7610,9 @@
    ],
    "title": "El Holocausto, parte 2: la Solución Final",
    "location": "Auschwitz",
-   "summary": "De la Conferencia de Wannsee a los campos de exterminio y el final de la guerra.",
-   "context": "De la Conferencia de Wannsee a los campos de exterminio y el final de la guerra. Contado con documentos y testimonios, sin imágenes gráficas.",
-   "keyTakeaway": "",
+   "summary": "Los fusilamientos masivos empiezan en 1941.",
+   "context": "Los fusilamientos masivos empiezan en 1941. En la Conferencia de Wannsee, jerarcas nazis coordinan el asesinato de los judíos de Europa, deportados a campos de exterminio como Auschwitz hasta el final de la guerra.",
+   "keyTakeaway": "Un Estado organizó el asesinato de seis millones de judíos; los nazis también mataron a millones de otras personas.",
    "relatedEventIds": [
     "holocaust-1933",
     "arendt-eichmann",
@@ -7617,8 +7624,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Holocausto",
+    "guerra"
+   ],
+   "status": "context",
    "videoTitle": "The Holocaust, Part 2",
    "youtube": "",
    "publishDate": "",
@@ -7817,8 +7827,8 @@
    "title": "1948: nace Israel y empieza la primera guerra árabe-israelí",
    "location": "Tel Aviv",
    "summary": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra.",
-   "context": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra. Los israelíes recuerdan la independencia; los palestinos, la Nakba. El episodio cuenta las dos narrativas con fuentes de ambos lados.",
-   "keyTakeaway": "",
+   "context": "Israel declara su independencia el 14 de mayo y cinco estados árabes entran en la guerra. Los israelíes recuerdan la independencia; los palestinos, la Nakba, cuando unos 700.000 huyeron o fueron expulsados.",
+   "keyTakeaway": "El mismo año se recuerda de dos maneras muy distintas, y hacen falta las dos para entender el conflicto.",
    "relatedEventIds": [
     "balfour-declaration",
     "exodus-arab-countries",
@@ -7830,8 +7840,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Israel",
+    "palestinos",
+    "guerra"
+   ],
+   "status": "context",
    "videoTitle": "1948: The Founding of Israel and the First Arab-Israeli War",
    "youtube": "",
    "publishDate": "",
@@ -7985,7 +7999,7 @@
    "location": "Jerusalén",
    "summary": "Dos guerras que redibujan el mapa de Medio Oriente y cambian cómo se ven israelíes, palestinos y estados árabes.",
    "context": "Dos guerras que redibujan el mapa de Medio Oriente y cambian cómo se ven israelíes, palestinos y estados árabes.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Los territorios tomados en 1967 siguen en el centro de la disputa, y 1973 abrió el camino a la paz entre Israel y Egipto.",
    "relatedEventIds": [
     "israel-1948",
     "jewish-world-today"
@@ -7995,8 +8009,12 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "Israel",
+    "palestinos",
+    "guerra"
+   ],
+   "status": "context",
    "videoTitle": "1967 and 1973",
    "youtube": "",
    "publishDate": "",
