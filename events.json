@@ -2681,11 +2681,57 @@
       "place": "granada"
     },
     {
+      "id": "vasco-da-gama",
+      "year": 1498,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Vasco da Gama reaches India by sea",
+        "es": "Vasco da Gama llega a la India por mar"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Portuguese navigator sails around Africa and arrives in Calicut.",
+        "es": "El navegante portugués rodea África y llega a Calicut."
+      },
+      "connections": [
+        "columbus-1492",
+        "marco-polo"
+      ],
+      "place": "calicut"
+    },
+    {
+      "id": "sistine-chapel",
+      "year": 1508,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Michelangelo paints the Sistine Chapel",
+        "es": "Miguel Ángel pinta la Capilla Sixtina"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The ceiling, commissioned by Pope Julius II, becomes one of the great works of the Renaissance.",
+        "es": "La bóveda, encargada por el papa Julio II, se convierte en una de las grandes obras del Renacimiento."
+      },
+      "connections": [
+        "gutenberg-press",
+        "luther-reformation"
+      ],
+      "place": "rome"
+    },
+    {
       "id": "machiavelli",
       "year": 1513,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Machiavelli writes The Prince",
         "es": "Maquiavelo escribe El príncipe"
@@ -2747,6 +2793,184 @@
       "place": "wittenberg"
     },
     {
+      "id": "atlantic-slave-trade",
+      "year": 1518,
+      "approx": true,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Atlantic slave trade",
+        "es": "La trata atlántica de esclavos"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Ships begin taking enslaved Africans directly to the Americas. Over more than three centuries, about twelve million people are forced to embark.",
+        "es": "Empiezan los barcos que llevan africanos esclavizados directamente a América. En más de tres siglos, unos doce millones de personas son embarcadas a la fuerza."
+      },
+      "connections": [
+        "columbus-1492"
+      ],
+      "place": "elmina"
+    },
+    {
+      "id": "magellan-elcano",
+      "year": 1519,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The first voyage around the world",
+        "es": "La primera vuelta al mundo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The expedition led by Magellan leaves from Spain. Magellan dies in the Philippines and Elcano brings one ship home in 1522.",
+        "es": "La expedición de Magallanes parte de España. Magallanes muere en Filipinas y Elcano vuelve con una sola nave en 1522."
+      },
+      "connections": [
+        "columbus-1492"
+      ],
+      "place": "seville"
+    },
+    {
+      "id": "fall-of-tenochtitlan",
+      "year": 1521,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Tenochtitlan falls",
+        "es": "Cae Tenochtitlan"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Cortés, with many Indigenous allies and amid a smallpox epidemic, takes the Aztec capital.",
+        "es": "Cortés, con muchos aliados indígenas y en medio de una epidemia de viruela, toma la capital azteca."
+      },
+      "connections": [
+        "columbus-1492",
+        "conquest-of-peru"
+      ],
+      "place": "tenochtitlan"
+    },
+    {
+      "id": "siege-of-vienna-1529",
+      "year": 1529,
+      "approx": false,
+      "playlist": "per",
+      "status": "context",
+      "title": {
+        "en": "The Ottomans besiege Vienna",
+        "es": "Los otomanos sitian Viena"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Suleiman the Magnificent reaches the gates of the city but has to withdraw.",
+        "es": "Solimán el Magnífico llega a las puertas de la ciudad, pero debe retirarse."
+      },
+      "connections": [
+        "fall-of-constantinople"
+      ],
+      "place": "vienna"
+    },
+    {
+      "id": "conquest-of-peru",
+      "year": 1532,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Pizarro captures Atahualpa",
+        "es": "Pizarro captura a Atahualpa"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "At Cajamarca a small Spanish force seizes the Inca ruler, who is executed the following year.",
+        "es": "En Cajamarca una pequeña fuerza española apresa al soberano inca, que es ejecutado al año siguiente."
+      },
+      "connections": [
+        "fall-of-tenochtitlan"
+      ],
+      "place": "cajamarca"
+    },
+    {
+      "id": "church-of-england",
+      "year": 1534,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Henry VIII breaks with Rome",
+        "es": "Enrique VIII rompe con Roma"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "After the pope refuses to annul his marriage, the king is declared head of the Church of England.",
+        "es": "Después de que el papa le niega la anulación de su matrimonio, el rey es declarado jefe de la Iglesia de Inglaterra."
+      },
+      "connections": [
+        "luther-reformation"
+      ],
+      "place": "london"
+    },
+    {
+      "id": "copernicus",
+      "year": 1543,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Copernicus puts the Sun at the center",
+        "es": "Copérnico pone al Sol en el centro"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "His book, published the year he dies, argues that the Earth moves around the Sun.",
+        "es": "Su libro, publicado el año de su muerte, sostiene que la Tierra se mueve alrededor del Sol."
+      },
+      "connections": [
+        "galileo-trial",
+        "newton-principia"
+      ],
+      "place": "frombork"
+    },
+    {
+      "id": "council-of-trent",
+      "year": 1545,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Council of Trent",
+        "es": "El Concilio de Trento"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Catholic Church answers the Reformation: it defines its doctrine and orders internal reforms.",
+        "es": "La Iglesia católica responde a la Reforma: define su doctrina y ordena reformas internas."
+      },
+      "connections": [
+        "luther-reformation"
+      ],
+      "place": "trent"
+    },
+    {
       "id": "ottoman-refuge",
       "year": 1553,
       "approx": true,
@@ -2771,6 +2995,28 @@
       "kind": "episode",
       "episode": 12,
       "folder": ""
+    },
+    {
+      "id": "lepanto",
+      "year": 1571,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Battle of Lepanto",
+        "es": "La batalla de Lepanto"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A Christian fleet led by Spain and Venice defeats the Ottoman navy. Cervantes is wounded in it.",
+        "es": "Una flota cristiana encabezada por España y Venecia derrota a la armada otomana. Cervantes resulta herido."
+      },
+      "connections": [
+        "siege-of-vienna-1529"
+      ],
+      "place": "lepanto"
     },
     {
       "id": "poland-lithuania",
@@ -2799,11 +3045,122 @@
       "folder": ""
     },
     {
+      "id": "spanish-armada",
+      "year": 1588,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The defeat of the Spanish Armada",
+        "es": "La derrota de la Armada Invencible"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Philip II's fleet fails to invade England, battered in combat and by storms.",
+        "es": "La flota de Felipe II fracasa en su intento de invadir Inglaterra, golpeada en combate y por las tormentas."
+      },
+      "connections": [
+        "church-of-england"
+      ],
+      "place": "plymouth"
+    },
+    {
+      "id": "don-quixote",
+      "year": 1605,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Cervantes publishes Don Quixote",
+        "es": "Cervantes publica Don Quijote"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The first part appears of the story of a reader who goes out to live the books of chivalry.",
+        "es": "Aparece la primera parte de la historia de un lector que sale a vivir los libros de caballería."
+      },
+      "connections": [
+        "lepanto"
+      ],
+      "place": "madrid"
+    },
+    {
+      "id": "jamestown",
+      "year": 1607,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The English settle Jamestown",
+        "es": "Los ingleses fundan Jamestown"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "It is the first lasting English colony in North America, in lands of the Powhatan peoples.",
+        "es": "Es la primera colonia inglesa duradera en América del Norte, en tierras de los pueblos powhatan."
+      },
+      "connections": [
+        "us-independence-1776"
+      ],
+      "place": "jamestown"
+    },
+    {
+      "id": "thirty-years-war",
+      "year": 1618,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "The Thirty Years' War",
+        "es": "La guerra de los Treinta Años"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "A revolt in Prague opens a war, religious and political, that draws in much of Europe.",
+        "es": "Una rebelión en Praga abre una guerra, religiosa y política, que arrastra a buena parte de Europa."
+      },
+      "connections": [
+        "peace-of-westphalia",
+        "luther-reformation"
+      ],
+      "place": "prague"
+    },
+    {
+      "id": "galileo-trial",
+      "year": 1633,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "Galileo is condemned",
+        "es": "Galileo es condenado"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The Inquisition forces him to retract his defense of a moving Earth and sentences him to house arrest.",
+        "es": "La Inquisición lo obliga a retractarse de su defensa del movimiento de la Tierra y lo condena a arresto domiciliario."
+      },
+      "connections": [
+        "newton-principia"
+      ],
+      "place": "rome"
+    },
+    {
       "id": "descartes",
       "year": 1637,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Descartes: \"I think, therefore I am\"",
         "es": "Descartes: \"Pienso, luego existo\""
@@ -2874,7 +3231,7 @@
       "year": 1656,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Spinoza is excommunicated in Amsterdam",
         "es": "Spinoza, excomulgado en Ámsterdam"
@@ -2883,8 +3240,8 @@
       "youtube": "",
       "publishDate": "",
       "description": {
-        "en": "The Sephardic Jewish community, descended from those expelled in 1492, expels its most radical thinker. A crossover with the Jewish playlist.",
-        "es": "La comunidad judía sefardí, descendiente de los expulsados de 1492, expulsa a su pensador más radical. Es un cruce con la playlist judía."
+        "en": "The Sephardic community of Amsterdam, descended from those expelled in 1492, expels its most radical thinker.",
+        "es": "La comunidad judía sefardí de Ámsterdam, descendiente de los expulsados de 1492, expulsa a su pensador más radical."
       },
       "connections": [
         "expulsion-1492",
@@ -2916,11 +3273,77 @@
       "place": "london"
     },
     {
+      "id": "glorious-revolution",
+      "year": 1688,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "England's Glorious Revolution",
+        "es": "La Revolución Gloriosa en Inglaterra"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "James II is replaced by William and Mary, who accept a Bill of Rights in 1689.",
+        "es": "Jacobo II es reemplazado por Guillermo y María, que en 1689 aceptan una Declaración de Derechos."
+      },
+      "connections": [
+        "magna-carta",
+        "social-contract"
+      ],
+      "place": "london"
+    },
+    {
+      "id": "saint-petersburg",
+      "year": 1703,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Peter the Great founds Saint Petersburg",
+        "es": "Pedro el Grande funda San Petersburgo"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "The tsar builds a new city on the Baltic as a window to Europe, and later moves the capital there.",
+        "es": "El zar levanta una ciudad nueva sobre el Báltico como ventana a Europa y luego traslada allí la capital."
+      },
+      "connections": [],
+      "place": "petersburg"
+    },
+    {
+      "id": "encyclopedie",
+      "year": 1751,
+      "approx": false,
+      "playlist": "fil",
+      "status": "context",
+      "title": {
+        "en": "The Encyclopédie",
+        "es": "La Enciclopedia"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "Diderot and d'Alembert begin to gather the knowledge of their time, in spite of censorship.",
+        "es": "Diderot y d'Alembert empiezan a reunir el saber de su época, pese a la censura."
+      },
+      "connections": [
+        "french-revolution",
+        "social-contract"
+      ],
+      "place": "paris"
+    },
+    {
       "id": "social-contract",
       "year": 1762,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Hobbes, Locke and Rousseau: the social contract",
         "es": "Hobbes, Locke y Rousseau: el contrato social"
@@ -2936,6 +3359,28 @@
         "french-revolution"
       ],
       "place": "geneva"
+    },
+    {
+      "id": "watt-steam-engine",
+      "year": 1769,
+      "approx": false,
+      "playlist": "rom",
+      "status": "context",
+      "title": {
+        "en": "Watt improves the steam engine",
+        "es": "Watt perfecciona la máquina de vapor"
+      },
+      "videoTitle": "",
+      "youtube": "",
+      "publishDate": "",
+      "description": {
+        "en": "James Watt patents a separate condenser that makes the engine far more efficient.",
+        "es": "James Watt patenta un condensador separado que hace la máquina mucho más eficiente."
+      },
+      "connections": [
+        "us-independence-1776"
+      ],
+      "place": "glasgow"
     },
     {
       "id": "hasidim-vilna-gaon",
@@ -2991,7 +3436,7 @@
       "year": 1781,
       "approx": false,
       "playlist": "fil",
-      "status": "idea",
+      "status": "context",
       "title": {
         "en": "Kant publishes the Critique of Pure Reason",
         "es": "Kant publica la Crítica de la razón pura"
@@ -4241,6 +4686,126 @@
       "name": {
         "en": "Orléans",
         "es": "Orleans"
+      }
+    },
+    "calicut": {
+      "lat": 11.25,
+      "lon": 75.78,
+      "name": {
+        "en": "Calicut",
+        "es": "Calicut"
+      }
+    },
+    "tenochtitlan": {
+      "lat": 19.43,
+      "lon": -99.13,
+      "name": {
+        "en": "Tenochtitlan (Mexico City)",
+        "es": "Tenochtitlan (Ciudad de México)"
+      }
+    },
+    "seville": {
+      "lat": 37.39,
+      "lon": -5.99,
+      "name": {
+        "en": "Seville",
+        "es": "Sevilla"
+      }
+    },
+    "cajamarca": {
+      "lat": -7.16,
+      "lon": -78.51,
+      "name": {
+        "en": "Cajamarca",
+        "es": "Cajamarca"
+      }
+    },
+    "elmina": {
+      "lat": 5.08,
+      "lon": -1.35,
+      "name": {
+        "en": "Gulf of Guinea",
+        "es": "Golfo de Guinea"
+      }
+    },
+    "vienna": {
+      "lat": 48.21,
+      "lon": 16.37,
+      "name": {
+        "en": "Vienna",
+        "es": "Viena"
+      }
+    },
+    "frombork": {
+      "lat": 54.36,
+      "lon": 19.68,
+      "name": {
+        "en": "Frombork",
+        "es": "Frombork"
+      }
+    },
+    "trent": {
+      "lat": 46.07,
+      "lon": 11.12,
+      "name": {
+        "en": "Trent",
+        "es": "Trento"
+      }
+    },
+    "lepanto": {
+      "lat": 38.39,
+      "lon": 21.83,
+      "name": {
+        "en": "Lepanto",
+        "es": "Lepanto"
+      }
+    },
+    "plymouth": {
+      "lat": 50.37,
+      "lon": -4.14,
+      "name": {
+        "en": "English Channel",
+        "es": "Canal de la Mancha"
+      }
+    },
+    "madrid": {
+      "lat": 40.42,
+      "lon": -3.7,
+      "name": {
+        "en": "Madrid",
+        "es": "Madrid"
+      }
+    },
+    "jamestown": {
+      "lat": 37.21,
+      "lon": -76.78,
+      "name": {
+        "en": "Jamestown",
+        "es": "Jamestown"
+      }
+    },
+    "prague": {
+      "lat": 50.08,
+      "lon": 14.42,
+      "name": {
+        "en": "Prague",
+        "es": "Praga"
+      }
+    },
+    "petersburg": {
+      "lat": 59.94,
+      "lon": 30.31,
+      "name": {
+        "en": "Saint Petersburg",
+        "es": "San Petersburgo"
+      }
+    },
+    "glasgow": {
+      "lat": 55.86,
+      "lon": -4.25,
+      "name": {
+        "en": "Glasgow",
+        "es": "Glasgow"
       }
     }
   }

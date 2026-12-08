@@ -4375,7 +4375,8 @@
    "context": "English barons force King John to accept limits on his power.",
    "keyTakeaway": "It established that the king was also subject to the law, an idea later extended far beyond the barons.",
    "relatedEventIds": [
-    "norman-conquest"
+    "norman-conquest",
+    "glorious-revolution"
    ],
    "media": {
     "imageUrl": "",
@@ -4502,7 +4503,8 @@
    "keyTakeaway": "The routes that carried goods and stories to Asia later fed the age of exploration.",
    "relatedEventIds": [
     "black-death",
-    "columbus-1492"
+    "columbus-1492",
+    "vasco-da-gama"
    ],
    "media": {
     "imageUrl": "",
@@ -4750,7 +4752,8 @@
    "context": "In Mainz, Johannes Gutenberg develops printing with movable metal type; his Bible appears around 1455. China and Korea had used movable type earlier.",
    "keyTakeaway": "Books became cheaper and faster to copy, so ideas could spread far beyond monasteries and courts.",
    "relatedEventIds": [
-    "luther-reformation"
+    "luther-reformation",
+    "sistine-chapel"
    ],
    "media": {
     "imageUrl": "",
@@ -4794,7 +4797,8 @@
    "relatedEventIds": [
     "hagia-sophia",
     "constantinople-founded",
-    "fourth-crusade"
+    "fourth-crusade",
+    "siege-of-vienna-1529"
    ],
    "media": {
     "imageUrl": "",
@@ -4878,7 +4882,11 @@
    "relatedEventIds": [
     "expulsion-1492",
     "marco-polo",
-    "fall-of-granada"
+    "fall-of-granada",
+    "vasco-da-gama",
+    "atlantic-slave-trade",
+    "magellan-elcano",
+    "fall-of-tenochtitlan"
    ],
    "media": {
     "imageUrl": "",
@@ -4947,6 +4955,90 @@
    }
   },
   {
+   "id": "vasco-da-gama",
+   "sortKey": 1498,
+   "displayDate": "1498",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "medieval",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Vasco da Gama reaches India by sea",
+   "location": "Calicut",
+   "summary": "The Portuguese navigator sails around Africa and arrives in Calicut.",
+   "context": "The Portuguese navigator sails around Africa and arrives in Calicut.",
+   "keyTakeaway": "Europe gained a direct sea route to Asian trade, and Portugal built an empire on it.",
+   "relatedEventIds": [
+    "columbus-1492",
+    "marco-polo"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "exploration",
+    "trade"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "calicut",
+    "lat": 11.25,
+    "lon": 75.78
+   }
+  },
+  {
+   "id": "sistine-chapel",
+   "sortKey": 1508,
+   "displayDate": "1508",
+   "endSortKey": 1512,
+   "displayEndDate": "1512",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Michelangelo paints the Sistine Chapel",
+   "location": "Rome",
+   "summary": "The ceiling, commissioned by Pope Julius II, becomes one of the great works of the Renaissance.",
+   "context": "The ceiling, commissioned by Pope Julius II, becomes one of the great works of the Renaissance.",
+   "keyTakeaway": "The Renaissance looked back to Greece and Rome and put the human figure at the center.",
+   "relatedEventIds": [
+    "gutenberg-press",
+    "luther-reformation"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Renaissance",
+    "art"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
    "id": "machiavelli",
    "sortKey": 1513,
    "displayDate": "1513",
@@ -4961,15 +5053,18 @@
    "location": "Florence",
    "summary": "Power as it is, not as it should be.",
    "context": "Power as it is, not as it should be.",
-   "keyTakeaway": "",
+   "keyTakeaway": "It separated the study of politics from the sermon about how a ruler ought to be.",
    "relatedEventIds": [],
    "media": {
     "imageUrl": "",
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "philosophy",
+    "power"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -5039,6 +5134,10 @@
    "keyTakeaway": "The break led to more than a century of religious wars and changed the map of Europe.",
    "relatedEventIds": [
     "gutenberg-press",
+    "sistine-chapel",
+    "church-of-england",
+    "council-of-trent",
+    "thirty-years-war",
     "peace-of-westphalia"
    ],
    "media": {
@@ -5062,6 +5161,336 @@
     "id": "wittenberg",
     "lat": 51.87,
     "lon": 12.65
+   }
+  },
+  {
+   "id": "atlantic-slave-trade",
+   "sortKey": 1518,
+   "displayDate": "1518",
+   "endSortKey": 1866,
+   "displayEndDate": "1866",
+   "isApproximate": true,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Atlantic slave trade",
+   "location": "Gulf of Guinea",
+   "summary": "Ships begin taking enslaved Africans directly to the Americas.",
+   "context": "Ships begin taking enslaved Africans directly to the Americas. Over more than three centuries, about twelve million people are forced to embark.",
+   "keyTakeaway": "Much of the wealth of the Atlantic world was built on this crime.",
+   "relatedEventIds": [
+    "columbus-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "slavery",
+    "America"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "elmina",
+    "lat": 5.08,
+    "lon": -1.35
+   }
+  },
+  {
+   "id": "magellan-elcano",
+   "sortKey": 1519,
+   "displayDate": "1519",
+   "endSortKey": 1522,
+   "displayEndDate": "1522",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The first voyage around the world",
+   "location": "Seville",
+   "summary": "The expedition led by Magellan leaves from Spain.",
+   "context": "The expedition led by Magellan leaves from Spain. Magellan dies in the Philippines and Elcano brings one ship home in 1522.",
+   "keyTakeaway": "It showed in practice the true size of the Earth and that the oceans are connected.",
+   "relatedEventIds": [
+    "columbus-1492"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "exploration"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "seville",
+    "lat": 37.39,
+    "lon": -5.99
+   }
+  },
+  {
+   "id": "fall-of-tenochtitlan",
+   "sortKey": 1521,
+   "displayDate": "1521",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Tenochtitlan falls",
+   "location": "Tenochtitlan (Mexico City)",
+   "summary": "Cortés, with many Indigenous allies and amid a smallpox epidemic, takes the Aztec capital.",
+   "context": "Cortés, with many Indigenous allies and amid a smallpox epidemic, takes the Aztec capital.",
+   "keyTakeaway": "Alliances and disease weighed as much as weapons in the conquest.",
+   "relatedEventIds": [
+    "columbus-1492",
+    "conquest-of-peru"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "conquest",
+    "America"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "tenochtitlan",
+    "lat": 19.43,
+    "lon": -99.13
+   }
+  },
+  {
+   "id": "siege-of-vienna-1529",
+   "sortKey": 1529,
+   "displayDate": "1529",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "per"
+   ],
+   "title": "The Ottomans besiege Vienna",
+   "location": "Vienna",
+   "summary": "Suleiman the Magnificent reaches the gates of the city but has to withdraw.",
+   "context": "Suleiman the Magnificent reaches the gates of the city but has to withdraw.",
+   "keyTakeaway": "The Ottoman Empire was a great European power, not only an Asian one.",
+   "relatedEventIds": [
+    "fall-of-constantinople",
+    "lepanto"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Ottomans",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "vienna",
+    "lat": 48.21,
+    "lon": 16.37
+   }
+  },
+  {
+   "id": "conquest-of-peru",
+   "sortKey": 1532,
+   "displayDate": "1532",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Pizarro captures Atahualpa",
+   "location": "Cajamarca",
+   "summary": "At Cajamarca a small Spanish force seizes the Inca ruler, who is executed the following year.",
+   "context": "At Cajamarca a small Spanish force seizes the Inca ruler, who is executed the following year.",
+   "keyTakeaway": "The Andes and their silver passed to the Spanish crown, though resistance lasted decades.",
+   "relatedEventIds": [
+    "fall-of-tenochtitlan"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "conquest",
+    "Incas"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "cajamarca",
+    "lat": -7.16,
+    "lon": -78.51
+   }
+  },
+  {
+   "id": "church-of-england",
+   "sortKey": 1534,
+   "displayDate": "1534",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Henry VIII breaks with Rome",
+   "location": "London",
+   "summary": "After the pope refuses to annul his marriage, the king is declared head of the Church of England.",
+   "context": "After the pope refuses to annul his marriage, the king is declared head of the Church of England.",
+   "keyTakeaway": "A dynastic problem ended up taking a whole kingdom out of obedience to Rome.",
+   "relatedEventIds": [
+    "luther-reformation",
+    "spanish-armada"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "religion",
+    "England"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
+   "id": "copernicus",
+   "sortKey": 1543,
+   "displayDate": "1543",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Copernicus puts the Sun at the center",
+   "location": "Frombork",
+   "summary": "His book, published the year he dies, argues that the Earth moves around the Sun.",
+   "context": "His book, published the year he dies, argues that the Earth moves around the Sun.",
+   "keyTakeaway": "It is the starting point usually given for the Scientific Revolution.",
+   "relatedEventIds": [
+    "galileo-trial",
+    "newton-principia"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "science",
+    "astronomy"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "frombork",
+    "lat": 54.36,
+    "lon": 19.68
+   }
+  },
+  {
+   "id": "council-of-trent",
+   "sortKey": 1545,
+   "displayDate": "1545",
+   "endSortKey": 1563,
+   "displayEndDate": "1563",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Council of Trent",
+   "location": "Trent",
+   "summary": "The Catholic Church answers the Reformation: it defines its doctrine and orders internal reforms.",
+   "context": "The Catholic Church answers the Reformation: it defines its doctrine and orders internal reforms.",
+   "keyTakeaway": "The division of western Christianity was sealed.",
+   "relatedEventIds": [
+    "luther-reformation"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "religion"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "trent",
+    "lat": 46.07,
+    "lon": 11.12
    }
   },
   {
@@ -5106,6 +5535,48 @@
    }
   },
   {
+   "id": "lepanto",
+   "sortKey": 1571,
+   "displayDate": "1571",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Battle of Lepanto",
+   "location": "Lepanto",
+   "summary": "A Christian fleet led by Spain and Venice defeats the Ottoman navy.",
+   "context": "A Christian fleet led by Spain and Venice defeats the Ottoman navy. Cervantes is wounded in it.",
+   "keyTakeaway": "A great symbolic victory, although the Ottomans soon rebuilt their fleet.",
+   "relatedEventIds": [
+    "siege-of-vienna-1529",
+    "don-quixote"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Ottomans",
+    "war"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "lepanto",
+    "lat": 38.39,
+    "lon": 21.83
+   }
+  },
+  {
    "id": "poland-lithuania",
    "sortKey": 1580,
    "displayDate": "1580",
@@ -5147,6 +5618,213 @@
    }
   },
   {
+   "id": "spanish-armada",
+   "sortKey": 1588,
+   "displayDate": "1588",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The defeat of the Spanish Armada",
+   "location": "English Channel",
+   "summary": "Philip II's fleet fails to invade England, battered in combat and by storms.",
+   "context": "Philip II's fleet fails to invade England, battered in combat and by storms.",
+   "keyTakeaway": "England consolidated itself as a sea power, though Spain remained very strong.",
+   "relatedEventIds": [
+    "church-of-england"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "war",
+    "Spain"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "plymouth",
+    "lat": 50.37,
+    "lon": -4.14
+   }
+  },
+  {
+   "id": "don-quixote",
+   "sortKey": 1605,
+   "displayDate": "1605",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Cervantes publishes Don Quixote",
+   "location": "Madrid",
+   "summary": "The first part appears of the story of a reader who goes out to live the books of chivalry.",
+   "context": "The first part appears of the story of a reader who goes out to live the books of chivalry.",
+   "keyTakeaway": "It is often considered the first modern novel.",
+   "relatedEventIds": [
+    "lepanto"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "literature",
+    "Spain"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "madrid",
+    "lat": 40.42,
+    "lon": -3.7
+   }
+  },
+  {
+   "id": "jamestown",
+   "sortKey": 1607,
+   "displayDate": "1607",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The English settle Jamestown",
+   "location": "Jamestown",
+   "summary": "It is the first lasting English colony in North America, in lands of the Powhatan peoples.",
+   "context": "It is the first lasting English colony in North America, in lands of the Powhatan peoples.",
+   "keyTakeaway": "The story of the future United States starts here, at the cost of its original inhabitants.",
+   "relatedEventIds": [
+    "us-independence-1776"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "colonies",
+    "America"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "jamestown",
+    "lat": 37.21,
+    "lon": -76.78
+   }
+  },
+  {
+   "id": "thirty-years-war",
+   "sortKey": 1618,
+   "displayDate": "1618",
+   "endSortKey": 1648,
+   "displayEndDate": "1648",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "The Thirty Years' War",
+   "location": "Prague",
+   "summary": "A revolt in Prague opens a war, religious and political, that draws in much of Europe.",
+   "context": "A revolt in Prague opens a war, religious and political, that draws in much of Europe.",
+   "keyTakeaway": "Some regions of Germany lost a large share of their population.",
+   "relatedEventIds": [
+    "peace-of-westphalia",
+    "luther-reformation"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "war",
+    "religion"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "prague",
+    "lat": 50.08,
+    "lon": 14.42
+   }
+  },
+  {
+   "id": "galileo-trial",
+   "sortKey": 1633,
+   "displayDate": "1633",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "Galileo is condemned",
+   "location": "Rome",
+   "summary": "The Inquisition forces him to retract his defense of a moving Earth and sentences him to house arrest.",
+   "context": "The Inquisition forces him to retract his defense of a moving Earth and sentences him to house arrest.",
+   "keyTakeaway": "It became the symbol of the clash between scientific inquiry and authority.",
+   "relatedEventIds": [
+    "newton-principia",
+    "copernicus"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "science",
+    "religion"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "rome",
+    "lat": 41.9,
+    "lon": 12.5
+   }
+  },
+  {
    "id": "descartes",
    "sortKey": 1637,
    "displayDate": "1637",
@@ -5161,7 +5839,7 @@
    "location": "Leiden",
    "summary": "The Discourse on Method opens modern philosophy.",
    "context": "The Discourse on Method opens modern philosophy.",
-   "keyTakeaway": "",
+   "keyTakeaway": "Doubting everything to find something certain: reason became the starting point.",
    "relatedEventIds": [
     "spinoza",
     "newton-principia"
@@ -5171,8 +5849,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "philosophy",
+    "reason"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -5242,7 +5923,8 @@
    "context": "The treaties end the Thirty Years' War, which had devastated central Europe.",
    "keyTakeaway": "It is often seen as a starting point of the modern system of sovereign states.",
    "relatedEventIds": [
-    "luther-reformation"
+    "luther-reformation",
+    "thirty-years-war"
    ],
    "media": {
     "imageUrl": "",
@@ -5280,9 +5962,9 @@
    ],
    "title": "Spinoza is excommunicated in Amsterdam",
    "location": "Amsterdam",
-   "summary": "The Sephardic Jewish community, descended from those expelled in 1492, expels its most radical thinker.",
-   "context": "The Sephardic Jewish community, descended from those expelled in 1492, expels its most radical thinker. A crossover with the Jewish playlist.",
-   "keyTakeaway": "",
+   "summary": "The Sephardic community of Amsterdam, descended from those expelled in 1492, expels its most radical thinker.",
+   "context": "The Sephardic community of Amsterdam, descended from those expelled in 1492, expels its most radical thinker.",
+   "keyTakeaway": "His ideas about God and freedom were too radical for his time.",
    "relatedEventIds": [
     "expulsion-1492",
     "descartes",
@@ -5294,8 +5976,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "philosophy",
+    "religion"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -5326,7 +6011,9 @@
    "keyTakeaway": "If nature follows laws that reason can discover, why not society too? The Enlightenment took up the question.",
    "relatedEventIds": [
     "descartes",
-    "kant"
+    "kant",
+    "copernicus",
+    "galileo-trial"
    ],
    "media": {
     "imageUrl": "",
@@ -5352,6 +6039,129 @@
    }
   },
   {
+   "id": "glorious-revolution",
+   "sortKey": 1688,
+   "displayDate": "1688",
+   "endSortKey": 1689,
+   "displayEndDate": "1689",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "England's Glorious Revolution",
+   "location": "London",
+   "summary": "James II is replaced by William and Mary, who accept a Bill of Rights in 1689.",
+   "context": "James II is replaced by William and Mary, who accept a Bill of Rights in 1689.",
+   "keyTakeaway": "Parliament was placed above the king's will, long before the French Revolution.",
+   "relatedEventIds": [
+    "magna-carta",
+    "social-contract"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "power",
+    "England"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "london",
+    "lat": 51.51,
+    "lon": -0.13
+   }
+  },
+  {
+   "id": "saint-petersburg",
+   "sortKey": 1703,
+   "displayDate": "1703",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Peter the Great founds Saint Petersburg",
+   "location": "Saint Petersburg",
+   "summary": "The tsar builds a new city on the Baltic as a window to Europe, and later moves the capital there.",
+   "context": "The tsar builds a new city on the Baltic as a window to Europe, and later moves the capital there.",
+   "keyTakeaway": "Russia entered the game of the great European powers.",
+   "relatedEventIds": [],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Russia",
+    "power"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "petersburg",
+    "lat": 59.94,
+    "lon": 30.31
+   }
+  },
+  {
+   "id": "encyclopedie",
+   "sortKey": 1751,
+   "displayDate": "1751",
+   "endSortKey": 1772,
+   "displayEndDate": "1772",
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "fil"
+   ],
+   "title": "The Encyclopédie",
+   "location": "Paris",
+   "summary": "Diderot and d'Alembert begin to gather the knowledge of their time, in spite of censorship.",
+   "context": "Diderot and d'Alembert begin to gather the knowledge of their time, in spite of censorship.",
+   "keyTakeaway": "It was the great collective project of the Enlightenment.",
+   "relatedEventIds": [
+    "french-revolution",
+    "social-contract"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "Enlightenment",
+    "knowledge"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "paris",
+    "lat": 48.86,
+    "lon": 2.35
+   }
+  },
+  {
    "id": "social-contract",
    "sortKey": 1762,
    "displayDate": "1762",
@@ -5366,9 +6176,11 @@
    "location": "Geneva",
    "summary": "From Leviathan (1651) to The Social Contract (1762): the ideas behind the revolutions.",
    "context": "From Leviathan (1651) to The Social Contract (1762): the ideas behind the revolutions.",
-   "keyTakeaway": "",
+   "keyTakeaway": "If power comes from an agreement among people, it can also be questioned.",
    "relatedEventIds": [
     "french-revolution",
+    "glorious-revolution",
+    "encyclopedie",
     "us-independence-1776",
     "emancipation-1791"
    ],
@@ -5377,8 +6189,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "philosophy",
+    "power"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -5389,6 +6204,47 @@
     "id": "geneva",
     "lat": 46.2,
     "lon": 6.14
+   }
+  },
+  {
+   "id": "watt-steam-engine",
+   "sortKey": 1769,
+   "displayDate": "1769",
+   "endSortKey": null,
+   "displayEndDate": null,
+   "isApproximate": false,
+   "eraId": "modern",
+   "categoryIds": [
+    "rom"
+   ],
+   "title": "Watt improves the steam engine",
+   "location": "Glasgow",
+   "summary": "James Watt patents a separate condenser that makes the engine far more efficient.",
+   "context": "James Watt patents a separate condenser that makes the engine far more efficient.",
+   "keyTakeaway": "It was one of the engines of the Industrial Revolution, which changed how the world works and produces.",
+   "relatedEventIds": [
+    "us-independence-1776"
+   ],
+   "media": {
+    "imageUrl": "",
+    "caption": "",
+    "source": ""
+   },
+   "tags": [
+    "industry",
+    "technology"
+   ],
+   "status": "context",
+   "videoTitle": "",
+   "youtube": "",
+   "publishDate": "",
+   "kind": "",
+   "episode": null,
+   "folder": "",
+   "geo": {
+    "id": "glasgow",
+    "lat": 55.86,
+    "lon": -4.25
    }
   },
   {
@@ -5448,7 +6304,9 @@
    "keyTakeaway": "One year gave a new political order and a founding text of modern economics.",
    "relatedEventIds": [
     "french-revolution",
-    "social-contract"
+    "social-contract",
+    "jamestown",
+    "watt-steam-engine"
    ],
    "media": {
     "imageUrl": "",
@@ -5488,7 +6346,7 @@
    "location": "Königsberg",
    "summary": "What can we know?",
    "context": "What can we know? Kant changes the question of philosophy. Hegel comes next.",
-   "keyTakeaway": "",
+   "keyTakeaway": "The mind does not just receive the world: it helps to organize what we know.",
    "relatedEventIds": [
     "newton-principia"
    ],
@@ -5497,8 +6355,11 @@
     "caption": "",
     "source": ""
    },
-   "tags": [],
-   "status": "idea",
+   "tags": [
+    "philosophy",
+    "reason"
+   ],
+   "status": "context",
    "videoTitle": "",
    "youtube": "",
    "publishDate": "",
@@ -5529,6 +6390,7 @@
    "keyTakeaway": "",
    "relatedEventIds": [
     "social-contract",
+    "encyclopedie",
     "us-independence-1776",
     "emancipation-1791",
     "communist-manifesto"
