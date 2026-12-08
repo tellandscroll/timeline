@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join, resolve } from "node:path";
+import { REGIONS, regionsOf } from "./regions.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const src = process.argv[2] ? resolve(process.argv[2])
@@ -32,7 +33,7 @@ for (const lang of ["en", "es"]) {
     return {
       id: e.id, sortKey: e.year, displayDate: date(e.year, lang),
       endSortKey: x.end ?? null, displayEndDate: x.end != null ? date(x.end, lang) : null,
-      isApproximate: !!e.approx, eraId: era[0], categoryIds: [e.playlist],
+      isApproximate: !!e.approx, eraId: era[0], categoryIds: [e.playlist], regionIds: regionsOf(e, place),
       title: t(e.title), location: place ? t(place.name) : "",
       summary: firstSentence(desc), context: desc, keyTakeaway: t(x.takeaway),
       relatedEventIds: [...related],
@@ -52,6 +53,7 @@ for (const lang of ["en", "es"]) {
       channelUrl: "https://www.youtube.com/@TellAndScroll"
     },
     eras: ERAS.map(([id, startYear, endYear, color, en, es]) => ({ id, label: lang === "es" ? es : en, startYear, endYear, color })),
+    regions: REGIONS.map(([id, en, es]) => ({ id, label: lang === "es" ? es : en })),
     categories: Object.entries(db.playlists).map(([id, p]) => ({ id, label: t(p), badgeColor: COLORS[id] || "#e0b04f", url: p.url || "" })),
     events
   };

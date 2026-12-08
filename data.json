@@ -50,6 +50,28 @@
    "color": "#d9667a"
   }
  ],
+ "regions": [
+  {
+   "id": "europe",
+   "label": "Europe"
+  },
+  {
+   "id": "middle-east",
+   "label": "Middle East"
+  },
+  {
+   "id": "asia",
+   "label": "Asia"
+  },
+  {
+   "id": "africa",
+   "label": "Africa"
+  },
+  {
+   "id": "americas",
+   "label": "Americas"
+  }
+ ],
  "categories": [
   {
    "id": "jud",
@@ -87,6 +109,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Late Bronze Age collapse",
    "location": "Ugarit",
@@ -130,6 +155,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The first Chinese writing: oracle bones",
    "location": "Anyang",
    "summary": "The Shang kings consult their ancestors by writing questions on bones and turtle shells.",
@@ -170,6 +198,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Olmecs",
    "location": "Gulf Coast of Mexico",
@@ -212,6 +243,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Philistines settle in Canaan",
    "location": "Ashkelon",
@@ -256,6 +290,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Chavín in the Andes",
    "location": "Chavín de Huántar",
    "summary": "A great sanctuary draws pilgrims and spreads a shared art across much of Peru.",
@@ -299,6 +336,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The First Temple is destroyed and the exile to Babylon begins",
    "location": "Jerusalem",
    "summary": "Nebuchadnezzar II takes Jerusalem and deports the Judean elite.",
@@ -338,6 +378,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Thales and the eclipse",
    "location": "Miletus",
@@ -380,6 +423,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The life of Confucius",
    "location": "Qufu",
    "summary": "In a divided China, Confucius teaches that order depends on virtue, ritual and mutual duties.",
@@ -421,6 +467,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Cyrus the Great conquers Babylon and lets the exiles return",
    "location": "Babylon (Iraq)",
@@ -467,6 +516,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Pythagoras and his strange sect",
    "location": "Croton",
    "summary": "Numbers, music, reincarnation and odd rules, like never eating beans.",
@@ -504,6 +556,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Darius builds Persepolis",
    "location": "Persepolis",
@@ -545,6 +600,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Rome becomes a republic",
    "location": "Rome",
    "summary": "According to tradition, the Romans expel their last king and begin to elect two consuls every year.",
@@ -585,6 +643,9 @@
    "eraId": "antiquity",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Athens invents democracy",
    "location": "Athens",
@@ -628,6 +689,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Heraclitus and Parmenides",
    "location": "Ephesus",
    "summary": "Does everything change, or does nothing change?",
@@ -663,6 +727,9 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "The Buddha begins to teach",
    "location": "Sarnath",
@@ -704,6 +771,9 @@
    "eraId": "classical",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Athens and Sparta go to war",
    "location": "Athens",
@@ -748,6 +818,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Democritus invents the atom",
    "location": "Abdera",
    "summary": "Some 2,400 years before modern physics, he imagines a world made of indivisible particles.",
@@ -783,6 +856,9 @@
    "eraId": "classical",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "africa"
    ],
    "title": "The Jewish temple at Elephantine is destroyed",
    "location": "Elephantine, Egypt",
@@ -821,6 +897,9 @@
    "eraId": "classical",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Athens sentences Socrates to death",
    "location": "Athens",
@@ -865,6 +944,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Plato founds the Academy",
    "location": "Athens",
    "summary": "The cave, the world of Ideas and the myth of Atlantis.",
@@ -908,6 +990,9 @@
    "eraId": "classical",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Aristotle, teacher of Alexander the Great",
    "location": "Pella, Macedonia",
@@ -957,6 +1042,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Diogenes meets Alexander",
    "location": "Corinth",
    "summary": "\"Stand out of my sunlight.\"",
@@ -999,6 +1087,9 @@
    "eraId": "classical",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Aristotle founds the Lyceum",
    "location": "Athens",
@@ -1045,6 +1136,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Alexander crosses into Asia",
    "location": "Granicus River",
    "summary": "At about 22, Aristotle's former pupil leads the Macedonian army against the Persian Empire and wins at the Granicus River.",
@@ -1090,6 +1184,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "africa"
+   ],
    "title": "Alexander founds Alexandria",
    "location": "Alexandria",
    "summary": "After taking Egypt, Alexander founds a port city that will become the great center of Greek learning, with its Library and a large Jewish community.",
@@ -1134,6 +1231,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Gaugamela: Alexander defeats Darius III",
    "location": "Gaugamela",
    "summary": "The decisive battle opens the way to Babylon, Susa and Persepolis.",
@@ -1177,6 +1277,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Alexander the Great burns Persepolis",
    "location": "Persepolis",
    "summary": "The Achaemenid Persian Empire falls and the Hellenistic world begins.",
@@ -1217,6 +1320,9 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "Alexander reaches India",
    "location": "Hydaspes River",
@@ -1260,6 +1366,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Alexander dies in Babylon",
    "location": "Babylon (Iraq)",
    "summary": "He dies at 32 without a clear heir, after little more than a decade of campaigns.",
@@ -1302,6 +1411,10 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "middle-east",
+    "africa"
    ],
    "title": "Alexander's generals split the empire",
    "location": "Babylon (Iraq)",
@@ -1347,6 +1460,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Aristotle leaves Athens and dies",
    "location": "Athens",
    "summary": "After Alexander's death, anti-Macedonian anger turns against Aristotle.",
@@ -1389,6 +1505,9 @@
    "eraId": "classical",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Epicureans and Stoics",
    "location": "Athens",
@@ -1434,6 +1553,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Ashoka and the Maurya Empire",
    "location": "Pataliputra (Patna)",
    "summary": "After a bloody conquest, the emperor embraces Buddhist principles and has his edicts carved across India.",
@@ -1476,6 +1598,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "africa"
+   ],
    "title": "The Bible is translated into Greek in Alexandria",
    "location": "Alexandria",
    "summary": "The Septuagint, and the great Jewish community of Alexandria, the city of the Lighthouse and the Library.",
@@ -1515,6 +1640,9 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "Qin unifies China",
    "location": "Xianyang",
@@ -1559,6 +1687,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Han dynasty",
    "location": "Chang'an (Xi'an)",
    "summary": "For four centuries the Han consolidate the empire, adopt Confucian learning and expand westwards.",
@@ -1601,6 +1732,10 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "middle-east"
    ],
    "title": "The Silk Road opens",
    "location": "Chang'an (Xi'an)",
@@ -1647,6 +1782,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Julius Caesar is assassinated",
    "location": "Rome",
    "summary": "A group of senators kills Caesar to save the Republic.",
@@ -1689,6 +1827,11 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "middle-east",
+    "africa"
    ],
    "title": "Augustus and the start of the Pax Romana",
    "location": "Rome",
@@ -1737,6 +1880,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Herod rebuilds the Temple",
    "location": "Jerusalem",
    "summary": "One of the greatest building projects of the ancient world, on the platform that is now the Temple Mount.",
@@ -1775,6 +1921,9 @@
    "eraId": "classical",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Jesus is born in Roman-ruled Judea",
    "location": "Bethlehem",
@@ -1819,6 +1968,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Jerusalem in the year 30",
    "location": "Jerusalem",
    "summary": "An immersive episode: the Passover pilgrimage, the Temple, the markets and the Romans in the city.",
@@ -1857,6 +2009,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Jesus is crucified under Pontius Pilate",
    "location": "Jerusalem",
@@ -1903,6 +2058,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Paul takes the message to the non-Jewish world",
    "location": "Antioch",
    "summary": "Paul travels through Asia Minor and Greece founding communities and writing letters.",
@@ -1947,6 +2105,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Seneca becomes Nero's tutor",
    "location": "Rome",
    "summary": "The Stoic who educated the most feared emperor.",
@@ -1986,6 +2147,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Rome burns and Nero blames the Christians",
    "location": "Rome",
@@ -2030,6 +2194,9 @@
    "eraId": "roman",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Rome destroys Jerusalem and the Second Temple",
    "location": "Jerusalem",
@@ -2079,6 +2246,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Yohanan ben Zakai leaves besieged Jerusalem and founds Yavne",
    "location": "Yavne",
    "summary": "According to the Talmud, he escaped the siege hidden in a coffin and asked the Romans for permission to found an academy at Yavne.",
@@ -2121,6 +2291,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Gospels are written",
    "location": "Antioch",
@@ -2165,6 +2338,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The fall of Masada",
    "location": "Masada",
    "summary": "The last rebel stronghold, in Herod's fortress above the Dead Sea.",
@@ -2204,6 +2380,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Pompeii, the day before",
    "location": "Pompeii",
    "summary": "Vesuvius erupts and freezes an entire Roman city.",
@@ -2241,6 +2420,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Teotihuacan, a great city",
    "location": "Teotihuacan",
@@ -2283,6 +2465,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "China perfects paper",
    "location": "Luoyang",
@@ -2327,6 +2512,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The Bar Kokhba revolt (132–136)",
    "location": "Betar",
    "summary": "The \"son of the star\" defies Hadrian.",
@@ -2370,6 +2558,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Marcus Aurelius, the philosopher emperor",
    "location": "Rome",
    "summary": "He writes his Meditations on military campaign.",
@@ -2411,6 +2602,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The Sasanians rise; Ctesiphon becomes the capital",
    "location": "Ctesiphon",
    "summary": "The second great Persian empire, Rome's rival for four centuries.",
@@ -2450,6 +2644,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The painted synagogue of Dura-Europos",
    "location": "Dura-Europos",
    "summary": "Murals of biblical scenes, preserved under the sand.",
@@ -2488,6 +2685,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Classic Maya",
    "location": "Tikal",
@@ -2530,6 +2730,9 @@
    "eraId": "roman",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Jews of Babylonia: 1,000 years",
    "location": "Babylon (Iraq)",
@@ -2577,6 +2780,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Diocletian's Great Persecution",
    "location": "Nicomedia",
    "summary": "The emperor orders churches destroyed, scriptures burned and Christians forced to sacrifice to the Roman gods.",
@@ -2620,6 +2826,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Constantine wins at the Milvian Bridge",
    "location": "Rome",
@@ -2665,6 +2874,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Edict of Milan",
    "location": "Milan",
@@ -2712,6 +2924,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Gupta age: mathematics and the zero",
    "location": "Pataliputra (Patna)",
    "summary": "Science, literature and art flourish.",
@@ -2752,6 +2967,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Council of Nicaea",
    "location": "Nicaea",
@@ -2797,6 +3015,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Constantine inaugurates Constantinople",
    "location": "Constantinople (Istanbul)",
@@ -2844,6 +3065,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Christianity becomes the religion of the empire",
    "location": "Salonica",
    "summary": "With the Edict of Thessalonica, Theodosius declares the Nicene faith official.",
@@ -2889,6 +3113,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Visigoths sack Rome",
    "location": "Rome",
    "summary": "Alaric's army takes the city for the first time in about eight centuries.",
@@ -2932,6 +3159,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "africa"
+   ],
    "title": "Hypatia is murdered in Alexandria",
    "location": "Alexandria",
    "summary": "A mathematician and philosopher, killed by a Christian mob.",
@@ -2970,6 +3200,9 @@
    "eraId": "roman",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "africa"
    ],
    "title": "Augustine finishes The City of God",
    "location": "Hippo (Annaba)",
@@ -3015,6 +3248,9 @@
    "eraId": "roman",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Western Roman Empire falls",
    "location": "Ravenna",
@@ -3062,6 +3298,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Clovis, king of the Franks, is baptized",
    "location": "Reims",
    "summary": "The ruler who unites much of Gaul adopts Catholic Christianity.",
@@ -3103,6 +3342,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Tiwanaku by Lake Titicaca",
    "location": "Tiwanaku",
@@ -3147,6 +3389,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The Jewish kingdom of Himyar (Yemen)",
    "location": "Zafar, Himyar (Yemen)",
    "summary": "King Dhu Nuwas, a convert to Judaism, faces Ethiopia and Byzantium.",
@@ -3184,6 +3429,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Benedict founds Monte Cassino",
    "location": "Monte Cassino",
@@ -3226,6 +3474,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Justinian's code of Roman law",
    "location": "Constantinople (Istanbul)",
    "summary": "The emperor has centuries of Roman law gathered and ordered.",
@@ -3267,6 +3518,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Justinian inaugurates Hagia Sophia",
    "location": "Constantinople (Istanbul)",
@@ -3311,6 +3565,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Muhammad is born in Mecca",
    "location": "Mecca",
    "summary": "Mecca is a trading town with a sanctuary, the Kaaba, in an Arabia of tribes, caravans and many cults, between the Byzantine and Persian empires.",
@@ -3351,6 +3608,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Muhammad begins to preach",
    "location": "Mecca",
@@ -3394,6 +3654,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Tang dynasty",
    "location": "Chang'an (Xi'an)",
    "summary": "Chang'an becomes one of the largest cities in the world, open to merchants, monks and poets.",
@@ -3434,6 +3697,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Hijra: Muhammad leaves Mecca",
    "location": "Mecca",
@@ -3479,6 +3745,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Muhammad dies and the caliphs succeed him",
    "location": "Medina",
    "summary": "By then most of Arabia has joined the new community.",
@@ -3521,6 +3790,10 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east",
+    "africa"
    ],
    "title": "The Arabs defeat Byzantium and Persia",
    "location": "Yarmuk River",
@@ -3565,6 +3838,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Jerusalem surrenders to the caliph Umar",
    "location": "Jerusalem",
    "summary": "The city passes from Byzantine to Muslim rule.",
@@ -3607,6 +3883,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Umayyads rule from Damascus",
    "location": "Damascus",
@@ -3654,6 +3933,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The Battle of Karbala",
    "location": "Karbala",
    "summary": "Husayn, grandson of Muhammad and son of Ali, is killed by Umayyad troops.",
@@ -3696,6 +3978,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The Dome of the Rock is completed",
    "location": "Jerusalem",
    "summary": "The Umayyad caliph Abd al-Malik raises it on the Temple Mount.",
@@ -3737,6 +4022,10 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "europe",
+    "africa"
    ],
    "title": "Muslim armies cross into Iberia",
    "location": "Gibraltar",
@@ -3782,6 +4071,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Battle of Poitiers (Tours)",
    "location": "Poitiers",
    "summary": "The Frankish leader Charles Martel stops a Muslim expedition into Gaul.",
@@ -3824,6 +4116,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Khazars adopt Judaism",
    "location": "Itil (Khazar capital)",
    "summary": "A Turkic steppe empire whose elite converts to Judaism.",
@@ -3861,6 +4156,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Abbasids overthrow the Umayyads",
    "location": "Damascus",
@@ -3904,6 +4202,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Baghdad is founded",
    "location": "Baghdad",
@@ -3950,6 +4251,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Vikings attack Lindisfarne",
    "location": "Lindisfarne",
    "summary": "Raiders from Scandinavia sack a monastery on the English coast.",
@@ -3990,6 +4294,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Charlemagne is crowned emperor",
    "location": "Rome",
@@ -4038,6 +4345,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Al-Khwarizmi writes his book on algebra",
    "location": "Baghdad",
    "summary": "The Persian scholar sets out general methods for solving equations.",
@@ -4079,6 +4389,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Baghdad translates Greek knowledge",
    "location": "Baghdad",
@@ -4124,6 +4437,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Treaty of Verdun divides Charlemagne's empire",
    "location": "Verdun",
    "summary": "Three grandsons split the territory among themselves.",
@@ -4164,6 +4480,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Caliphate of Córdoba is proclaimed",
    "location": "Córdoba",
@@ -4211,6 +4530,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Jews of Muslim Spain: a golden age?",
    "location": "Córdoba",
    "summary": "Córdoba, Hasdai ibn Shaprut and Samuel ha-Nagid: how much of the Sephardic golden age is history, and how much is myth?",
@@ -4250,6 +4572,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Otto I is crowned emperor",
    "location": "Rome",
@@ -4293,6 +4618,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Kievan Rus adopts Christianity",
    "location": "Kyiv",
    "summary": "Prince Vladimir is baptized in the Byzantine rite and imposes the faith on his people.",
@@ -4333,6 +4661,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Avicenna completes his Canon of Medicine",
    "location": "Isfahan",
@@ -4376,6 +4707,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Song China: movable type and gunpowder",
    "location": "Kaifeng",
    "summary": "Bi Sheng devises movable type, and military manuals record gunpowder formulas.",
@@ -4418,6 +4752,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Cahokia on the Mississippi",
    "location": "Cahokia",
    "summary": "A city of earthen mounds becomes the largest center north of Mexico.",
@@ -4457,6 +4794,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Rome and Constantinople split: the East–West Schism",
    "location": "Constantinople (Istanbul)",
@@ -4503,6 +4843,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Normans conquer England",
    "location": "Hastings",
    "summary": "William of Normandy wins at Hastings and takes the English throne.",
@@ -4543,6 +4886,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Canossa: the emperor before the pope",
    "location": "Canossa",
@@ -4587,6 +4933,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The first universities: Bologna",
    "location": "Bologna",
    "summary": "Students and masters of law organize around Bologna; 1088 is the traditional date.",
@@ -4628,6 +4977,10 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "middle-east"
    ],
    "title": "Pope Urban II calls the First Crusade",
    "location": "Clermont",
@@ -4671,6 +5024,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Crusade of 1096 hits the Jews of the Rhineland",
    "location": "Mainz",
    "summary": "Crusader bands attack the Jewish communities of Speyer, Worms and Mainz.",
@@ -4711,6 +5067,10 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east",
+    "europe"
    ],
    "title": "The First Crusade takes Jerusalem",
    "location": "Jerusalem",
@@ -4755,6 +5115,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Averroes is born in Córdoba",
    "location": "Córdoba",
@@ -4802,6 +5165,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Maimonides is born in Córdoba",
    "location": "Córdoba",
    "summary": "Physician, rabbi and philosopher.",
@@ -4844,6 +5210,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Gothic architecture is born",
    "location": "Saint-Denis",
    "summary": "The new choir of Saint-Denis, near Paris, combines height and stained glass.",
@@ -4883,6 +5252,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Angkor Wat",
    "location": "Angkor",
    "summary": "The Khmer Empire builds a gigantic temple, first Hindu and later Buddhist.",
@@ -4921,6 +5293,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "Saladin recovers Jerusalem",
    "location": "Jerusalem",
@@ -4964,6 +5339,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Fourth Crusade sacks Constantinople",
    "location": "Constantinople (Istanbul)",
    "summary": "Crusaders who set out to fight in the East end up taking and plundering a Christian city.",
@@ -5005,6 +5383,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "Genghis Khan unites the Mongols",
    "location": "Mongolia",
@@ -5048,6 +5429,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Delhi Sultanate",
    "location": "Delhi",
    "summary": "Muslim dynasties of Central Asian origin rule much of northern India.",
@@ -5088,6 +5472,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Magna Carta",
    "location": "Runnymede",
@@ -5131,6 +5518,10 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east",
+    "asia"
+   ],
    "title": "The Mongols destroy Baghdad",
    "location": "Baghdad",
    "summary": "Hulagu's army takes the city and the Abbasid caliph is executed.",
@@ -5172,6 +5563,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Aquinas begins the Summa Theologiae",
    "location": "Rome",
@@ -5216,6 +5610,10 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "asia"
    ],
    "title": "Marco Polo travels to China",
    "location": "Venice",
@@ -5262,6 +5660,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Kublai Khan founds the Yuan dynasty",
    "location": "Beijing",
    "summary": "A Mongol ruler takes a Chinese dynastic name and soon rules all of China.",
@@ -5305,6 +5706,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The first Habsburg king",
    "location": "Frankfurt",
    "summary": "The princes elect Rudolf of Habsburg king of the Germans, expecting a manageable ruler.",
@@ -5346,6 +5750,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Habsburgs win Austria",
    "location": "Marchfeld",
@@ -5389,6 +5796,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "England expels its Jews",
    "location": "London",
    "summary": "Edward I expels the Jews of England in 1290.",
@@ -5427,6 +5837,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The popes move to Avignon",
    "location": "Avignon",
@@ -5468,6 +5881,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Mexica found Tenochtitlan",
    "location": "Tenochtitlan (Mexico City)",
@@ -5511,6 +5927,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Hundred Years' War",
    "location": "Paris",
    "summary": "England and France fight, with long truces, over the French crown and territories.",
@@ -5552,6 +5971,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Black Death reaches Europe",
    "location": "Messina",
@@ -5598,6 +6020,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Ming dynasty",
    "location": "Nanjing",
    "summary": "A rebellion expels the Mongols.",
@@ -5641,6 +6066,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Zheng He's treasure fleets",
    "location": "Nanjing",
    "summary": "Huge Chinese fleets sail through Southeast Asia and the Indian Ocean as far as East Africa.",
@@ -5683,6 +6111,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Joan of Arc lifts the siege of Orléans",
    "location": "Orléans",
    "summary": "A teenage peasant leads the French to victory.",
@@ -5723,6 +6154,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Inca expansion",
    "location": "Cusco",
@@ -5768,6 +6202,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Korea creates its alphabet, hangul",
    "location": "Seoul",
    "summary": "King Sejong promulgates a simple script designed so that ordinary people can learn to read.",
@@ -5806,6 +6243,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Gutenberg's printing press",
    "location": "Mainz",
@@ -5853,6 +6293,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe",
+    "middle-east"
+   ],
    "title": "Constantinople falls",
    "location": "Constantinople (Istanbul)",
    "summary": "The Ottomans take the city and the Byzantine Empire ends.",
@@ -5893,6 +6337,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Marriage instead of war: Burgundy",
    "location": "Ghent",
@@ -5935,6 +6382,9 @@
    "eraId": "medieval",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Jews are expelled from Spain",
    "location": "Granada",
@@ -5979,6 +6429,10 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas",
+    "europe"
    ],
    "title": "Columbus reaches America",
    "location": "Bahamas",
@@ -6029,6 +6483,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Granada falls: the end of al-Andalus",
    "location": "Granada",
    "summary": "The last Muslim kingdom in Spain surrenders to Ferdinand and Isabella in January.",
@@ -6072,6 +6529,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe",
+    "americas"
+   ],
    "title": "The Treaty of Tordesillas",
    "location": "Tordesillas",
    "summary": "Spain and Portugal divide between themselves the lands to be explored with a line in the Atlantic.",
@@ -6113,6 +6574,11 @@
    "eraId": "medieval",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "europe",
+    "africa"
    ],
    "title": "Vasco da Gama reaches India by sea",
    "location": "Calicut",
@@ -6158,6 +6624,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas",
+    "europe"
+   ],
    "title": "The Portuguese reach Brazil",
    "location": "Porto Seguro",
    "summary": "Cabral's fleet, bound for India, lands on the coast of South America.",
@@ -6201,6 +6671,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Michelangelo paints the Sistine Chapel",
    "location": "Rome",
    "summary": "The ceiling, commissioned by Pope Julius II, becomes one of the great works of the Renaissance.",
@@ -6243,6 +6716,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Machiavelli writes The Prince",
    "location": "Florence",
    "summary": "Power as it is, not as it should be.",
@@ -6282,6 +6758,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Venice creates the first ghetto",
    "location": "Venice",
    "summary": "The word comes from the foundry district (getto) where Venice's Jews were confined.",
@@ -6320,6 +6799,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Luther starts the Reformation",
    "location": "Wittenberg",
@@ -6369,6 +6851,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "africa",
+    "americas"
+   ],
    "title": "The Atlantic slave trade",
    "location": "Gulf of Guinea",
    "summary": "Ships begin taking enslaved Africans directly to the Americas.",
@@ -6413,6 +6899,11 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe",
+    "americas",
+    "asia"
+   ],
    "title": "The first voyage around the world",
    "location": "Seville",
    "summary": "The expedition led by Magellan leaves from Spain.",
@@ -6452,6 +6943,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Charles V is elected emperor",
    "location": "Frankfurt",
@@ -6498,6 +6992,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Tenochtitlan falls",
    "location": "Tenochtitlan (Mexico City)",
    "summary": "Cortés, with many Indigenous allies and amid a smallpox epidemic, takes the Aztec capital.",
@@ -6541,6 +7038,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Babur founds the Mughal Empire",
    "location": "Delhi",
    "summary": "Victory at Panipat opens a dynasty that will rule most of the subcontinent.",
@@ -6583,6 +7083,10 @@
    "eraId": "modern",
    "categoryIds": [
     "per"
+   ],
+   "regionIds": [
+    "europe",
+    "middle-east"
    ],
    "title": "The Ottomans besiege Vienna",
    "location": "Vienna",
@@ -6628,6 +7132,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Pizarro captures Atahualpa",
    "location": "Cajamarca",
    "summary": "At Cajamarca a small Spanish force seizes the Inca ruler, who is executed the following year.",
@@ -6671,6 +7178,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Henry VIII breaks with Rome",
    "location": "London",
    "summary": "After the pope refuses to annul his marriage, the king is declared head of the Church of England.",
@@ -6712,6 +7222,9 @@
    "eraId": "modern",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Copernicus puts the Sun at the center",
    "location": "Frombork",
@@ -6755,6 +7268,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Council of Trent",
    "location": "Trent",
    "summary": "The Catholic Church answers the Reformation: it defines its doctrine and orders internal reforms.",
@@ -6794,6 +7310,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The silver of Potosí",
    "location": "Potosí",
@@ -6837,6 +7356,10 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe",
+    "middle-east"
+   ],
    "title": "The Ottoman refuge: Salonica, Safed and Doña Gracia",
    "location": "Salonica",
    "summary": "The Ottoman Empire takes in many Sephardic exiles.",
@@ -6877,6 +7400,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Charles V divides the inheritance",
    "location": "Brussels",
@@ -6921,6 +7447,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe",
+    "middle-east"
+   ],
    "title": "The Battle of Lepanto",
    "location": "Lepanto",
    "summary": "A Christian fleet led by Spain and Venice defeats the Ottoman navy.",
@@ -6963,6 +7493,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Poland-Lithuania: the largest Jewish community in the world",
    "location": "Kraków",
    "summary": "Welcomed by Polish kings since the Middle Ages, the Jews of Poland-Lithuania build their own self-government, the Council of Four Lands.",
@@ -7003,6 +7536,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Buenos Aires is founded for good",
    "location": "Buenos Aires",
@@ -7045,6 +7581,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The defeat of the Spanish Armada",
    "location": "English Channel",
    "summary": "Philip II's fleet fails to invade England, battered in combat and by storms.",
@@ -7085,6 +7624,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "Tokugawa Japan",
    "location": "Tokyo",
@@ -7127,6 +7669,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Cervantes publishes Don Quixote",
    "location": "Madrid",
    "summary": "The first part appears of the story of a reader who goes out to live the books of chivalry.",
@@ -7167,6 +7712,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The English settle Jamestown",
    "location": "Jamestown",
@@ -7211,6 +7759,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The French found Quebec",
    "location": "Quebec",
    "summary": "Champlain establishes the settlement that will be the heart of New France.",
@@ -7252,6 +7803,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Jesuit missions among the Guaraní",
    "location": "Misiones",
    "summary": "The Jesuits organize towns where many Guaraní live, until the order is expelled in 1767.",
@@ -7292,6 +7846,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Thirty Years' War",
    "location": "Prague",
@@ -7335,6 +7892,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Mayflower arrives",
    "location": "Plymouth (Massachusetts)",
    "summary": "English Puritans settle in New England looking to live according to their faith.",
@@ -7377,6 +7937,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Taj Mahal is built",
    "location": "Agra",
    "summary": "Shah Jahan raises a mausoleum for his wife Mumtaz Mahal.",
@@ -7417,6 +7980,9 @@
    "eraId": "modern",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Galileo is condemned",
    "location": "Rome",
@@ -7460,6 +8026,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Descartes: \"I think, therefore I am\"",
    "location": "Leiden",
    "summary": "The Discourse on Method opens modern philosophy.",
@@ -7501,6 +8070,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "The Qing dynasty",
    "location": "Beijing",
@@ -7545,6 +8117,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "1648 and the false messiah Sabbatai Zevi",
    "location": "Smyrna (Izmir)",
    "summary": "The Khmelnytsky uprising devastates Jewish communities in Ukraine.",
@@ -7584,6 +8159,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Peace of Westphalia",
    "location": "Münster",
@@ -7627,6 +8205,9 @@
    "eraId": "modern",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Spinoza is excommunicated in Amsterdam",
    "location": "Amsterdam",
@@ -7672,6 +8253,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe",
+    "middle-east"
+   ],
    "title": "Vienna resists the Ottomans again",
    "location": "Vienna",
    "summary": "A relief army with the Polish king John III Sobieski breaks the siege.",
@@ -7713,6 +8298,9 @@
    "eraId": "modern",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Newton publishes the Principia",
    "location": "London",
@@ -7760,6 +8348,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "England's Glorious Revolution",
    "location": "London",
    "summary": "James II is replaced by William and Mary, who accept a Bill of Rights in 1689.",
@@ -7801,6 +8392,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The War of the Spanish Succession",
    "location": "Madrid",
@@ -7844,6 +8438,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Peter the Great founds Saint Petersburg",
    "location": "Saint Petersburg",
    "summary": "The tsar builds a new city on the Baltic as a window to Europe, and later moves the capital there.",
@@ -7882,6 +8479,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Maria Theresa inherits the throne",
    "location": "Vienna",
@@ -7923,6 +8523,9 @@
    "eraId": "modern",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Encyclopédie",
    "location": "Paris",
@@ -7967,6 +8570,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Plassey: the East India Company takes Bengal",
    "location": "Plassey",
    "summary": "A British trading company defeats the ruler of Bengal and begins to govern territory.",
@@ -8008,6 +8614,9 @@
    "eraId": "modern",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Hobbes, Locke and Rousseau: the social contract",
    "location": "Geneva",
@@ -8054,6 +8663,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Watt improves the steam engine",
    "location": "Glasgow",
    "summary": "James Watt patents a separate condenser that makes the engine far more efficient.",
@@ -8096,6 +8708,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Hasidim and their opponents",
    "location": "Vilnius",
    "summary": "The Baal Shem Tov inspires a new movement of joyful piety.",
@@ -8134,6 +8749,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "American independence and The Wealth of Nations",
    "location": "Philadelphia",
@@ -8183,6 +8801,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The rebellion of Túpac Amaru II",
    "location": "Cusco",
    "summary": "A great Andean uprising against colonial abuses is crushed and its leader executed.",
@@ -8225,6 +8846,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Kant publishes the Critique of Pure Reason",
    "location": "Königsberg",
    "summary": "What can we know?",
@@ -8265,6 +8889,9 @@
    "eraId": "modern",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Joseph II's edicts of toleration",
    "location": "Vienna",
@@ -8308,6 +8935,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The United States Constitution",
    "location": "Philadelphia",
    "summary": "Delegates draft a federal system with separation of powers.",
@@ -8349,6 +8979,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The French Revolution",
    "location": "Paris",
@@ -8395,6 +9028,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Emancipation: France grants Jews equal rights",
    "location": "Paris",
    "summary": "In 1791 revolutionary France makes Jews full citizens.",
@@ -8436,6 +9072,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Haitian Revolution",
    "location": "Haiti",
@@ -8479,6 +9118,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Louisiana Purchase",
    "location": "New Orleans",
    "summary": "The United States buys from Napoleon's France a vast territory in the middle of the continent.",
@@ -8520,6 +9162,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Napoleon crowns himself emperor",
    "location": "Paris",
@@ -8564,6 +9209,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Spanish America becomes independent",
    "location": "Buenos Aires",
@@ -8610,6 +9258,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The May Revolution in Buenos Aires",
    "location": "Buenos Aires",
    "summary": "The viceroy is removed and a local junta takes power.",
@@ -8654,6 +9305,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Waterloo and the Congress of Vienna",
    "location": "Waterloo",
    "summary": "Napoleon is defeated for good and the victorious powers redraw the map of Europe.",
@@ -8694,6 +9348,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Argentina declares independence",
    "location": "Tucumán",
@@ -8738,6 +9395,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "San Martín crosses the Andes",
    "location": "Mendoza",
    "summary": "The Army of the Andes leaves Mendoza, wins in Chile and later goes on to Peru.",
@@ -8780,6 +9440,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Brazil becomes independent",
    "location": "Rio de Janeiro",
@@ -8824,6 +9487,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Monroe Doctrine",
    "location": "Washington",
    "summary": "The United States warns European powers against new colonization in the Americas.",
@@ -8865,6 +9531,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "The First Opium War",
    "location": "Guangzhou",
@@ -8909,6 +9578,10 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east",
+    "africa"
+   ],
    "title": "Jews in the Ottoman and Arab world, 1800–1914",
    "location": "Damascus",
    "summary": "From Baghdad to Cairo to Damascus, old communities modernize.",
@@ -8947,6 +9620,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Mexican–American War",
    "location": "Tenochtitlan (Mexico City)",
@@ -8991,6 +9667,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Marx and Engels publish the Communist Manifesto",
    "location": "London",
    "summary": "In the middle of industrialization, Marx and Engels publish a short and fiery programme.",
@@ -9034,6 +9713,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The revolutions of 1848",
    "location": "Paris",
    "summary": "Paris, Vienna, Berlin and many Italian cities rise up for constitutions, nations and social change.",
@@ -9075,6 +9757,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "The Indian Rebellion of 1857",
    "location": "Meerut",
@@ -9118,6 +9803,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Darwin publishes On the Origin of Species",
    "location": "London",
    "summary": "Darwin argues that species change over time through natural selection.",
@@ -9158,6 +9846,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The American Civil War",
    "location": "Charleston",
@@ -9203,6 +9894,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Kingdom of Italy is proclaimed",
    "location": "Rome",
    "summary": "After wars and uprisings, most of the peninsula is united under one king.",
@@ -9244,6 +9938,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Paraguayan War",
    "location": "Asunción",
    "summary": "Brazil, Argentina and Uruguay fight Paraguay, which is devastated and loses much of its population.",
@@ -9283,6 +9980,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Austria-Hungary is born",
    "location": "Budapest",
@@ -9326,6 +10026,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Japan's Meiji Restoration",
    "location": "Tokyo",
    "summary": "Power returns to the emperor and the country modernizes its army, industry and schools at great speed.",
@@ -9367,6 +10070,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Germany is unified",
    "location": "Versailles",
@@ -9411,6 +10117,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Edison's light bulb",
    "location": "Menlo Park",
    "summary": "Edison and his team achieve a practical incandescent lamp, building on earlier inventors.",
@@ -9452,6 +10161,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The great European immigration",
    "location": "Buenos Aires",
    "summary": "Millions of Italians, Spaniards and others arrive in Argentina; the United States and Brazil also receive huge numbers.",
@@ -9492,6 +10204,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Pogroms in the Russian Empire begin the great migration",
    "location": "Odesa",
    "summary": "After 1881, pogroms and laws in the Pale of Settlement push millions of Jews to leave, most of them for America.",
@@ -9530,6 +10245,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Nietzsche: \"God is dead\"",
    "location": "Genoa",
@@ -9572,6 +10290,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "africa",
+    "europe"
+   ],
    "title": "The Berlin Conference and the partition of Africa",
    "location": "Berlin",
    "summary": "European powers set rules for claiming African territory, with no Africans at the table.",
@@ -9612,6 +10334,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Brazil abolishes slavery",
    "location": "Rio de Janeiro",
@@ -9656,6 +10381,7 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [],
    "title": "New Zealand grants women the vote",
    "location": "New Zealand",
    "summary": "It is the first self-governing country where women can vote in national elections.",
@@ -9697,6 +10423,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Dreyfus affair",
    "location": "Paris",
    "summary": "A Jewish officer is falsely convicted in France.",
@@ -9736,6 +10465,11 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas",
+    "europe",
+    "asia"
    ],
    "title": "The Spanish–American War",
    "location": "Cuba",
@@ -9779,6 +10513,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Wright brothers fly",
    "location": "Kitty Hawk",
    "summary": "They achieve a controlled, powered flight of an aircraft heavier than air.",
@@ -9819,6 +10556,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "fil"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "Einstein's miracle year",
    "location": "Bern",
@@ -9862,6 +10602,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Mexican Revolution",
    "location": "Tenochtitlan (Mexico City)",
    "summary": "An uprising against Porfirio Díaz opens a decade of war, with figures such as Madero, Zapata and Villa.",
@@ -9900,6 +10643,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "The empire ends: the Republic of China",
    "location": "Nanjing",
@@ -9943,6 +10689,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Argentina's secret and compulsory vote",
    "location": "Buenos Aires",
    "summary": "The law applies to men; women will vote nationally from 1951.",
@@ -9984,6 +10733,10 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "middle-east"
    ],
    "title": "The First World War",
    "location": "Sarajevo",
@@ -10031,6 +10784,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The Panama Canal opens",
    "location": "Panama",
    "summary": "The United States completes the passage between the Atlantic and the Pacific.",
@@ -10070,6 +10826,10 @@
    "eraId": "contemporary",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east",
+    "europe"
    ],
    "title": "The Balfour Declaration",
    "location": "London",
@@ -10115,6 +10875,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The Russian Revolution",
    "location": "Saint Petersburg",
    "summary": "The tsar falls in February and the Bolsheviks take power in October.",
@@ -10159,6 +10922,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The end of the Habsburg monarchy",
    "location": "Vienna",
    "summary": "Defeat in the First World War breaks up the empire and Charles I withdraws from government.",
@@ -10201,6 +10967,10 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas",
+    "europe"
    ],
    "title": "The 1929 crash",
    "location": "New York",
@@ -10245,6 +11015,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "Gandhi's Salt March",
    "location": "Dandi",
    "summary": "Gandhi walks to the sea to make salt, defying the British monopoly.",
@@ -10285,6 +11058,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Holocaust, part 1: from 1933 to the ghettos",
    "location": "Berlin",
@@ -10329,6 +11105,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Roosevelt's New Deal",
    "location": "Washington",
    "summary": "Facing the Depression, the government launches public works, regulation and social programmes.",
@@ -10370,6 +11149,11 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "asia",
+    "africa"
    ],
    "title": "The Second World War",
    "location": "Warsaw",
@@ -10421,6 +11205,10 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east",
+    "africa"
+   ],
    "title": "The Farhud in Baghdad and the exodus from Arab countries",
    "location": "Baghdad",
    "summary": "The Farhud of 1941 in Baghdad opens a chapter that ends with most Jews leaving Iraq and other Arab countries between the 1940s and 1970s.",
@@ -10460,6 +11248,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Holocaust, part 2: the Final Solution",
    "location": "Auschwitz",
@@ -10505,6 +11296,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The atomic bomb on Hiroshima",
    "location": "Hiroshima",
    "summary": "The United States drops the bomb on Hiroshima and, three days later, on Nagasaki.",
@@ -10549,6 +11343,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The United Nations is founded",
    "location": "San Francisco",
    "summary": "Fifty countries sign the Charter.",
@@ -10590,6 +11387,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Perón becomes president",
    "location": "Buenos Aires",
    "summary": "With strong support from the unions, Juan Domingo Perón wins the election.",
@@ -10628,6 +11428,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia"
    ],
    "title": "India becomes independent",
    "location": "Delhi",
@@ -10671,6 +11474,11 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe",
+    "americas",
+    "asia"
    ],
    "title": "The Cold War",
    "location": "Moscow",
@@ -10722,6 +11530,9 @@
    "categoryIds": [
     "jud"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "1948: Israel is founded and the first Arab-Israeli war begins",
    "location": "Tel Aviv",
    "summary": "Israel declares independence on May 14 and five Arab states enter the war.",
@@ -10767,6 +11578,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The People's Republic of China is proclaimed",
    "location": "Beijing",
    "summary": "Mao Zedong's communists win the civil war.",
@@ -10811,6 +11625,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Korean War",
    "location": "Seoul",
    "summary": "North Korea invades the South; the United Nations, led by the United States, and later China join in.",
@@ -10852,6 +11669,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "The Vietnam War",
    "location": "Vietnam",
    "summary": "The communist North and the US-backed South fight for years.",
@@ -10892,6 +11712,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Cuban Revolution",
    "location": "Cuba",
@@ -10935,6 +11758,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "Arendt covers the Eichmann trial",
    "location": "Jerusalem",
    "summary": "The philosopher reports from Jerusalem on the trial of one of the organizers of the Holocaust and speaks of the \"banality of evil\".",
@@ -10976,6 +11802,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "The Cuban Missile Crisis",
    "location": "Cuba",
@@ -11020,6 +11849,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Martin Luther King and civil rights",
    "location": "Washington",
    "summary": "At the March on Washington, King delivers his speech \"I Have a Dream\".",
@@ -11061,6 +11893,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Six-Day War of 1967 and the Yom Kippur War of 1973",
    "location": "Jerusalem",
@@ -11105,6 +11940,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Humans walk on the Moon",
    "location": "Cape Canaveral",
    "summary": "Apollo 11 takes off from Florida and Armstrong and Aldrin walk on the lunar surface.",
@@ -11147,6 +11985,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The coup in Chile",
    "location": "Santiago de Chile",
    "summary": "The armed forces led by Pinochet overthrow President Allende.",
@@ -11188,6 +12029,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Military dictatorship in Argentina",
    "location": "Buenos Aires",
@@ -11232,6 +12076,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "asia"
+   ],
    "title": "China opens its economy",
    "location": "Shenzhen",
    "summary": "Under Deng Xiaoping, markets and foreign investment are allowed, starting with special economic zones such as Shenzhen.",
@@ -11273,6 +12120,9 @@
    "categoryIds": [
     "per"
    ],
+   "regionIds": [
+    "middle-east"
+   ],
    "title": "The Iranian Revolution",
    "location": "Tehran",
    "summary": "The Shah is overthrown and an Islamic Republic led by Khomeini is established.",
@@ -11313,6 +12163,10 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas",
+    "europe"
    ],
    "title": "The Falklands (Malvinas) War",
    "location": "Falkland / Malvinas Islands",
@@ -11356,6 +12210,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "Argentina returns to democracy",
    "location": "Buenos Aires",
    "summary": "Raúl Alfonsín wins the election and takes office on December 10.",
@@ -11397,6 +12254,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Berlin Wall falls",
    "location": "Berlin",
@@ -11440,6 +12300,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "The World Wide Web opens to the public",
    "location": "Geneva",
    "summary": "Created by Tim Berners-Lee at CERN, it becomes available outside the laboratory.",
@@ -11480,6 +12343,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "europe"
    ],
    "title": "The Soviet Union dissolves",
    "location": "Moscow",
@@ -11523,6 +12389,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "africa"
+   ],
    "title": "Mandela becomes president of South Africa",
    "location": "Pretoria",
    "summary": "After 27 years in prison he wins the first election in which the whole population can vote.",
@@ -11564,6 +12433,9 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas"
+   ],
    "title": "The September 11 attacks",
    "location": "New York",
    "summary": "Al-Qaeda hijacks planes and attacks New York and Washington, killing nearly three thousand people.",
@@ -11602,6 +12474,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "americas"
    ],
    "title": "Argentina's 2001 crisis",
    "location": "Buenos Aires",
@@ -11645,6 +12520,10 @@
    "categoryIds": [
     "rom"
    ],
+   "regionIds": [
+    "americas",
+    "europe"
+   ],
    "title": "The 2008 financial crisis",
    "location": "New York",
    "summary": "The bursting of the mortgage bubble and the fall of Lehman Brothers drag down the world economy.",
@@ -11687,6 +12566,9 @@
    "categoryIds": [
     "fil"
    ],
+   "regionIds": [
+    "europe"
+   ],
    "title": "Philosophy today: Byung-Chul Han, Singer and AI",
    "location": "Berlin",
    "summary": "The Burnout Society (2010) and the questions artificial intelligence opens.",
@@ -11722,6 +12604,9 @@
    "eraId": "contemporary",
    "categoryIds": [
     "jud"
+   ],
+   "regionIds": [
+    "middle-east"
    ],
    "title": "The Jewish world today",
    "location": "Tel Aviv",
@@ -11761,6 +12646,13 @@
    "eraId": "contemporary",
    "categoryIds": [
     "rom"
+   ],
+   "regionIds": [
+    "asia",
+    "europe",
+    "americas",
+    "africa",
+    "middle-east"
    ],
    "title": "The COVID-19 pandemic",
    "location": "Wuhan",

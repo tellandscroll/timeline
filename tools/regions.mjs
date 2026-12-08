@@ -1,0 +1,42 @@
+// Region of each event, used by the region filter.
+// By default it comes from the coordinates of the event's place; events that belong
+// to more than one region are listed in OVERRIDES.
+export const REGIONS = [
+  ["europe", "Europe", "Europa"],
+  ["middle-east", "Middle East", "Medio Oriente"],
+  ["asia", "Asia", "Asia"],
+  ["africa", "Africa", "África"],
+  ["americas", "Americas", "América"]
+];
+const AFRICAN_PLACES = new Set(["alexandria", "elephantine", "hippo", "elmina", "pretoria"]);
+
+function fromPlace(id, p) {
+  if (!p) return null;
+  if (AFRICAN_PLACES.has(id) || (p.lat < 22 && p.lon > -20 && p.lon < 34)) return "africa";
+  if (p.lon < -25) return "americas";
+  if (p.lon >= 63) return "asia";
+  if (p.lat > 12 && p.lat < 40.9 && p.lon > 26.5) return "middle-east";
+  return "europe";
+}
+
+const EU = "europe", ME = "middle-east", AS = "asia", AF = "africa", AM = "americas";
+const OVERRIDES = {
+  "womens-vote": [], // New Zealand: Oceania has no filter of its own
+  "columbus-1492": [AM, EU], "tordesillas": [EU, AM], "magellan-elcano": [EU, AM, AS], "vasco-da-gama": [AS, EU, AF],
+  "cabral-brazil": [AM, EU], "atlantic-slave-trade": [AF, AM], "berlin-conference": [AF, EU], "marco-polo": [EU, AS],
+  "silk-road": [AS, ME], "genghis-khan": [AS], "mongols-sack-baghdad": [ME, AS], "arab-conquests": [ME, AF],
+  "conquest-of-iberia": [EU, AF], "alexander-successors": [ME, AF], "pax-romana": [EU, ME, AF],
+  "crusaders-take-jerusalem": [ME, EU], "clermont-crusade": [EU, ME], "fall-of-constantinople": [EU, ME],
+  "siege-of-vienna-1529": [EU, ME], "siege-of-vienna-1683": [EU, ME], "lepanto": [EU, ME], "ottoman-refuge": [EU, ME],
+  "jews-ottoman-arab-world": [ME, AF], "exodus-arab-countries": [ME, AF], "expulsion-1492": [EU],
+  "world-war-one": [EU, ME], "world-war-two": [EU, AS, AF], "balfour-declaration": [ME, EU],
+  "cold-war": [EU, AM, AS], "crash-1929": [AM, EU], "financial-crisis-2008": [AM, EU], "covid-pandemic": [AS, EU, AM, AF, ME],
+  "spanish-american-war": [AM, EU, AS], "louisiana-purchase": [AM], "plassey": [AS], "opium-war": [AS],
+  "latin-american-independence": [AM], "haitian-revolution": [AM], "falklands-war": [AM, EU]
+};
+
+export function regionsOf(event, place) {
+  if (OVERRIDES[event.id]) return OVERRIDES[event.id];
+  const r = fromPlace(event.place, place);
+  return r ? [r] : [];
+}

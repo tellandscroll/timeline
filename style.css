@@ -44,6 +44,9 @@ select{flex:0 1 230px;cursor:pointer}
 .chip i{width:11px;height:11px;border-radius:50%;background:var(--c)}
 .chip[aria-pressed=false]{opacity:.45}
 .chip[aria-pressed=false] i{background:transparent;border:1.5px solid var(--c)}
+.chips.regions{flex-basis:100%}
+.chip.region[aria-pressed=false]{opacity:1;color:var(--mute)}
+.chip.region[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:700}
 
 @media(max-height:800px){.toolbar{position:static}}
 

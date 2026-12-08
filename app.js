@@ -11,7 +11,7 @@ const smooth = () => matchMedia("(prefers-reduced-motion:reduce)").matches ? "au
 const compact = matchMedia("(max-width:600px)");
 
 const UI = {
-  en: { timeline: "Timeline", map: "World map", search: "Search events, places, tags…", allEras: "All eras", jump: "Jump to…", all: "All", videos: "Videos", ideas: "Ideas",
+  en: { timeline: "Timeline", map: "World map", search: "Search events, places, tags…", allEras: "All eras", regions: "Region", allRegions: "All regions", jump: "Jump to…", all: "All", videos: "Videos", ideas: "Ideas",
     prev: "Previous event", next: "Next event", of: "of", hint: "Scroll with the mouse wheel or trackpad, drag, or use the ← → keys. Click a card for details.",
     empty: "No events match these filters.", close: "Close", context: "Context", take: "Key takeaway", location: "Location", tags: "Tags", related: "Related events",
     source: "Source", watch: "Watch on YouTube", soon: "Coming soon", published: "Published", scheduled: "Coming soon", idea: "Idea", context_: "Context",
@@ -19,7 +19,7 @@ const UI = {
     folder: "Production folder", lEvents: "Events", lEmpires: "Empires", lMigr: "Migrations", play: "▶ Play", pause: "❚❚ Pause", upTo: "Up to", allTime: "All periods",
     bce: "BCE", ce: "CE", legendHint: "Move the slider back in time to see empires and migrations.", disclaimer: "Empire extents and routes are simplified approximations, not exact borders.",
     mapErr: "The map could not be loaded. Check your connection.", other: "ES" },
-  es: { timeline: "Línea de tiempo", map: "Mapa mundi", search: "Buscar hechos, lugares, etiquetas…", allEras: "Todas las épocas", jump: "Saltar a…", all: "Todo", videos: "Videos", ideas: "Ideas",
+  es: { timeline: "Línea de tiempo", map: "Mapa mundi", search: "Buscar hechos, lugares, etiquetas…", allEras: "Todas las épocas", regions: "Región", allRegions: "Todas las regiones", jump: "Saltar a…", all: "Todo", videos: "Videos", ideas: "Ideas",
     prev: "Hito anterior", next: "Hito siguiente", of: "de", hint: "Desplazate con la rueda o el trackpad, arrastrando o con las teclas ← →. Tocá una tarjeta para ver el detalle.",
     empty: "No hay hechos con estos filtros.", close: "Cerrar", context: "Contexto", take: "Idea clave", location: "Lugar", tags: "Etiquetas", related: "Hechos relacionados",
     source: "Fuente", watch: "Ver en YouTube", soon: "Próximamente", published: "Publicado", scheduled: "Próximamente", idea: "Idea", context_: "Contexto",
@@ -33,8 +33,8 @@ let lang = params.get("lang") === "es" ? "es" : params.get("lang") === "en" ? "e
 if (!lang) { try { lang = localStorage.getItem("tl-lang") || ""; } catch (_) {} }
 const T = () => UI[lang] || UI.en;
 
-const S = { meta: {}, eras: [], cats: [], events: [], byId: {}, catById: {}, eraById: {} };
-const F = { cats: new Set(), era: "", status: "all", words: [] };
+const S = { meta: {}, eras: [], cats: [], regions: [], events: [], byId: {}, catById: {}, eraById: {} };
+const F = { cats: new Set(), era: "", region: "", status: "all", words: [] };
 let current = null, openId = null, lastFocus = null, view = params.get("view") === "map" ? "map" : "timeline";
 let layout = { xs: [], list: [], X: () => 0 };
 
@@ -43,11 +43,19 @@ class LoadError extends Error {}
 
 async function readJson(file) {
   if (location.protocol === "file:") throw new LoadError("The page was opened as a file, so the browser blocks reading " + file + ". Run a local server in this folder: <code>python -m http.server 8860</code> and open <code>http://localhost:8860/</code>.");
-  let res;
-  try { res = await fetch("./" + file, { cache: "no-cache" }); }
-  catch (_) { throw new LoadError("Could not reach " + esc(file) + ". Check that the server is running."); }
-  if (!res.ok) throw new LoadError("Could not load " + esc(file) + " (HTTP " + res.status + ").");
-  try { return JSON.parse(await res.text()); }
+  // one retry: a dropped download must not leave the page empty
+  let text;
+  for (let attempt = 1; text === undefined; attempt++) {
+    try {
+      const res = await fetch("./" + file, { cache: attempt > 1 ? "reload" : "no-cache" });
+      if (!res.ok) throw new LoadError("Could not load " + esc(file) + " (HTTP " + res.status + ").");
+      text = await res.text();
+    } catch (e) {
+      if (e instanceof LoadError) throw e;
+      if (attempt > 1) throw new LoadError("The download of " + esc(file) + " failed. Check your connection and reload the page.");
+    }
+  }
+  try { return JSON.parse(text); }
   catch (e) { throw new LoadError(esc(file) + " is not valid JSON: " + esc(e.message)); }
 }
 
@@ -92,6 +100,8 @@ async function load() {
   if (!lang) lang = d.meta.lang === "es" ? "es" : "en";
 
   S.meta = d.meta; S.eras = d.eras; S.cats = d.categories;
+  S.regions = Array.isArray(d.regions) ? d.regions : []; // optional
+  const regionById = Object.fromEntries(S.regions.map(r => [r.id, r]));
   S.eraById = Object.fromEntries(d.eras.map(e => [e.id, e]));
   S.catById = Object.fromEntries(d.categories.map(c => [c.id, c]));
   const dir = d.meta.defaultSort === "desc" ? -1 : 1;
@@ -101,7 +111,7 @@ async function load() {
     const vid = (link.match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/) || [])[1] || "";
     const st = e.status === "scheduled" && link && e.publishDate && e.publishDate <= today ? "published" : e.status || "";
     const hay = nq([e.title, e.summary, e.context, e.keyTakeaway, e.location, e.videoTitle, e.displayDate, ...e.tags,
-      ...e.categoryIds.map(c => S.catById[c]?.label), S.eraById[e.eraId]?.label].join(" "));
+      ...e.categoryIds.map(c => S.catById[c]?.label), ...(e.regionIds || []).map(r => regionById[r]?.label), S.eraById[e.eraId]?.label].join(" "));
     return { ...e, link, vid, st, hay };
   }).sort((a, b) => dir * (a.sortKey - b.sortKey));
   S.byId = Object.fromEntries(S.events.map(e => [e.id, e]));
@@ -114,6 +124,7 @@ const shown = e => ADMIN || e.st !== "idea";
 const filt = e => shown(e)
   && (!e.categoryIds.length || e.categoryIds.some(c => F.cats.has(c)))
   && (!F.era || e.eraId === F.era)
+  && (!F.region || (e.regionIds || []).includes(F.region))
   && (F.status === "all" || (F.status === "videos" ? (e.st === "published" || e.st === "scheduled") : e.st === "idea"))
   && F.words.every(w => e.hay.includes(w));
 const visible = () => S.events.filter(filt);
@@ -151,6 +162,9 @@ function drawChrome() {
   $("status").hidden = !hasStatus;
   $("status").innerHTML = opts.map(([k, l]) => `<button type="button" data-s="${k}" aria-pressed="${F.status === k}">${esc(l)}</button>`).join("");
   $("cats").innerHTML = S.cats.map(c => `<button class="chip" type="button" data-c="${esc(c.id)}" aria-pressed="${F.cats.has(c.id)}" style="--c:${color(c.badgeColor)}"><i></i>${esc(c.label)}</button>`).join("");
+  $("regions").hidden = !S.regions.length;
+  $("regions").setAttribute("aria-label", t.regions);
+  $("regions").innerHTML = [{ id: "", label: t.allRegions }, ...S.regions].map(r => `<button class="chip region" type="button" data-r="${esc(r.id)}" aria-pressed="${F.region === r.id}">${esc(r.label)}</button>`).join("");
   $("prev").setAttribute("aria-label", t.prev); $("next").setAttribute("aria-label", t.next);
   $("close").setAttribute("aria-label", t.close);
   $("hint").textContent = t.hint;
@@ -362,7 +376,7 @@ ${ADMIN && e.folder ? `<p>📁 ${esc(t.folder)}: ${esc(e.folder)}</p>` : ""}`;
 }
 function openEvent(id) {
   const e = S.byId[id]; if (!e || !shown(e)) return;
-  if (!filt(e)) { F.era = ""; F.status = "all"; F.words = []; $("q").value = ""; e.categoryIds.forEach(c => F.cats.add(c)); drawChrome(); drawTimeline(); }
+  if (!filt(e)) { F.era = ""; F.region = ""; F.status = "all"; F.words = []; $("q").value = ""; e.categoryIds.forEach(c => F.cats.add(c)); drawChrome(); drawTimeline(); }
   if (!openId) lastFocus = document.activeElement;
   openId = id; drawPanel();
   $("back").classList.add("on"); $("panel").classList.add("on"); $("panel").scrollTop = 0;
@@ -413,6 +427,7 @@ $("cats").addEventListener("click", ev => {
   const id = b.dataset.c; if (F.cats.has(id)) F.cats.delete(id); else F.cats.add(id);
   render();
 });
+$("regions").addEventListener("click", ev => { const b = ev.target.closest("[data-r]"); if (b) { F.region = b.dataset.r; current = null; render(); $("regions").querySelector(`[data-r="${F.region}"]`)?.focus(); } });
 $("status").addEventListener("click", ev => { const b = ev.target.closest("[data-s]"); if (b) { F.status = b.dataset.s; render(); } });
 $("era").addEventListener("change", ev => { F.era = ev.target.value; current = null; render(); });
 let qTimer;
