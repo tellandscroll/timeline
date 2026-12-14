@@ -1644,13 +1644,13 @@
       "year": 70,
       "approx": true,
       "playlist": "jud",
-      "status": "scheduled",
+      "status": "published",
       "title": {
         "en": "Yohanan ben Zakai leaves besieged Jerusalem and founds Yavne",
         "es": "Yojanán ben Zakai sale de la Jerusalén sitiada y funda Yavne"
       },
       "videoTitle": "A People Without a Land: How Judaism Survived Rome",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=_vjAl6kFFWc",
       "publishDate": "2026-12-10",
       "description": {
         "en": "According to the Talmud, he escaped the siege hidden in a coffin and asked the Romans for permission to found an academy at Yavne. Judaism survives without a Temple.",
@@ -1972,13 +1972,13 @@
       "year": 300,
       "approx": true,
       "playlist": "jud",
-      "status": "scheduled",
+      "status": "published",
       "title": {
         "en": "The Jews of Babylonia: 1,000 years",
         "es": "Los judíos de Babilonia: 1.000 años"
       },
       "videoTitle": "The Jews of Babylonia: 1,000 Years at the Center of Jewish Life",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=_NtHFFHHWWQ",
       "publishDate": "2026-12-14",
       "description": {
         "en": "From exile to the academies of Sura and Pumbedita, where the Babylonian Talmud is born.",
