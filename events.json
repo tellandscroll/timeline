@@ -3366,13 +3366,13 @@
       "year": 950,
       "approx": true,
       "playlist": "jud",
-      "status": "scheduled",
+      "status": "published",
       "title": {
         "en": "The Jews of Muslim Spain: a golden age?",
         "es": "Los judíos de la España musulmana: ¿edad de oro?"
       },
       "videoTitle": "The Jews of Muslim Spain: Was It Really a Golden Age?",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=_CloA_Rq5Ns",
       "publishDate": "2026-12-17",
       "description": {
         "en": "Córdoba, Hasdai ibn Shaprut and Samuel ha-Nagid: how much of the Sephardic golden age is history, and how much is myth?",
