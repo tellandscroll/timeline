@@ -393,13 +393,13 @@
       "year": -518,
       "approx": true,
       "playlist": "per",
-      "status": "scheduled",
+      "status": "published",
       "title": {
         "en": "Darius builds Persepolis",
         "es": "Darío funda Persépolis"
       },
       "videoTitle": "Darius the Great: The Murder That Built the First World Empire",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=CJANPF6tT6Q",
       "publishDate": "2026-12-26",
       "description": {
         "en": "The ceremonial capital of the Achaemenid Empire, and its Royal Road with relay mail stations.",
