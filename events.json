@@ -5566,14 +5566,14 @@
       "year": 1553,
       "approx": true,
       "playlist": "jud",
-      "status": "idea",
+      "status": "scheduled",
       "title": {
         "en": "The Ottoman refuge: Salonica, Safed and Doña Gracia",
         "es": "El refugio otomano: Salónica, Safed y Doña Gracia"
       },
-      "videoTitle": "The Ottoman Refuge: Salonica, Safed and Doña Gracia",
+      "videoTitle": "Why the Ottoman Sultans Took In the Jews Spain Expelled",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-04",
       "description": {
         "en": "The Ottoman Empire takes in many Sephardic exiles. Salonica becomes a Jewish city, Safed a centre of Kabbalah, and Doña Gracia Mendes a powerful patron.",
         "es": "El Imperio otomano recibe a muchos exiliados sefardíes. Salónica se vuelve una ciudad judía, Safed un centro de la cábala y Doña Gracia Mendes una poderosa mecenas."
@@ -5585,7 +5585,7 @@
       "place": "salonica",
       "kind": "episode",
       "episode": 12,
-      "folder": ""
+      "folder": "produccion/ottoman-refuge"
     },
     {
       "id": "charles-v-abdicates",
