@@ -1882,14 +1882,15 @@
       "year": 224,
       "approx": false,
       "playlist": "per",
-      "status": "idea",
+      "status": "scheduled",
       "title": {
         "en": "The Sasanians rise; Ctesiphon becomes the capital",
         "es": "Nacen los sasánidas; Ctesifonte capital"
       },
-      "videoTitle": "",
+      "videoTitle": "The Sasanians: The Persian Empire That Captured a Roman Emperor",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-05",
+      "folder": "produccion/sasanians",
       "description": {
         "en": "The second great Persian empire, Rome's rival for four centuries.",
         "es": "El segundo gran imperio persa, rival de Roma durante cuatro siglos."
