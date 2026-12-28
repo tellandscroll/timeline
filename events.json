@@ -2414,14 +2414,14 @@
       "year": 523,
       "approx": true,
       "playlist": "jud",
-      "status": "idea",
+      "status": "scheduled",
       "title": {
         "en": "The Jewish kingdom of Himyar (Yemen)",
         "es": "El reino judío de Himyar (Yemen)"
       },
-      "videoTitle": "The Jewish Kingdom of Yemen?",
+      "videoTitle": "Arabia Before Islam: The Jewish Kings of Yemen and the Year of the Elephant",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-09",
       "description": {
         "en": "King Dhu Nuwas, a convert to Judaism, faces Ethiopia and Byzantium. A bridge to the Arab playlist.",
         "es": "El rey Dhu Nuwas, convertido al judaísmo, enfrenta a Etiopía y a Bizancio. Es el puente hacia la playlist árabe."
@@ -2431,7 +2431,7 @@
       ],
       "place": "zafar",
       "kind": "special",
-      "folder": ""
+      "folder": "produccion/himyar"
     },
     {
       "id": "benedict-monte-cassino",
