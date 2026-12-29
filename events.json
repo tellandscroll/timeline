@@ -6222,14 +6222,14 @@
       "year": 1648,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "scheduled",
       "title": {
         "en": "1648 and the false messiah Sabbatai Zevi",
         "es": "1648 y el falso mesías Sabbatai Zevi"
       },
-      "videoTitle": "1648 and the False Messiah Sabbatai Zevi",
+      "videoTitle": "The Messiah Who Converted: Sabbatai Zevi and 1648",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-11",
       "description": {
         "en": "The Khmelnytsky uprising devastates Jewish communities in Ukraine. Years later, Sabbatai Zevi claims to be the messiah and then converts to Islam in 1666.",
         "es": "El alzamiento de Jmelnitski devasta a las comunidades judías de Ucrania. Años después, Sabbatai Zevi se proclama mesías y en 1666 se convierte al islam."
@@ -6242,7 +6242,7 @@
       "place": "smyrna",
       "kind": "episode",
       "episode": 14,
-      "folder": ""
+      "folder": "produccion/sabbatai-zevi-1648"
     },
     {
       "id": "peace-of-westphalia",
