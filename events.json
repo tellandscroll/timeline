@@ -2684,14 +2684,14 @@
       "year": 622,
       "approx": false,
       "playlist": "per",
-      "status": "context",
+      "status": "scheduled",
       "title": {
         "en": "The Hijra: Muhammad leaves Mecca",
         "es": "La Hégira: Mahoma deja La Meca"
       },
-      "videoTitle": "",
+      "videoTitle": "Muhammad: From Mecca to Medina, the Ten Years That Made Arabia Muslim",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-12",
       "description": {
         "en": "Muhammad and his followers leave Mecca for Medina. The Islamic calendar starts counting from this migration.",
         "es": "Mahoma y sus seguidores dejan La Meca y se instalan en Medina. El calendario islámico cuenta desde esta migración."
@@ -2700,7 +2700,8 @@
         "himyar",
         "umayyads"
       ],
-      "place": "mecca"
+      "place": "mecca",
+      "folder": "produccion/hijra"
     },
     {
       "id": "brahmagupta-zero",
