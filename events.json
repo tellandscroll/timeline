@@ -5683,14 +5683,14 @@
       "year": 1580,
       "approx": true,
       "playlist": "jud",
-      "status": "idea",
+      "status": "scheduled",
       "title": {
         "en": "Poland-Lithuania: the largest Jewish community in the world",
         "es": "Polonia-Lituania: la mayor comunidad judía del mundo"
       },
-      "videoTitle": "Poland-Lithuania: The Largest Jewish Community in the World",
+      "videoTitle": "Why Poland Was Called the Paradise of the Jews",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-07",
       "description": {
         "en": "Welcomed by Polish kings since the Middle Ages, the Jews of Poland-Lithuania build their own self-government, the Council of Four Lands.",
         "es": "Acogidos por los reyes polacos desde la Edad Media, los judíos de Polonia-Lituania arman su propio autogobierno, el Consejo de las Cuatro Tierras."
@@ -5702,7 +5702,7 @@
       "place": "krakow",
       "kind": "episode",
       "episode": 13,
-      "folder": ""
+      "folder": "produccion/poland-lithuania"
     },
     {
       "id": "buenos-aires-1580",
