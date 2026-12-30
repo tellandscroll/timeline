@@ -911,13 +911,13 @@
       "year": -330,
       "approx": false,
       "playlist": "rom",
-      "status": "scheduled",
+      "status": "published",
       "title": {
         "en": "Alexander the Great burns Persepolis",
         "es": "Alejandro Magno incendia Persépolis"
       },
       "videoTitle": "Why Alexander the Great Burned Persepolis: A Drunken Dare or a Message?",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=biTE-1Cka9A",
       "publishDate": "2026-12-29",
       "description": {
         "en": "The Achaemenid Persian Empire falls and the Hellenistic world begins.",
