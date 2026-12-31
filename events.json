@@ -6721,14 +6721,14 @@
       "year": 1772,
       "approx": false,
       "playlist": "jud",
-      "status": "idea",
+      "status": "scheduled",
       "title": {
         "en": "Hasidim and their opponents",
         "es": "Los jasidim y sus opositores"
       },
-      "videoTitle": "Hasidim and Their Opponents: The Baal Shem Tov and the Vilna Gaon",
+      "videoTitle": "The Rabbi Who Banned the Hasidim: The Baal Shem Tov vs the Vilna Gaon",
       "youtube": "",
-      "publishDate": "",
+      "publishDate": "2027-01-14",
       "description": {
         "en": "The Baal Shem Tov inspires a new movement of joyful piety. The Vilna Gaon, the great scholar of Lithuania, leads the opposition, and in 1772 Vilna bans the Hasidim.",
         "es": "El Baal Shem Tov inspira un movimiento nuevo de piedad alegre. El Gaón de Vilna, gran erudito de Lituania, encabeza la oposición y en 1772 Vilna prohíbe a los jasidim."
@@ -6740,7 +6740,7 @@
       "place": "vilnius",
       "kind": "episode",
       "episode": 15,
-      "folder": ""
+      "folder": "produccion/hasidim-vilna-gaon"
     },
     {
       "id": "partitions-of-poland",
